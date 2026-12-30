@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>What type of tumour is this? Molecular evidence</title>
+<style>
+@page{size:Letter;margin:18mm 17mm 16mm}
+body{font-family:Georgia,"Times New Roman",serif;font-size:10.6pt;line-height:1.42;color:#1b1f24;margin:0}
+h1{font-size:19pt;line-height:1.2;margin:0 0 4pt}
+h2{font-size:12.5pt;margin:15pt 0 5pt;border-bottom:1px solid #1b1f24;padding-bottom:2pt;break-after:avoid}
+.meta{font-family:Helvetica,Arial,sans-serif;font-size:8.8pt;color:#5b6470;margin-bottom:10pt}
+p{margin:0 0 6pt} ul{margin:0 0 6pt;padding-left:15pt} li{margin-bottom:3pt}
+table{border-collapse:collapse;width:100%;font-family:Helvetica,Arial,sans-serif;font-size:8.8pt;margin:5pt 0 8pt;break-inside:avoid}
+th{text-align:left;border-top:1.5px solid #1b1f24;border-bottom:1px solid #1b1f24;padding:3pt 5pt}
+td{border-bottom:1px solid #d5d9de;padding:3pt 5pt;vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.hi td{font-weight:bold;background:#f3f4f6}
+figure{margin:8pt 0;break-inside:avoid} figure img{display:block;margin:0 auto;max-width:100%;width:auto}
+.f1 img{max-height:128mm}.f2 img{max-height:72mm}.f3 img{max-height:80mm}.f4 img{max-height:52mm}.f5 img{max-height:78mm}
+figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#3d444d;margin-top:4pt;line-height:1.35}
+.box{border:1px solid #1b1f24;padding:7pt 10pt;margin:6pt 0 8pt;break-inside:avoid}
+.small{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#5b6470}
+</style></head><body>
+<h1>What type of tumour is this? The molecular evidence</h1>
+<div class="meta">Brief prepared 30 December 2026 from the Caris sequencing of the July brain metastasis. Computational analysis done with an AI assistant (Claude); not reviewed by a pathologist or oncologist. Research support only: it does not make a diagnosis or a treatment recommendation.</div>
+
+<div class="box"><b>In short.</b> There are caveats, but the molecular evidence leans towards mesothelioma. Three things point that way: the DNA changes, where the RNA profile sits among other tumour types, and Caris's own classifier, which makes the same kind of comparison inside Caris's database. On subtype, the RNA leans slightly towards sarcomatoid, but not convincingly; the pathology describes the tumour as epithelioid. Pathway analysis (including Hippo-YAP) is still in progress and is harder to be confident about because of how Caris sequences RNA.</div>
+
+<h2>1. The DNA changes</h2>
+<p>The tumour has two changes. <b>BAP1</b> carries a frameshift mutation and the other copy is lost; the mutation is absent from blood, so it arose in the tumour. A stretch of chromosome 9 (<b>9p21</b>) is deleted, removing <b>CDKN2A</b> and its neighbour <b>MTAP</b>; MTAP protein is lost on two pathology reports and p16 (the CDKN2A protein) on one. Neither change is unique to mesothelioma. The combination is what is informative.</p>
+<table>
+<tr><th>Cancer type (TCGA)</th><th class="n">BAP1 mutated</th><th class="n">CDKN2A, both copies deleted</th><th class="n">Both, with BAP1 second copy lost</th></tr>
+<tr class="hi"><td>Mesothelioma</td><td class="n">18 of 86 (21%)</td><td class="n">36 of 87 (41%)</td><td class="n">5 of 86</td></tr>
+<tr><td>Bile duct</td><td class="n">7 of 36 (19%)</td><td class="n">4 of 36 (11%)</td><td class="n">1</td></tr>
+<tr><td>Eye (uveal) melanoma</td><td class="n">13 of 77 (17%)</td><td class="n">0 of 77</td><td class="n">0</td></tr>
+<tr><td>Clear-cell kidney</td><td class="n">38 of 391 (10%)</td><td class="n">10 of 520 (2%)</td><td class="n">3</td></tr>
+<tr><td>Bladder (urothelial)</td><td class="n">13 of 389 (3%)</td><td class="n">113 of 391 (29%)</td><td class="n">0</td></tr>
+<tr><td>Lung adenocarcinoma</td><td class="n">8 of 498 (2%)</td><td class="n">65 of 503 (13%)</td><td class="n">1</td></tr>
+<tr><td>Lung squamous</td><td class="n">4 of 471 (1%)</td><td class="n">109 of 492 (22%)</td><td class="n">1</td></tr>
+<tr><td>Pancreatic</td><td class="n">2 of 172 (1%)</td><td class="n">41 of 178 (23%)</td><td class="n">1</td></tr>
+<tr><td>Glioblastoma</td><td class="n">1 of 369 (0.3%)</td><td class="n">268 of 511 (52%)</td><td class="n">0</td></tr>
+<tr><td>Sarcoma</td><td class="n">0 of 247</td><td class="n">38 of 252 (15%)</td><td class="n">0</td></tr>
+<tr><td>All 33 types together</td><td class="n">235 of 10,024 (2.3%)</td><td class="n">1,127 of 10,674 (11%)</td><td class="n">14</td></tr>
+</table>
+<p class="small">Our counts from The Cancer Genome Atlas (TCGA): copy number from the ASCAT release, mutations from the PanCanAtlas studies. BAP1 figures count mutations only. Published studies that also count deletions and rearrangements report more: the TCGA mesothelioma paper (Hmeljak 2018, 74 pleural tumours) found BAP1 altered in 57% and deep CDKN2A deletion in 36 of 74 (49%); a Foundation Medicine series (Hiltbrunner 2022) found BAP1 altered in 45% and CDKN2A deleted in 48% of 1,113 pleural mesotheliomas, and 48% and 26% of 355 peritoneal ones. Both papers were read for these figures.</p>
+<ul>
+<li><b>BAP1</b> is the most commonly inactivated gene in mesothelioma and is uncommon in most carcinomas. The other cancers where it is common are bile duct cancer, eye (uveal) melanoma and clear-cell kidney cancer.</li>
+<li><b>9p21 deletion</b> is common in mesothelioma but also in glioblastoma, bladder, pancreatic and squamous lung cancer, so on its own it separates poorly. MTAP is usually lost with CDKN2A, which is why pathologists use MTAP and BAP1 protein loss as supporting stains for mesothelioma.</li>
+<li><b>Both together</b> occur in 14 of about 10,000 TCGA tumours: 5 of 86 mesotheliomas (6%) and 9 of roughly 9,900 others (0.1%), about 60 times more frequent in mesothelioma. None of 389 bladder cancers has the combination.</li>
+</ul>
+<p><b>Limits.</b> The 60-fold figure is a ratio of frequencies, not the probability that this tumour is mesothelioma: mesothelioma is rare, so a carcinoma with the same two changes remains possible, and the count rests on five tumours, almost all pleural primaries. On CDKN2A specifically, Caris's file calls the whole 21.4–29.5 Mb segment zero copies; our own check of the raw reads supports the deletion with good but not complete confidence, and the Brigham array and panel did not report it clearly.</p>
+
+<h2>2. The RNA profile</h2>
+<p>RNA shows which genes a tumour is using, and tumours of the same type use similar sets of genes. We compared this tumour's RNA with 3,041 tumours of 33 cancer types from the public TCGA collection. Genes most distorted by the Caris sequencing method were removed first, and each tumour was reduced to the rank order of its genes so that overall scale does not matter.</p>
+<p><b>The map (Figure 1).</b> Each dot is one tumour, placed so that tumours with similar RNA sit close together. Cancer types form their own islands. This tumour, the star, lands in the mesothelioma island. A flat map is only a picture of about 10,000 measurements, so the test that counts is the next one.</p>
+<p><b>Closest matches.</b> Measured across all 10,749 genes, the 15 reference tumours most similar to this one are all mesotheliomas (15 of 15).</p>
+<p><b>Tested against the specific concerns.</b></p>
+<ul>
+<li><b>Meningioma</b> (a tumour of the brain's lining, relevant because the sample is from the brain): with 493 meningiomas added as possible answers, the closest 15 are still all mesotheliomas, and the nearest meningioma ranks 423rd.</li>
+<li><b>Lung cancer, including adenocarcinoma:</b> on a score built to separate mesothelioma from lung cancer, none of 774 lung tumours scores as mesothelioma-like as this one.</li>
+<li><b>Is it the Caris method?</b> Two other patients' tumours run on the same Caris test (one pancreatic, one rectal) land with their own cancer types and have no mesothelioma matches (Figure 2).</li>
+<li><b>Is it the brain tissue?</b> When other tumours are mixed with cerebellum tissue by computer, 1 of 435 picks up mesothelioma matches.</li>
+</ul>
+<table style="break-inside:auto">
+<tr><th>Check</th><th>Result</th></tr>
+<tr><td>This tumour, assay-affected genes removed</td><td>15 of 15 neighbours are mesothelioma</td></tr>
+<tr><td>This tumour, no gene filter at all</td><td>11 of 15</td></tr>
+<tr><td>Brain metastases of known origin, same method</td><td>108 of 121 labelled correctly</td></tr>
+<tr><td>Non-mesothelioma tumours sequenced by similar capture methods</td><td>20 of 1,087 wrongly labelled mesothelioma</td></tr>
+<tr><td>Marker pattern (keratin high, claudin-4 RNA near zero)</td><td>Seen in 97 of 168 epithelioid mesotheliomas, 0 of 29 unknown-primary carcinomas, 1 of 100 bladder cancers</td></tr>
+</table>
+<figure class="f1"><img src="../../results/report-figures/fig_map_pancancer.png">
+<figcaption><b>Figure 1.</b> Each point is one TCGA tumour; mesothelioma is red; the star is this tumour. Rings mark its 15 most similar tumours measured across all 10,749 genes: all 15 are mesotheliomas. The two-dimensional map is an illustration; the evidence is the neighbour count.</figcaption></figure>
+<figure class="f2"><img src="../../results/report-figures/fig_neighbours.png">
+<figcaption><b>Figure 2.</b> The 15 most similar TCGA tumours for this tumour and for two public tumours of known origin (pancreatic, rectal) sequenced on the same Caris assay. The controls land among digestive-tract tumours and have no mesothelioma neighbours, so the assay itself does not push samples onto mesothelioma.</figcaption></figure>
+<p><b>Stress test: correcting for the Caris method.</b> We also tried to correct the tumour's RNA for the Caris method before comparing, in six different ways, and recounted the 15 closest matches each time. Where two numbers are given, they are for the two versions of the RNA table (Caris's own and our re-processed one).</p>
+<table style="break-inside:auto">
+<tr><th>Correction applied to this tumour</th><th class="n">Mesothelioma among 15</th><th>What the same correction does to tumours of known type</th></tr>
+<tr><td>None (main analysis)</td><td class="n">15</td><td>Two same-test controls land with their own types</td></tr>
+<tr><td>Generic correction for probe capture</td><td class="n">15</td><td rowspan="4">Moves 0 of 929 other capture-sequenced cancers and 1 of 2,954 TCGA tumours onto mesothelioma</td></tr>
+<tr><td>Correction for expression level, gene length and composition</td><td class="n">15</td></tr>
+<tr><td>Bias measured from the two same-test controls</td><td class="n">13</td></tr>
+<tr><td>Level, length and composition correction applied to the reference tumours as well</td><td class="n">10 to 12</td></tr>
+<tr><td>Bias measured from the pancreatic control alone</td><td class="n">4 to 7 (rest pancreatic)</td><td>Moves 42% of unrelated tumours onto pancreatic cancer</td></tr>
+<tr><td>Same bias deliberately applied at double strength</td><td class="n">1 to 4 (rest pancreatic)</td><td>Deliberate over-correction</td></tr>
+</table>
+<p>The count stays at 10 to 15, a clear majority, under every correction that leaves known tumours where they belong. It falls only under the two that are built from a single pancreatic tumour, and those pull unrelated tumours towards pancreatic cancer as well, so the drop reflects the correction and is not evidence for a pancreatic origin.</p>
+<p><b>Limits that remain.</b> The tumour sits farther from its closest matches than nearly every reference tumour, so it is not a typical mesothelioma by RNA. Only two control tumours exist on the same Caris test. Similarity shows resemblance; it is not a probability of diagnosis.</p>
+
+<h2>3. Caris's own classifier</h2>
+<p>Caris's GPSai compares the tumour's DNA and RNA with Caris's own database of 90 cancer categories. On this specimen, submitted as carcinoma of unknown primary, it returned <b>mesothelial origin, probability 99%</b>. Caris also reports mesothelin RNA at the 99th percentile of its unknown-primary cases. Because it works within tumours sequenced the same way, the distortion described above does not apply to it. It is not independent of sections 1 and 2: it sees the same BAP1 and 9p21 changes and the same RNA. We do not know how many mesotheliomas or BAP1-lost carcinomas it was trained on, or its second-ranked answer.</p>
+
+<p>The Caris report also gives 96 genes as percentiles against Caris's own tumours, which avoids the cross-method distortion. They fit the picture above: mesothelin at the 99th percentile; the carcinoma markers EPCAM, TACSTD2, claudin-4 and E-cadherin at the 2nd, 2nd, 4th and 8th; MTAP and CDKN2A at the 2nd and 5th, as expected with the 9p21 deletion. We have not confirmed which tumour group Caris used as the comparison for this case.</p>
+
+<h2>4. Subtype, if mesothelioma</h2>
+<p>Mesothelioma has three subtypes: epithelioid, sarcomatoid, and biphasic (a mixture). On an RNA scale that separates epithelioid from sarcomatoid mesotheliomas, this tumour sits between the biphasic and sarcomatoid averages, lower than nearly all epithelioid tumours (Figure 3). So the RNA leans slightly towards sarcomatoid. It is not convincing, for three reasons:</p>
+<ul>
+<li><b>Few sarcomatoid tumours to compare against:</b> 2, 13 and 16 in the three reference cohorts.</li>
+<li><b>Caris's RNA is in a different format from the reference data,</b> so the comparison is less reliable. Random gene sets gave as strong a result 10 to 14 times in 100, and 37% of tumours that are not mesothelioma score just as low.</li>
+<li><b>The pathology describes epithelioid morphology,</b> and subtype is formally decided on morphology.</li>
+</ul>
+<figure class="f3"><img src="../../results/report-figures/fig_subtype.png">
+<figcaption><b>Figure 3.</b> Each point is one mesothelioma from three public cohorts, grouped by recorded subtype; black bars are group medians; the star and dashed line mark this tumour. High on the scale means epithelioid-like.</figcaption></figure>
+
+<h2>5. Caveats</h2>
+<ul>
+<li><b>Pathology reads.</b> Brigham (November): "metastatic poorly differentiated carcinoma". Tata (September): "epithelial tumor, metastatic". The earliest outside read was metastatic urothelial cancer. Tata's November node biopsy: "suggestive of an atypical mesothelial proliferation".</li>
+<li><b>Stains.</b> WT1 and D2-40, usually positive in mesothelioma, are negative. Calretinin is focal or scattered. CK7 and GATA3 are positive, which fits either mesothelioma or urothelial carcinoma.</li>
+<li><b>Clinical picture.</b> No pleural or peritoneal disease on imaging and no known asbestos exposure; the disease is in the brain and thoracic nodes.</li>
+<li><b>An untested alternative.</b> A poorly differentiated carcinoma that has lost BAP1 would share the DNA changes. We had no labelled group of such tumours to compare against.</li>
+</ul>
+
+<h2>6. Two stains that would test this directly</h2>
+<p>The disagreement on record is between a molecular picture that leans mesothelioma and pathology reads of carcinoma. Two routine stains bear on exactly that, and neither appears in any report we have read.</p>
+<ul>
+<li><b>Claudin-4.</b> Claudin-4 is a protein that seals the joins between epithelial cells. Nearly all carcinomas make it and mesotheliomas do not, which is why pathologists use it to tell the two apart; a 2025 review puts it at 77–100% sensitivity and 99–100% specificity for carcinoma against mesothelioma. In this tumour the claudin-4 RNA is near zero, and Caris places it at the 4th percentile of its own tumours. A clearly positive stain would count strongly for carcinoma. A negative stain would fit mesothelioma, with the caveat that some poorly differentiated carcinomas also lose it.</li>
+<li><b>BAP1.</b> The BAP1 protein normally sits in the cell nucleus. When both copies of the gene are knocked out, the nucleus no longer stains. The DNA here predicts exactly that, so the stain would confirm at the protein level what the sequencing shows. Loss is seen in roughly 60–75% of mesotheliomas and is uncommon in most carcinomas. On its own it does not separate mesothelioma from the rarer carcinomas that lose BAP1; it is the pair of results together that is informative.</li>
+</ul>
+<p>Also useful from Caris: the gene-level copy number for CDKN2A, and the second-ranked GPSai category.</p>
+
+<h2 style="break-before:page">7. Pathways: the Hippo-YAP example (still in progress)</h2>
+<p>The pathway analysis is not finished and is harder to be confident about than the tumour-type question. This section sets out one pathway in full, because it shows both what the data can say and where it stops.</p>
+
+<p><b>The pathway.</b> The Hippo pathway is a brake on growth. Two enzymes, LATS1 and LATS2, put a chemical tag on the proteins YAP and TAZ. Tagged, YAP and TAZ are kept out of the cell nucleus and broken down. Untagged, they enter the nucleus, bind a protein called TEAD, and together switch growth genes on. This tumour has a LATS1 frameshift mutation with no intact copy apparent. Losing LATS1 does not raise the Hippo pathway; it weakens the brake, which raises YAP and TEAD activity. TEAD inhibitors act at the last step.</p>
+<figure class="f4"><img src="fig_tead_pathway.png">
+<figcaption><b>Figure 4.</b> The pathway with LATS1 lost. LATS2, which does the same job, is down to one copy carrying a change of unknown significance. NF2, the gene most often lost in this pathway in mesothelioma, is not altered here.</figcaption></figure>
+
+<p><b>What the "TEAD signature" is.</b> RNA data cannot show where YAP sits in the cell. It can show the genes TEAD controls. A published list (Calvet 2022) has 482 of them: 249 that rise when YAP and TEAD are active (for example ANKRD1, CYR61, CTGF, AMOTL2) and 233 that fall. The score asks whether, within this one tumour, the risers rank high and the fallers rank low. It is a readout of the pathway's output, not a measurement of the pathway itself.</p>
+
+<p><b>The problem: three kinds of distortion in Caris RNA data.</b></p>
+<table style="break-inside:auto">
+<tr><th>Distortion</th><th>Size</th><th>What we did</th></tr>
+<tr><td>About 720 cancer genes are sequenced far deeper than the rest</td><td>Inflated about six-fold</td><td>Removed from the comparison</td></tr>
+<tr><td>Those genes take 38% of all the signal</td><td>Every other gene's share is squeezed down</td><td>Scores use each gene's rank within the tumour, which a uniform squeeze does not change</td></tr>
+<tr><td>Every gene is captured by its own probes</td><td>Each is over- or under-counted by an unknown amount</td><td>Cannot be removed. Handled by filtering, averaging and testing (below)</td></tr>
+</table>
+
+<p><b>Why the comparison can still be made.</b> Any single gene could be far off in either direction. Across 482 genes the errors up and the errors down largely cancel, unless they happen to line up with the gene list. Two tests asked whether they do:</p>
+<ul>
+<li><b>The same tumours sequenced both ways.</b> In 372 public tumours sequenced both by probe capture and by the standard method, capture changed the TEAD score by about 0.01 in either direction, centred on zero. This tumour sits 0.06 to 0.07 above a typical mesothelioma.</li>
+<li><b>Another patient on the same Caris test.</b> A pancreatic tumour run on the same test scores at the 12th percentile of pancreatic tumours. If the Caris method pushed this score up, that control would be high too.</li>
+</ul>
+<figure class="f5"><img src="fig_tead_tests.png">
+<figcaption><b>Figure 5.</b> The two tests. The both-ways study used other vendors' capture kits, so the direct check on the Caris test itself rests on the one control tumour.</figcaption></figure>
+
+<p><b>The result.</b> Among mesotheliomas in three separate cohorts, this tumour's TEAD score is at the 93rd, 95th and 99th percentile. Removing the inflated genes moved it from 94 to 93 against TCGA, so the distortion is not what makes the score high.</p>
+
+<p><b>Why it is still not strong evidence.</b></p>
+<ul>
+<li><b>Random gene lists often look extreme in this tumour.</b> A random list of 482 genes does as well as the real one 8 to 14 times in 100; the usual bar is fewer than 5.</li>
+<li><b>Part of the score is a different signal.</b> Between 25% and 44% of it comes from epithelial genes being low, the same thing that makes the tumour lean sarcomatoid in section 4.</li>
+<li><b>The classic YAP targets are not all raised.</b> Of the four best-known ones, ANKRD1 is high in all three mesothelioma cohorts (97th, 97th and 99th percentile). The other three are middling or low: AMOTL2 at the 44th, 26th and 49th; CTGF at the 52nd, 17th and 23rd; CYR61 at the 22nd, 4th and 3rd. Two things soften this: mesotheliomas as a group already have an active pathway, so the middle of that group is not "low"; and single genes are the least reliable readings on this data.</li>
+<li><b>The DNA case is partial.</b> LATS2 may still work, and NF2 is intact. In laboratory cell lines, those with NF2 lost depend clearly on YAP and TEAD; those with LATS1 or LATS2 lost and NF2 intact show a much smaller and uncertain dependence.</li>
+</ul>
+
+<p><b>Where that leaves it.</b> The evidence leans towards YAP and TEAD activity being raised: the LATS1 mutation is in the DNA and unaffected by the RNA distortion, and the TEAD score is high in a way the sequencing method does not explain. It is not confirmed. A YAP protein stain on the tissue would measure it directly, by showing whether YAP sits in the nucleus. Nothing here predicts response to any drug.</p>
+<p class="small">The rest of the analysis (subtype detail, pathway activity, copy number, drug-response comparisons) is in the project repository with the code and source tables for every number above.</p>
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where this tumour sits among known cancers: narrated explanation</title>
+<style>
+body{margin:0;background:#f4f5f7;color:#1b1f24;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:1280px;margin:0 auto;padding:16px}
+img{width:100%;display:block;border:1px solid #c8cdd4;background:#fff;aspect-ratio:16/9}
+.bar{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+button{font:inherit;font-size:16px;padding:9px 16px;border:1px solid #1b1f24;background:#fff;color:#1b1f24;border-radius:6px;cursor:pointer}
+button.main{background:#1b1f24;color:#fff;min-width:96px}
+button:focus-visible,.seg:focus-visible{outline:3px solid #2a6fbd;outline-offset:2px}
+#where{margin-left:auto;color:#5b6470;font-size:15px}
+.segs{display:flex;gap:3px;margin-top:12px}
+.seg{flex:1;height:12px;background:#c8cdd4;border:0;padding:0;border-radius:2px;cursor:pointer}
+.seg.done{background:#5b6470}.seg.now{background:#1b1f24}
+p{color:#5b6470;font-size:14px;margin:12px 0 0}
+</style></head><body><main>
+<img id="pic" alt="">
+<div class="segs" id="segs"></div>
+<div class="bar"><button class="main" id="play">Play</button><button id="prev">Back</button><button id="next">Next</button>
+<label style="font-size:15px;color:#5b6470">Speed <select id="rate"><option>0.85</option><option selected>1</option><option>1.15</option><option>1.3</option></select></label>
+<span id="where"></span></div>
+<p>Each step plays its narration and then moves on. Space plays or pauses; the arrow keys move between steps. The words being spoken are shown at the foot of each picture.</p>
+<audio id="a" preload="auto"></audio>
+</main><script>
+const N=17, TITLES=["The idea", "The idea", "The reference map", "The reference map", "The real test: closest matches", "The real test: closest matches", "Making the comparison fair", "Making the comparison fair", "Is it the Caris method?", "Is it the Caris method?", "Testing the alternatives", "Testing the alternatives", "Testing the alternatives", "What keeps this from being proof", "What keeps this from being proof", "Putting it together", "Putting it together"], $=id=>document.getElementById(id), a=$("a"); let i=0, playing=false;
+const pad=n=>String(n).padStart(2,"0");
+for(let k=0;k<N;k++){const b=document.createElement("button");b.className="seg";b.title=(k+1)+". "+TITLES[k];b.setAttribute("aria-label","Step "+(k+1)+": "+TITLES[k]);b.onclick=()=>go(k,playing);$("segs").appendChild(b)}
+function go(k,play){i=Math.max(0,Math.min(N-1,k));$("pic").src="frames/"+pad(i)+".jpg";$("pic").alt=TITLES[i];a.src="audio/"+pad(i)+".mp3";a.playbackRate=+$("rate").value;
+ [...$("segs").children].forEach((s,j)=>s.className="seg"+(j<i?" done":j==i?" now":""));$("where").textContent="Step "+(i+1)+" of "+N+": "+TITLES[i];
+ if(i+1<N){new Image().src="frames/"+pad(i+1)+".jpg"} if(play)a.play().catch(()=>set(false))}
+function set(p){playing=p;$("play").textContent=p?"Pause":"Play"}
+$("play").onclick=()=>{if(playing){a.pause();set(false)}else{set(true);a.play().catch(()=>set(false))}};
+$("prev").onclick=()=>go(i-1,playing);$("next").onclick=()=>go(i+1,playing);$("rate").onchange=()=>a.playbackRate=+$("rate").value;
+a.onended=()=>{if(i+1<N)setTimeout(()=>go(i+1,playing),500);else set(false)};
+document.onkeydown=e=>{if(e.target.tagName=="SELECT")return;if(e.code=="Space"){e.preventDefault();$("play").click()}if(e.code=="ArrowRight")go(i+1,playing);if(e.code=="ArrowLeft")go(i-1,playing)};
+go(0,false);
+</script></body></html>

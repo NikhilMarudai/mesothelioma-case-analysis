@@ -4,6 +4,8 @@
 
 *Research support for the family and for clinicians and researchers reviewing the case. Not a diagnosis, a treatment recommendation, a prediction of response or a statement about trial eligibility. Produced with AI agents; not yet reviewed by an expert.*
 
+> **Update, December 30, 2026.** Two things changed after this report was written. (1) CDKN2A: reads that fall outside the capture probes, which do not depend on probe behaviour, are at the same low level at CDKN2A as across the rest of the deleted segment (0.99 and 1.07 reads per kb against a flank median of 4.12). Together with low CDKN2A RNA and Caris's own segment call, this supports deletion of both copies; the two Brigham results remain unexplained. See [addenda 3 and 4](copy-number-loh-2026-12-28.md). Statements below that the reads at CDKN2A are unresolved predate this. (2) A shorter brief on tumour type, with narrated explanations, is at [`report/brief/tumour-type-brief.pdf`](../report/brief/tumour-type-brief.pdf).
+
 ## Summary
 
 **Question 1. What type of tumour is it?**

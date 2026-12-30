@@ -86,3 +86,31 @@ A browser-style page replaces the earlier scatter plot: `results/cdkn2a-check/ch
 - Region medians, ordinary exons, relative to 14.5–21.0 Mb: deleted segment 22%, right flank 99%. Evenly split positions (35–65%): left 92 of 113, deleted 27 of 28, right 16 of 381 (median split 82/18).
 - The right flank's split fits a one-copy loss at about 80% tumour; its depth fits loss with duplication of the remaining copy (which would split 90/10 at 80%). The array calls 9p a mixture of the two states. Not resolved from exon depth without a matched normal.
 - Deep-sequenced genes against the 9q median for such genes (range across 19 genes 20–352%): MTAP 16%, TEK 15%, CDKN2B 67%, CDKN2A 146%. At one CDKN2A heterozygous position: 1,057 reads, split 565/492.
+
+## Addendum 3, December 30: CDKN2A checked with off-target reads, and what Caris's own file says
+
+**Caris's segment file** (`CASE.cns.segmetrics.call`, October release) holds one segment for chr9:21.38–29.49 Mb: 465 probes, mean depth 54, copy number 0. CDKN2A and MTAP are listed inside that one segment. The file gives no separate value for CDKN2A, so Caris's "deleted" for CDKN2A in this file is the segment's call, not a gene-level measurement. The same file calls 14.5–21.0 Mb three copies and 29.5–40.8 Mb two copies with loss of heterozygosity (one parental copy lost, the other doubled).
+
+**No other tumour DNA from this assay is openly available** (the open Caris patients are RNA only), so CDKN2A's usual depth relative to other deep-sequenced genes could not be read from other samples.
+
+**Off-target reads** (`analysis/chr9p_offtarget_depth.py`; tables `results/cdkn2a-check/offtarget_25kb_pad2k.tsv`, `offtarget_250kb.tsv`). Reads landing more than 2 kb from any capture target are not pulled down by a probe, so their density follows copy number without the per-gene capture bias. Counted in 25 kb bins, mapping quality ≥ 20, duplicates removed:
+
+| Region | Bins | Median reads per kb | Middle half of bins |
+|---|---|---|---|
+| Left flank, 14.5–21.0 Mb | 224 | 4.12 | 2.28–7.82 |
+| Deleted segment, 22.05–29.4 Mb | 281 | 0.88 | 0.49–1.40 |
+| Right flank, 29.5–40 Mb | 337 | 3.52 | 1.68–6.85 |
+| The two bins spanning the CDKN2A gene, 21.95–22.00 Mb | 2 | 0.99 and 1.07 | 36 reads in 34.9 kb |
+
+The CDKN2A bins sit at the 5th–7th percentile of left-flank bins and the 57th–61st percentile of deleted-segment bins. The deleted segment's median is 21% of the left flank's, the same ratio the on-target exons give (22%). Limits: two bins and 36 reads; off-target density is spiky (the next bin, over CDKN2B, holds 163 reads; one bin at 21.675 Mb holds 928); about 1 in 16 two-copy bins is as low as the CDKN2A bins.
+
+Reading: the DNA around CDKN2A's exons is at the deleted level. The 1,000-plus on-target reads at its exons are then what dense probe coverage recovers from the normal-cell DNA alone, which would put its two-copy depth near 5,000, above every deep-sequenced gene measured on 9q (highest 4,452).
+
+## Addendum 4, December 30: further checks on CDKN2A
+
+- **Matched genes** (`analysis/chr9_panel_gene_offtarget.py`, `results/cdkn2a-check/panel_gene_offtarget.tsv`). Off-target reads around each of the 32 deep-sequenced genes on chromosome 9, in 2 kb sub-bins more than 1 kb from any target. Share of sub-bins with no read: CDKN2B 73%, CDKN2A 71%, TEK 64% (TEK is inside the deleted segment); the other 29 genes 0–51%. Mean reads per sub-bin after dropping the top tenth: CDKN2A 0.53, TEK 0.59, CDKN2B 0.67; others 1.08–7.73. MTAP does not come out low on this measure (35% empty); its window holds read clusters at fixed spots (for example 208 reads in one 2 kb bin, 41 at one 200 bp position) that look like capture probes not listed in the target file, probably the vendor's SNP backbone. Away from those spots its introns hold 2–8 reads per 2 kb.
+- **Is a two-copy depth near 5,000 plausible for CDKN2A?** Across 680 deep-sequenced genes genome-wide (`panel_gene_depth_genomewide.json`), median depth is 772, the 95th percentile 4,093, the maximum 6,525. TP53 reads 3,316, NF2 3,294, BAP1 3,989, MYC 4,035, CCND1 4,076. CDKN2A reads 1,136; if only normal-cell DNA remains (20–30% of the sample), its two-copy depth would be 3,800–5,700, in the range of those genes. Caris's probe design for CDKN2A was not seen.
+- **RNA.** CDKN2A is 22.6 TPM in this tumour against 387 and 168 in the two tumours of known type on the same assay; among deep-sequenced genes within each sample it ranks at the 28th percentile here and the 74th and 60th there. MTAP: 5.5 against 67 and 63. CDKN2A expression varies widely between tumours for biological reasons, and there are two comparison tumours.
+- **Allele split.** 565 / 492 at depth 1,057 rules out a single tumour copy. Two tumour copies with both parental versions would require both parental chromosomes to have kept CDKN2A while each lost its neighbours: 21.0–21.4 Mb is one-copy with loss of heterozygosity, MTAP at 21.8 Mb and the exons from 22.4 Mb are at the deleted level, and 29.5–40.8 Mb has lost one parental version.
+- **Breakpoint reads.** No cluster of read pairs or split reads joining the two edges of the deletion was found; an exome rarely captures breakpoints.
+- **Still unexplained:** the Brigham array's one-to-two-copy notation and the Brigham panel's "no copy-number variant".
