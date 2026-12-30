@@ -13,7 +13,6 @@ about trial eligibility. Produced with AI agents; not yet reviewed by an expert.
 - **Narrated explanations** (MP4; each folder also has `script.md` and a browser version in `web/`):
   - where the tumour sits among known cancers, and the normalisation: [`results/report-figures/video-map/map_explained.mp4`](results/report-figures/video-map/map_explained.mp4)
   - the TEAD signature and the Hippo-YAP pathway: [`results/drug-pathways/tead-video/tead_explained.mp4`](results/drug-pathways/tead-video/tead_explained.mp4)
-  - why CDKN2A reads as deleted despite thousands of reads: [`results/cdkn2a-check/video/cdkn2a_explained.mp4`](results/cdkn2a-check/video/cdkn2a_explained.mp4)
 - **The report:** [`notes/evidence-report-2026-12-29.md`](notes/evidence-report-2026-12-29.md). Three questions:
   what type of tumour is it, which subtype if mesothelioma, and which alterations bear on treatment research.
   Every claim links to its figure, table, script and longer note.
