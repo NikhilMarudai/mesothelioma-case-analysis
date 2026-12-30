@@ -1,0 +1,25 @@
+key	accession	compound	model	n_ctl	n_trt	role	assay	note
+GSE262853|K-975|ACC-MESO-1	GSE262853	K-975	ACC-MESO-1	3	3	signature	RNA-seq counts	mesothelioma line, 1uM 48h
+GSE262853|K-975|MSTO-211H	GSE262853	K-975	MSTO-211H	3	3	signature	RNA-seq counts	mesothelioma line, 1uM 48h
+GSE262853|K-975|MSTO-211H-KR	GSE262853	K-975	MSTO-211H-KR	3	3	resistance-control	RNA-seq counts	mesothelioma line, 1uM 48h
+GSE262853|K-975|NCI-H2052	GSE262853	K-975	NCI-H2052	3	3	signature	RNA-seq counts	mesothelioma line, 1uM 48h
+GSE262853|K-975|NCI-H2052-KR	GSE262853	K-975	NCI-H2052-KR	3	3	resistance-control	RNA-seq counts	mesothelioma line, 1uM 48h
+GSE262853|K-975|Y-MESO-27	GSE262853	K-975	Y-MESO-27	3	3	signature	RNA-seq counts	mesothelioma line, 1uM 48h
+GSE215114|TM2|NCI-H226	GSE215114	TM2	NCI-H226	3	3	signature	FPKM	mesothelioma line, 1uM 24h
+GSE215114|K975|NCI-H226	GSE215114	K975	NCI-H226	3	3	signature	FPKM	mesothelioma line, 1uM 24h
+GSE215114|VT103|NCI-H226	GSE215114	VT103	NCI-H226	3	3	signature	FPKM	mesothelioma line, 1uM 24h
+GSE222960|SWTX-143|NCI-H226	GSE222960	SWTX-143	NCI-H226	3	3	signature	counts (hg19 symbols)	mesothelioma line
+GSE222960|SWTX-143|ACHN	GSE222960	SWTX-143	ACHN	3	3	signature	counts (hg19 symbols)	NF2-null renal line
+GSE305224|GNE-8025|NCI-H358	GSE305224	GNE-8025 (covalent pan-TEAD)	NCI-H358	6	6	signature	RNA-seq counts	batch NGS4277, 1uM 48h, 2 paired blocks
+GSE305224|G03427947|NCI-H358	GSE305224	G03427947 (MAPK-pathway inhibitor)	NCI-H358	6	6	specificity-control	RNA-seq counts	batch NGS4277, 1uM 48h, 2 paired blocks
+GSE305224|GNE-8025|NCI-H2030 X1.1	GSE305224	GNE-8025 (covalent pan-TEAD)	NCI-H2030 X1.1	3	3	signature	RNA-seq counts	batch NGS4406, 1uM 48h, 1 paired blocks
+GSE305224|G03427947|NCI-H2030 X1.1	GSE305224	G03427947 (MAPK-pathway inhibitor)	NCI-H2030 X1.1	3	3	specificity-control	RNA-seq counts	batch NGS4406, 1uM 48h, 1 paired blocks
+GSE305224|GNE-8025|NCI-H2122	GSE305224	GNE-8025 (covalent pan-TEAD)	NCI-H2122	3	3	signature	RNA-seq counts	batch NGS4406, 1uM 48h, 1 paired blocks
+GSE305224|G03427947|NCI-H2122	GSE305224	G03427947 (MAPK-pathway inhibitor)	NCI-H2122	3	3	specificity-control	RNA-seq counts	batch NGS4406, 1uM 48h, 1 paired blocks
+GSE305224|GNE-8025|NCI-H2228	GSE305224	GNE-8025 (covalent pan-TEAD)	NCI-H2228	9	9	signature	RNA-seq counts	batch NGS4463, 1uM 48h, 3 paired blocks
+GSE305224|G02925614|NCI-H2228	GSE305224	G02925614 (MAPK-pathway inhibitor)	NCI-H2228	9	9	specificity-control	RNA-seq counts	batch NGS4463, 1uM 48h, 3 paired blocks
+GSE305224|GNE-8025|SNU-2292	GSE305224	GNE-8025 (covalent pan-TEAD)	SNU-2292	9	9	signature	RNA-seq counts	batch NGS4967, 1uM 48h, 3 paired blocks
+GSE305224|G02925614|SNU-2292	GSE305224	G02925614 (MAPK-pathway inhibitor)	SNU-2292	9	9	specificity-control	RNA-seq counts	batch NGS4967, 1uM 48h, 3 paired blocks
+GSE269899|VT107|NCI-H226	GSE269899	VT107	NCI-H226	3	3	signature	counts (hg19 symbols)	1uM 24h
+GSE269899|VT107|NCI-H2052	GSE269899	VT107	NCI-H2052	3	3	signature	counts (hg19 symbols)	1uM 24h
+GSE269899|VT107|NCI-H2052 sgNF1	GSE269899	VT107	NCI-H2052 sgNF1	3	3	signature	counts (hg19 symbols)	1uM 24h

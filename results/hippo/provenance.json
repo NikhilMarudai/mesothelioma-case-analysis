@@ -1,0 +1,29 @@
+{
+  "host": "https://xena.treehouse.gi.ucsc.edu",
+  "dataset": "Tumor-25.01-Polya_hugo_log2tpm_58581genes_2025-02-27.tsv",
+  "reference_n": 9806,
+  "meso_n": 87,
+  "aliases": {
+    "CCN1": "CYR61",
+    "CCN2": "CTGF",
+    "CCN3": "NOV",
+    "CCN4": "WISP1",
+    "CCN5": "WISP2",
+    "CCN6": "WISP3",
+    "CAVIN1": "PTRF",
+    "TENT5B": "FAM46B",
+    "GRAMD2B": "GRAMD3",
+    "HASPIN": "GSG2",
+    "LHFPL6": "LHFP",
+    "PIP4P2": "TMEM55A"
+  },
+  "score_gene_counts": {
+    "positive": 249,
+    "negative": 233
+  },
+  "files": {
+    "inputs/RNA_CASE.geneTPM_nodup.csv": "d79d9f534e22ed9ccbcbb734e243baba52dc38307a652b956767469fb67baa20",
+    "references/treehouse_tcga_panel.tsv.gz": "2c8118bec325cb7765592db6050c566d36a672fd07b3e962bbda7c04d0db237e",
+    "references/signatures.json": "35cb4c49afca70649fb1136946fb7723cda6bc7e86a55a47b0d1dc830c1ee00c"
+  }
+}

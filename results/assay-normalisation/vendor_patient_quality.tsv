@@ -1,0 +1,7 @@
+table	reference	extreme_rate_before	extreme_rate_after	ordinary_q95
+salmon	TCGA	0.382	0.2436	0.21534
+salmon	MESOMICS	0.4006	0.2712	0.22204
+salmon	GSE327166	0.391	0.332	0.20026
+vendor	TCGA	0.3842	0.2706	0.21534
+vendor	MESOMICS	0.4074	0.2904	0.22204
+vendor	GSE327166	0.4048	0.3586	0.20026

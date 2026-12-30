@@ -1,0 +1,341 @@
+map	pool	correction	n	MESO_majority_before	MESO_majority_after	moved_onto_MESO	any_MESO_neighbour	kept_MESO_majority	own_type_commonest	moved_onto_PAAD	eligible_PAAD	moved_onto_COAD/READ	eligible_COAD/READ	moved_onto_LUAD	eligible_LUAD	share_moved_onto_MESO	share_kept_MESO	share_own_type	share_moved_onto_PAAD	share_moved_onto_COAD/READ	share_moved_onto_LUAD
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	none	929	4	4	0	61	4	784	0	558	0	903	0	856	0	1	0.84392	0	0	0
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	a anchor	929	4	4	0	61	4	784	0	558	0	903	0	856	0	1	0.84392	0	0	0
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	b Caris hybrid	929	4	0	0	22	0	700	154	558	11	903	2	856	0	0	0.7535	0.27599	0.012182	0.0023364
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	d1 pancreatic alone	929	4	0	0	12	0	670	237	558	0	903	2	856	0	0	0.72121	0.42473	0	0.0023364
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	d2 rectal alone	929	4	0	0	25	0	674	1	558	181	903	1	856	0	0	0.72551	0.0017921	0.20044	0.0011682
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	e generic capture	929	4	0	0	51	0	824	1	558	3	903	6	856	0	0	0.88698	0.0017921	0.0033223	0.0070093
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	f level/GC/length	929	4	2	0	61	2	726	0	558	7	903	4	856	0	0.5	0.78149	0	0.0077519	0.0046729
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	f-both	929	4	2	0	33	2	705	0	558	5	903	10	856	0	0.5	0.75888	0	0.0055371	0.011682
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	f2 control curve	929	4	0	0	45	0	714	0	558	5	903	3	856	0	0	0.76857	0	0.0055371	0.0035047
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	b x1.5	929	4	0	0	13	0	677	200	558	12	903	2	856	0	0	0.72874	0.35842	0.013289	0.0023364
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	b x2	929	4	0	0	9	0	632	275	558	3	903	1	856	0	0	0.6803	0.49283	0.0033223	0.0011682
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	f x1.5	929	4	2	0	60	2	717	1	558	10	903	4	856	0	0.5	0.7718	0.0017921	0.011074	0.0046729
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	f x2	929	4	2	0	54	2	704	1	558	14	903	4	856	0	0.5	0.7578	0.0017921	0.015504	0.0046729
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	s1 shuffled b	929	4	1	0	46	1	751	0	558	2	903	3	856	0	0.25	0.8084	0	0.0022148	0.0035047
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	s2 shuffled b	929	4	2	0	43	2	738	0	558	2	903	3	856	0	0.5	0.7944	0	0.0022148	0.0035047
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	s3 shuffled b	929	4	1	0	49	1	746	0	558	28	903	4	856	0	0.25	0.80301	0	0.031008	0.0046729
+M1 TCGA, assay-robust genes	held-out capture/FFPE, not mesothelioma	o older Caris	929	4	0	0	93	0	703	0	558	5	903	7	856	0	0	0.75673	0	0.0055371	0.0081776
+M1 TCGA, assay-robust genes	TCGA, 32 other types	none	320	1	1	0	14	1	285	0	310	0	300	0	300	0	1	0.89062	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	a anchor	320	1	1	0	14	1	285	0	310	0	300	0	300	0	1	0.89062	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	b Caris hybrid	320	1	1	0	16	1	273	4	310	1	300	1	300	0	1	0.85313	0.012903	0.0033333	0.0033333
+M1 TCGA, assay-robust genes	TCGA, 32 other types	d1 pancreatic alone	320	1	0	0	18	0	249	38	310	1	300	0	300	0	0	0.77812	0.12258	0.0033333	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	d2 rectal alone	320	1	0	0	15	0	276	0	310	5	300	0	300	0	0	0.8625	0	0.016667	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	e generic capture	320	1	1	0	12	1	281	0	310	0	300	0	300	0	1	0.87813	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f level/GC/length	320	1	1	0	13	1	288	0	310	0	300	0	300	0	1	0.9	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f-both	320	1	1	0	11	1	287	0	310	0	300	0	300	0	1	0.89687	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f2 control curve	320	1	1	0	13	1	280	0	310	1	300	0	300	0	1	0.875	0	0.0033333	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	b x1.5	320	1	0	0	15	0	256	26	310	4	300	0	300	0	0	0.8	0.083871	0.013333	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	b x2	320	1	0	0	13	0	233	49	310	1	300	0	300	0	0	0.72813	0.15806	0.0033333	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f x1.5	320	1	1	0	13	1	287	0	310	0	300	0	300	0	1	0.89687	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f x2	320	1	1	0	13	1	285	0	310	0	300	0	300	0	1	0.89062	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	s1 shuffled b	320	1	1	0	16	1	285	0	310	0	300	0	300	0	1	0.89062	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	s2 shuffled b	320	1	1	0	14	1	286	0	310	0	300	0	300	0	1	0.89375	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	s3 shuffled b	320	1	1	0	16	1	284	0	310	0	300	0	300	0	1	0.8875	0	0	0
+M1 TCGA, assay-robust genes	TCGA, 32 other types	o older Caris	320	1	1	0	10	1	279	0	310	2	300	1	300	0	1	0.87187	0	0.0066667	0.0033333
+M1 TCGA, assay-robust genes	TCGA mesothelioma	none	87	85	85	0	87	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	a anchor	87	85	85	0	87	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	b Caris hybrid	87	85	82	0	86	82	85	0	87	0	87	0	87	0	0.96471	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	d1 pancreatic alone	87	85	75	0	85	75	79	6	87	0	87	0	87	0	0.88235	0.90805	0.068966	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	d2 rectal alone	87	85	82	0	86	82	85	0	87	0	87	0	87	0	0.96471	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	e generic capture	87	85	84	0	86	84	84	0	87	0	87	1	87	0	0.98824	0.96552	0	0	0.011494
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f level/GC/length	87	85	84	0	87	84	85	0	87	0	87	0	87	0	0.98824	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f-both	87	85	83	0	87	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f2 control curve	87	85	84	0	87	84	85	0	87	0	87	0	87	0	0.98824	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	b x1.5	87	85	78	0	85	78	83	2	87	0	87	0	87	0	0.91765	0.95402	0.022989	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	b x2	87	85	58	0	85	58	63	24	87	0	87	0	87	0	0.68235	0.72414	0.27586	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f x1.5	87	85	84	0	87	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f x2	87	85	84	0	86	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	s1 shuffled b	87	85	85	0	86	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	s2 shuffled b	87	85	83	0	87	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	s3 shuffled b	87	85	85	0	86	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M1 TCGA, assay-robust genes	TCGA mesothelioma	o older Caris	87	85	82	0	86	82	85	0	87	0	87	0	87	0	0.96471	0.97701	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	none	188	169	169	0	188	169	178	0	188	0	188	0	188	0	1	0.94681	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	a anchor	188	169	169	0	188	169	178	0	188	0	188	0	188	0	1	0.94681	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	b Caris hybrid	188	169	165	1	187	164	176	2	188	0	188	0	188	0.0053191	0.97041	0.93617	0.010638	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	d1 pancreatic alone	188	169	146	2	186	144	164	22	188	0	188	0	188	0.010638	0.85207	0.87234	0.11702	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	d2 rectal alone	188	169	165	1	187	164	176	0	188	0	188	0	188	0.0053191	0.97041	0.93617	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	e generic capture	188	169	172	3	188	169	176	0	188	0	188	0	188	0.015957	1	0.93617	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	f level/GC/length	188	169	169	1	188	168	176	0	188	0	188	0	188	0.0053191	0.99408	0.93617	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	f-both	188	169	167	1	188	166	175	0	188	0	188	1	188	0.0053191	0.98225	0.93085	0	0	0.0053191
+M1 TCGA, assay-robust genes	external mesothelioma	f2 control curve	188	169	170	2	188	168	180	0	188	0	188	0	188	0.010638	0.99408	0.95745	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	b x1.5	188	169	147	1	186	146	168	15	188	0	188	0	188	0.0053191	0.86391	0.89362	0.079787	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	b x2	188	169	116	0	182	116	140	44	188	0	188	0	188	0	0.68639	0.74468	0.23404	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	f x1.5	188	169	168	1	188	167	177	0	188	0	188	0	188	0.0053191	0.98817	0.94149	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	f x2	188	169	168	1	188	167	177	0	188	0	188	0	188	0.0053191	0.98817	0.94149	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	s1 shuffled b	188	169	170	1	188	169	179	0	188	0	188	0	188	0.0053191	1	0.95213	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	s2 shuffled b	188	169	170	1	188	169	179	0	188	0	188	0	188	0.0053191	1	0.95213	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	s3 shuffled b	188	169	171	2	188	169	179	0	188	0	188	0	188	0.010638	1	0.95213	0	0	0
+M1 TCGA, assay-robust genes	external mesothelioma	o older Caris	188	169	167	1	187	166	175	0	188	0	188	0	188	0.0053191	0.98225	0.93085	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	none	100	92	92	0	96	92	92	0	100	0	100	0	100	0	1	0.92	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	a anchor	100	92	92	0	96	92	92	0	100	0	100	0	100	0	1	0.92	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	b Caris hybrid	100	92	91	1	98	90	96	0	100	0	100	0	100	0.01	0.97826	0.96	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	d1 pancreatic alone	100	92	88	1	98	87	95	3	100	0	100	0	100	0.01	0.94565	0.95	0.03	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	d2 rectal alone	100	92	91	1	97	90	95	0	100	0	100	0	100	0.01	0.97826	0.95	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	e generic capture	100	92	94	2	98	92	96	0	100	0	100	0	100	0.02	1	0.96	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f level/GC/length	100	92	90	0	97	90	94	0	100	0	100	0	100	0	0.97826	0.94	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f-both	100	92	91	0	97	91	92	0	100	0	100	0	100	0	0.98913	0.92	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f2 control curve	100	92	93	1	97	92	94	0	100	0	100	0	100	0.01	1	0.94	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	b x1.5	100	92	90	1	98	89	96	1	100	0	100	0	100	0.01	0.96739	0.96	0.01	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	b x2	100	92	73	0	98	73	88	11	100	0	100	0	100	0	0.79348	0.88	0.11	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f x1.5	100	92	91	0	97	91	95	0	100	0	100	0	100	0	0.98913	0.95	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f x2	100	92	92	1	97	91	95	0	100	0	100	0	100	0.01	0.98913	0.95	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	s1 shuffled b	100	92	93	1	97	92	93	0	100	0	100	0	100	0.01	1	0.93	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	s2 shuffled b	100	92	93	1	97	92	94	0	100	0	100	0	100	0.01	1	0.94	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	s3 shuffled b	100	92	93	1	97	92	94	0	100	0	100	0	100	0.01	1	0.94	0	0	0
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	o older Caris	100	92	91	0	97	91	93	0	100	0	100	0	100	0	0.98913	0.93	0	0	0
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	none	929	0	0	0	53	0	627	0	558	0	903	0	856	0		0.67492	0	0	0
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	a anchor	929	0	0	0	53	0	627	0	558	0	903	0	856	0		0.67492	0	0	0
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	b Caris hybrid	929	0	0	0	31	0	711	157	558	8	903	1	856	0		0.76534	0.28136	0.0088594	0.0011682
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	d1 pancreatic alone	929	0	0	0	19	0	668	239	558	0	903	1	856	0		0.71905	0.42832	0	0.0011682
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	d2 rectal alone	929	0	0	0	35	0	703	110	558	27	903	1	856	0		0.75673	0.19713	0.0299	0.0011682
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	e generic capture	929	0	0	0	28	0	691	2	558	4	903	6	856	0		0.74381	0.0035842	0.0044297	0.0070093
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	f level/GC/length	929	0	1	1	82	0	717	0	558	9	903	3	856	0.0010764		0.7718	0	0.0099668	0.0035047
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	f-both	929	0	0	0	36	0	660	0	558	3	903	6	856	0		0.71044	0	0.0033223	0.0070093
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	f2 control curve	929	0	0	0	54	0	693	0	558	5	903	3	856	0		0.74596	0	0.0055371	0.0035047
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	b x1.5	929	0	0	0	19	0	684	206	558	2	903	1	856	0		0.73628	0.36918	0.0022148	0.0011682
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	b x2	929	0	0	0	9	0	636	275	558	1	903	0	856	0		0.68461	0.49283	0.0011074	0
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	f x1.5	929	0	2	2	76	0	714	1	558	17	903	5	856	0.0021529		0.76857	0.0017921	0.018826	0.0058411
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	f x2	929	0	4	4	72	0	704	1	558	15	903	6	856	0.0043057		0.7578	0.0017921	0.016611	0.0070093
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	s1 shuffled b	929	0	0	0	47	0	644	0	558	2	903	5	856	0		0.69322	0	0.0022148	0.0058411
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	s2 shuffled b	929	0	0	0	54	0	687	0	558	1	903	4	856	0		0.7395	0	0.0011074	0.0046729
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	s3 shuffled b	929	0	0	0	53	0	724	2	558	3	903	38	856	0		0.77933	0.0035842	0.0033223	0.044393
+M2 TCGA, all genes	held-out capture/FFPE, not mesothelioma	o older Caris	929	0	0	0	84	0	671	1	558	7	903	8	856	0		0.72228	0.0017921	0.0077519	0.0093458
+M2 TCGA, all genes	TCGA, 32 other types	none	320	1	1	0	14	1	289	0	310	0	300	0	300	0	1	0.90312	0	0	0
+M2 TCGA, all genes	TCGA, 32 other types	a anchor	320	1	1	0	14	1	289	0	310	0	300	0	300	0	1	0.90312	0	0	0
+M2 TCGA, all genes	TCGA, 32 other types	b Caris hybrid	320	1	0	0	12	0	263	12	310	4	300	0	300	0	0	0.82188	0.03871	0.013333	0
+M2 TCGA, all genes	TCGA, 32 other types	d1 pancreatic alone	320	1	0	0	16	0	244	39	310	1	300	0	300	0	0	0.7625	0.12581	0.0033333	0
+M2 TCGA, all genes	TCGA, 32 other types	d2 rectal alone	320	1	0	0	12	0	266	1	310	8	300	0	300	0	0	0.83125	0.0032258	0.026667	0
+M2 TCGA, all genes	TCGA, 32 other types	e generic capture	320	1	1	0	12	1	275	1	310	4	300	0	300	0	1	0.85938	0.0032258	0.013333	0
+M2 TCGA, all genes	TCGA, 32 other types	f level/GC/length	320	1	1	0	15	1	288	0	310	0	300	0	300	0	1	0.9	0	0	0
+M2 TCGA, all genes	TCGA, 32 other types	f-both	320	1	1	0	12	1	289	0	310	0	300	0	300	0	1	0.90312	0	0	0
+M2 TCGA, all genes	TCGA, 32 other types	f2 control curve	320	1	1	0	14	1	275	0	310	3	300	0	300	0	1	0.85938	0	0.01	0
+M2 TCGA, all genes	TCGA, 32 other types	b x1.5	320	1	0	0	13	0	233	30	310	2	300	0	300	0	0	0.72813	0.096774	0.0066667	0
+M2 TCGA, all genes	TCGA, 32 other types	b x2	320	1	0	0	11	0	208	49	310	1	300	0	300	0	0	0.65	0.15806	0.0033333	0
+M2 TCGA, all genes	TCGA, 32 other types	f x1.5	320	1	1	0	13	1	288	0	310	0	300	0	300	0	1	0.9	0	0	0
+M2 TCGA, all genes	TCGA, 32 other types	f x2	320	1	1	0	13	1	287	0	310	0	300	0	300	0	1	0.89687	0	0	0
+M2 TCGA, all genes	TCGA, 32 other types	s1 shuffled b	320	1	1	0	15	1	289	0	310	1	300	0	300	0	1	0.90312	0	0.0033333	0
+M2 TCGA, all genes	TCGA, 32 other types	s2 shuffled b	320	1	1	0	16	1	286	0	310	0	300	0	300	0	1	0.89375	0	0	0
+M2 TCGA, all genes	TCGA, 32 other types	s3 shuffled b	320	1	1	0	17	1	283	0	310	1	300	1	300	0	1	0.88438	0	0.0033333	0.0033333
+M2 TCGA, all genes	TCGA, 32 other types	o older Caris	320	1	0	0	9	0	268	0	310	6	300	0	300	0	0	0.8375	0	0.02	0
+M2 TCGA, all genes	TCGA mesothelioma	none	87	85	85	0	87	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	a anchor	87	85	85	0	87	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	b Caris hybrid	87	85	81	0	86	81	83	1	87	0	87	0	87	0	0.95294	0.95402	0.011494	0	0
+M2 TCGA, all genes	TCGA mesothelioma	d1 pancreatic alone	87	85	74	0	86	74	81	6	87	0	87	0	87	0	0.87059	0.93103	0.068966	0	0
+M2 TCGA, all genes	TCGA mesothelioma	d2 rectal alone	87	85	81	0	86	81	82	0	87	0	87	0	87	0	0.95294	0.94253	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	e generic capture	87	85	83	0	86	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	f level/GC/length	87	85	84	0	87	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	f-both	87	85	83	0	87	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	f2 control curve	87	85	82	0	87	82	85	0	87	0	87	0	87	0	0.96471	0.97701	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	b x1.5	87	85	69	0	85	69	81	3	87	0	87	0	87	0	0.81176	0.93103	0.034483	0	0
+M2 TCGA, all genes	TCGA mesothelioma	b x2	87	85	43	0	85	43	67	17	87	0	87	0	87	0	0.50588	0.77011	0.1954	0	0
+M2 TCGA, all genes	TCGA mesothelioma	f x1.5	87	85	84	0	87	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	f x2	87	85	84	0	87	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	s1 shuffled b	87	85	83	0	87	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	s2 shuffled b	87	85	84	0	87	84	85	0	87	0	87	0	87	0	0.98824	0.97701	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	s3 shuffled b	87	85	84	0	87	84	85	0	87	0	87	0	87	0	0.98824	0.97701	0	0	0
+M2 TCGA, all genes	TCGA mesothelioma	o older Caris	87	85	79	0	85	79	84	0	87	0	87	0	87	0	0.92941	0.96552	0	0	0
+M2 TCGA, all genes	external mesothelioma	none	188	164	164	0	188	164	178	0	188	0	188	0	188	0	1	0.94681	0	0	0
+M2 TCGA, all genes	external mesothelioma	a anchor	188	164	164	0	188	164	178	0	188	0	188	0	188	0	1	0.94681	0	0	0
+M2 TCGA, all genes	external mesothelioma	b Caris hybrid	188	164	154	1	186	153	175	5	188	0	188	0	188	0.0053191	0.93293	0.93085	0.026596	0	0
+M2 TCGA, all genes	external mesothelioma	d1 pancreatic alone	188	164	141	0	185	141	158	26	188	0	188	0	188	0	0.85976	0.84043	0.1383	0	0
+M2 TCGA, all genes	external mesothelioma	d2 rectal alone	188	164	163	4	186	159	176	1	188	0	188	0	188	0.021277	0.96951	0.93617	0.0053191	0	0
+M2 TCGA, all genes	external mesothelioma	e generic capture	188	164	168	7	187	161	177	1	188	0	188	0	188	0.037234	0.98171	0.94149	0.0053191	0	0
+M2 TCGA, all genes	external mesothelioma	f level/GC/length	188	164	169	5	188	164	179	0	188	0	188	0	188	0.026596	1	0.95213	0	0	0
+M2 TCGA, all genes	external mesothelioma	f-both	188	164	166	4	188	162	176	0	188	0	188	1	188	0.021277	0.9878	0.93617	0	0	0.0053191
+M2 TCGA, all genes	external mesothelioma	f2 control curve	188	164	169	8	188	161	179	1	188	0	188	0	188	0.042553	0.98171	0.95213	0.0053191	0	0
+M2 TCGA, all genes	external mesothelioma	b x1.5	188	164	137	1	184	136	158	23	188	0	188	0	188	0.0053191	0.82927	0.84043	0.12234	0	0
+M2 TCGA, all genes	external mesothelioma	b x2	188	164	95	0	183	95	124	53	188	0	188	0	188	0	0.57927	0.65957	0.28191	0	0
+M2 TCGA, all genes	external mesothelioma	f x1.5	188	164	169	6	188	163	178	0	188	0	188	0	188	0.031915	0.9939	0.94681	0	0	0
+M2 TCGA, all genes	external mesothelioma	f x2	188	164	169	6	188	163	178	0	188	0	188	0	188	0.031915	0.9939	0.94681	0	0	0
+M2 TCGA, all genes	external mesothelioma	s1 shuffled b	188	164	172	8	188	164	179	0	188	0	188	0	188	0.042553	1	0.95213	0	0	0
+M2 TCGA, all genes	external mesothelioma	s2 shuffled b	188	164	170	6	188	164	180	0	188	0	188	0	188	0.031915	1	0.95745	0	0	0
+M2 TCGA, all genes	external mesothelioma	s3 shuffled b	188	164	169	6	188	163	179	1	188	0	188	0	188	0.031915	0.9939	0.95213	0.0053191	0	0
+M2 TCGA, all genes	external mesothelioma	o older Caris	188	164	162	6	185	156	173	0	188	0	188	0	188	0.031915	0.95122	0.92021	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	none	100	86	86	0	95	86	91	0	100	0	100	0	100	0	1	0.91	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	a anchor	100	86	86	0	95	86	91	0	100	0	100	0	100	0	1	0.91	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	b Caris hybrid	100	86	91	6	98	85	96	0	100	0	100	0	100	0.06	0.98837	0.96	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	d1 pancreatic alone	100	86	89	4	98	85	95	3	100	0	100	0	100	0.04	0.98837	0.95	0.03	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	d2 rectal alone	100	86	91	6	97	85	94	0	100	0	100	0	100	0.06	0.98837	0.94	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	e generic capture	100	86	91	5	97	86	96	0	100	0	100	0	100	0.05	1	0.96	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f level/GC/length	100	86	90	4	97	86	92	0	100	0	100	0	100	0.04	1	0.92	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f-both	100	86	89	4	97	85	92	0	100	0	100	0	100	0.04	0.98837	0.92	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f2 control curve	100	86	90	4	97	86	94	0	100	0	100	0	100	0.04	1	0.94	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	b x1.5	100	86	89	4	98	85	95	3	100	0	100	0	100	0.04	0.98837	0.95	0.03	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	b x2	100	86	72	1	98	71	85	13	100	0	100	0	100	0.01	0.82558	0.85	0.13	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f x1.5	100	86	90	4	97	86	94	0	100	0	100	0	100	0.04	1	0.94	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f x2	100	86	92	6	98	86	95	0	100	0	100	0	100	0.06	1	0.95	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	s1 shuffled b	100	86	89	3	96	86	94	0	100	0	100	0	100	0.03	1	0.94	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	s2 shuffled b	100	86	88	2	97	86	93	0	100	0	100	0	100	0.02	1	0.93	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	s3 shuffled b	100	86	89	3	97	86	93	0	100	0	100	0	100	0.03	1	0.93	0	0	0
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	o older Caris	100	86	91	5	97	86	94	0	100	0	100	0	100	0.05	1	0.94	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	none	929	4	4	0	56	4	736	0	558	0	903	0	856	0	1	0.79225	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	a anchor	929	4	4	0	56	4	736	0	558	0	903	0	856	0	1	0.79225	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	b Caris hybrid	929	4	0	0	21	0	696	154	558	11	903	5	856	0	0	0.74919	0.27599	0.012182	0.0058411
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	d1 pancreatic alone	929	4	0	0	12	0	671	236	558	0	903	1	856	0	0	0.72228	0.42294	0	0.0011682
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	d2 rectal alone	929	4	0	0	25	0	667	1	558	181	903	4	856	0	0	0.71798	0.0017921	0.20044	0.0046729
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	e generic capture	929	4	0	0	50	0	820	1	558	2	903	7	856	0	0	0.88267	0.0017921	0.0022148	0.0081776
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	f level/GC/length	929	4	2	0	59	2	725	0	558	8	903	7	856	0	0.5	0.78041	0	0.0088594	0.0081776
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	f-both	929	4	2	0	26	2	659	0	558	2	903	7	856	0	0.5	0.70936	0	0.0022148	0.0081776
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	f2 control curve	929	4	0	0	44	0	706	0	558	5	903	6	856	0	0	0.75996	0	0.0055371	0.0070093
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	b x1.5	929	4	0	0	13	0	677	200	558	12	903	5	856	0	0	0.72874	0.35842	0.013289	0.0058411
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	b x2	929	4	0	0	9	0	632	275	558	3	903	1	856	0	0	0.6803	0.49283	0.0033223	0.0011682
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	f x1.5	929	4	2	0	60	2	717	1	558	10	903	7	856	0	0.5	0.7718	0.0017921	0.011074	0.0081776
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	f x2	929	4	2	0	54	2	704	1	558	14	903	7	856	0	0.5	0.7578	0.0017921	0.015504	0.0081776
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	s1 shuffled b	929	4	1	0	45	1	734	0	558	2	903	6	856	0	0.25	0.7901	0	0.0022148	0.0070093
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	s2 shuffled b	929	4	2	0	43	2	722	0	558	2	903	6	856	0	0.5	0.77718	0	0.0022148	0.0070093
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	s3 shuffled b	929	4	1	0	48	1	731	0	558	28	903	7	856	0	0.25	0.78687	0	0.031008	0.0081776
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out capture/FFPE, not mesothelioma	o older Caris	929	4	0	0	93	0	702	0	558	5	903	9	856	0	0	0.75565	0	0.0055371	0.010514
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	none	320	1	1	0	14	1	285	0	310	0	300	0	300	0	1	0.89062	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	a anchor	320	1	1	0	14	1	285	0	310	0	300	0	300	0	1	0.89062	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	b Caris hybrid	320	1	1	0	16	1	273	4	310	1	300	1	300	0	1	0.85313	0.012903	0.0033333	0.0033333
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	d1 pancreatic alone	320	1	0	0	18	0	249	38	310	1	300	0	300	0	0	0.77812	0.12258	0.0033333	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	d2 rectal alone	320	1	0	0	15	0	276	0	310	5	300	0	300	0	0	0.8625	0	0.016667	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	e generic capture	320	1	1	0	12	1	281	0	310	0	300	0	300	0	1	0.87813	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f level/GC/length	320	1	1	0	13	1	288	0	310	0	300	0	300	0	1	0.9	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f-both	320	1	0	0	10	0	287	0	310	0	300	0	300	0	0	0.89687	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f2 control curve	320	1	1	0	13	1	280	0	310	1	300	0	300	0	1	0.875	0	0.0033333	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	b x1.5	320	1	0	0	15	0	256	26	310	4	300	0	300	0	0	0.8	0.083871	0.013333	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	b x2	320	1	0	0	13	0	233	49	310	1	300	0	300	0	0	0.72813	0.15806	0.0033333	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f x1.5	320	1	1	0	13	1	287	0	310	0	300	0	300	0	1	0.89687	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f x2	320	1	1	0	13	1	285	0	310	0	300	0	300	0	1	0.89062	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	s1 shuffled b	320	1	1	0	16	1	285	0	310	0	300	0	300	0	1	0.89062	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	s2 shuffled b	320	1	1	0	14	1	286	0	310	0	300	0	300	0	1	0.89375	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	s3 shuffled b	320	1	1	0	16	1	284	0	310	0	300	0	300	0	1	0.8875	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	o older Caris	320	1	1	0	10	1	279	0	310	2	300	1	300	0	1	0.87187	0	0.0066667	0.0033333
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	none	87	85	85	0	87	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	a anchor	87	85	85	0	87	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	b Caris hybrid	87	85	82	0	86	82	85	0	87	0	87	0	87	0	0.96471	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	d1 pancreatic alone	87	85	75	0	85	75	79	6	87	0	87	0	87	0	0.88235	0.90805	0.068966	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	d2 rectal alone	87	85	82	0	86	82	85	0	87	0	87	0	87	0	0.96471	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	e generic capture	87	85	84	0	86	84	84	0	87	0	87	1	87	0	0.98824	0.96552	0	0	0.011494
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f level/GC/length	87	85	84	0	87	84	85	0	87	0	87	0	87	0	0.98824	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f-both	87	85	83	0	87	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f2 control curve	87	85	84	0	87	84	85	0	87	0	87	0	87	0	0.98824	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	b x1.5	87	85	78	0	85	78	83	2	87	0	87	0	87	0	0.91765	0.95402	0.022989	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	b x2	87	85	58	0	85	58	63	24	87	0	87	0	87	0	0.68235	0.72414	0.27586	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f x1.5	87	85	84	0	87	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f x2	87	85	84	0	86	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	s1 shuffled b	87	85	85	0	86	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	s2 shuffled b	87	85	83	0	87	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	s3 shuffled b	87	85	85	0	86	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	o older Caris	87	85	82	0	86	82	85	0	87	0	87	0	87	0	0.96471	0.97701	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	none	188	168	168	0	188	168	178	0	188	0	188	0	188	0	1	0.94681	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	a anchor	188	168	168	0	188	168	178	0	188	0	188	0	188	0	1	0.94681	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	b Caris hybrid	188	168	164	2	187	162	176	2	188	0	188	0	188	0.010638	0.96429	0.93617	0.010638	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	d1 pancreatic alone	188	168	146	3	186	143	164	22	188	0	188	0	188	0.015957	0.85119	0.87234	0.11702	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	d2 rectal alone	188	168	164	1	187	163	176	0	188	0	188	0	188	0.0053191	0.97024	0.93617	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	e generic capture	188	168	172	4	188	168	176	0	188	0	188	0	188	0.021277	1	0.93617	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	f level/GC/length	188	168	169	2	188	167	176	0	188	0	188	0	188	0.010638	0.99405	0.93617	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	f-both	188	168	164	0	188	164	177	0	188	0	188	1	188	0	0.97619	0.94149	0	0	0.0053191
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	f2 control curve	188	168	170	3	188	167	180	0	188	0	188	0	188	0.015957	0.99405	0.95745	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	b x1.5	188	168	147	2	186	145	168	15	188	0	188	0	188	0.010638	0.8631	0.89362	0.079787	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	b x2	188	168	116	0	182	116	140	44	188	0	188	0	188	0	0.69048	0.74468	0.23404	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	f x1.5	188	168	168	2	188	166	177	0	188	0	188	0	188	0.010638	0.9881	0.94149	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	f x2	188	168	168	2	188	166	177	0	188	0	188	0	188	0.010638	0.9881	0.94149	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	s1 shuffled b	188	168	170	2	188	168	179	0	188	0	188	0	188	0.010638	1	0.95213	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	s2 shuffled b	188	168	170	2	188	168	179	0	188	0	188	0	188	0.010638	1	0.95213	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	s3 shuffled b	188	168	171	3	188	168	179	0	188	0	188	0	188	0.015957	1	0.95213	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma	o older Caris	188	168	166	1	187	165	175	0	188	0	188	0	188	0.0053191	0.98214	0.93085	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	none	100	91	91	0	96	91	92	0	100	0	100	0	100	0	1	0.92	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	a anchor	100	91	91	0	96	91	92	0	100	0	100	0	100	0	1	0.92	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	b Caris hybrid	100	91	91	1	98	90	96	0	100	0	100	0	100	0.01	0.98901	0.96	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	d1 pancreatic alone	100	91	87	1	98	86	95	3	100	0	100	0	100	0.01	0.94505	0.95	0.03	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	d2 rectal alone	100	91	91	2	97	89	95	0	100	0	100	0	100	0.02	0.97802	0.95	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	e generic capture	100	91	94	3	98	91	96	0	100	0	100	0	100	0.03	1	0.96	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f level/GC/length	100	91	90	1	97	89	94	0	100	0	100	0	100	0.01	0.97802	0.94	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f-both	100	91	90	1	97	89	91	0	100	0	100	0	100	0.01	0.97802	0.91	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f2 control curve	100	91	93	2	97	91	94	0	100	0	100	0	100	0.02	1	0.94	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	b x1.5	100	91	89	1	98	88	96	1	100	0	100	0	100	0.01	0.96703	0.96	0.01	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	b x2	100	91	73	0	98	73	88	11	100	0	100	0	100	0	0.8022	0.88	0.11	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f x1.5	100	91	91	1	97	90	95	0	100	0	100	0	100	0.01	0.98901	0.95	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f x2	100	91	92	2	97	90	95	0	100	0	100	0	100	0.02	0.98901	0.95	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	s1 shuffled b	100	91	93	2	97	91	93	0	100	0	100	0	100	0.02	1	0.93	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	s2 shuffled b	100	91	93	2	97	91	94	0	100	0	100	0	100	0.02	1	0.94	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	s3 shuffled b	100	91	93	2	97	91	94	0	100	0	100	0	100	0.02	1	0.94	0	0	0
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	o older Caris	100	91	91	1	97	90	93	0	100	0	100	0	100	0.01	0.98901	0.93	0	0	0
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	none	929	0	0	0	45	0	489	0	558	0	903	0	856	0		0.52637	0	0	0
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	a anchor	929	0	0	0	45	0	489	0	558	0	903	0	856	0		0.52637	0	0	0
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	b Caris hybrid	929	0	0	0	30	0	709	157	558	9	903	6	856	0		0.76319	0.28136	0.0099668	0.0070093
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	d1 pancreatic alone	929	0	0	0	19	0	668	239	558	0	903	3	856	0		0.71905	0.42832	0	0.0035047
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	d2 rectal alone	929	0	0	0	35	0	703	110	558	28	903	6	856	0		0.75673	0.19713	0.031008	0.0070093
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	e generic capture	929	0	0	0	28	0	691	2	558	5	903	11	856	0		0.74381	0.0035842	0.0055371	0.01285
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	f level/GC/length	929	0	1	1	78	0	713	0	558	10	903	6	856	0.0010764		0.76749	0	0.011074	0.0070093
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	f-both	929	0	0	0	28	0	571	0	558	2	903	5	856	0		0.61464	0	0.0022148	0.0058411
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	f2 control curve	929	0	0	0	52	0	681	0	558	5	903	6	856	0		0.73305	0	0.0055371	0.0070093
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	b x1.5	929	0	0	0	19	0	684	206	558	3	903	4	856	0		0.73628	0.36918	0.0033223	0.0046729
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	b x2	929	0	0	0	9	0	636	275	558	2	903	1	856	0		0.68461	0.49283	0.0022148	0.0011682
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	f x1.5	929	0	2	2	75	0	715	1	558	18	903	9	856	0.0021529		0.76964	0.0017921	0.019934	0.010514
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	f x2	929	0	4	4	72	0	704	1	558	16	903	10	856	0.0043057		0.7578	0.0017921	0.017719	0.011682
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	s1 shuffled b	929	0	0	0	42	0	606	0	558	3	903	4	856	0		0.65231	0	0.0033223	0.0046729
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	s2 shuffled b	929	0	0	0	49	0	648	0	558	2	903	3	856	0		0.69752	0	0.0022148	0.0035047
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	s3 shuffled b	929	0	0	0	47	0	689	2	558	2	903	37	856	0		0.74166	0.0035842	0.0022148	0.043224
+M4 TCGA + meningioma + CUP, all genes	held-out capture/FFPE, not mesothelioma	o older Caris	929	0	0	0	84	0	671	1	558	8	903	12	856	0		0.72228	0.0017921	0.0088594	0.014019
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	none	320	1	1	0	14	1	289	0	310	0	300	0	300	0	1	0.90312	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	a anchor	320	1	1	0	14	1	289	0	310	0	300	0	300	0	1	0.90312	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	b Caris hybrid	320	1	0	0	12	0	263	12	310	4	300	0	300	0	0	0.82188	0.03871	0.013333	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	d1 pancreatic alone	320	1	0	0	16	0	244	39	310	1	300	0	300	0	0	0.7625	0.12581	0.0033333	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	d2 rectal alone	320	1	0	0	12	0	266	1	310	8	300	0	300	0	0	0.83125	0.0032258	0.026667	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	e generic capture	320	1	1	0	12	1	275	1	310	4	300	0	300	0	1	0.85938	0.0032258	0.013333	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f level/GC/length	320	1	1	0	15	1	288	0	310	0	300	0	300	0	1	0.9	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f-both	320	1	1	0	12	1	289	0	310	0	300	0	300	0	1	0.90312	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f2 control curve	320	1	1	0	14	1	275	0	310	3	300	0	300	0	1	0.85938	0	0.01	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	b x1.5	320	1	0	0	13	0	233	30	310	2	300	0	300	0	0	0.72813	0.096774	0.0066667	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	b x2	320	1	0	0	11	0	208	49	310	1	300	0	300	0	0	0.65	0.15806	0.0033333	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f x1.5	320	1	1	0	13	1	288	0	310	0	300	0	300	0	1	0.9	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f x2	320	1	1	0	13	1	287	0	310	0	300	0	300	0	1	0.89687	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	s1 shuffled b	320	1	1	0	15	1	289	0	310	1	300	0	300	0	1	0.90312	0	0.0033333	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	s2 shuffled b	320	1	1	0	16	1	286	0	310	0	300	0	300	0	1	0.89375	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	s3 shuffled b	320	1	1	0	17	1	283	0	310	1	300	1	300	0	1	0.88438	0	0.0033333	0.0033333
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	o older Caris	320	1	0	0	9	0	268	0	310	6	300	0	300	0	0	0.8375	0	0.02	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	none	87	85	85	0	87	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	a anchor	87	85	85	0	87	85	85	0	87	0	87	0	87	0	1	0.97701	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	b Caris hybrid	87	85	81	0	86	81	83	1	87	0	87	0	87	0	0.95294	0.95402	0.011494	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	d1 pancreatic alone	87	85	74	0	86	74	81	6	87	0	87	0	87	0	0.87059	0.93103	0.068966	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	d2 rectal alone	87	85	81	0	86	81	82	0	87	0	87	0	87	0	0.95294	0.94253	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	e generic capture	87	85	83	0	86	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f level/GC/length	87	85	84	0	87	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f-both	87	85	83	0	87	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f2 control curve	87	85	82	0	87	82	85	0	87	0	87	0	87	0	0.96471	0.97701	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	b x1.5	87	85	69	0	85	69	81	3	87	0	87	0	87	0	0.81176	0.93103	0.034483	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	b x2	87	85	43	0	85	43	67	17	87	0	87	0	87	0	0.50588	0.77011	0.1954	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f x1.5	87	85	84	0	87	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f x2	87	85	84	0	87	84	84	0	87	0	87	0	87	0	0.98824	0.96552	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	s1 shuffled b	87	85	83	0	87	83	85	0	87	0	87	0	87	0	0.97647	0.97701	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	s2 shuffled b	87	85	84	0	87	84	85	0	87	0	87	0	87	0	0.98824	0.97701	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	s3 shuffled b	87	85	84	0	87	84	85	0	87	0	87	0	87	0	0.98824	0.97701	0	0	0
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	o older Caris	87	85	79	0	85	79	84	0	87	0	87	0	87	0	0.92941	0.96552	0	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	none	188	163	163	0	188	163	176	0	188	0	188	0	188	0	1	0.93617	0	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	a anchor	188	163	163	0	188	163	176	0	188	0	188	0	188	0	1	0.93617	0	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	b Caris hybrid	188	163	154	1	186	153	175	5	188	0	188	0	188	0.0053191	0.93865	0.93085	0.026596	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	d1 pancreatic alone	188	163	141	0	185	141	158	26	188	0	188	0	188	0	0.86503	0.84043	0.1383	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	d2 rectal alone	188	163	163	5	186	158	176	1	188	0	188	0	188	0.026596	0.96933	0.93617	0.0053191	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	e generic capture	188	163	168	8	187	160	177	1	188	0	188	0	188	0.042553	0.9816	0.94149	0.0053191	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	f level/GC/length	188	163	169	6	188	163	179	0	188	0	188	0	188	0.031915	1	0.95213	0	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	f-both	188	163	163	2	188	161	176	0	188	0	188	1	188	0.010638	0.98773	0.93617	0	0	0.0053191
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	f2 control curve	188	163	169	9	188	160	179	1	188	0	188	0	188	0.047872	0.9816	0.95213	0.0053191	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	b x1.5	188	163	137	1	184	136	158	23	188	0	188	0	188	0.0053191	0.83436	0.84043	0.12234	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	b x2	188	163	95	0	183	95	124	53	188	0	188	0	188	0	0.58282	0.65957	0.28191	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	f x1.5	188	163	169	7	188	162	178	0	188	0	188	0	188	0.037234	0.99387	0.94681	0	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	f x2	188	163	169	7	188	162	178	0	188	0	188	0	188	0.037234	0.99387	0.94681	0	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	s1 shuffled b	188	163	172	9	188	163	179	0	188	0	188	0	188	0.047872	1	0.95213	0	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	s2 shuffled b	188	163	170	7	188	163	180	0	188	0	188	0	188	0.037234	1	0.95745	0	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	s3 shuffled b	188	163	169	6	188	163	179	1	188	0	188	0	188	0.031915	1	0.95213	0.0053191	0	0
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma	o older Caris	188	163	161	5	185	156	173	0	188	0	188	0	188	0.026596	0.95706	0.92021	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	none	100	33	33	0	83	33	35	0	100	0	100	0	100	0	1	0.35	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	a anchor	100	33	33	0	83	33	35	0	100	0	100	0	100	0	1	0.35	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	b Caris hybrid	100	33	90	57	98	33	96	0	100	0	100	0	100	0.57	1	0.96	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	d1 pancreatic alone	100	33	88	55	98	33	95	3	100	0	100	0	100	0.55	1	0.95	0.03	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	d2 rectal alone	100	33	90	57	97	33	94	0	100	0	100	0	100	0.57	1	0.94	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	e generic capture	100	33	91	58	97	33	96	0	100	0	100	0	100	0.58	1	0.96	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f level/GC/length	100	33	88	55	97	33	91	0	100	0	100	0	100	0.55	1	0.91	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f-both	100	33	78	45	97	33	82	0	100	0	100	0	100	0.45	1	0.82	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f2 control curve	100	33	89	56	97	33	94	0	100	0	100	0	100	0.56	1	0.94	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	b x1.5	100	33	89	56	98	33	95	3	100	0	100	0	100	0.56	1	0.95	0.03	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	b x2	100	33	72	39	98	33	85	13	100	0	100	0	100	0.39	1	0.85	0.13	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f x1.5	100	33	90	57	97	33	94	0	100	0	100	0	100	0.57	1	0.94	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f x2	100	33	92	59	98	33	95	0	100	0	100	0	100	0.59	1	0.95	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	s1 shuffled b	100	33	88	55	96	33	91	0	100	0	100	0	100	0.55	1	0.91	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	s2 shuffled b	100	33	86	53	96	33	91	0	100	0	100	0	100	0.53	1	0.91	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	s3 shuffled b	100	33	87	54	96	33	91	0	100	0	100	0	100	0.54	1	0.91	0	0	0
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	o older Caris	100	33	91	58	97	33	94	0	100	0	100	0	100	0.58	1	0.94	0	0	0

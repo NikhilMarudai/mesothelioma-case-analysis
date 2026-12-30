@@ -1,0 +1,172 @@
+cohort	level	subset	space	n	median_d15	median_percentile	share_at_or_above_99th	share_beyond_every_TCGA	patient_d15	n_at_or_beyond_patient	n_scored_for_label	label_correct	n_MESO_majority	n_as_many_MESO_as_patient	commonest_labels
+MET500 capture	0 all shared genes	all	all	484	18.1578	98.6189	0.452479	0.13843	25.2527	5	425	0.677647	13	5	BRCA:94; PRAD:69; SARC:46; LIHC:31
+MET500 capture	0 all shared genes	all	var2000	484	9.43671	95.6593	0.231405	0.0206612	10.6721	77	425	0.691765	8	2	BRCA:92; PRAD:72; SARC:53; LIHC:31
+MET500 capture	0 all shared genes	all	pca50	484	5.14148	90.8254	0.115702	0.00619835	5.69479	141	425	0.684706	3	2	BRCA:93; PRAD:70; SARC:65; LIHC:39
+MET500 capture	0 all shared genes	brain metastases	all	10	19.8173	99.6876	0.7	0.1	25.2527	0	7	0.857143	1	1	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 capture	0 all shared genes	brain metastases	var2000	10	9.86155	98.027	0.4	0	10.6721	3	7	0.857143	0	0	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 capture	0 all shared genes	brain metastases	pca50	10	5.37282	93.2259	0	0	5.69479	3	7	0.857143	0	0	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 polyA	0 all shared genes	all	all	384	18.306	98.8162	0.476562	0.164062	25.2527	4	340	0.679412	8	4	BRCA:71; PRAD:54; SARC:36; LIHC:26
+MET500 polyA	0 all shared genes	all	var2000	384	9.54071	96.4814	0.302083	0.03125	10.6721	82	340	0.673529	6	1	BRCA:67; PRAD:56; SARC:38; LIHC:30
+MET500 polyA	0 all shared genes	all	pca50	384	5.1797	91.22	0.145833	0.00520833	5.69479	122	340	0.702941	2	1	BRCA:67; PRAD:56; SARC:51; LIHC:32
+MET500 polyA	0 all shared genes	brain metastases	all	7	18.7426	99.2108	0.714286	0.285714	25.2527	0	4	0.75	1	1	BRCA:3; LUAD:1; PAAD:1; MESO:1
+MET500 polyA	0 all shared genes	brain metastases	var2000	7	9.90249	98.1585	0.428571	0	10.6721	3	4	0.75	1	0	BRCA:3; LUAD:1; PAAD:1; MESO:1
+MET500 polyA	0 all shared genes	brain metastases	pca50	7	5.40938	93.8507	0	0	5.69479	3	4	0.75	0	0	BRCA:3; LUAD:1; PAAD:1; SARC:1
+Treehouse hybrid capture	0 all shared genes	all	all	45	19.6508	99.6054	0.955556	0.222222	25.2527	0	45	1	0	0	LGG:27; GBM:18
+Treehouse hybrid capture	0 all shared genes	all	var2000	45	7.52937	57.4153	0.0222222	0	10.6721	0	45	1	0	0	GBM:32; LGG:13
+Treehouse hybrid capture	0 all shared genes	all	pca50	45	3.89075	59.5857	0	0	5.69479	2	45	1	0	0	GBM:30; LGG:15
+Vareslija breast pairs	0 all shared genes	all	all	44	24.5294	100	1	1	25.2527	15	44	1	0	0	BRCA:44
+Vareslija breast pairs	0 all shared genes	all	var2000	44	10.3871	99.1615	0.590909	0.0454545	10.6721	15	44	1	0	0	BRCA:44
+Vareslija breast pairs	0 all shared genes	all	pca50	44	4.9853	88.4249	0.0227273	0	5.69479	5	44	1	0	0	BRCA:44
+Vareslija breast pairs	0 all shared genes	brain metastases	all	22	24.6485	100	1	1	25.2527	9	22	1	0	0	BRCA:22
+Vareslija breast pairs	0 all shared genes	brain metastases	var2000	22	10.7878	99.589	0.863636	0.0909091	10.6721	14	22	1	0	0	BRCA:22
+Vareslija breast pairs	0 all shared genes	brain metastases	pca50	22	5.26708	92.3709	0.0454545	0	5.69479	5	22	1	0	0	BRCA:22
+GSE345865 breast	0 all shared genes	all	all	42	22.5876	100	1	0.857143	25.2527	9	42	0.880952	0	0	BRCA:37; ESCA:3; STAD:1; LUAD:1
+GSE345865 breast	0 all shared genes	all	var2000	42	9.7081	97.4351	0.309524	0.047619	10.6721	10	42	0.97619	0	0	BRCA:41; SARC:1
+GSE345865 breast	0 all shared genes	all	pca50	42	5.09412	90.2499	0.119048	0	5.69479	12	42	0.928571	0	0	BRCA:39; SARC:2; LUAD:1
+GSE271259 lung brain mets	0 all shared genes	all	all	34	23.9387	100	1	1	25.2527	7	34	0.852941	0	0	LUAD:29; BRCA:2; BLCA:1; UCEC:1
+GSE271259 lung brain mets	0 all shared genes	all	var2000	34	10.8078	99.589	0.882353	0.0588235	10.6721	23	34	0.794118	0	0	LUAD:27; SARC:2; LUSC:2; BRCA:1
+GSE271259 lung brain mets	0 all shared genes	all	pca50	34	5.86052	97.0569	0.235294	0	5.69479	21	34	0.823529	0	0	LUAD:28; SARC:2; STAD:1; UCEC:1
+GSE271259 lung brain mets	0 all shared genes	brain metastases	all	34	23.9387	100	1	1	25.2527	7	34	0.852941	0	0	LUAD:29; BRCA:2; BLCA:1; UCEC:1
+GSE271259 lung brain mets	0 all shared genes	brain metastases	var2000	34	10.8078	99.589	0.882353	0.0588235	10.6721	23	34	0.794118	0	0	LUAD:27; SARC:2; LUSC:2; BRCA:1
+GSE271259 lung brain mets	0 all shared genes	brain metastases	pca50	34	5.86052	97.0569	0.235294	0	5.69479	21	34	0.823529	0	0	LUAD:28; SARC:2; STAD:1; UCEC:1
+GSE245467 brain mets	0 all shared genes	all	all	54	24.7189	100	1	1	25.2527	17	54	0.888889	0	0	BRCA:18; LUAD:13; SKCM:13; KIRC:4
+GSE245467 brain mets	0 all shared genes	all	var2000	54	10.3803	99.1779	0.537037	0.037037	10.6721	21	54	0.944444	0	0	BRCA:18; LUAD:15; SKCM:13; KIRC:4
+GSE245467 brain mets	0 all shared genes	all	pca50	54	5.61892	95.3469	0.148148	0	5.69479	25	54	0.907407	0	0	BRCA:16; LUAD:15; SKCM:13; KIRC:4
+GSE245467 brain mets	0 all shared genes	brain metastases	all	54	24.7189	100	1	1	25.2527	17	54	0.888889	0	0	BRCA:18; LUAD:13; SKCM:13; KIRC:4
+GSE245467 brain mets	0 all shared genes	brain metastases	var2000	54	10.3803	99.1779	0.537037	0.037037	10.6721	21	54	0.944444	0	0	BRCA:18; LUAD:15; SKCM:13; KIRC:4
+GSE245467 brain mets	0 all shared genes	brain metastases	pca50	54	5.61892	95.3469	0.148148	0	5.69479	25	54	0.907407	0	0	BRCA:16; LUAD:15; SKCM:13; KIRC:4
+MESOMICS (MESO)	0 all shared genes	all	all	109	18.2313	98.7175	0.440367	0.0366972	25.2527	0	109	0.93578	97	95	MESO:102; LUAD:4; BLCA:2; SARC:1
+MESOMICS (MESO)	0 all shared genes	all	var2000	109	8.26502	77.1786	0.00917431	0	10.6721	0	109	0.899083	97	82	MESO:98; SARC:4; LUAD:4; BLCA:2
+MESOMICS (MESO)	0 all shared genes	all	pca50	109	3.89563	59.783	0	0	5.69479	5	109	0.87156	94	92	MESO:95; SARC:8; LUAD:4; BLCA:2
+GSE327166 (MESO)	0 all shared genes	all	all	79	18.2279	98.7175	0.455696	0.0379747	25.2527	0	79	0.962025	67	61	MESO:76; SKCM:2; LUAD:1
+GSE327166 (MESO)	0 all shared genes	all	var2000	79	7.87718	66.8859	0	0	10.6721	0	79	0.886076	67	59	MESO:70; SARC:6; DLBC:3
+GSE327166 (MESO)	0 all shared genes	all	pca50	79	4.20358	69.418	0	0	5.69479	3	79	0.835443	65	63	MESO:66; SARC:11; DLBC:2
+GSE183653 (meningioma)	0 all shared genes	all	all	185	22.3053	100	0.994595	0.956757	25.2527	1	0		78	40	MESO:144; SARC:24; KIRC:5; BRCA:3
+GSE183653 (meningioma)	0 all shared genes	all	var2000	185	11.0514	99.704	0.962162	0	10.6721	157	0		48	3	SARC:110; MESO:68; GBM:4; LGG:2
+GSE183653 (meningioma)	0 all shared genes	all	pca50	185	5.41578	93.9494	0	0	5.69479	42	0		8	5	SARC:168; MESO:12; LGG:2; GBM:2
+GSE252291 (meningioma)	0 all shared genes	all	all	279	24.1875	100	1	1	25.2527	6	0		230	187	MESO:256; SARC:10; GBM:5; THCA:4
+GSE252291 (meningioma)	0 all shared genes	all	var2000	279	11.0924	99.7369	0.97491	0	10.6721	254	0		166	7	MESO:204; SARC:65; GBM:6; CESC:1
+GSE252291 (meningioma)	0 all shared genes	all	pca50	279	5.3342	93.1601	0.0107527	0	5.69479	41	0		45	9	SARC:208; MESO:65; GBM:2; CESC:1
+MET500 capture	4 minus silent in TCGA	all	all	484	17.4021	98.734	0.423554	0.107438	22.8536	8	425	0.68	8	3	BRCA:94; PRAD:69; SARC:48; LIHC:31
+MET500 capture	4 minus silent in TCGA	all	var2000	484	9.65687	96.4814	0.254132	0.0227273	10.6732	97	425	0.694118	7	2	BRCA:94; PRAD:70; SARC:54; LIHC:33
+MET500 capture	4 minus silent in TCGA	all	pca50	484	5.19087	90.8912	0.115702	0.00619835	5.81431	137	425	0.684706	3	2	BRCA:95; PRAD:66; SARC:65; LIHC:39
+MET500 capture	4 minus silent in TCGA	brain metastases	all	10	18.6293	99.4574	0.6	0.1	22.8536	0	7	0.857143	1	0	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 capture	4 minus silent in TCGA	brain metastases	var2000	10	9.9654	97.8625	0.4	0	10.6732	4	7	0.857143	1	0	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 capture	4 minus silent in TCGA	brain metastases	pca50	10	5.4013	93.1273	0	0	5.81431	3	7	0.857143	0	0	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 polyA	4 minus silent in TCGA	all	all	384	17.5997	98.9148	0.460938	0.143229	22.8536	8	340	0.679412	7	3	BRCA:72; PRAD:54; SARC:37; LIHC:26
+MET500 polyA	4 minus silent in TCGA	all	var2000	384	9.7842	96.9747	0.325521	0.0390625	10.6732	102	340	0.682353	6	1	BRCA:68; PRAD:56; SARC:38; LIHC:31
+MET500 polyA	4 minus silent in TCGA	all	pca50	384	5.26585	91.9106	0.145833	0.00520833	5.81431	117	340	0.694118	2	1	BRCA:69; PRAD:54; SARC:49; LIHC:33
+MET500 polyA	4 minus silent in TCGA	brain metastases	all	7	18.1258	99.2437	0.714286	0.285714	22.8536	0	4	0.75	1	0	BRCA:3; LUAD:1; COAD:1; MESO:1
+MET500 polyA	4 minus silent in TCGA	brain metastases	var2000	7	9.9718	97.8625	0.428571	0	10.6732	3	4	0.75	1	0	BRCA:3; LUAD:1; PAAD:1; MESO:1
+MET500 polyA	4 minus silent in TCGA	brain metastases	pca50	7	5.33022	92.4038	0	0	5.81431	2	4	0.75	0	0	BRCA:3; LUAD:1; STAD:1; SARC:1
+Treehouse hybrid capture	4 minus silent in TCGA	all	all	45	19.1362	99.7369	0.955556	0.2	22.8536	0	45	1	0	0	LGG:25; GBM:20
+Treehouse hybrid capture	4 minus silent in TCGA	all	var2000	45	7.91641	64.8142	0.0222222	0	10.6732	1	45	1	0	0	GBM:29; LGG:16
+Treehouse hybrid capture	4 minus silent in TCGA	all	pca50	45	4.06389	63.5975	0.0222222	0	5.81431	3	45	1	0	0	GBM:28; LGG:17
+Vareslija breast pairs	4 minus silent in TCGA	all	all	44	23.5076	100	1	1	22.8536	32	44	1	0	0	BRCA:44
+Vareslija breast pairs	4 minus silent in TCGA	all	var2000	44	10.6368	99.2766	0.659091	0.0227273	10.6732	20	44	1	0	0	BRCA:44
+Vareslija breast pairs	4 minus silent in TCGA	all	pca50	44	5.17716	90.8254	0.0227273	0	5.81431	7	44	1	0	0	BRCA:44
+Vareslija breast pairs	4 minus silent in TCGA	brain metastases	all	22	23.5877	100	1	1	22.8536	18	22	1	0	0	BRCA:22
+Vareslija breast pairs	4 minus silent in TCGA	brain metastases	var2000	22	11.0525	99.6218	0.954545	0.0454545	10.6732	17	22	1	0	0	BRCA:22
+Vareslija breast pairs	4 minus silent in TCGA	brain metastases	pca50	22	5.3922	93.1273	0.0454545	0	5.81431	6	22	1	0	0	BRCA:22
+GSE345865 breast	4 minus silent in TCGA	all	all	42	21.7028	100	1	0.809524	22.8536	18	42	0.880952	0	0	BRCA:37; ESCA:3; STAD:1; LUAD:1
+GSE345865 breast	4 minus silent in TCGA	all	var2000	42	9.89065	97.5173	0.285714	0.047619	10.6732	10	42	0.97619	0	0	BRCA:41; SARC:1
+GSE345865 breast	4 minus silent in TCGA	all	pca50	42	5.23362	91.5159	0.047619	0	5.81431	10	42	0.952381	0	0	BRCA:40; SARC:2
+GSE271259 lung brain mets	4 minus silent in TCGA	all	all	34	23.0157	100	1	1	22.8536	22	34	0.794118	0	0	LUAD:27; BRCA:2; ESCA:2; BLCA:1
+GSE271259 lung brain mets	4 minus silent in TCGA	all	var2000	34	10.9987	99.6054	0.882353	0.0294118	10.6732	28	34	0.794118	0	0	LUAD:27; LUSC:3; BLCA:2; BRCA:1
+GSE271259 lung brain mets	4 minus silent in TCGA	all	pca50	34	5.84818	96.6623	0.205882	0	5.81431	19	34	0.823529	0	0	LUAD:28; CESC:2; BLCA:1; LUSC:1
+GSE271259 lung brain mets	4 minus silent in TCGA	brain metastases	all	34	23.0157	100	1	1	22.8536	22	34	0.794118	0	0	LUAD:27; BRCA:2; ESCA:2; BLCA:1
+GSE271259 lung brain mets	4 minus silent in TCGA	brain metastases	var2000	34	10.9987	99.6054	0.882353	0.0294118	10.6732	28	34	0.794118	0	0	LUAD:27; LUSC:3; BLCA:2; BRCA:1
+GSE271259 lung brain mets	4 minus silent in TCGA	brain metastases	pca50	34	5.84818	96.6623	0.205882	0	5.81431	19	34	0.823529	0	0	LUAD:28; CESC:2; BLCA:1; LUSC:1
+GSE245467 brain mets	4 minus silent in TCGA	all	all	54	23.9043	100	1	1	22.8536	44	54	0.907407	0	0	BRCA:18; LUAD:14; SKCM:13; KIRC:4
+GSE245467 brain mets	4 minus silent in TCGA	all	var2000	54	10.646	99.293	0.592593	0.0185185	10.6732	26	54	0.888889	0	0	BRCA:16; LUAD:14; SKCM:14; KIRC:4
+GSE245467 brain mets	4 minus silent in TCGA	all	pca50	54	5.71538	95.8895	0.12963	0	5.81431	26	54	0.888889	0	0	BRCA:16; LUAD:14; SKCM:13; KIRC:4
+GSE245467 brain mets	4 minus silent in TCGA	brain metastases	all	54	23.9043	100	1	1	22.8536	44	54	0.907407	0	0	BRCA:18; LUAD:14; SKCM:13; KIRC:4
+GSE245467 brain mets	4 minus silent in TCGA	brain metastases	var2000	54	10.646	99.293	0.592593	0.0185185	10.6732	26	54	0.888889	0	0	BRCA:16; LUAD:14; SKCM:14; KIRC:4
+GSE245467 brain mets	4 minus silent in TCGA	brain metastases	pca50	54	5.71538	95.8895	0.12963	0	5.81431	26	54	0.888889	0	0	BRCA:16; LUAD:14; SKCM:13; KIRC:4
+MESOMICS (MESO)	4 minus silent in TCGA	all	all	109	17.6479	98.9806	0.458716	0.0183486	22.8536	0	109	0.917431	97	92	MESO:100; LUAD:4; BLCA:3; SARC:2
+MESOMICS (MESO)	4 minus silent in TCGA	all	var2000	109	8.54574	81.4206	0.00917431	0	10.6732	0	109	0.880734	95	82	MESO:96; SARC:6; LUAD:4; BLCA:2
+MESOMICS (MESO)	4 minus silent in TCGA	all	pca50	109	4.01299	61.7889	0	0	5.81431	5	109	0.889908	95	90	MESO:97; SARC:6; LUAD:4; BLCA:2
+GSE327166 (MESO)	4 minus silent in TCGA	all	all	79	17.4686	98.8162	0.43038	0.0253165	22.8536	0	79	0.962025	68	60	MESO:76; SKCM:2; LUAD:1
+GSE327166 (MESO)	4 minus silent in TCGA	all	var2000	79	8.1407	71.0293	0	0	10.6732	0	79	0.886076	68	56	MESO:70; SARC:6; DLBC:3
+GSE327166 (MESO)	4 minus silent in TCGA	all	pca50	79	4.28609	71.5554	0	0	5.81431	2	79	0.848101	65	63	MESO:67; SARC:12
+GSE183653 (meningioma)	4 minus silent in TCGA	all	all	185	21.5776	100	0.994595	0.945946	22.8536	15	0		68	23	MESO:139; SARC:31; KIRC:5; LGG:4
+GSE183653 (meningioma)	4 minus silent in TCGA	all	var2000	185	11.3686	99.7698	0.956757	0	10.6732	174	0		48	3	SARC:112; MESO:65; GBM:4; LGG:2
+GSE183653 (meningioma)	4 minus silent in TCGA	all	pca50	185	5.63526	95.462	0.0108108	0	5.81431	55	0		8	5	SARC:168; MESO:12; LGG:2; GBM:2
+GSE252291 (meningioma)	4 minus silent in TCGA	all	all	279	23.3942	100	1	1	22.8536	241	0		228	129	MESO:249; SARC:16; GBM:5; THCA:5
+GSE252291 (meningioma)	4 minus silent in TCGA	all	var2000	279	11.4662	99.8027	0.978495	0	10.6732	271	0		162	5	MESO:190; SARC:79; GBM:4; CESC:1
+GSE252291 (meningioma)	4 minus silent in TCGA	all	pca50	279	5.43487	93.3246	0.0107527	0	5.81431	35	0		31	5	SARC:221; MESO:52; GBM:2; CESC:1
+MET500 capture	5 minus capture-shifted	all	all	484	14.164	97.1391	0.311983	0.072314	17.4266	30	425	0.656471	12	2	BRCA:93; PRAD:70; SARC:44; LIHC:30
+MET500 capture	5 minus capture-shifted	all	var2000	484	8.81166	94.8866	0.21281	0.0247934	9.64623	118	425	0.677647	7	2	BRCA:96; PRAD:70; SARC:52; LIHC:36
+MET500 capture	5 minus capture-shifted	all	pca50	484	4.73258	90.8089	0.130165	0.00826446	4.94645	202	425	0.677647	3	2	BRCA:90; PRAD:67; SARC:67; LIHC:39
+MET500 capture	5 minus capture-shifted	brain metastases	all	10	15.1083	99.1779	0.6	0	17.4266	0	7	0.857143	1	0	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 capture	5 minus capture-shifted	brain metastases	var2000	10	9.26576	97.6324	0.3	0	9.64623	4	7	0.857143	1	0	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 capture	5 minus capture-shifted	brain metastases	pca50	10	5.0226	94.1795	0	0	4.94645	5	7	0.857143	0	0	BRCA:4; PRAD:1; LUAD:1; KIRC:1
+MET500 polyA	5 minus capture-shifted	all	all	384	14.3261	97.7475	0.356771	0.0963542	17.4266	34	340	0.667647	7	1	BRCA:70; PRAD:54; SARC:37; LIHC:26
+MET500 polyA	5 minus capture-shifted	all	var2000	384	8.94573	96.4814	0.296875	0.0390625	9.64623	123	340	0.676471	5	1	BRCA:68; PRAD:56; SARC:37; LIHC:31
+MET500 polyA	5 minus capture-shifted	all	pca50	384	4.79469	91.631	0.153646	0.00260417	4.94645	166	340	0.688235	2	1	BRCA:70; PRAD:53; SARC:51; LIHC:34
+MET500 polyA	5 minus capture-shifted	brain metastases	all	7	14.7518	98.5202	0.428571	0.142857	17.4266	0	4	0.75	1	0	BRCA:3; LUAD:1; PAAD:1; MESO:1
+MET500 polyA	5 minus capture-shifted	brain metastases	var2000	7	9.34839	97.8625	0.428571	0	9.64623	3	4	0.75	1	0	BRCA:3; LUAD:1; PAAD:1; MESO:1
+MET500 polyA	5 minus capture-shifted	brain metastases	pca50	7	4.8524	92.2723	0	0	4.94645	3	4	0.75	0	0	BRCA:3; LUAD:1; STAD:1; SARC:1
+GSE271259 lung brain mets	5 minus capture-shifted	all	all	34	16.7161	99.8356	1	0.294118	17.4266	9	34	0.852941	0	0	LUAD:29; LUSC:3; BRCA:1; GBM:1
+GSE271259 lung brain mets	5 minus capture-shifted	all	var2000	34	9.94337	99.293	0.676471	0	9.64623	23	34	0.794118	0	0	LUAD:27; SARC:2; UCEC:2; BRCA:1
+GSE271259 lung brain mets	5 minus capture-shifted	all	pca50	34	5.18429	95.61	0.176471	0	4.94645	23	34	0.823529	0	0	LUAD:28; BRCA:1; LUSC:1; UCEC:1
+GSE271259 lung brain mets	5 minus capture-shifted	brain metastases	all	34	16.7161	99.8356	1	0.294118	17.4266	9	34	0.852941	0	0	LUAD:29; LUSC:3; BRCA:1; GBM:1
+GSE271259 lung brain mets	5 minus capture-shifted	brain metastases	var2000	34	9.94337	99.293	0.676471	0	9.64623	23	34	0.794118	0	0	LUAD:27; SARC:2; UCEC:2; BRCA:1
+GSE271259 lung brain mets	5 minus capture-shifted	brain metastases	pca50	34	5.18429	95.61	0.176471	0	4.94645	23	34	0.823529	0	0	LUAD:28; BRCA:1; LUSC:1; UCEC:1
+GSE245467 brain mets	5 minus capture-shifted	all	all	54	17.8263	100	1	0.703704	17.4266	38	54	0.907407	1	0	BRCA:18; LUAD:15; SKCM:14; KIRC:4
+GSE245467 brain mets	5 minus capture-shifted	all	var2000	54	9.56476	98.6846	0.462963	0.0185185	9.64623	26	54	0.907407	0	0	BRCA:17; LUAD:14; SKCM:13; KIRC:4
+GSE245467 brain mets	5 minus capture-shifted	all	pca50	54	5.01526	94.1467	0.0925926	0	4.94645	28	54	0.888889	0	0	BRCA:17; LUAD:14; SKCM:13; SARC:3
+GSE245467 brain mets	5 minus capture-shifted	brain metastases	all	54	17.8263	100	1	0.703704	17.4266	38	54	0.907407	1	0	BRCA:18; LUAD:15; SKCM:14; KIRC:4
+GSE245467 brain mets	5 minus capture-shifted	brain metastases	var2000	54	9.56476	98.6846	0.462963	0.0185185	9.64623	26	54	0.907407	0	0	BRCA:17; LUAD:14; SKCM:13; KIRC:4
+GSE245467 brain mets	5 minus capture-shifted	brain metastases	pca50	54	5.01526	94.1467	0.0925926	0	4.94645	28	54	0.888889	0	0	BRCA:17; LUAD:14; SKCM:13; SARC:3
+MESOMICS (MESO)	5 minus capture-shifted	all	all	109	13.8608	96.0539	0.12844	0.00917431	17.4266	1	109	0.926606	96	79	MESO:101; LUAD:4; SARC:2; BLCA:2
+MESOMICS (MESO)	5 minus capture-shifted	all	var2000	109	7.72078	75.3699	0.00917431	0	9.64623	1	109	0.908257	97	84	MESO:99; LUAD:4; SARC:3; BLCA:2
+MESOMICS (MESO)	5 minus capture-shifted	all	pca50	109	3.65177	61.9204	0	0	4.94645	10	109	0.87156	95	88	MESO:95; SARC:8; LUAD:4; BLCA:2
+GSE327166 (MESO)	5 minus capture-shifted	all	all	79	13.1984	92.338	0.0632911	0	17.4266	0	79	0.962025	72	55	MESO:76; SARC:2; LUAD:1
+GSE327166 (MESO)	5 minus capture-shifted	all	var2000	79	7.31756	63.9921	0	0	9.64623	0	79	0.911392	70	59	MESO:72; SARC:4; DLBC:3
+GSE327166 (MESO)	5 minus capture-shifted	all	pca50	79	3.66113	62.2821	0	0	4.94645	5	79	0.848101	66	60	MESO:67; SARC:10; DLBC:2
+GSE183653 (meningioma)	5 minus capture-shifted	all	all	185	17.4983	100	0.983784	0.643243	17.4266	103	0		77	1	MESO:139; SARC:32; LGG:4; KIRC:3
+GSE183653 (meningioma)	5 minus capture-shifted	all	var2000	185	10.4797	99.6054	0.951351	0	9.64623	177	0		39	1	SARC:114; MESO:64; GBM:4; LGG:2
+GSE183653 (meningioma)	5 minus capture-shifted	all	pca50	185	5.08559	94.9359	0.0108108	0	4.94645	125	0		6	0	SARC:172; MESO:8; LGG:2; GBM:2
+GSE252291 (meningioma)	5 minus capture-shifted	all	all	279	18.8922	100	1	0.996416	17.4266	278	0		225	19	MESO:250; SARC:13; THCA:7; GBM:5
+GSE252291 (meningioma)	5 minus capture-shifted	all	var2000	279	10.5865	99.6712	0.97491	0	9.64623	274	0		148	5	MESO:195; SARC:73; GBM:3; THCA:2
+GSE252291 (meningioma)	5 minus capture-shifted	all	pca50	279	5.03262	94.3768	0.00358423	0	4.94645	168	0		20	0	SARC:237; MESO:37; GBM:2; CESC:1
+Treehouse hybrid capture	5 minus capture-shifted	all	all	45	14.2025	96.5472	0.2	0	17.9046	0	45	1	0	0	GBM:27; LGG:18
+Treehouse hybrid capture	5 minus capture-shifted	all	var2000	45	7.22358	59.1253	0.0222222	0	9.85996	1	45	1	0	0	GBM:29; LGG:16
+Treehouse hybrid capture	5 minus capture-shifted	all	pca50	45	3.61581	60.046	0	0	5.09535	2	45	0.977778	0	0	GBM:30; LGG:14; SARC:1
+Vareslija breast pairs	5 minus capture-shifted	all	all	44	17.9354	100	1	0.636364	17.6734	24	44	1	0	0	BRCA:44
+Vareslija breast pairs	5 minus capture-shifted	all	var2000	44	9.59064	98.6189	0.386364	0.0227273	9.79994	19	44	1	0	0	BRCA:44
+Vareslija breast pairs	5 minus capture-shifted	all	pca50	44	4.54382	86.5505	0.0227273	0	4.95104	11	44	1	0	0	BRCA:44
+Vareslija breast pairs	5 minus capture-shifted	brain metastases	all	22	18.2806	100	1	0.818182	17.6734	16	22	1	0	0	BRCA:22
+Vareslija breast pairs	5 minus capture-shifted	brain metastases	var2000	22	10.116	99.4574	0.727273	0.0454545	9.79994	17	22	1	0	0	BRCA:22
+Vareslija breast pairs	5 minus capture-shifted	brain metastases	pca50	22	4.88694	91.9106	0.0454545	0	4.95104	9	22	1	0	0	BRCA:22
+GSE345865 breast	5 minus capture-shifted	all	all	42	16.4402	99.8027	0.880952	0.380952	17.3651	16	42	0.97619	0	0	BRCA:41; STAD:1
+GSE345865 breast	5 minus capture-shifted	all	var2000	42	8.89117	96.2348	0.214286	0.0238095	9.6634	11	42	0.97619	0	0	BRCA:41; SARC:1
+GSE345865 breast	5 minus capture-shifted	all	pca50	42	4.45673	85.3995	0	0	5.06129	9	42	0.97619	0	0	BRCA:41; SARC:1
+ALL brain metastases	0 all shared genes	brain metastases	all	127	24.1248	100	0.96063	0.889764	25.2527	33	121	0.892562	2	2	BRCA:49; LUAD:44; SKCM:13; KIRC:5
+ALL brain metastases	0 all shared genes	brain metastases	var2000	127	10.6753	99.5396	0.669291	0.0472441	10.6721	64	121	0.900826	1	0	BRCA:48; LUAD:44; SKCM:13; KIRC:5
+ALL brain metastases	0 all shared genes	brain metastases	pca50	127	5.57905	95.0674	0.133858	0	5.69479	57	121	0.892562	0	0	BRCA:45; LUAD:45; SKCM:13; SARC:6
+ALL brain metastases	4 minus silent in TCGA	brain metastases	all	127	23.3073	100	0.952756	0.889764	22.8536	84	121	0.884298	2	0	BRCA:49; LUAD:43; SKCM:13; KIRC:5
+ALL brain metastases	4 minus silent in TCGA	brain metastases	var2000	127	10.8743	99.5396	0.708661	0.023622	10.6732	78	121	0.876033	2	0	BRCA:46; LUAD:43; SKCM:14; KIRC:5
+ALL brain metastases	4 minus silent in TCGA	brain metastases	pca50	127	5.7149	95.8895	0.11811	0	5.81431	56	121	0.884298	0	0	BRCA:45; LUAD:44; SKCM:13; KIRC:5
+ALL brain metastases	5 minus capture-shifted	brain metastases	all	127	17.5023	100	0.937008	0.527559	17.4266	63	121	0.900826	3	0	BRCA:48; LUAD:46; SKCM:14; KIRC:5
+ALL brain metastases	5 minus capture-shifted	brain metastases	var2000	127	9.85261	99.1121	0.551181	0.015748	9.64623	73	121	0.884298	2	0	BRCA:47; LUAD:43; SKCM:13; KIRC:5
+ALL brain metastases	5 minus capture-shifted	brain metastases	pca50	127	5.1056	95.0345	0.0944882	0	4.94645	68	121	0.884298	0	0	BRCA:47; LUAD:44; SKCM:13; SARC:6
+ALL non-MESO calibration tumours	0 all shared genes	all	all	1087	18.8251	99.2437	0.569457	0.283349	25.2527	57	984	0.73374	21	9	BRCA:266; PRAD:123; LUAD:89; SARC:82
+ALL non-MESO calibration tumours	0 all shared genes	all	var2000	1087	9.59883	96.8431	0.300828	0.0275989	10.6721	228	984	0.742886	14	3	BRCA:263; PRAD:128; SARC:95; LUAD:82
+ALL non-MESO calibration tumours	0 all shared genes	all	pca50	1087	5.15158	90.924	0.123275	0.00459982	5.69479	328	984	0.746951	5	3	BRCA:259; PRAD:126; SARC:122; LUAD:85
+ALL non-MESO calibration tumours	0 all shared genes	only those beyond every TCGA tumour (all-gene space)	all	308	23.4436	100	1	1	25.2527	57	283	0.70318	3	2	BRCA:104; LUAD:54; SARC:23; UCEC:14
+ALL non-MESO calibration tumours	0 all shared genes	only those beyond every TCGA tumour (all-gene space)	var2000	308	10.7912	99.5725	0.698052	0.0974026	10.6721	168	283	0.742049	1	0	BRCA:109; LUAD:45; SARC:29; SKCM:16
+ALL non-MESO calibration tumours	0 all shared genes	only those beyond every TCGA tumour (all-gene space)	pca50	308	5.64434	95.5771	0.253247	0.012987	5.69479	145	283	0.759717	0	0	BRCA:107; LUAD:47; SARC:41; LIHC:17
+ALL non-MESO calibration tumours	4 minus silent in TCGA	all	all	1087	18.1123	99.2437	0.551058	0.25943	22.8536	132	984	0.73374	15	6	BRCA:267; PRAD:123; SARC:85; LUAD:85
+ALL non-MESO calibration tumours	4 minus silent in TCGA	all	var2000	1087	9.82022	97.1391	0.323827	0.0285189	10.6732	284	984	0.743902	13	3	BRCA:264; PRAD:126; SARC:94; LUAD:81
+ALL non-MESO calibration tumours	4 minus silent in TCGA	all	pca50	1087	5.23349	91.6146	0.119595	0.00459982	5.81431	319	984	0.743902	5	3	BRCA:264; PRAD:120; SARC:118; LUAD:83
+ALL non-MESO calibration tumours	4 minus silent in TCGA	only those beyond every TCGA tumour (all-gene space)	all	282	22.7519	100	1	1	22.8536	132	260	0.715385	2	1	BRCA:101; LUAD:50; SARC:20; SKCM:16
+ALL non-MESO calibration tumours	4 minus silent in TCGA	only those beyond every TCGA tumour (all-gene space)	var2000	282	11.0182	99.6054	0.734043	0.109929	10.6732	182	260	0.742308	1	0	BRCA:104; LUAD:44; SARC:25; SKCM:17
+ALL non-MESO calibration tumours	4 minus silent in TCGA	only those beyond every TCGA tumour (all-gene space)	pca50	282	5.74025	96.0375	0.248227	0.0141844	5.81431	134	260	0.757692	0	0	BRCA:103; LUAD:45; SARC:34; SKCM:16
+ALL non-MESO calibration tumours	5 minus capture-shifted	all	all	1087	14.5762	98.1256	0.428703	0.150874	17.4266	151	984	0.72561	20	3	BRCA:267; PRAD:124; LUAD:88; SARC:81
+ALL non-MESO calibration tumours	5 minus capture-shifted	all	var2000	1087	8.95016	96.4814	0.268629	0.0275989	9.64623	321	984	0.735772	12	3	BRCA:267; PRAD:126; SARC:93; LUAD:82
+ALL non-MESO calibration tumours	5 minus capture-shifted	all	pca50	1087	4.72121	90.661	0.123275	0.00459982	4.94645	441	984	0.738821	5	3	BRCA:263; SARC:124; PRAD:120; LUAD:84
+ALL non-MESO calibration tumours	5 minus capture-shifted	only those beyond every TCGA tumour (all-gene space)	all	164	18.2331	100	1	1	17.4266	151	153	0.633987	2	0	BRCA:56; LUAD:25; SARC:11; UCEC:11
+ALL non-MESO calibration tumours	5 minus capture-shifted	only those beyond every TCGA tumour (all-gene space)	var2000	164	10.6608	99.6876	0.79878	0.182927	9.64623	135	153	0.660131	0	0	BRCA:60; LUAD:19; SARC:13; LIHC:13
+ALL non-MESO calibration tumours	5 minus capture-shifted	only those beyond every TCGA tumour (all-gene space)	pca50	164	5.51848	97.3035	0.335366	0.0304878	4.94645	115	153	0.660131	0	0	BRCA:58; SARC:21; LUAD:21; LIHC:14

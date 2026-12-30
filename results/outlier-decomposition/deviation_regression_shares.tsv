@@ -1,0 +1,29 @@
+group	n	block	median_share	q05	q95	median_alone
+Patient	1	brain mixing	0.026514	0.026514	0.026514	0.0497804
+Patient	1	gene length and GC	0.0785329	0.0785329	0.0785329	0.119862
+Patient	1	cancer-gene list	0.0326509	0.0326509	0.0326509	0.0365848
+Patient	1	cross-assay shift	0.0959447	0.0959447	0.0959447	0.155747
+Patient	1	expression level (noise / compression)	0.0739729	0.0739729	0.0739729	0.0846093
+Patient	1	unexplained	0.692385	0.692385	0.692385	
+Patient	1	total squared distance to MESO centroid	592.839	592.839	592.839	
+TCGA MESO (leave-one-out)	87	brain mixing	0.00467604	0.000879449	0.0281066	0.00562542
+TCGA MESO (leave-one-out)	87	gene length and GC	0.0142026	0.00491362	0.0684475	0.0179261
+TCGA MESO (leave-one-out)	87	cancer-gene list	0.000462203	3.26296e-05	0.0024614	0.000628216
+TCGA MESO (leave-one-out)	87	cross-assay shift	0.00966925	0.00142744	0.0608163	0.0131862
+TCGA MESO (leave-one-out)	87	expression level (noise / compression)	0.00377155	0.00138834	0.00877375	0.00328877
+TCGA MESO (leave-one-out)	87	unexplained	0.961726	0.859214	0.984653	
+TCGA MESO (leave-one-out)	87	total squared distance to MESO centroid	110.376	72.6347	180.9	
+GSE327166 MESO	79	brain mixing	0.0123098	0.0054617	0.0284247	0.0233244
+GSE327166 MESO	79	gene length and GC	0.127916	0.0697543	0.232657	0.124952
+GSE327166 MESO	79	cancer-gene list	0.00266983	0.000726195	0.00592789	0.00387819
+GSE327166 MESO	79	cross-assay shift	0.0556089	0.0262785	0.0791693	0.0583219
+GSE327166 MESO	79	expression level (noise / compression)	0.0291165	0.016298	0.0513671	0.0434671
+GSE327166 MESO	79	unexplained	0.775096	0.634818	0.850068	
+GSE327166 MESO	79	total squared distance to MESO centroid	272.478	217.52	396.634	
+MESOMICS MESO	109	brain mixing	0.00489954	0.00231971	0.0164171	0.00728024
+MESOMICS MESO	109	gene length and GC	0.0479619	0.0243838	0.137054	0.0371899
+MESOMICS MESO	109	cancer-gene list	0.000438801	0.000120627	0.00210848	0.000368321
+MESOMICS MESO	109	cross-assay shift	0.0456727	0.0112758	0.0965522	0.045412
+MESOMICS MESO	109	expression level (noise / compression)	0.0340596	0.0246629	0.048882	0.0401149
+MESOMICS MESO	109	unexplained	0.847679	0.788451	0.900735	
+MESOMICS MESO	109	total squared distance to MESO centroid	272.948	229.871	379.941	

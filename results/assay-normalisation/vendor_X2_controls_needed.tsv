@@ -1,0 +1,15 @@
+dataset	controls	tests	median_extreme_rate	share_passing_P1
+Exceptional Responders	0	54	0.4528	0
+Exceptional Responders	1	162	0.3507	0.049383
+Exceptional Responders	2	162	0.3114	0.11111
+Exceptional Responders	5	162	0.2667	0.21605
+Exceptional Responders	10	162	0.2377	0.2963
+Exceptional Responders	20	162	0.2411	0.30247
+Exceptional Responders	30	162	0.2374	0.32716
+TCGA FFPE paired	0	51	0.4156	0
+TCGA FFPE paired	1	153	0.2824	0.13725
+TCGA FFPE paired	2	153	0.2554	0.30719
+TCGA FFPE paired	5	153	0.2194	0.38562
+TCGA FFPE paired	10	153	0.2072	0.43137
+TCGA FFPE paired	20	153	0.2054	0.47712
+TCGA FFPE paired	30	153	0.199	0.47059

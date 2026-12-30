@@ -1,0 +1,11 @@
+table	expected_level_fifth	genes	mean_expected_log2	median_log2_elevation
+patient, vendor table	1	192	1.68247	1.07231
+patient, vendor table	2	223	2.92253	1.74375
+patient, vendor table	3	219	3.81841	1.59399
+patient, vendor table	4	208	4.80757	1.84113
+patient, vendor table	5	213	6.726	1.53397
+patient, Salmon table	1	192	1.68247	0.784214
+patient, Salmon table	2	223	2.92253	1.45968
+patient, Salmon table	3	219	3.81841	1.59457
+patient, Salmon table	4	208	4.80757	1.63166
+patient, Salmon table	5	213	6.726	1.6511

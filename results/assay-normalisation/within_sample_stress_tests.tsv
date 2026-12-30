@@ -1,0 +1,111 @@
+test	item	table	value	unit	note
+W1	TCGA: reference tumours at p<=0.05, pos		0.31034	share	n=87; 0.05 if the gene-set null were a fair test of a tumour
+W1	TCGA: reference tumours at p<=0.05, diff		0.27586	share	n=87; 0.05 if the gene-set null were a fair test of a tumour
+W1	TCGA: gene-set p, pos	salmon	0.00019996	p	z 5.31
+W1	TCGA: tumour-level p, pos	salmon	0.125	p	share of reference tumours deviating at least as much
+W1	TCGA: gene-set p, diff	salmon	0.00019996	p	z 4.06
+W1	TCGA: tumour-level p, diff	salmon	0.18182	p	share of reference tumours deviating at least as much
+W1	TCGA: gene-set p, pos	vendor	0.00019996	p	z 6.18
+W1	TCGA: tumour-level p, pos	vendor	0.079545	p	share of reference tumours deviating at least as much
+W1	TCGA: gene-set p, diff	vendor	0.00019996	p	z 4.73
+W1	TCGA: tumour-level p, diff	vendor	0.14773	p	share of reference tumours deviating at least as much
+W1	MESOMICS: reference tumours at p<=0.05, pos		0.30275	share	n=109; 0.05 if the gene-set null were a fair test of a tumour
+W1	MESOMICS: reference tumours at p<=0.05, diff		0.30275	share	n=109; 0.05 if the gene-set null were a fair test of a tumour
+W1	MESOMICS: gene-set p, pos	salmon	0.00019996	p	z 4.10
+W1	MESOMICS: tumour-level p, pos	salmon	0.13636	p	share of reference tumours deviating at least as much
+W1	MESOMICS: gene-set p, diff	salmon	0.00019996	p	z 3.90
+W1	MESOMICS: tumour-level p, diff	salmon	0.14545	p	share of reference tumours deviating at least as much
+W1	MESOMICS: gene-set p, pos	vendor	0.00019996	p	z 4.83
+W1	MESOMICS: tumour-level p, pos	vendor	0.11818	p	share of reference tumours deviating at least as much
+W1	MESOMICS: gene-set p, diff	vendor	0.00019996	p	z 4.45
+W1	MESOMICS: tumour-level p, diff	vendor	0.090909	p	share of reference tumours deviating at least as much
+W1	GSE327166: reference tumours at p<=0.05, pos		0.31646	share	n=79; 0.05 if the gene-set null were a fair test of a tumour
+W1	GSE327166: reference tumours at p<=0.05, diff		0.26582	share	n=79; 0.05 if the gene-set null were a fair test of a tumour
+W1	GSE327166: gene-set p, pos	salmon	0.00019996	p	z 4.21
+W1	GSE327166: tumour-level p, pos	salmon	0.1125	p	share of reference tumours deviating at least as much
+W1	GSE327166: gene-set p, diff	salmon	0.00019996	p	z 3.95
+W1	GSE327166: tumour-level p, diff	salmon	0.0875	p	share of reference tumours deviating at least as much
+W1	GSE327166: gene-set p, pos	vendor	0.00019996	p	z 5.11
+W1	GSE327166: tumour-level p, pos	vendor	0.0875	p	share of reference tumours deviating at least as much
+W1	GSE327166: gene-set p, diff	vendor	0.00019996	p	z 4.58
+W1	GSE327166: tumour-level p, diff	vendor	0.0875	p	share of reference tumours deviating at least as much
+W2	percentile among Hippo wild-type TCGA mesotheliomas, z	salmon	100	percentile	n=52
+W2	percentile among NF2/LATS-lost TCGA mesotheliomas, z	salmon	77.419	percentile	n=31
+W2	percentile in TCGA, z	salmon	90.805	percentile	n=87
+W2	percentile in MESOMICS, z	salmon	91.743	percentile	n=109
+W2	percentile in GSE327166, z	salmon	92.405	percentile	n=79
+W2	percentile among Hippo wild-type TCGA mesotheliomas, z_posneg	salmon	98.077	percentile	n=52
+W2	percentile among NF2/LATS-lost TCGA mesotheliomas, z_posneg	salmon	64.516	percentile	n=31
+W2	percentile in TCGA, z_posneg	salmon	83.908	percentile	n=87
+W2	percentile in MESOMICS, z_posneg	salmon	93.578	percentile	n=109
+W2	percentile in GSE327166, z_posneg	salmon	93.671	percentile	n=79
+W2	percentile among Hippo wild-type TCGA mesotheliomas, z	vendor	100	percentile	n=52
+W2	percentile among NF2/LATS-lost TCGA mesotheliomas, z	vendor	83.871	percentile	n=31
+W2	percentile in TCGA, z	vendor	94.253	percentile	n=87
+W2	percentile in MESOMICS, z	vendor	93.578	percentile	n=109
+W2	percentile in GSE327166, z	vendor	93.671	percentile	n=79
+W2	percentile among Hippo wild-type TCGA mesotheliomas, z_posneg	vendor	98.077	percentile	n=52
+W2	percentile among NF2/LATS-lost TCGA mesotheliomas, z_posneg	vendor	77.419	percentile	n=31
+W2	percentile in TCGA, z_posneg	vendor	89.655	percentile	n=87
+W2	percentile in MESOMICS, z_posneg	vendor	93.578	percentile	n=109
+W2	percentile in GSE327166, z_posneg	vendor	94.937	percentile	n=79
+W3	Tempus paired pancreas: same tumour, two libraries, z		1.7626	90th pct of |difference|	median difference -0.65, largest upward 2.12
+W3	Tempus paired pancreas: same tumour, two libraries, z_posneg		1.6597	90th pct of |difference|	median difference -0.23, largest upward 1.81
+W3	SU2C paired prostate: same tumour, two libraries, z		0.71025	90th pct of |difference|	median difference 0.12, largest upward 1.33
+W3	SU2C paired prostate: same tumour, two libraries, z_posneg		0.67801	90th pct of |difference|	median difference 0.25, largest upward 4.59
+W3	TCGA FFPE paired: same tumour, two libraries, z		2.2232	90th pct of |difference|	median difference -1.29, largest upward 0.60
+W3	TCGA FFPE paired: same tumour, two libraries, z_posneg		1.8944	90th pct of |difference|	median difference -1.16, largest upward 0.44
+W3	Caris hybrid: pancreatic (TN25): percentile in own type, z	same vendor	8	percentile	z -3.14, type median -0.97
+W3	Caris hybrid: rectal (youngcrc): percentile in own type, z	same vendor	30.208	percentile	z 0.94, type median 1.57
+W3	percentile in TCGA after subtracting the largest upward error seen, z	salmon	75.862	percentile	error 2.12
+W3	percentile in MESOMICS after subtracting the largest upward error seen, z	salmon	79.817	percentile	error 2.12
+W3	percentile in GSE327166 after subtracting the largest upward error seen, z	salmon	73.418	percentile	error 2.12
+W3	Caris hybrid: pancreatic (TN25): percentile in own type, z_posneg	same vendor	68	percentile	z -4.46, type median -5.30
+W3	Caris hybrid: rectal (youngcrc): percentile in own type, z_posneg	same vendor	77.083	percentile	z -1.64, type median -2.56
+W3	percentile in TCGA after subtracting the largest upward error seen, z_posneg	salmon	35.632	percentile	error 4.59
+W3	percentile in MESOMICS after subtracting the largest upward error seen, z_posneg	salmon	49.541	percentile	error 4.59
+W3	percentile in GSE327166 after subtracting the largest upward error seen, z_posneg	salmon	40.506	percentile	error 4.59
+W4	second target list (without Calvet genes): AUC NF2/LATS lost vs wild type		0.69665	AUC	18 genes; 95% CI 0.57-0.81
+W4	second target list (without Calvet genes): patient z	salmon	0.74558	z	largest 90% assay error 1.32
+W4	second target list (without Calvet genes): percentile in TCGA	salmon	68.966	percentile	
+W4	second target list (without Calvet genes): percentile in MESOMICS	salmon	62.385	percentile	
+W4	second target list (without Calvet genes): percentile in GSE327166	salmon	83.544	percentile	
+W4	second target list (without Calvet genes): patient z	vendor	1.3627	z	largest 90% assay error 1.32
+W4	second target list (without Calvet genes): percentile in TCGA	vendor	82.759	percentile	
+W4	second target list (without Calvet genes): percentile in MESOMICS	vendor	75.229	percentile	
+W4	second target list (without Calvet genes): percentile in GSE327166	vendor	93.671	percentile	
+W4	second target list (all): AUC NF2/LATS lost vs wild type		0.71464	AUC	43 genes; 95% CI 0.60-0.82
+W4	second target list (all): patient z	salmon	2.8093	z	largest 90% assay error 1.70
+W4	second target list (all): percentile in TCGA	salmon	87.356	percentile	
+W4	second target list (all): percentile in MESOMICS	salmon	80.734	percentile	
+W4	second target list (all): percentile in GSE327166	salmon	93.671	percentile	
+W4	second target list (all): patient z	vendor	3.7588	z	largest 90% assay error 1.70
+W4	second target list (all): percentile in TCGA	vendor	91.954	percentile	
+W4	second target list (all): percentile in MESOMICS	vendor	94.495	percentile	
+W4	second target list (all): percentile in GSE327166	vendor	98.734	percentile	
+W5	positive half, trimmed	salmon	5.2995	z	
+W5	trimmed z, percentile in TCGA	salmon	94.253	percentile	
+W5	trimmed z, percentile in MESOMICS	salmon	93.578	percentile	
+W5	trimmed z, percentile in GSE327166	salmon	93.671	percentile	
+W5	positive half, trimmed	vendor	6.2021	z	
+W5	trimmed z, percentile in TCGA	vendor	94.253	percentile	
+W5	trimmed z, percentile in MESOMICS	vendor	97.248	percentile	
+W5	trimmed z, percentile in GSE327166	vendor	97.468	percentile	
+W6	TCGA Epithelioid, z	salmon	94.737	percentile	n=57, median -0.45
+W6	TCGA Epithelioid, z_posneg	salmon	89.474	percentile	n=57, median -0.19
+W6	TCGA Biphasic, z	salmon	82.609	percentile	n=23, median 1.26
+W6	TCGA Biphasic, z_posneg	salmon	73.913	percentile	n=23, median 0.55
+W6	TCGA Sarcomatoid, z	salmon	50	percentile	n=2, median 5.09
+W6	TCGA Sarcomatoid, z_posneg	salmon	50	percentile	n=2, median 4.19
+W6	MESOMICS Epithelioid, z	salmon	98.592	percentile	n=71, median -0.00
+W6	MESOMICS Epithelioid, z_posneg	salmon	98.592	percentile	n=71, median -1.04
+W6	MESOMICS Biphasic, z	salmon	88	percentile	n=25, median 2.09
+W6	MESOMICS Biphasic, z_posneg	salmon	96	percentile	n=25, median 0.40
+W6	MESOMICS Sarcomatoid, z	salmon	61.538	percentile	n=13, median 4.74
+W6	MESOMICS Sarcomatoid, z_posneg	salmon	61.538	percentile	n=13, median 3.03
+W6	GSE327166 Epithelioid, z	salmon	100	percentile	n=40, median 1.15
+W6	GSE327166 Epithelioid, z_posneg	salmon	100	percentile	n=40, median -0.61
+W6	GSE327166 Biphasic, z	salmon	82.609	percentile	n=23, median 1.70
+W6	GSE327166 Biphasic, z_posneg	salmon	86.957	percentile	n=23, median 0.44
+W6	GSE327166 Sarcomatoid, z	salmon	87.5	percentile	n=16, median 1.77
+W6	GSE327166 Sarcomatoid, z_posneg	salmon	87.5	percentile	n=16, median 0.65

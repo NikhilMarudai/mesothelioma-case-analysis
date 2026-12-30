@@ -1,0 +1,7 @@
+signature	n_genes	cohort	patient_percentile_observed	random_sets_median_percentile	random_sets_p95_percentile	frac_random_sets_at_or_above_observed
+TEADi_down core (YAP-TEAD transcriptional output)	5	TCGA MESO	34.5	54.0	100.0	0.586
+TEADi_down core (YAP-TEAD transcriptional output)	5	MESOMICS	12.8	62.8	100.0	0.738
+TEADi_down core (YAP-TEAD transcriptional output)	5	GSE327166	20.3	50.6	100.0	0.63
+TEADi_down broad (YAP-TEAD transcriptional output)	59	TCGA MESO	92.0	44.3	100.0	0.276
+TEADi_down broad (YAP-TEAD transcriptional output)	59	MESOMICS	87.2	51.8	100.0	0.306
+TEADi_down broad (YAP-TEAD transcriptional output)	59	GSE327166	92.4	57.6	100.0	0.248

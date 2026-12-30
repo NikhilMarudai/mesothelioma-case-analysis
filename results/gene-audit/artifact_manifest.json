@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "artifacts": {
+    "results/gene-audit/contributions.tsv": {
+      "bytes": 112496,
+      "sha256": "005f9a3398743c20c8a643afef370fa9e14bc7bfc0c3dda592519c09e1201835"
+    },
+    "results/gene-audit/gene_contributions.png": {
+      "bytes": 211400,
+      "sha256": "0b224d07acd928bc225b5844445428b582c01564f8dc0edf1262717f977ae28b"
+    },
+    "results/gene-audit/gene_evidence.tsv": {
+      "bytes": 108251,
+      "sha256": "b7565ab866bfdc4bbcd28be37ce334ec06658aa151859e668cc5577150da8734"
+    },
+    "results/gene-audit/lineage_markers.png": {
+      "bytes": 104133,
+      "sha256": "037864dc71a7b98a41405a1d051c01a7610926c7ebaac43d837da516ff8ea8e2"
+    },
+    "results/gene-audit/manifest.json": {
+      "bytes": 1348,
+      "sha256": "04da06bd575b762f51d5faea86587c8fa0ca3fed10d0cfa23b58d7d542eef4e9"
+    },
+    "results/gene-audit/sensitivity.tsv": {
+      "bytes": 104184,
+      "sha256": "6b8f83bab98971441b28893fa780fdfaec22f497a3bcec046df9287fbb1fa430"
+    },
+    "results/gene-audit/signature_components.tsv": {
+      "bytes": 492,
+      "sha256": "4391e727736991d87a7eb4b29cc18ff6dfe127648b65f1f5ae6ed5d76dc94387"
+    },
+    "results/gene-audit/validation.json": {
+      "bytes": 936,
+      "sha256": "89ddf642a7d9f47d0ae5977af2d290201446d3091a9a878c7ba442c3ed4e0a29"
+    },
+    "notes/hippo-gene-mechanisms-2026-12-06.md": {
+      "bytes": 24027,
+      "sha256": "ad7f625413d53bc3c7461bcf25939c7bef3b15978b3d5cf0f77da9fe64170448"
+    }
+  }
+}

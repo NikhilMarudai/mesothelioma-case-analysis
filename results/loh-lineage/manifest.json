@@ -1,0 +1,110 @@
+{
+ "script": "analysis/loh_lineage.py",
+ "script_sha256": "e5708baaf869e1e21378532f1de24ac629433ee0a39034d83d888358ed67fb7c",
+ "seed": 41,
+ "min_event_bp": 3000000,
+ "high_loh": 0.7,
+ "arm_majority": 0.8,
+ "relative_copy_cuts": [
+  0.75,
+  1.25
+ ],
+ "k": [
+  15,
+  50,
+  100
+ ],
+ "python": "3.13.14",
+ "packages": {
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2",
+  "requests": "2.34.2"
+ },
+ "references": {
+  "ascat_segments.tar.gz": {
+   "url": "https://raw.githubusercontent.com/VanLoo-lab/ascat/23bfcc2e076213b5cfe786f6a9e59542e11d1535/ReleasedData/TCGA_SNP6_hg19/segments.tar.gz",
+   "bytes": 9866322,
+   "sha256": "49ac0584423a16d246a597fab6db7e62e0a424a399ab0b555d8274df4d500c47",
+   "downloaded": "2026-12-28"
+  },
+  "ascat_summary.hg19.tsv": {
+   "url": "https://raw.githubusercontent.com/VanLoo-lab/ascat/23bfcc2e076213b5cfe786f6a9e59542e11d1535/ReleasedData/TCGA_SNP6_hg19/summary.ascatv3TCGA.penalty70.hg19.tsv",
+   "bytes": 3078244,
+   "sha256": "4e0cc0c8948dc70b41c6301badc581d1829fa23aa11e7c3803295c862a126d4b",
+   "downloaded": "2026-12-28"
+  },
+  "ascat_README.md": {
+   "url": "https://raw.githubusercontent.com/VanLoo-lab/ascat/23bfcc2e076213b5cfe786f6a9e59542e11d1535/ReleasedData/TCGA_SNP6_hg19/README.md",
+   "bytes": 3097,
+   "sha256": "5fd6bc28c1afadd3ae7185ffbb24c71caf5d9b9c2268dd3e2687b8384c24bdf8",
+   "downloaded": "2026-12-28"
+  },
+  "TCGA_mastercalls.abs_segtabs.fixed.txt": {
+   "url": "https://api.gdc.cancer.gov/data/0f4f5701-7b61-41ae-bda9-2805d1ca9781",
+   "bytes": 253061161,
+   "sha256": "04080d7705471dc6988326cb64457c9e59bad7e9af3d7562ae9a7a615ab238ea",
+   "downloaded": "2026-12-28"
+  },
+  "TCGA_mastercalls.abs_tables_JSedit.fixed.txt": {
+   "url": "https://api.gdc.cancer.gov/data/4f277128-f793-4354-a13d-30cc7fe9f6b5",
+   "bytes": 901812,
+   "sha256": "f430a975433d82e0098d7405619d4f12a0c765fcd97e7d63cc9b1de7f2d763cd",
+   "downloaded": "2026-12-28"
+  },
+  "cytoBand.hg19.txt.gz": {
+   "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/cytoBand.txt.gz",
+   "bytes": 6609,
+   "sha256": "f9b82309b2bca1eb9d91a5cb2c6aa0528351158e6e20b51d82cca36d01735cba",
+   "downloaded": "2026-12-28"
+  },
+  "cbioportal_sequenced.tsv": {
+   "url": "https://www.cbioportal.org/api (PanCanAtlas 2018 studies; BAP1, TP53, NF2, SETDB1)",
+   "bytes": 219267,
+   "sha256": "b7165eacfd302e9d632b521ad72c9d1b44f4c63a24946e845840769be43365c3",
+   "downloaded": "2026-12-28"
+  },
+  "cbioportal_mutations.tsv": {
+   "url": "https://www.cbioportal.org/api (PanCanAtlas 2018 studies; BAP1, TP53, NF2, SETDB1)",
+   "bytes": 246018,
+   "sha256": "8f26ffa290f5257931456c99b5886003f18ffe9464a48c2452f2631ba26d044c",
+   "downloaded": "2026-12-28"
+  },
+  "cbioportal_histology.tsv": {
+   "url": "https://www.cbioportal.org/api (attribute CANCER_TYPE_DETAILED)",
+   "bytes": 525899,
+   "sha256": "bcd2141413887bab33313e5e3c27bcd6ba57b628f156879aefe03042f70215dc",
+   "downloaded": "2026-12-28"
+  }
+ },
+ "patient_source": "BWH OncoScan report table, transcribed in script; see notes/copy-number-loh-2026-12-28.md",
+ "outputs": {
+  "arm_definitions.tsv": "22ab6225aefc35ef404fe8302cc60c72ab9d0c30fef71d4047af0049866fda6e",
+  "fig1_loh_fraction_by_type.png": "0728dcce9f99417b9a0cc50bd7e726ec4840c1767e5a6e496e6de1d87839b8e7",
+  "fig2_arm_pattern_nearest.png": "d701d2d6237115af2aff6e635cde02f57e4187177e74f12b294691fd34f4a48e",
+  "fig3_recovery_and_neighbours.png": "7ef8685e832d738aa0649c768a2e8be5381fe1b0f53fed862feb98f423854b0e",
+  "fig4_retained_chromosomes.png": "d4ca64c87c1a8f10623d2376ba425307e7cf69491badeef1df044f60be460b26",
+  "first_neighbour_rank_by_type.tsv": "d8becd5c95470b68ac74a75bc614b92c1b7b6011704b39785f4bb2cab334a16c",
+  "focal_events_by_type.tsv": "ce972f893c2138161ce9929c47afe28459f735c9a7543062ad6a409c98bfbb24",
+  "high_loh_ascat_vs_absolute.tsv": "c81459ce834a2eb6e95fe5e69eb61831637fc684c2a1a8060711b869b89b2f5d",
+  "high_loh_calls_by_type.tsv": "5a3f987b0a1d7a5b16b5dfcdca9bdbe9396164b24a5b511c5415e8ef810135c9",
+  "high_loh_cases.tsv": "b229cf312ac2ce11a5574c662ed26fd0ab7c3f70aef378ff8def747b5d140268",
+  "high_loh_confusion.tsv": "950242fb7b2200ea872b0d10334626239a1edd16109a3937ec0bdabc448b492f",
+  "high_loh_retained_by_chromosome.tsv": "78b58c8f8f5a77c59deba4ec8c3176a7116f03e4864fea16420d177973fc06c1",
+  "loh_burden_by_type.tsv": "190dda19a57657172486224b11157d238e304ad230d44b2e3c576f6db8baf87d",
+  "near_haploid_by_type.tsv": "bf4c9ebaba5f3c904cac88b92a0c3d6586feebed44134bba7f1640ac26a95961",
+  "patient_arm_states.tsv": "50e30cde49c2c4e7cb6a7a9c881815b4c035537300aeb05e065c9973e9fbae5e",
+  "patient_count_vs_high_loh_references.tsv": "67c3f937f666270da036c8ba4e48eca295eaf5a1d81dc9d4087dff641d1e840e",
+  "patient_genome_summary.tsv": "2d54d700fe335974629c1fbf81993046c48a760bfd8f8fab1e29fdf023d3f3c7",
+  "patient_nearest_tumours.tsv": "0338fa903c3983c95ce03b8c27e3fb247ec1e7f32d7192601e8a16c84d2aabb6",
+  "patient_neighbour_composition.tsv": "d70b247c16be92ddd814b699d3657cf2f35246ab1c14cd361b70823ce2d339b0",
+  "patient_segments.tsv": "29603a7e2c1d98a9517185114c6f5172535166d71f56317f773395797bb25d11",
+  "recovery_leave_one_out.tsv": "e87185e84979d5682d422d3e367331aac7ba042df9b0c716ad62c6d901abecf4",
+  "retained_set_calibration.tsv": "21824ac73df3bfb92ec2801453be73bfa4f2ffd7ae6eb3aedd59ca372064d98e",
+  "retained_set_match.tsv": "7e34b1725c7d4d5e5669eb23241fa9c9fd481fc953a3dea4e24ee0f7067e7b81",
+  "sensitivity_absolute_burden.tsv": "ca113487d640a4e00d112b106bd52ca5da0ef7fb25850b4bd3afbd08c4fe5d05",
+  "sensitivity_absolute_neighbours.tsv": "424a1b6143acf74e429715d7f51c34d17acc839a63c3e68a5f64479f5dfed343",
+  "summary.json": "ac1e2f5e032e546f5ef6a14ea8d8943701c183ed6622235dc2335561c3a3df6f",
+  "tcga_sample_summary.tsv.gz": "b1c98128f2fca2d330cf7edddc32c019b81b81071840bb5dd223459dad672ece"
+ }
+}

@@ -1,0 +1,51 @@
+context	Gene	TPM	NumReads	status
+Hippo machinery (not activity score)	NF2	619.788908	19500.001	present
+Hippo machinery (not activity score)	LATS1	7.639934	329.001	present
+Hippo machinery (not activity score)	LATS2	18.694224	863.0	present
+Hippo machinery (not activity score)	STK3	73.26190000000001	694.0	present
+Hippo machinery (not activity score)	STK4	26.379693	649.0009999999999	present
+Hippo machinery (not activity score)	SAV1	12.02942	413.321	present
+Hippo machinery (not activity score)	MOB1A	29.789001999999996	364.00000000000006	present
+Hippo machinery (not activity score)	MOB1B	5.909178000000001	80.0	present
+Hippo machinery (not activity score)	YAP1	173.493277	3116.0	present
+Hippo machinery (not activity score)	WWTR1	255.08697	2863.5730000000003	present
+Hippo machinery (not activity score)	TEAD1	44.959937000000004	1305.0	present
+Hippo machinery (not activity score)	TEAD2	18.906018	242.00099999999998	present
+Hippo machinery (not activity score)	TEAD3	7.384497	184.0	present
+Hippo machinery (not activity score)	TEAD4	14.494843	201.001	present
+Candidate output readouts (not a validated signature)	CCN2	63.948377	1796.984	present
+Candidate output readouts (not a validated signature)	CCN1	51.39073	1207.0	present
+Candidate output readouts (not a validated signature)	ANKRD1	137.329289	2899.0	present
+Candidate output readouts (not a validated signature)	AMOTL2	69.14880600000001	2286.0	present
+Candidate output readouts (not a validated signature)	AXL	564.970547	19971.001	present
+Candidate output readouts (not a validated signature)	BIRC5	19.551454999999997	164.0	present
+Candidate output readouts (not a validated signature)	CCND1	18580.229357000004	106882.057	present
+Candidate output readouts (not a validated signature)	MYC	1638.613682	44207.844000000005	present
+Candidate output readouts (not a validated signature)	SERPINE1	26.754508	1031.0	present
+Candidate output readouts (not a validated signature)	F3	18.692511	164.0	present
+Candidate output readouts (not a validated signature)	NUAK2	1.516852	63.0	present
+Lineage context (not classifier)	MSLN	253.013438	3251.001	present
+Lineage context (not classifier)	CALB2	41.644451000000004	452.001	present
+Lineage context (not classifier)	WT1	61.446742	1023.913	present
+Lineage context (not classifier)	PDPN	26.703266999999997	256.99899999999997	present
+Lineage context (not classifier)	KRT5	378.891482	6348.958999999999	present
+Lineage context (not classifier)	KRT6A	119.346352	1605.469	present
+Lineage context (not classifier)	KRT7	480.057769	4694.049999999999	present
+Lineage context (not classifier)	KRT8	285.844142	4657.458	present
+Lineage context (not classifier)	KRT18	47.896432999999995	743.6820000000001	present
+Lineage context (not classifier)	KRT19	309.470118	4758.995000000001	present
+Lineage context (not classifier)	EPCAM	3.020712	49.96	present
+Lineage context (not classifier)	CLDN4	0.603077	12.0	present
+Lineage context (not classifier)	NKX2-1	2.844593	79.935	present
+Lineage context (not classifier)	NAPSA	0.920424	24.0	present
+Lineage context (not classifier)	GATA3	446.70808	10392.999999999998	present
+Mixture context (not cell fraction estimates)	COL1A1	3241.762213	94416.999	present
+Mixture context (not cell fraction estimates)	COL1A2	732.434151	22145.999999999996	present
+Mixture context (not cell fraction estimates)	DCN	820.520984	7061.998	present
+Mixture context (not cell fraction estimates)	LUM	293.060094	4272.0	present
+Mixture context (not cell fraction estimates)	PTPRC	95.91619099999998	1874.0000000000002	present
+Mixture context (not cell fraction estimates)	GFAP	98.236703	1102.5859999999998	present
+Mixture context (not cell fraction estimates)	AQP4	7.091228	109.00000000000001	present
+Mixture context (not cell fraction estimates)	RBFOX3	7.559666	107.99900000000001	present
+Other case context	BAP1	589.832981	16646.998	present
+Other case context	MTAP	4.877542	94.428	present

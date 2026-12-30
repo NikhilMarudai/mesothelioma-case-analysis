@@ -1,0 +1,85 @@
+universe	set	direction	null	cohort	n	genes	draws	observed_percentile	null_median	null_q05	null_q95	draws_as_extreme	empirical_p	lowest_attainable_p	observed_z	empirical_p_z	null_share_beyond_95_5
+all genes	TEAD_score	high	A size	TCGA PAAD (own tumour type)	100	246/228	5000	6	53	0	100	3611	0.72226	0.15557	-1.4645	0.70986	0.5536
+all genes	TEAD_positive_half	high	A size	TCGA PAAD (own tumour type)	100	246	5000	5	65	0	100	3875	0.77504	0.18536	-2.594	0.86303	0.5506
+all genes	TEAD_negative_half	low	A size	TCGA PAAD (own tumour type)	100	228	5000	6	64	0	100	1276	0.25535	0.13997	-1.8389	0.21056	0.5592
+all genes	TEAD_score	high	B1 expression	TCGA PAAD (own tumour type)	100	246/228	5000	6	20	0	100	3164	0.63287	0.10318	-1.4645	0.60848	0.5564
+all genes	TEAD_positive_half	high	B1 expression	TCGA PAAD (own tumour type)	100	246	5000	5	0	0	10	479	0.095981	0.00059988	-2.594	0.16597	0.9228
+all genes	TEAD_negative_half	low	B1 expression	TCGA PAAD (own tumour type)	100	228	5000	6	0	0	50	4209	0.84183	0.66527	-1.8389	0.80804	0.8402
+all genes	TEAD_score	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	246/228	5000	6	3	0	95	2142	0.42851	0.021596	-1.4645	0.39732	0.6218
+all genes	TEAD_positive_half	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	246	5000	5	0	0	4	195	0.039192	0.00019996	-2.594	0.077984	0.9718
+all genes	TEAD_negative_half	low	B2 expression+shift	TCGA PAAD (own tumour type)	100	228	5000	6	1	0	65	3697	0.73945	0.45051	-1.8389	0.68666	0.7284
+all genes	TEAD_score	high	C sign	TCGA PAAD (own tumour type)	100	246/228	5000	6	47	0	100	3677	0.73545	0.13157	-1.4645	0.71906	0.5172
+all genes	TEAD_positive_half	high	C sign	TCGA PAAD (own tumour type)	100	246	5000	5	5	2	6	3769	0.75385	0.00019996	-2.594	0.55589	0.8496
+all genes	TEAD_negative_half	low	C sign	TCGA PAAD (own tumour type)	100	228	5000	6	5	2	6	4808	0.96161	0.0085983	-1.8389	0.92362	0.8258
+all genes	Wang22	high	A size	TCGA PAAD (own tumour type)	100	22	5000	20	50	0	100	3071	0.61428	0.15577	-0.52848	0.57449	0.5652
+all genes	Wang22	high	B1 expression	TCGA PAAD (own tumour type)	100	22	5000	20	0	0	83	821	0.16437	0.014997	-0.52848	0.14317	0.7554
+all genes	Wang22	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	22	5000	20	86	5	100	4194	0.83883	0.24375	-0.52848	0.81324	0.4618
+all genes	Core4_targets	high	A size	TCGA PAAD (own tumour type)	100	4	5000	3	57	0	100	3748	0.74965	0.18196	-2.5774	0.82164	0.5962
+all genes	Core4_targets	high	B1 expression	TCGA PAAD (own tumour type)	100	4	5000	3	1	0	94	1946	0.38932	0.023195	-2.5774	0.44251	0.7418
+all genes	Core4_targets	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	4	5000	3	15	0	100	3748	0.74965	0.058988	-2.5774	0.78204	0.4896
+all genes	TIS18_unweighted	low	A size	TCGA PAAD (own tumour type)	100	18	5000	16	50	0	100	1871	0.37433	0.17377	-1.0029	0.36333	0.5686
+all genes	TIS18_unweighted	low	B1 expression	TCGA PAAD (own tumour type)	100	18	5000	16	29	0	100	2185	0.43711	0.18396	-1.0029	0.42332	0.5478
+all genes	TIS18_unweighted	low	B2 expression+shift	TCGA PAAD (own tumour type)	100	18	5000	16	4	0	95	3367	0.67347	0.30834	-1.0029	0.65427	0.59
+panel removed	TEAD_score	high	A size	TCGA PAAD (own tumour type)	100	230/216	5000	3	52	0	100	3868	0.77365	0.17596	-1.7982	0.74545	0.5762
+panel removed	TEAD_positive_half	high	A size	TCGA PAAD (own tumour type)	100	230	5000	2	67	0	100	4127	0.82543	0.18936	-2.9626	0.88522	0.5642
+panel removed	TEAD_negative_half	low	A size	TCGA PAAD (own tumour type)	100	216	5000	6	62	0	100	1345	0.26915	0.15757	-1.8148	0.22935	0.573
+panel removed	TEAD_score	high	B1 expression	TCGA PAAD (own tumour type)	100	230/216	5000	3	22	0	100	3496	0.69926	0.11678	-1.7982	0.65767	0.567
+panel removed	TEAD_positive_half	high	B1 expression	TCGA PAAD (own tumour type)	100	230	5000	2	0	0	8	715	0.14317	0.00019996	-2.9626	0.16657	0.9378
+panel removed	TEAD_negative_half	low	B1 expression	TCGA PAAD (own tumour type)	100	216	5000	6	0	0	27.05	4466	0.89322	0.73525	-1.8148	0.87163	0.8912
+panel removed	TEAD_score	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	230/216	5000	3	3	0	97	2604	0.5209	0.023195	-1.7982	0.46771	0.6254
+panel removed	TEAD_positive_half	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	230	5000	2	0	0	2	347	0.069586	0.00019996	-2.9626	0.071986	0.9838
+panel removed	TEAD_negative_half	low	B2 expression+shift	TCGA PAAD (own tumour type)	100	216	5000	6	0	0	41	4119	0.82384	0.56969	-1.8148	0.78744	0.8146
+panel removed	TEAD_score	high	C sign	TCGA PAAD (own tumour type)	100	230/216	5000	3	46	0	100	4018	0.80364	0.11638	-1.7982	0.77904	0.4908
+panel removed	TEAD_positive_half	high	C sign	TCGA PAAD (own tumour type)	100	230	5000	2	5	1	6	4693	0.93861	0.00019996	-2.9626	0.70266	0.9228
+panel removed	TEAD_negative_half	low	C sign	TCGA PAAD (own tumour type)	100	216	5000	6	5	1	6	4898	0.9796	0.023995	-1.8148	0.96741	0.901
+panel removed	Wang22	high	A size	TCGA PAAD (own tumour type)	100	21	5000	22	49	0	100	3021	0.60428	0.16117	-0.43583	0.55749	0.5682
+panel removed	Wang22	high	B1 expression	TCGA PAAD (own tumour type)	100	21	5000	22	1	0	94	1027	0.20556	0.024795	-0.43583	0.17596	0.7304
+panel removed	Wang22	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	21	5000	22	92	6	100	4264	0.85283	0.28514	-0.43583	0.82104	0.5048
+panel removed	Core4_targets	high	A size	TCGA PAAD (own tumour type)	100	4	5000	3	53	0	100	3728	0.74565	0.16737	-2.4313	0.80584	0.5894
+panel removed	Core4_targets	high	B1 expression	TCGA PAAD (own tumour type)	100	4	5000	3	1	0	98	2267	0.45351	0.036793	-2.4313	0.4895	0.706
+panel removed	Core4_targets	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	4	5000	3	25	0	100	4008	0.80164	0.090782	-2.4313	0.81784	0.4828
+panel removed	TIS18_unweighted	low	A size	TCGA PAAD (own tumour type)	100	16	5000	11	49	0	100	1745	0.34913	0.18536	-1.1112	0.35033	0.5692
+panel removed	TIS18_unweighted	low	B1 expression	TCGA PAAD (own tumour type)	100	16	5000	11	2	0	99	3365	0.67307	0.41372	-1.1112	0.67447	0.6806
+panel removed	TIS18_unweighted	low	B2 expression+shift	TCGA PAAD (own tumour type)	100	16	5000	11	0	0	51	4347	0.86943	0.59588	-1.1112	0.86963	0.8214
+assay-robust	TEAD_score	high	A size	TCGA PAAD (own tumour type)	100	160/155	5000	12	51	0	100	3465	0.69306	0.12637	-1.2509	0.70806	0.4894
+assay-robust	TEAD_positive_half	high	A size	TCGA PAAD (own tumour type)	100	160	5000	5	60	0	100	3941	0.78824	0.14117	-2.2517	0.85723	0.4984
+assay-robust	TEAD_negative_half	low	A size	TCGA PAAD (own tumour type)	100	155	5000	8	59	0	100	1234	0.24695	0.11498	-1.2758	0.25155	0.4826
+assay-robust	TEAD_score	high	B1 expression	TCGA PAAD (own tumour type)	100	160/155	5000	12	19	0	100	2827	0.56549	0.077984	-1.2509	0.58188	0.5086
+assay-robust	TEAD_positive_half	high	B1 expression	TCGA PAAD (own tumour type)	100	160	5000	5	0	0	22	870	0.17417	0.0011998	-2.2517	0.21536	0.8614
+assay-robust	TEAD_negative_half	low	B1 expression	TCGA PAAD (own tumour type)	100	155	5000	8	0	0	75	3889	0.77784	0.5069	-1.2758	0.78064	0.7556
+assay-robust	TEAD_score	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	160/155	5000	12	10	0	99	2416	0.4833	0.047391	-1.2509	0.5063	0.5248
+assay-robust	TEAD_positive_half	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	160	5000	5	0	0	17	841	0.16837	0.00059988	-2.2517	0.21036	0.8634
+assay-robust	TEAD_negative_half	low	B2 expression+shift	TCGA PAAD (own tumour type)	100	155	5000	8	2	0	80	3533	0.70666	0.39972	-1.2758	0.71566	0.6724
+assay-robust	TEAD_score	high	C sign	TCGA PAAD (own tumour type)	100	160/155	5000	12	50	0	100	3555	0.71106	0.090582	-1.2509	0.73045	0.4274
+assay-robust	TEAD_positive_half	high	C sign	TCGA PAAD (own tumour type)	100	160	5000	5	6	4	7	4297	0.85943	0.00019996	-2.2517	0.70986	0.4724
+assay-robust	TEAD_negative_half	low	C sign	TCGA PAAD (own tumour type)	100	155	5000	8	6	4	7	4871	0.97421	0.0017996	-1.2758	0.94601	0.4738
+assay-robust	Wang22	high	A size	TCGA PAAD (own tumour type)	100	14	5000	5	52	0	100	3824	0.76485	0.12338	-2.1103	0.82084	0.509
+assay-robust	Wang22	high	B1 expression	TCGA PAAD (own tumour type)	100	14	5000	5	3	0	96	2234	0.44691	0.023795	-2.1103	0.4979	0.6394
+assay-robust	Wang22	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	14	5000	5	13	0	100	3226	0.64527	0.05179	-2.1103	0.69346	0.4952
+assay-robust	Core4_targets	high	A size	TCGA PAAD (own tumour type)	100	4	5000	3	50	0	100	3930	0.78604	0.12298	-2.2974	0.83483	0.5076
+assay-robust	Core4_targets	high	B1 expression	TCGA PAAD (own tumour type)	100	4	5000	3	4	0	99	2670	0.53409	0.038592	-2.2974	0.55049	0.6422
+assay-robust	Core4_targets	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	4	5000	3	34	0	100	4164	0.83283	0.10118	-2.2974	0.83003	0.4582
+assay-robust	TIS18_unweighted	low	A size	TCGA PAAD (own tumour type)	100	14	5000	17	47	0	100	1750	0.35013	0.13717	-0.90463	0.34493	0.501
+assay-robust	TIS18_unweighted	low	B1 expression	TCGA PAAD (own tumour type)	100	14	5000	17	5	0	99	3156	0.63127	0.31134	-0.90463	0.62667	0.6064
+assay-robust	TIS18_unweighted	low	B2 expression+shift	TCGA PAAD (own tumour type)	100	14	5000	17	4	0	97	3355	0.67107	0.32933	-0.90463	0.66207	0.6108
+strict (level 5, panel removed)	TEAD_score	high	A size	TCGA PAAD (own tumour type)	100	138/140	5000	16	54	0	100	3332	0.66647	0.13077	-1.0828	0.68466	0.4954
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	TCGA PAAD (own tumour type)	100	138	5000	5	60	0	100	3960	0.79204	0.13237	-2.198	0.84983	0.4964
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	TCGA PAAD (own tumour type)	100	140	5000	12	57	0	100	1484	0.29694	0.13057	-1.1544	0.28634	0.5016
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	TCGA PAAD (own tumour type)	100	138/140	5000	16	16	0	100	2532	0.5065	0.069586	-1.0828	0.53089	0.5184
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	TCGA PAAD (own tumour type)	100	138	5000	5	0	0	28	865	0.17317	0.00079984	-2.198	0.21976	0.8556
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	TCGA PAAD (own tumour type)	100	140	5000	12	1	0	79.05	3913	0.78264	0.4843	-1.1544	0.77504	0.7256
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	138/140	5000	16	12	0	99	2314	0.46291	0.04979	-1.0828	0.4911	0.5194
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	138	5000	5	0	0	20	860	0.17217	0.0009998	-2.198	0.21336	0.8594
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	TCGA PAAD (own tumour type)	100	140	5000	12	1	0	84	3733	0.74665	0.40412	-1.1544	0.73665	0.6822
+strict (level 5, panel removed)	TEAD_score	high	C sign	TCGA PAAD (own tumour type)	100	138/140	5000	16	49	0	100	3329	0.66587	0.095581	-1.0828	0.69326	0.4434
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	TCGA PAAD (own tumour type)	100	138	5000	5	6	4	10	4685	0.93701	0.00019996	-2.198	0.74345	0.3518
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	TCGA PAAD (own tumour type)	100	140	5000	12	6	4	11	4841	0.96821	0.0011998	-1.1544	0.92462	0.3388
+strict (level 5, panel removed)	Wang22	high	A size	TCGA PAAD (own tumour type)	100	10	5000	3	53	0	100	3980	0.79604	0.12218	-3.0735	0.91022	0.508
+strict (level 5, panel removed)	Wang22	high	B1 expression	TCGA PAAD (own tumour type)	100	10	5000	3	3	0	97	2548	0.5097	0.027594	-3.0735	0.65487	0.6392
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	10	5000	3	5	0	97	2908	0.58168	0.026795	-3.0735	0.71406	0.5918
+strict (level 5, panel removed)	Core4_targets	high	A size	TCGA PAAD (own tumour type)	100	4	5000	3	50	0	100	3929	0.78584	0.12478	-2.2803	0.83603	0.5202
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	TCGA PAAD (own tumour type)	100	4	5000	3	4	0	99	2667	0.53349	0.036393	-2.2803	0.56089	0.6428
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	TCGA PAAD (own tumour type)	100	4	5000	3	39	0	100	4194	0.83883	0.10738	-2.2803	0.83523	0.4556
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	TCGA PAAD (own tumour type)	100	9	5000	22	49	0	100	1968	0.39372	0.14377	-0.72038	0.39052	0.5148
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	TCGA PAAD (own tumour type)	100	9	5000	22	7	0	99	3086	0.61728	0.29914	-0.72038	0.61348	0.5778
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	TCGA PAAD (own tumour type)	100	9	5000	22	3	0	99	3429	0.68586	0.35853	-0.72038	0.68086	0.634

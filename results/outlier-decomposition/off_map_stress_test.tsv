@@ -1,0 +1,181 @@
+gene_set	perturbation	space	group	n	median_d15	d15_over_patient	true_label_top	n_MESO_majority	n_13plus_MESO	common_wrong	projects_called_MESO
+all genes	none	all	MESO	40	14.0849	0.555805	1	37	35		MESO:37
+all genes	none	all	non-MESO	480	14.7699	0.582836	0.889583	1	0	READ:8; COAD:8; MESO:4; STAD:4	KICH:1
+all genes	none	var2000	MESO	40	8.07718	0.741315	1	39	35		MESO:39
+all genes	none	var2000	non-MESO	480	8.29099	0.760939	0.86875	0	0	READ:12; COAD:7; HNSC:5; UCEC:5	
+all genes	none	pca50	MESO	40	4.38823	0.761632	0.925	37	35	SARC:3	MESO:37
+all genes	none	pca50	non-MESO	480	4.70182	0.81606	0.88125	0	0	READ:10; COAD:6; SARC:5; STAD:5	
+all genes	independent noise, SD 1 log2	all	MESO	40	20.075	0.792183	1	38	35		MESO:38
+all genes	independent noise, SD 1 log2	all	non-MESO	480	20.7702	0.819617	0.897917	1	0	READ:10; COAD:5; MESO:4; HNSC:3	KICH:1
+all genes	independent noise, SD 1 log2	var2000	MESO	40	9.48238	0.870284	1	38	35		MESO:38
+all genes	independent noise, SD 1 log2	var2000	non-MESO	480	9.62097	0.883004	0.88125	0	0	READ:11; COAD:7; SARC:4; HNSC:4	
+all genes	independent noise, SD 1 log2	pca50	MESO	40	4.38053	0.760297	0.925	37	35	SARC:3	MESO:37
+all genes	independent noise, SD 1 log2	pca50	non-MESO	480	4.69637	0.815114	0.889583	0	0	READ:10; SARC:5; STAD:5; UCEC:4	
+all genes	independent noise, SD 2 log2	all	MESO	40	28.0686	1.10762	1	37	35		MESO:37
+all genes	independent noise, SD 2 log2	all	non-MESO	480	28.5447	1.12641	0.897917	3	0	READ:10; COAD:5; MESO:4; HNSC:3	ACC:1; KICH:1; SARC:1
+all genes	independent noise, SD 2 log2	var2000	MESO	40	11.2918	1.03635	1	38	35		MESO:38
+all genes	independent noise, SD 2 log2	var2000	non-MESO	480	11.4491	1.05078	0.88125	0	0	READ:14; SARC:4; COAD:4; OV:4	
+all genes	independent noise, SD 2 log2	pca50	MESO	40	4.72598	0.820253	0.925	36	34	SARC:3	MESO:36
+all genes	independent noise, SD 2 log2	pca50	non-MESO	480	5.0546	0.87729	0.8875	0	0	READ:9; LUSC:6; SARC:5; UCEC:5	
+all genes	independent noise, SD 3 log2	all	MESO	40	33.6721	1.32874	1	37	35		MESO:37
+all genes	independent noise, SD 3 log2	all	non-MESO	480	34.1293	1.34678	0.902083	3	0	READ:8; COAD:6; MESO:4; STAD:4	ACC:1; KICH:1; SARC:1
+all genes	independent noise, SD 3 log2	var2000	MESO	40	12.747	1.16991	0.975	37	35	SARC:1	MESO:37
+all genes	independent noise, SD 3 log2	var2000	non-MESO	480	12.847	1.17908	0.870833	0	0	READ:16; COAD:7; LUSC:4; DLBC:4	
+all genes	independent noise, SD 3 log2	pca50	MESO	40	5.40589	0.93826	0.9	35	33	SARC:3; BLCA:1	MESO:35
+all genes	independent noise, SD 3 log2	pca50	non-MESO	480	5.65336	0.981211	0.877083	0	0	READ:11; LUSC:7; STAD:6; HNSC:5	
+all genes	independent noise, SD 4 log2	all	MESO	40	37.3323	1.47317	1	37	35		MESO:37
+all genes	independent noise, SD 4 log2	all	non-MESO	480	37.7669	1.49033	0.89375	2	0	READ:8; COAD:6; MESO:4; PAAD:4	ACC:1; KICH:1
+all genes	independent noise, SD 4 log2	var2000	MESO	40	13.7212	1.25932	0.95	37	34	TGCT:1; SARC:1	MESO:37
+all genes	independent noise, SD 4 log2	var2000	non-MESO	480	13.7625	1.26311	0.8625	0	0	READ:17; DLBC:6; COAD:5; LUSC:4	
+all genes	independent noise, SD 4 log2	pca50	MESO	40	6.07144	1.05378	0.9	34	30	SARC:3; BLCA:1	MESO:34
+all genes	independent noise, SD 4 log2	pca50	non-MESO	480	6.18206	1.07297	0.85	0	0	STAD:10; READ:10; LUSC:9; UCS:9	
+all genes	one shared random gene bias, SD 1 log2	all	MESO	40	20.1801	0.79633	1	38	36		MESO:38
+all genes	one shared random gene bias, SD 1 log2	all	non-MESO	480	20.8507	0.822791	0.895833	1	0	READ:8; COAD:5; STAD:5; MESO:4	KICH:1
+all genes	one shared random gene bias, SD 1 log2	var2000	MESO	40	9.51979	0.873717	1	39	35		MESO:39
+all genes	one shared random gene bias, SD 1 log2	var2000	non-MESO	480	9.73546	0.893511	0.877083	0	0	READ:10; COAD:7; HNSC:5; UCEC:5	
+all genes	one shared random gene bias, SD 1 log2	pca50	MESO	40	4.46371	0.774734	0.925	37	35	SARC:3	MESO:37
+all genes	one shared random gene bias, SD 1 log2	pca50	non-MESO	480	4.78887	0.831168	0.883333	0	0	READ:8; COAD:8; STAD:5; SARC:4	
+all genes	one shared random gene bias, SD 2 log2	all	MESO	40	28.1904	1.11243	1	38	36		MESO:38
+all genes	one shared random gene bias, SD 2 log2	all	non-MESO	480	28.716	1.13317	0.891667	2	0	READ:8; COAD:7; MESO:5; PAAD:4	KICH:1; SARC:1
+all genes	one shared random gene bias, SD 2 log2	var2000	MESO	40	11.3257	1.03946	1	39	35		MESO:39
+all genes	one shared random gene bias, SD 2 log2	var2000	non-MESO	480	11.5699	1.06188	0.895833	0	0	COAD:9; READ:5; HNSC:4; SARC:3	
+all genes	one shared random gene bias, SD 2 log2	pca50	MESO	40	4.88213	0.847355	0.925	36	34	SARC:3	MESO:36
+all genes	one shared random gene bias, SD 2 log2	pca50	non-MESO	480	5.16242	0.896003	0.8875	0	0	READ:7; STAD:6; SARC:5; HNSC:4	
+all genes	one shared random gene bias, SD 3 log2	all	MESO	40	33.8651	1.33635	1	39	37		MESO:39
+all genes	one shared random gene bias, SD 3 log2	all	non-MESO	480	34.3353	1.35491	0.895833	2	0	COAD:8; PAAD:6; MESO:5; READ:5	KICH:1; SARC:1
+all genes	one shared random gene bias, SD 3 log2	var2000	MESO	40	12.67	1.16284	1	38	35		MESO:38
+all genes	one shared random gene bias, SD 3 log2	var2000	non-MESO	480	12.9277	1.18649	0.885417	0	0	COAD:8; READ:7; UCEC:5; HNSC:4	
+all genes	one shared random gene bias, SD 3 log2	pca50	MESO	40	5.48635	0.952226	0.925	35	34	SARC:3	MESO:35
+all genes	one shared random gene bias, SD 3 log2	pca50	non-MESO	480	5.7943	1.00567	0.872917	0	0	READ:9; STAD:8; LUSC:7; UCS:5	
+all genes	one shared random gene bias, SD 4 log2	all	MESO	40	37.5774	1.48285	1	39	36		MESO:39
+all genes	one shared random gene bias, SD 4 log2	all	non-MESO	480	37.9557	1.49777	0.885417	2	0	PAAD:7; COAD:7; MESO:6; READ:5	KICH:1; SARC:1
+all genes	one shared random gene bias, SD 4 log2	var2000	MESO	40	13.5985	1.24806	1	37	34		MESO:37
+all genes	one shared random gene bias, SD 4 log2	var2000	non-MESO	480	13.8108	1.26754	0.877083	0	0	READ:10; COAD:8; GBM:4; UCS:4	
+all genes	one shared random gene bias, SD 4 log2	pca50	MESO	40	6.0989	1.05854	0.925	35	31	SARC:2; BLCA:1	MESO:35
+all genes	one shared random gene bias, SD 4 log2	pca50	non-MESO	480	6.28473	1.09079	0.852083	0	0	UCS:14; READ:11; STAD:9; LUSC:6	
+all genes	meningioma between-study shift x1	all	MESO	40	22.2783	0.879128	0.975	37	35	SARC:1	MESO:37
+all genes	meningioma between-study shift x1	all	non-MESO	480	22.7714	0.898583	0.864583	1	0	COAD:15; UCEC:6; CESC:6; PAAD:5	KICH:1
+all genes	meningioma between-study shift x1	var2000	MESO	40	9.94055	0.912334	1	38	36		MESO:38
+all genes	meningioma between-study shift x1	var2000	non-MESO	480	10.0698	0.924195	0.889583	0	0	READ:8; COAD:5; HNSC:4; STAD:4	
+all genes	meningioma between-study shift x1	pca50	MESO	40	5.12442	0.889408	0.925	37	36	SARC:2; LUAD:1	MESO:37
+all genes	meningioma between-study shift x1	pca50	non-MESO	480	5.42532	0.941632	0.8875	0	0	READ:9; COAD:6; HNSC:5; STAD:5	
+all genes	mesothelioma between-study shift x1	all	MESO	40	19.2129	0.758162	0.975	37	30	SARC:1	MESO:37
+all genes	mesothelioma between-study shift x1	all	non-MESO	480	19.4015	0.765607	0.85625	0	0	ESCA:20; BRCA:7; COAD:6; STAD:5	
+all genes	mesothelioma between-study shift x1	var2000	MESO	40	8.74769	0.802854	0.925	36	34	SARC:3	MESO:36
+all genes	mesothelioma between-study shift x1	var2000	non-MESO	480	8.85571	0.812769	0.86875	0	0	READ:11; SARC:7; LUSC:5; COAD:5	
+all genes	mesothelioma between-study shift x1	pca50	MESO	40	4.72716	0.820458	0.875	35	31	SARC:5	MESO:35
+all genes	mesothelioma between-study shift x1	pca50	non-MESO	480	4.86645	0.844634	0.86875	0	0	READ:10; SARC:8; STAD:8; LUSC:5	
+all genes	meningioma between-study shift x2	all	MESO	40	32.4112	1.27898	0.95	36	30	UCEC:2	MESO:36
+all genes	meningioma between-study shift x2	all	non-MESO	480	32.533	1.28379	0.816667	0	0	UCEC:18; COAD:17; PAAD:11; CESC:11	
+all genes	meningioma between-study shift x2	var2000	MESO	40	11.9698	1.09858	0.975	37	33	LUSC:1	MESO:37
+all genes	meningioma between-study shift x2	var2000	non-MESO	480	11.9759	1.09914	0.8625	0	0	PAAD:8; READ:8; CESC:7; HNSC:6	
+all genes	meningioma between-study shift x2	pca50	MESO	40	6.40963	1.11247	0.925	35	33	UCS:2; LUAD:1	MESO:35
+all genes	meningioma between-study shift x2	pca50	non-MESO	480	6.41568	1.11352	0.845833	0	0	READ:11; UCEC:9; HNSC:9; STAD:7	
+all genes	mesothelioma between-study shift x2	all	MESO	40	25.6418	1.01185	0.9	19	3	ESCA:3; STAD:1	MESO:19
+all genes	mesothelioma between-study shift x2	all	non-MESO	480	25.6258	1.01122	0.660417	0	0	ESCA:84; STAD:20; KIRC:14; COAD:9	
+all genes	mesothelioma between-study shift x2	var2000	MESO	40	9.76979	0.896662	0.875	34	27	SARC:5	MESO:34
+all genes	mesothelioma between-study shift x2	var2000	non-MESO	480	9.86606	0.905497	0.841667	0	0	SARC:14; LUSC:8; READ:8; ESCA:7	
+all genes	mesothelioma between-study shift x2	pca50	MESO	40	5.46238	0.948066	0.725	29	23	SARC:11	MESO:29
+all genes	mesothelioma between-study shift x2	pca50	non-MESO	480	5.70245	0.989732	0.8125	0	0	SARC:19; ESCA:11; STAD:9; LUSC:8	
+all genes	meningioma between-study shift x4	all	MESO	40	39.752	1.56866	0.775	16	2	UCEC:7; SKCM:2	MESO:16
+all genes	meningioma between-study shift x4	all	non-MESO	480	40.0285	1.57957	0.695833	0	0	UCEC:40; PAAD:37; COAD:12; CESC:10	
+all genes	meningioma between-study shift x4	var2000	MESO	40	13.9957	1.28451	0.825	29	23	UCS:3; TGCT:3; LUSC:1	MESO:29
+all genes	meningioma between-study shift x4	var2000	non-MESO	480	13.8053	1.26704	0.791667	0	0	PAAD:26; UCS:12; HNSC:12; TGCT:10	
+all genes	meningioma between-study shift x4	pca50	MESO	40	7.64592	1.32704	0.75	24	9	UCS:6; UCEC:2; LUSC:2	MESO:24
+all genes	meningioma between-study shift x4	pca50	non-MESO	480	7.47719	1.29776	0.7375	0	0	UCEC:35; UCS:18; PAAD:16; HNSC:12	
+all genes	mesothelioma between-study shift x4	all	MESO	40	32.0931	1.26643	0	0	0	LAML:26; ESCA:14	
+all genes	mesothelioma between-study shift x4	all	non-MESO	480	32.3494	1.27654	0.272917	0	0	LAML:182; ESCA:91; STAD:38; KIRC:22	
+all genes	mesothelioma between-study shift x4	var2000	MESO	40	10.9375	1.00383	0.5	16	0	SARC:20	MESO:16
+all genes	mesothelioma between-study shift x4	var2000	non-MESO	480	11.2055	1.02843	0.725	0	0	SARC:49; ESCA:14; STAD:12; KIRC:11	
+all genes	mesothelioma between-study shift x4	pca50	MESO	40	6.17616	1.07195	0.15	4	0	SARC:34	MESO:4
+all genes	mesothelioma between-study shift x4	pca50	non-MESO	480	6.91543	1.20026	0.647917	0	0	SARC:74; ESCA:18; STAD:18; SKCM:16	
+all genes	cancer-list genes x4	all	MESO	40	15.4727	0.610572	1	37	36		MESO:37
+all genes	cancer-list genes x4	all	non-MESO	480	16.1151	0.635919	0.897917	2	0	READ:8; COAD:6; MESO:5; STAD:4	KICH:1; SARC:1
+all genes	cancer-list genes x4	var2000	MESO	40	8.32359	0.76393	1	39	35		MESO:39
+all genes	cancer-list genes x4	var2000	non-MESO	480	8.51975	0.781934	0.883333	0	0	READ:8; COAD:6; SARC:5; STAD:5	
+all genes	cancer-list genes x4	pca50	MESO	40	4.30645	0.747439	0.925	37	35	SARC:3	MESO:37
+all genes	cancer-list genes x4	pca50	non-MESO	480	4.62893	0.803409	0.88125	0	0	READ:11; STAD:6; SARC:5; HNSC:4	
+all genes	cancer-list genes x16	all	MESO	40	17.7981	0.702332	1	37	37		MESO:37
+all genes	cancer-list genes x16	all	non-MESO	480	18.3792	0.725264	0.895833	1	0	READ:8; COAD:7; MESO:5; STAD:5	KICH:1
+all genes	cancer-list genes x16	var2000	MESO	40	9.06049	0.831563	1	39	35		MESO:39
+all genes	cancer-list genes x16	var2000	non-MESO	480	9.20659	0.844972	0.88125	0	0	READ:8; UCEC:6; SARC:5; STAD:5	
+all genes	cancer-list genes x16	pca50	MESO	40	4.37955	0.760125	0.925	36	35	SARC:3	MESO:36
+all genes	cancer-list genes x16	pca50	non-MESO	480	4.67431	0.811285	0.88125	0	0	READ:11; STAD:6; SARC:5; LUSC:4	
+all genes	background floor, median 0.3 TPM	all	MESO	40	15.5775	0.614705	1	38	35		MESO:38
+all genes	background floor, median 0.3 TPM	all	non-MESO	480	16.2918	0.642892	0.895833	1	0	READ:9; COAD:6; MESO:4; HNSC:3	KICH:1
+all genes	background floor, median 0.3 TPM	var2000	MESO	40	8.47035	0.777401	1	39	35		MESO:39
+all genes	background floor, median 0.3 TPM	var2000	non-MESO	480	8.68632	0.797222	0.875	0	0	READ:11; COAD:6; HNSC:5; SARC:4	
+all genes	background floor, median 0.3 TPM	pca50	MESO	40	4.3305	0.751613	0.925	36	35	SARC:3	MESO:36
+all genes	background floor, median 0.3 TPM	pca50	non-MESO	480	4.67849	0.812011	0.88125	0	0	READ:8; SARC:6; COAD:6; STAD:5	
+all genes	background floor, median 1 TPM	all	MESO	40	18.0286	0.711427	1	37	35		MESO:37
+all genes	background floor, median 1 TPM	all	non-MESO	480	18.6934	0.737665	0.889583	1	0	READ:8; COAD:6; SARC:4; HNSC:3	KICH:1
+all genes	background floor, median 1 TPM	var2000	MESO	40	9.08158	0.833499	0.975	37	35	SARC:1	MESO:37
+all genes	background floor, median 1 TPM	var2000	non-MESO	480	9.27935	0.851649	0.883333	0	0	READ:9; HNSC:5; UCEC:5; COAD:5	
+all genes	background floor, median 1 TPM	pca50	MESO	40	4.31899	0.749616	0.925	36	35	SARC:3	MESO:36
+all genes	background floor, median 1 TPM	pca50	non-MESO	480	4.60359	0.799012	0.879167	0	0	READ:8; COAD:7; SARC:6; STAD:5	
+all genes	background floor, median 3 TPM	all	MESO	40	22.9253	0.904659	1	37	35		MESO:37
+all genes	background floor, median 3 TPM	all	non-MESO	480	23.3427	0.921131	0.8875	1	0	READ:8; COAD:6; MESO:4; PAAD:4	KICH:1
+all genes	background floor, median 3 TPM	var2000	MESO	40	10.2449	0.940268	0.925	37	35	SARC:3	MESO:37
+all genes	background floor, median 3 TPM	var2000	non-MESO	480	10.4144	0.955826	0.879167	0	0	READ:10; COAD:8; UCEC:5; SARC:4	
+all genes	background floor, median 3 TPM	pca50	MESO	40	4.40438	0.764435	0.9	36	35	SARC:4	MESO:36
+all genes	background floor, median 3 TPM	pca50	non-MESO	480	4.60905	0.799959	0.875	0	0	READ:9; COAD:8; SARC:6; STAD:5	
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	all	MESO	40	25.8971	1.02193	1	37	35		MESO:37
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	all	non-MESO	480	26.3198	1.03861	0.891667	2	0	READ:10; COAD:5; STAD:5; MESO:4	ACC:1; KICH:1
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	var2000	MESO	40	10.9796	1.0077	0.975	37	35	SARC:1	MESO:37
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	var2000	non-MESO	480	11.1042	1.01913	0.889583	0	0	READ:11; SARC:5; STAD:5; HNSC:3	
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	pca50	MESO	40	4.51762	0.78409	0.925	35	34	SARC:3	MESO:35
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	pca50	non-MESO	480	4.72884	0.82075	0.885417	0	0	READ:12; SARC:5; LUSC:4; UCEC:4	
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	all	MESO	40	33.5754	1.32492	1	37	35		MESO:37
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	all	non-MESO	480	33.863	1.33627	0.895833	2	0	READ:10; STAD:5; MESO:4; LUSC:3	ACC:1; KICH:1
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	var2000	MESO	40	12.6947	1.16511	0.95	37	35	SARC:2	MESO:37
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	var2000	non-MESO	480	12.7364	1.16894	0.872917	0	0	READ:15; LUSC:5; SARC:4; STAD:4	
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	pca50	MESO	40	5.13285	0.89087	0.9	35	34	SARC:3; BLCA:1	MESO:35
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	pca50	non-MESO	480	5.30454	0.92067	0.872917	0	0	LUSC:10; READ:10; STAD:7; HNSC:4	
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	all	MESO	40	38.8001	1.5311	1	37	35		MESO:37
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	all	non-MESO	480	39.0833	1.54227	0.902083	2	0	READ:9; STAD:5; MESO:4; LUSC:3	ACC:1; KICH:1
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	var2000	MESO	40	13.899	1.27564	0.95	37	34	SARC:2	MESO:37
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	var2000	non-MESO	480	13.9475	1.28009	0.860417	0	0	READ:16; DLBC:7; COAD:6; UCS:5	
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	pca50	MESO	40	5.84397	1.01429	0.875	34	28	SARC:3; BLCA:1; UCS:1	MESO:34
+all genes	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	pca50	non-MESO	480	5.97527	1.03708	0.85	0	0	LUSC:12; READ:12; UCS:9; STAD:9	
+brain-negligible genes only	none	all	MESO	40	11.2291	0.58794	0.975	39	39	LUAD:1	MESO:39
+brain-negligible genes only	none	all	non-MESO	480	11.4325	0.598587	0.897917	2	0	COAD:6; OV:6; MESO:4; PAAD:4	ACC:1; SARC:1
+brain-negligible genes only	none	var2000	MESO	40	10.2915	0.680807	0.975	39	39	LUAD:1	MESO:39
+brain-negligible genes only	none	var2000	non-MESO	480	10.277	0.679849	0.889583	2	0	READ:7; OV:6; LUSC:5; COAD:5	ACC:1; HNSC:1
+brain-negligible genes only	none	pca50	MESO	40	3.58517	0.56671	1	40	36		MESO:40
+brain-negligible genes only	none	pca50	non-MESO	480	3.70325	0.585375	0.89375	0	0	COAD:8; STAD:7; READ:7; ESCA:4	
+brain-negligible genes only	background floor, median 0.3 TPM	all	MESO	40	17.4565	0.913997	0.875	35	30	SARC:3; UVM:2	MESO:35
+brain-negligible genes only	background floor, median 0.3 TPM	all	non-MESO	480	17.2179	0.901502	0.802083	0	0	UVM:23; COAD:18; HNSC:10; UCEC:10	
+brain-negligible genes only	background floor, median 0.3 TPM	var2000	MESO	40	14.1052	0.933091	0.975	37	34	UVM:1	MESO:37
+brain-negligible genes only	background floor, median 0.3 TPM	var2000	non-MESO	480	13.7698	0.910904	0.858333	0	0	UVM:13; READ:8; COAD:7; HNSC:6	
+brain-negligible genes only	background floor, median 0.3 TPM	pca50	MESO	40	4.82991	0.763465	0.9	34	34	SARC:4	MESO:34
+brain-negligible genes only	background floor, median 0.3 TPM	pca50	non-MESO	480	4.55729	0.720372	0.854167	0	0	COAD:11; SARC:10; UCEC:10; STAD:9	
+brain-negligible genes only	background floor, median 1 TPM	all	MESO	40	19.0729	0.998627	0.325	9	0	UVM:26; SARC:1	MESO:9
+brain-negligible genes only	background floor, median 1 TPM	all	non-MESO	480	18.8518	0.987051	0.620833	0	0	UVM:106; UCEC:16; COAD:16; HNSC:12	
+brain-negligible genes only	background floor, median 1 TPM	var2000	MESO	40	15.1935	1.00508	0.775	30	15	UVM:9	MESO:30
+brain-negligible genes only	background floor, median 1 TPM	var2000	non-MESO	480	14.8524	0.982518	0.764583	0	0	UVM:57; HNSC:11; COAD:10; UCEC:8	
+brain-negligible genes only	background floor, median 1 TPM	pca50	MESO	40	5.49134	0.868018	0.675	25	9	SARC:11; UVM:1; DLBC:1	MESO:25
+brain-negligible genes only	background floor, median 1 TPM	pca50	non-MESO	480	5.2843	0.835291	0.764583	0	0	SARC:23; UCEC:20; COAD:14; STAD:10	
+brain-negligible genes only	background floor, median 3 TPM	all	MESO	40	20.0706	1.05086	0	0	0	UVM:40	
+brain-negligible genes only	background floor, median 3 TPM	all	non-MESO	480	19.9068	1.04229	0.291667	0	0	UVM:269; COAD:19; UCEC:13; HNSC:11	
+brain-negligible genes only	background floor, median 3 TPM	var2000	MESO	40	15.7967	1.04498	0.2	6	0	UVM:32	MESO:6
+brain-negligible genes only	background floor, median 3 TPM	var2000	non-MESO	480	15.5761	1.03039	0.54375	0	0	UVM:170; COAD:12; HNSC:10; READ:6	
+brain-negligible genes only	background floor, median 3 TPM	pca50	MESO	40	5.84086	0.923267	0.175	3	0	SARC:19; ACC:6; UVM:5; DLBC:3	MESO:3
+brain-negligible genes only	background floor, median 3 TPM	pca50	non-MESO	480	5.78893	0.915058	0.5625	0	0	UCEC:41; SARC:39; UVM:35; STAD:18	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	all	MESO	40	19.6752	1.03016	0	0	0	UVM:40	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	all	non-MESO	480	19.5502	1.02362	0.320833	0	0	UVM:241; COAD:24; UCEC:18; HNSC:10	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	var2000	MESO	40	15.5686	1.02989	0.1	3	0	UVM:36	MESO:3
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	var2000	non-MESO	480	15.4184	1.01996	0.55625	0	0	UVM:162; READ:9; HNSC:8; COAD:8	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	pca50	MESO	40	5.69597	0.900364	0.125	2	0	SARC:23; UVM:4; ACC:4; SKCM:2	MESO:2
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 1	pca50	non-MESO	480	5.70358	0.901566	0.55625	0	0	UCEC:57; SARC:47; STAD:19; UVM:16	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	all	MESO	40	20.1613	1.05561	0	0	0	UVM:40	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	all	non-MESO	480	20.137	1.05434	0.15625	0	0	UVM:371; UCEC:9; COAD:6; HNSC:5	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	var2000	MESO	40	15.7244	1.0402	0.025	1	0	UVM:38; ACC:1	MESO:1
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	var2000	non-MESO	480	15.6937	1.03817	0.316667	0	0	UVM:284; READ:9; COAD:9; HNSC:7	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	pca50	MESO	40	5.75841	0.910233	0.025	0	0	SARC:17; UVM:13; ACC:6; DLBC:2	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 2	pca50	non-MESO	480	5.89386	0.931644	0.314583	0	0	SARC:93; UCEC:77; UVM:52; ACC:27	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	all	MESO	40	20.3738	1.06674	0	0	0	UVM:40	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	all	non-MESO	480	20.3842	1.06729	0.075	0	0	UVM:437; LIHC:3; UCEC:3; COAD:1	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	var2000	MESO	40	15.7367	1.04102	0	0	0	UVM:39; ACC:1	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	var2000	non-MESO	480	15.7604	1.04259	0.164583	0	0	UVM:380; HNSC:5; READ:5; LIHC:3	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	pca50	MESO	40	5.81603	0.919342	0	0	0	UVM:19; SARC:13; ACC:7; SKCM:1	
+brain-negligible genes only	composite: floor 1 TPM + cancer-list x8 + independent noise SD 3	pca50	non-MESO	480	5.96853	0.943447	0.191667	0	0	SARC:132; UVM:91; UCEC:49; ACC:49	

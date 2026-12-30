@@ -1,0 +1,8 @@
+cohort	samples	genes_present	genes_absent_set_to_TCGA_median	unit
+MET500 capture	484	17460	264	tpm
+MET500 polyA	384	17460	264	tpm
+Treehouse hybrid capture	45	17724	0	tpm
+Vareslija breast pairs	44	17698	26	counts
+GSE345865 breast	42	17680	44	tpm
+GSE271259 lung brain mets	34	17705	19	counts
+GSE245467 brain mets	54	17532	192	counts

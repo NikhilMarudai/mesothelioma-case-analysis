@@ -1,0 +1,361 @@
+scenario	sample_set	group	space	n	true_label_top	median_percentile	n_MESO_majority	n_13plus_MESO	max_MESO_neighbours	n_centroid_margin_at_or_above_patient	median_centroid_margin
+all genes	tumour + 5% cerebellum	MESO	all	40	1	61.6245	37	35	15	36	0.317699
+all genes	tumour + 5% cerebellum	MESO	var2000	40	1	72.6735	39	35	15	36	0.317699
+all genes	tumour + 5% cerebellum	MESO	pca50	40	0.925	75.6166	37	35	15	36	0.317699
+all genes	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.878161	78.3953	1	0	11	0	-0.326437
+all genes	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.857471	81.1904	0	0	6	0	-0.326437
+all genes	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.871264	85.1036	0	0	4	0	-0.326437
+all genes	tumour + 5% cerebellum	neural	all	45	1	29.0036	0	0	0	0	-0.532324
+all genes	tumour + 5% cerebellum	neural	var2000	45	0.977778	23.216	0	0	0	0	-0.532324
+all genes	tumour + 5% cerebellum	neural	pca50	45	0.977778	20.1907	0	0	0	0	-0.532324
+all genes	tumour + 10% cerebellum	MESO	all	40	1	78.7899	37	35	15	36	0.2559
+all genes	tumour + 10% cerebellum	MESO	var2000	40	0.975	86.5669	37	35	15	36	0.2559
+all genes	tumour + 10% cerebellum	MESO	pca50	40	0.9	88.951	36	35	15	36	0.2559
+all genes	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.862069	90.5294	1	0	9	0	-0.282291
+all genes	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.873563	93.2588	0	0	5	0	-0.282291
+all genes	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.875862	94.5084	0	0	2	0	-0.282291
+all genes	tumour + 10% cerebellum	neural	all	45	1	35.2516	0	0	0	0	-0.514461
+all genes	tumour + 10% cerebellum	neural	var2000	45	1	27.0635	0	0	0	0	-0.514461
+all genes	tumour + 10% cerebellum	neural	pca50	45	0.977778	25.3864	0	0	0	0	-0.514461
+all genes	MESOMICS (MESO)	MESOMICS (MESO)	all	109		98.7175	97	87	15	93	0.158817
+all genes	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		77.1128	97	91	15	93	0.158817
+all genes	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		60.1447	94	89	15	93	0.158817
+all genes	GSE327166 (MESO)	GSE327166 (MESO)	all	79		98.7175	67	58	15	66	0.126242
+all genes	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		66.8859	67	64	15	66	0.126242
+all genes	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		69.1549	65	61	15	66	0.126242
+all genes	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		100	78	9	15	4	-0.0460391
+all genes	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.704	48	10	15	4	-0.0460391
+all genes	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		94.1467	8	0	12	4	-0.0460391
+all genes	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		100	229	82	15	18	-0.0232487
+all genes	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.7369	166	54	15	18	-0.0232487
+all genes	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		93.3903	46	2	15	18	-0.0232487
+no brain-high genes	tumour + 5% cerebellum	MESO	all	40	1	43.5383	38	35	15	36	0.427854
+no brain-high genes	tumour + 5% cerebellum	MESO	var2000	40	0.95	50.559	38	35	15	36	0.427854
+no brain-high genes	tumour + 5% cerebellum	MESO	pca50	40	0.925	47.6981	37	35	15	36	0.427854
+no brain-high genes	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.894253	53.7652	2	0	10	0	-0.392535
+no brain-high genes	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.882759	54.7517	0	0	6	0	-0.392535
+no brain-high genes	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.873563	56.5275	0	0	4	0	-0.392535
+no brain-high genes	tumour + 5% cerebellum	neural	all	45	0.977778	19.3686	0	0	0	0	-0.500382
+no brain-high genes	tumour + 5% cerebellum	neural	var2000	45	0.977778	14.9622	0	0	0	0	-0.500382
+no brain-high genes	tumour + 5% cerebellum	neural	pca50	45	0.977778	14.8964	0	0	0	0	-0.500382
+no brain-high genes	tumour + 10% cerebellum	MESO	all	40	1	43.1273	38	36	15	36	0.411986
+no brain-high genes	tumour + 10% cerebellum	MESO	var2000	40	0.95	50.1644	38	35	15	36	0.411986
+no brain-high genes	tumour + 10% cerebellum	MESO	pca50	40	0.925	48.8655	37	35	15	36	0.411986
+no brain-high genes	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.887356	53.6666	2	0	11	0	-0.389278
+no brain-high genes	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.875862	54.0612	0	0	6	0	-0.389278
+no brain-high genes	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.868966	57.0207	0	0	4	0	-0.389278
+no brain-high genes	tumour + 10% cerebellum	neural	all	45	0.977778	19.0727	0	0	0	0	-0.502251
+no brain-high genes	tumour + 10% cerebellum	neural	var2000	45	0.977778	15.6527	0	0	0	0	-0.502251
+no brain-high genes	tumour + 10% cerebellum	neural	pca50	45	0.977778	15.6199	0	0	0	0	-0.502251
+no brain-high genes	MESOMICS (MESO)	MESOMICS (MESO)	all	109		99.3752	96	87	15	94	0.146756
+no brain-high genes	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		81.3219	96	90	15	94	0.146756
+no brain-high genes	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		64.584	95	86	15	94	0.146756
+no brain-high genes	GSE327166 (MESO)	GSE327166 (MESO)	all	79		99.2108	65	57	15	68	0.113988
+no brain-high genes	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		72.5419	70	62	15	68	0.113988
+no brain-high genes	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		69.3193	65	60	15	68	0.113988
+no brain-high genes	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		100	56	5	15	11	-0.0388907
+no brain-high genes	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.7698	51	10	15	11	-0.0388907
+no brain-high genes	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		93.4561	15	1	13	11	-0.0388907
+no brain-high genes	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		100	217	68	15	73	-0.0183719
+no brain-high genes	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.7698	165	47	15	73	-0.0183719
+no brain-high genes	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		93.489	87	3	14	73	-0.0183719
+brain-negligible genes only	tumour + 5% cerebellum	MESO	all	40	0.975	62.9069	39	39	15	40	0.170579
+brain-negligible genes only	tumour + 5% cerebellum	MESO	var2000	40	0.975	62.8905	39	39	15	40	0.170579
+brain-negligible genes only	tumour + 5% cerebellum	MESO	pca50	40	1	56.4781	40	36	15	40	0.170579
+brain-negligible genes only	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.889655	66.5571	2	0	8	1	-0.248878
+brain-negligible genes only	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.88046	58.5663	2	0	9	1	-0.248878
+brain-negligible genes only	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.885057	63.6304	0	0	4	1	-0.248878
+brain-negligible genes only	tumour + 5% cerebellum	neural	all	45	0.977778	80.5985	0	0	0	0	-0.262482
+brain-negligible genes only	tumour + 5% cerebellum	neural	var2000	45	0.977778	74.6465	0	0	0	0	-0.262482
+brain-negligible genes only	tumour + 5% cerebellum	neural	pca50	45	0.977778	32.3907	0	0	0	0	-0.262482
+brain-negligible genes only	tumour + 10% cerebellum	MESO	all	40	0.975	65.439	39	39	15	40	0.16531
+brain-negligible genes only	tumour + 10% cerebellum	MESO	var2000	40	0.975	65.8172	39	39	15	40	0.16531
+brain-negligible genes only	tumour + 10% cerebellum	MESO	pca50	40	1	58.6814	40	36	15	40	0.16531
+brain-negligible genes only	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.885057	69.3522	3	0	8	1	-0.243959
+brain-negligible genes only	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.882759	61.7889	2	0	9	1	-0.243959
+brain-negligible genes only	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.878161	65.8336	0	0	4	1	-0.243959
+brain-negligible genes only	tumour + 10% cerebellum	neural	all	45	0.977778	81.1904	0	0	0	0	-0.25993
+brain-negligible genes only	tumour + 10% cerebellum	neural	var2000	45	0.977778	76.2578	0	0	0	0	-0.25993
+brain-negligible genes only	tumour + 10% cerebellum	neural	pca50	45	0.977778	34.4952	0	0	0	0	-0.25993
+brain-negligible genes only	MESOMICS (MESO)	MESOMICS (MESO)	all	109		77.047	100	92	15	97	0.122455
+brain-negligible genes only	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		78.8885	99	93	15	97	0.122455
+brain-negligible genes only	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		71.1937	96	90	15	97	0.122455
+brain-negligible genes only	GSE327166 (MESO)	GSE327166 (MESO)	all	79		66.5899	76	67	15	72	0.126098
+brain-negligible genes only	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		66.5571	76	65	15	72	0.126098
+brain-negligible genes only	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		49.4903	69	62	15	72	0.126098
+brain-negligible genes only	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		98.9148	102	25	15	8	-0.0443291
+brain-negligible genes only	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.5396	84	25	15	8	-0.0443291
+brain-negligible genes only	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		93.3246	4	0	11	8	-0.0443291
+brain-negligible genes only	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		99.2766	83	10	13	10	-0.0493263
+brain-negligible genes only	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.5725	69	12	14	10	-0.0493263
+brain-negligible genes only	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		93.6863	3	0	10	10	-0.0493263
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	MESO	all	40	1	54.2749	40	39	15	40	0.43983
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	MESO	var2000	40	1	54.2749	40	39	15	40	0.43983
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	MESO	pca50	40	1	54.1927	39	38	15	40	0.43983
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.889655	51.0687	0	0	6	0	-0.446498
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.889655	51.0687	0	0	6	0	-0.446498
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.887356	55.5738	0	0	4	0	-0.446498
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	neural	all	45	0.955556	78.8228	0	0	0	0	-0.354929
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	neural	var2000	45	0.955556	78.8228	0	0	0	0	-0.354929
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 5% cerebellum	neural	pca50	45	0.977778	39.8224	0	0	0	0	-0.354929
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	MESO	all	40	1	56.8399	40	39	15	40	0.429464
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	MESO	var2000	40	1	56.8399	40	39	15	40	0.429464
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	MESO	pca50	40	1	54.4393	39	38	15	40	0.429464
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.891954	52.5814	0	0	6	0	-0.442671
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.891954	52.5814	0	0	6	0	-0.442671
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.887356	56.7905	0	0	5	0	-0.442671
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	neural	all	45	0.955556	80.8944	0	0	0	0	-0.344653
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	neural	var2000	45	0.955556	80.8944	0	0	0	0	-0.344653
+brain-negligible, tumour-expressed genes (post hoc)	tumour + 10% cerebellum	neural	pca50	45	1	41.5324	0	0	0	0	-0.344653
+brain-negligible, tumour-expressed genes (post hoc)	MESOMICS (MESO)	MESOMICS (MESO)	all	109		63.7619	98	94	15	97	0.352634
+brain-negligible, tumour-expressed genes (post hoc)	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		63.7619	98	94	15	97	0.352634
+brain-negligible, tumour-expressed genes (post hoc)	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		58.6978	96	92	15	97	0.352634
+brain-negligible, tumour-expressed genes (post hoc)	GSE327166 (MESO)	GSE327166 (MESO)	all	79		57.514	71	67	15	65	0.318327
+brain-negligible, tumour-expressed genes (post hoc)	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		57.514	71	67	15	65	0.318327
+brain-negligible, tumour-expressed genes (post hoc)	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		55.2779	67	63	15	65	0.318327
+brain-negligible, tumour-expressed genes (post hoc)	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		99.441	64	29	15	26	-0.0499517
+brain-negligible, tumour-expressed genes (post hoc)	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.441	64	29	15	26	-0.0499517
+brain-negligible, tumour-expressed genes (post hoc)	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		95.3634	20	5	15	26	-0.0499517
+brain-negligible, tumour-expressed genes (post hoc)	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		99.5396	180	89	15	87	-0.0318803
+brain-negligible, tumour-expressed genes (post hoc)	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.5396	180	89	15	87	-0.0318803
+brain-negligible, tumour-expressed genes (post hoc)	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		95.2318	72	14	15	87	-0.0318803
+brain-matched references (central)	tumour + 5% cerebellum	MESO	all	40	1	52.4827	39	35	15	37	0.418234
+brain-matched references (central)	tumour + 5% cerebellum	MESO	var2000	40	0.95	53.4857	37	35	15	37	0.418234
+brain-matched references (central)	tumour + 5% cerebellum	MESO	pca50	40	0.925	47.1391	36	35	15	37	0.418234
+brain-matched references (central)	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.887356	61.2956	1	0	9	0	-0.385713
+brain-matched references (central)	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.88046	57.514	0	0	6	0	-0.385713
+brain-matched references (central)	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.864368	58.1059	0	0	5	0	-0.385713
+brain-matched references (central)	tumour + 5% cerebellum	neural	all	45	0.977778	31.0753	0	0	0	0	-0.502664
+brain-matched references (central)	tumour + 5% cerebellum	neural	var2000	45	0.977778	19.0398	0	0	0	0	-0.502664
+brain-matched references (central)	tumour + 5% cerebellum	neural	pca50	45	0.977778	16.4091	0	0	0	0	-0.502664
+brain-matched references (central)	tumour + 10% cerebellum	MESO	all	40	1	50.4439	38	35	15	36	0.390091
+brain-matched references (central)	tumour + 10% cerebellum	MESO	var2000	40	0.925	52.8938	37	35	15	36	0.390091
+brain-matched references (central)	tumour + 10% cerebellum	MESO	pca50	40	0.925	48.3394	36	35	15	36	0.390091
+brain-matched references (central)	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.885057	61.9204	1	0	10	0	-0.373364
+brain-matched references (central)	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.875862	57.1851	0	0	6	0	-0.373364
+brain-matched references (central)	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.868966	56.9549	0	0	4	0	-0.373364
+brain-matched references (central)	tumour + 10% cerebellum	neural	all	45	0.977778	29.4969	0	0	0	0	-0.517184
+brain-matched references (central)	tumour + 10% cerebellum	neural	var2000	45	0.977778	18.119	0	0	0	0	-0.517184
+brain-matched references (central)	tumour + 10% cerebellum	neural	pca50	45	0.977778	14.5676	0	0	0	0	-0.517184
+brain-matched references (central)	MESOMICS (MESO)	MESOMICS (MESO)	all	109		100	97	84	15	96	0.13001
+brain-matched references (central)	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		84.1171	96	92	15	96	0.13001
+brain-matched references (central)	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		69.7797	96	87	15	96	0.13001
+brain-matched references (central)	GSE327166 (MESO)	GSE327166 (MESO)	all	79		99.9342	64	59	15	68	0.101853
+brain-matched references (central)	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		74.0875	70	62	15	68	0.101853
+brain-matched references (central)	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		73.1338	66	60	15	68	0.101853
+brain-matched references (central)	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		100	58	7	15	13	-0.0361364
+brain-matched references (central)	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.8356	54	10	15	13	-0.0361364
+brain-matched references (central)	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		92.634	12	3	14	13	-0.0361364
+brain-matched references (central)	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		100	225	81	15	100	-0.0170859
+brain-matched references (central)	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.8356	158	57	15	100	-0.0170859
+brain-matched references (central)	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		92.1079	76	5	14	100	-0.0170859
+brain-matched references (upper)	tumour + 5% cerebellum	MESO	all	40	1	65.2746	37	35	15	37	0.363473
+brain-matched references (upper)	tumour + 5% cerebellum	MESO	var2000	40	0.975	56.0013	38	35	15	37	0.363473
+brain-matched references (upper)	tumour + 5% cerebellum	MESO	pca50	40	0.925	50.855	37	35	15	37	0.363473
+brain-matched references (upper)	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.894253	73.5284	1	0	8	0	-0.362395
+brain-matched references (upper)	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.887356	59.1582	0	0	6	0	-0.362395
+brain-matched references (upper)	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.868966	59.5528	0	0	4	0	-0.362395
+brain-matched references (upper)	tumour + 5% cerebellum	neural	all	45	0.977778	37.7836	0	0	0	0	-0.468359
+brain-matched references (upper)	tumour + 5% cerebellum	neural	var2000	45	0.977778	20.9471	0	0	0	0	-0.468359
+brain-matched references (upper)	tumour + 5% cerebellum	neural	pca50	45	0.977778	18.6781	0	0	0	0	-0.468359
+brain-matched references (upper)	tumour + 10% cerebellum	MESO	all	40	1	55.8205	38	35	15	36	0.391193
+brain-matched references (upper)	tumour + 10% cerebellum	MESO	var2000	40	0.925	53.5843	37	35	15	36	0.391193
+brain-matched references (upper)	tumour + 10% cerebellum	MESO	pca50	40	0.9	47.9612	36	35	15	36	0.391193
+brain-matched references (upper)	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.889655	65.1102	1	0	10	0	-0.37396
+brain-matched references (upper)	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.875862	57.514	0	0	6	0	-0.37396
+brain-matched references (upper)	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.862069	57.3167	0	0	4	0	-0.37396
+brain-matched references (upper)	tumour + 10% cerebellum	neural	all	45	0.977778	32.7853	0	0	0	0	-0.4953
+brain-matched references (upper)	tumour + 10% cerebellum	neural	var2000	45	0.977778	18.5136	0	0	0	0	-0.4953
+brain-matched references (upper)	tumour + 10% cerebellum	neural	pca50	45	0.977778	15.5541	0	0	0	0	-0.4953
+brain-matched references (upper)	MESOMICS (MESO)	MESOMICS (MESO)	all	109		100	96	82	15	97	0.111793
+brain-matched references (upper)	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		87.1753	96	91	15	97	0.111793
+brain-matched references (upper)	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		71.6541	95	88	15	97	0.111793
+brain-matched references (upper)	GSE327166 (MESO)	GSE327166 (MESO)	all	79		100	63	57	15	70	0.0893672
+brain-matched references (upper)	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		77.1457	71	62	15	70	0.0893672
+brain-matched references (upper)	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		73.0023	67	62	15	70	0.0893672
+brain-matched references (upper)	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		100	57	8	15	22	-0.0315451
+brain-matched references (upper)	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.9013	47	10	15	22	-0.0315451
+brain-matched references (upper)	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		91.4831	20	5	15	22	-0.0315451
+brain-matched references (upper)	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		100	216	74	15	150	-0.0145531
+brain-matched references (upper)	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.9342	160	53	15	150	-0.0145531
+brain-matched references (upper)	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		91.1542	91	14	14	150	-0.0145531
+no cancer-list genes	tumour + 5% cerebellum	MESO	all	40	1	62.1506	39	37	15	36	0.312471
+no cancer-list genes	tumour + 5% cerebellum	MESO	var2000	40	1	73.1667	39	35	15	36	0.312471
+no cancer-list genes	tumour + 5% cerebellum	MESO	pca50	40	0.925	75.3206	37	35	15	36	0.312471
+no cancer-list genes	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.882759	79.316	1	0	12	0	-0.319741
+no cancer-list genes	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.868966	83.0648	0	0	6	0	-0.319741
+no cancer-list genes	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.871264	86.8464	0	0	4	0	-0.319741
+no cancer-list genes	tumour + 5% cerebellum	neural	all	45	1	28.4446	0	0	0	0	-0.532979
+no cancer-list genes	tumour + 5% cerebellum	neural	var2000	45	0.977778	21.8349	0	0	0	0	-0.532979
+no cancer-list genes	tumour + 5% cerebellum	neural	pca50	45	0.977778	19.8948	0	0	0	0	-0.532979
+no cancer-list genes	tumour + 10% cerebellum	MESO	all	40	1	79.6777	37	35	15	36	0.251684
+no cancer-list genes	tumour + 10% cerebellum	MESO	var2000	40	1	87.8823	37	35	15	36	0.251684
+no cancer-list genes	tumour + 10% cerebellum	MESO	pca50	40	0.9	89.3456	35	34	15	36	0.251684
+no cancer-list genes	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.862069	91.5488	1	0	8	0	-0.275411
+no cancer-list genes	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.864368	94.4755	0	0	4	0	-0.275411
+no cancer-list genes	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.868966	95.2647	0	0	2	0	-0.275411
+no cancer-list genes	tumour + 10% cerebellum	neural	all	45	1	34.7583	0	0	0	0	-0.514239
+no cancer-list genes	tumour + 10% cerebellum	neural	var2000	45	1	25.0575	0	0	0	0	-0.514239
+no cancer-list genes	tumour + 10% cerebellum	neural	pca50	45	0.977778	25.9454	0	0	0	0	-0.514239
+no cancer-list genes	MESOMICS (MESO)	MESOMICS (MESO)	all	109		98.586	97	88	15	92	0.160136
+no cancer-list genes	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		77.7047	97	91	15	92	0.160136
+no cancer-list genes	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		60.7037	94	89	15	92	0.160136
+no cancer-list genes	GSE327166 (MESO)	GSE327166 (MESO)	all	79		98.5531	67	60	15	65	0.126355
+no cancer-list genes	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		67.5765	68	64	15	65	0.126355
+no cancer-list genes	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		69.418	65	61	15	65	0.126355
+no cancer-list genes	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		100	77	9	15	0	-0.0473436
+no cancer-list genes	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.704	42	8	15	0	-0.0473436
+no cancer-list genes	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		94.4755	8	0	12	0	-0.0473436
+no cancer-list genes	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		100	228	78	15	6	-0.0253075
+no cancer-list genes	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.7369	169	55	15	6	-0.0253075
+no cancer-list genes	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		93.3574	53	3	15	6	-0.0253075
+cross-assay-stable genes	tumour + 5% cerebellum	MESO	all	40	1	66.294	40	37	15	36	0.278921
+cross-assay-stable genes	tumour + 5% cerebellum	MESO	var2000	40	1	74.8274	39	35	15	36	0.278921
+cross-assay-stable genes	tumour + 5% cerebellum	MESO	pca50	40	0.925	79.7599	37	35	15	36	0.278921
+cross-assay-stable genes	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.878161	83.7882	3	0	11	0	-0.309873
+cross-assay-stable genes	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.875862	86.8793	0	0	7	0	-0.309873
+cross-assay-stable genes	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.88046	89.3785	0	0	3	0	-0.309873
+cross-assay-stable genes	tumour + 5% cerebellum	neural	all	45	0.977778	27.5238	0	0	0	0	-0.536828
+cross-assay-stable genes	tumour + 5% cerebellum	neural	var2000	45	0.977778	22.1309	0	0	0	0	-0.536828
+cross-assay-stable genes	tumour + 5% cerebellum	neural	pca50	45	0.977778	21.3745	0	0	0	0	-0.536828
+cross-assay-stable genes	tumour + 10% cerebellum	MESO	all	40	1	83.4758	37	34	15	35	0.220577
+cross-assay-stable genes	tumour + 10% cerebellum	MESO	var2000	40	1	88.0303	37	34	15	35	0.220577
+cross-assay-stable genes	tumour + 10% cerebellum	MESO	pca50	40	0.9	91.8448	35	34	15	35	0.220577
+cross-assay-stable genes	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.852874	93.7521	1	0	8	0	-0.26753
+cross-assay-stable genes	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.855172	94.8372	0	0	3	0	-0.26753
+cross-assay-stable genes	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.85977	96.2841	0	0	2	0	-0.26753
+cross-assay-stable genes	tumour + 10% cerebellum	neural	all	45	0.977778	33.9691	0	0	0	0	-0.518214
+cross-assay-stable genes	tumour + 10% cerebellum	neural	var2000	45	0.977778	28.6419	0	0	0	0	-0.518214
+cross-assay-stable genes	tumour + 10% cerebellum	neural	pca50	45	0.977778	26.6031	0	0	0	0	-0.518214
+cross-assay-stable genes	MESOMICS (MESO)	MESOMICS (MESO)	all	109		84.4788	99	92	15	92	0.231383
+cross-assay-stable genes	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		63.1042	99	91	15	92	0.231383
+cross-assay-stable genes	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		56.7905	94	90	15	92	0.231383
+cross-assay-stable genes	GSE327166 (MESO)	GSE327166 (MESO)	all	79		69.2535	74	66	15	66	0.250621
+cross-assay-stable genes	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		48.3065	73	65	15	66	0.250621
+cross-assay-stable genes	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		52.7787	68	64	15	66	0.250621
+cross-assay-stable genes	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		99.6054	149	47	15	0	-0.0417029
+cross-assay-stable genes	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.2437	97	26	15	0	-0.0417029
+cross-assay-stable genes	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		92.4696	12	0	12	0	-0.0417029
+cross-assay-stable genes	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		99.7698	249	127	15	1	-0.0318924
+cross-assay-stable genes	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.2437	192	79	15	1	-0.0318924
+cross-assay-stable genes	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		90.8912	39	2	13	1	-0.0318924
+mid length and GC	tumour + 5% cerebellum	MESO	all	40	1	60.7695	37	35	15	36	0.346296
+mid length and GC	tumour + 5% cerebellum	MESO	var2000	40	0.925	73.2325	37	35	15	36	0.346296
+mid length and GC	tumour + 5% cerebellum	MESO	pca50	40	0.925	74.0546	37	35	15	36	0.346296
+mid length and GC	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.871264	74.0217	2	0	9	0	-0.342
+mid length and GC	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.878161	78.8885	0	0	6	0	-0.342
+mid length and GC	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.85977	80.4998	0	0	4	0	-0.342
+mid length and GC	tumour + 5% cerebellum	neural	all	45	1	28.3131	0	0	0	0	-0.535374
+mid length and GC	tumour + 5% cerebellum	neural	var2000	45	0.977778	26.0441	0	0	0	0	-0.535374
+mid length and GC	tumour + 5% cerebellum	neural	pca50	45	0.977778	23.3147	0	0	0	0	-0.535374
+mid length and GC	tumour + 10% cerebellum	MESO	all	40	1	76.9155	37	35	15	35	0.283579
+mid length and GC	tumour + 10% cerebellum	MESO	var2000	40	0.925	85.8599	37	35	15	35	0.283579
+mid length and GC	tumour + 10% cerebellum	MESO	pca50	40	0.9	88.4084	35	35	15	35	0.283579
+mid length and GC	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.864368	86.8135	2	0	8	0	-0.303497
+mid length and GC	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.862069	91.1213	0	0	6	0	-0.303497
+mid length and GC	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.843678	92.5025	0	0	4	0	-0.303497
+mid length and GC	tumour + 10% cerebellum	neural	all	45	1	31.8645	0	0	0	0	-0.526828
+mid length and GC	tumour + 10% cerebellum	neural	var2000	45	0.977778	29.464	0	0	0	0	-0.526828
+mid length and GC	tumour + 10% cerebellum	neural	pca50	45	0.977778	25.6166	0	0	0	0	-0.526828
+mid length and GC	MESOMICS (MESO)	MESOMICS (MESO)	all	109		99.145	96	83	15	92	0.165474
+mid length and GC	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		83.3607	96	88	15	92	0.165474
+mid length and GC	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		75.2713	96	85	15	92	0.165474
+mid length and GC	GSE327166 (MESO)	GSE327166 (MESO)	all	79		98.7504	67	57	15	66	0.134468
+mid length and GC	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		75.0082	70	63	15	66	0.134468
+mid length and GC	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		78.9543	65	61	15	66	0.134468
+mid length and GC	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		100	67	6	15	2	-0.0406034
+mid length and GC	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.8685	44	8	15	2	-0.0406034
+mid length and GC	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		97.3693	6	1	14	2	-0.0406034
+mid length and GC	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		100	212	46	15	2	-0.0260274
+mid length and GC	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.8356	162	35	15	2	-0.0260274
+mid length and GC	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		96.1855	21	0	11	2	-0.0260274
+all assay filters	tumour + 5% cerebellum	MESO	all	40	1	64.9622	39	36	15	35	0.308692
+all assay filters	tumour + 5% cerebellum	MESO	var2000	40	1	75.6001	38	35	15	35	0.308692
+all assay filters	tumour + 5% cerebellum	MESO	pca50	40	0.925	78.6583	37	35	15	35	0.308692
+all assay filters	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.873563	79.2831	2	0	10	0	-0.327898
+all assay filters	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.873563	86.0901	0	0	6	0	-0.327898
+all assay filters	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.866667	88.2276	0	0	4	0	-0.327898
+all assay filters	tumour + 5% cerebellum	neural	all	45	0.977778	26.7346	0	0	0	0	-0.541721
+all assay filters	tumour + 5% cerebellum	neural	var2000	45	0.977778	26.0441	0	0	0	0	-0.541721
+all assay filters	tumour + 5% cerebellum	neural	pca50	45	0.977778	25.7481	0	0	0	0	-0.541721
+all assay filters	tumour + 10% cerebellum	MESO	all	40	1	80.6643	38	36	15	35	0.240094
+all assay filters	tumour + 10% cerebellum	MESO	var2000	40	0.975	89.4278	38	35	15	35	0.240094
+all assay filters	tumour + 10% cerebellum	MESO	pca50	40	0.925	92.7162	36	34	15	35	0.240094
+all assay filters	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.848276	91.5817	1	0	8	0	-0.283615
+all assay filters	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.852874	95.0674	0	0	5	0	-0.283615
+all assay filters	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.85977	95.8237	0	0	2	0	-0.283615
+all assay filters	tumour + 10% cerebellum	neural	all	45	1	31.6343	0	0	0	0	-0.525355
+all assay filters	tumour + 10% cerebellum	neural	var2000	45	0.977778	35.12	0	0	0	0	-0.525355
+all assay filters	tumour + 10% cerebellum	neural	pca50	45	0.977778	32.4235	0	0	0	0	-0.525355
+all assay filters	MESOMICS (MESO)	MESOMICS (MESO)	all	109		87.5041	98	91	15	92	0.2416
+all assay filters	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		67.4449	98	92	15	92	0.2416
+all assay filters	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		59.9474	96	90	15	92	0.2416
+all assay filters	GSE327166 (MESO)	GSE327166 (MESO)	all	79		72.246	74	66	15	65	0.248391
+all assay filters	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		52.4827	73	66	15	65	0.248391
+all assay filters	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		53.1733	69	63	15	65	0.248391
+all assay filters	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		99.704	154	53	15	0	-0.0313945
+all assay filters	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.6054	115	45	15	0	-0.0313945
+all assay filters	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		96.3499	19	2	14	0	-0.0313945
+all assay filters	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		99.9013	248	119	15	0	-0.0303796
+all assay filters	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.6054	211	85	15	0	-0.0303796
+all assay filters	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		94.6399	34	3	13	0	-0.0303796
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	MESO	all	40	1	48.4051	39	37	15	36	0.425154
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	MESO	var2000	40	1	48.3887	39	36	15	36	0.425154
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	MESO	pca50	40	0.925	44.0973	37	35	15	36	0.425154
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.887356	59.6185	2	0	10	0	-0.397651
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.88046	57.0536	0	0	7	0	-0.397651
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.862069	58.2374	0	0	6	0	-0.397651
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	neural	all	45	0.977778	29.3982	0	0	0	0	-0.500734
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	neural	var2000	45	0.977778	20.5853	0	0	0	0	-0.500734
+all assay filters + brain-matched (central)	tumour + 5% cerebellum	neural	pca50	45	0.977778	17.56	0	0	0	0	-0.500734
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	MESO	all	40	1	47.8132	38	37	15	36	0.402731
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	MESO	var2000	40	1	48.1421	39	35	15	36	0.402731
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	MESO	pca50	40	0.925	46.5307	37	35	15	36	0.402731
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.875862	60.6051	2	0	10	0	-0.38708
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.873563	56.1329	0	0	7	0	-0.38708
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.866667	58.928	0	0	5	0	-0.38708
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	neural	all	45	0.977778	28.4446	0	0	0	0	-0.512534
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	neural	var2000	45	0.977778	18.6781	0	0	0	0	-0.512534
+all assay filters + brain-matched (central)	tumour + 10% cerebellum	neural	pca50	45	0.977778	17.0996	0	0	0	0	-0.512534
+all assay filters + brain-matched (central)	MESOMICS (MESO)	MESOMICS (MESO)	all	109		99.0793	97	91	15	93	0.181448
+all assay filters + brain-matched (central)	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		81.6837	98	92	15	93	0.181448
+all assay filters + brain-matched (central)	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		70.0427	96	88	15	93	0.181448
+all assay filters + brain-matched (central)	GSE327166 (MESO)	GSE327166 (MESO)	all	79		95.8566	74	64	15	67	0.1803
+all assay filters + brain-matched (central)	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		66.1624	73	66	15	67	0.1803
+all assay filters + brain-matched (central)	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		67.5107	70	62	15	67	0.1803
+all assay filters + brain-matched (central)	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		100	142	49	15	3	-0.0205816
+all assay filters + brain-matched (central)	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.8356	117	41	15	3	-0.0205816
+all assay filters + brain-matched (central)	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		95.5607	40	7	15	3	-0.0205816
+all assay filters + brain-matched (central)	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		100	234	110	15	1	-0.0184843
+all assay filters + brain-matched (central)	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.8027	203	71	15	1	-0.0184843
+all assay filters + brain-matched (central)	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		93.9494	82	9	14	1	-0.0184843
+all assay filters + brain-negligible	tumour + 5% cerebellum	MESO	all	40	1	55.4094	40	39	15	40	0.201079
+all assay filters + brain-negligible	tumour + 5% cerebellum	MESO	var2000	40	1	55.4094	40	39	15	40	0.201079
+all assay filters + brain-negligible	tumour + 5% cerebellum	MESO	pca50	40	1	53.1733	39	37	15	40	0.201079
+all assay filters + brain-negligible	tumour + 5% cerebellum	non-MESO, non-neural	all	435	0.885057	59.6185	3	0	10	2	-0.277523
+all assay filters + brain-negligible	tumour + 5% cerebellum	non-MESO, non-neural	var2000	435	0.885057	59.6185	3	0	10	2	-0.277523
+all assay filters + brain-negligible	tumour + 5% cerebellum	non-MESO, non-neural	pca50	435	0.887356	64.0579	0	0	4	2	-0.277523
+all assay filters + brain-negligible	tumour + 5% cerebellum	neural	all	45	0.977778	74.9753	0	0	0	0	-0.293482
+all assay filters + brain-negligible	tumour + 5% cerebellum	neural	var2000	45	0.977778	74.9753	0	0	0	0	-0.293482
+all assay filters + brain-negligible	tumour + 5% cerebellum	neural	pca50	45	0.977778	33.7718	0	0	0	0	-0.293482
+all assay filters + brain-negligible	tumour + 10% cerebellum	MESO	all	40	1	56.0178	40	39	15	39	0.200272
+all assay filters + brain-negligible	tumour + 10% cerebellum	MESO	var2000	40	1	56.0178	40	39	15	39	0.200272
+all assay filters + brain-negligible	tumour + 10% cerebellum	MESO	pca50	40	1	53.7652	39	37	15	39	0.200272
+all assay filters + brain-negligible	tumour + 10% cerebellum	non-MESO, non-neural	all	435	0.885057	62.2493	3	0	10	2	-0.271045
+all assay filters + brain-negligible	tumour + 10% cerebellum	non-MESO, non-neural	var2000	435	0.885057	62.2493	3	0	10	2	-0.271045
+all assay filters + brain-negligible	tumour + 10% cerebellum	non-MESO, non-neural	pca50	435	0.878161	65.3732	0	0	4	2	-0.271045
+all assay filters + brain-negligible	tumour + 10% cerebellum	neural	all	45	0.977778	75.6001	0	0	0	0	-0.290398
+all assay filters + brain-negligible	tumour + 10% cerebellum	neural	var2000	45	0.977778	75.6001	0	0	0	0	-0.290398
+all assay filters + brain-negligible	tumour + 10% cerebellum	neural	pca50	45	0.977778	36.8629	0	0	0	0	-0.290398
+all assay filters + brain-negligible	MESOMICS (MESO)	MESOMICS (MESO)	all	109		73.1996	100	92	15	98	0.152915
+all assay filters + brain-negligible	MESOMICS (MESO)	MESOMICS (MESO)	var2000	109		73.1996	100	92	15	98	0.152915
+all assay filters + brain-negligible	MESOMICS (MESO)	MESOMICS (MESO)	pca50	109		67.9053	96	90	15	98	0.152915
+all assay filters + brain-negligible	GSE327166 (MESO)	GSE327166 (MESO)	all	79		60.2105	76	65	15	72	0.14717
+all assay filters + brain-negligible	GSE327166 (MESO)	GSE327166 (MESO)	var2000	79		60.2105	76	65	15	72	0.14717
+all assay filters + brain-negligible	GSE327166 (MESO)	GSE327166 (MESO)	pca50	79		44.8537	69	62	15	72	0.14717
+all assay filters + brain-negligible	GSE183653 (meningioma)	GSE183653 (meningioma)	all	185		99.4739	154	86	15	49	-0.0269929
+all assay filters + brain-negligible	GSE183653 (meningioma)	GSE183653 (meningioma)	var2000	185		99.4739	154	86	15	49	-0.0269929
+all assay filters + brain-negligible	GSE183653 (meningioma)	GSE183653 (meningioma)	pca50	185		94.3768	36	4	15	49	-0.0269929
+all assay filters + brain-negligible	GSE252291 (meningioma)	GSE252291 (meningioma)	all	279		99.6383	230	125	15	69	-0.0264055
+all assay filters + brain-negligible	GSE252291 (meningioma)	GSE252291 (meningioma)	var2000	279		99.6383	230	125	15	69	-0.0264055
+all assay filters + brain-negligible	GSE252291 (meningioma)	GSE252291 (meningioma)	pca50	279		95.9553	36	1	13	69	-0.0264055

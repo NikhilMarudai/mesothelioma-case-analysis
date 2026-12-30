@@ -1,0 +1,12 @@
+platform	compared_with	libraries	genes	spread_sd_log2	share_off_2fold	share_off_4fold	rho_mean_level	rho_gc	rho_tx_len	rho_utr3_share	rho_exons	rho_v7utr_cov	rho_caris_cov
+Agilent V7+UTR, FFPE (BostonGene)	same specimen	101	12170	0.97813	0.2691	0.036565	-0.25972	-0.56841	0.58893	0.15859	0.35524	0.0021325	-0.10382
+Agilent V7, FFPE (BostonGene)	same specimen	28	12157	1.2273	0.39261	0.09583	-0.22334	-0.46054	0.45029	-0.064879	0.39462	7.4605e-06	0.099276
+IDT exome, FFPE (Tempus)	same specimen	79	11967	1.3944	0.42709	0.14055	-0.68732	0.13037	0.013882	-0.088076	-0.036223	0.050208	0.096903
+Agilent V4 capture, frozen (SU2C)	same specimen	146	12156	0.15966	0.00057585	0	0.19219	-0.51142	0.11718	0.21619	0.027765	-0.061914	-0.1854
+Ribo-depleted FFPE (TCGA)	same specimen	51	12170	0.92799	0.28061	0.033525	-0.43488	-0.5773	0.45448	0.18991	0.21424	-0.068391	-0.17321
+Capture alone (same frozen tissue)	same specimen	54	12157	0.91943	0.25088	0.031504	-0.23284	-0.56779	0.49579	0.10397	0.30165	0.01948	-0.058367
+Fixation alone (same capture kit)	same specimen	54	12157	0.4095	0.020071	0.00041129	-0.36565	-0.17609	0.28544	0.14784	0.069393	0.020419	-0.15707
+Ribo-depleted, fresh cells (Treehouse)	same RNA	3	12170	0.3698	0.018981	0.0013147	-0.27496	-0.18482	0.49131	0.12651	0.19712	-0.011315	-0.1008
+Caris older assay (Agilent V7), FFPE	against TCGA type	11	12170	1.4683	0.50074	0.1705	-0.34066	-0.60298	0.53575	0.091206	0.38826	-0.041309	-0.03819
+Caris hybrid assay, FFPE	against TCGA type	2	12170	1.5176	0.49219	0.16795	-0.39634	-0.44992	0.44058	0.025042	0.42612	-0.045849	0.031471
+Outside-lab polyA (BostonGene), frozen	against TCGA type	60	12170	0.44354	0.024815	0.00090386	-0.34186	-0.1346	0.30849	0.068749	0.16824	0.031665	-0.057746

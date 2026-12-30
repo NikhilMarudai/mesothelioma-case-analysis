@@ -1,0 +1,97 @@
+universe	table	cohort	histology	n	n_positive	n_negative	patient	median	percentile
+all genes	salmon	TCGA	all	87	246	228	0.13753	0.058578	94.253
+all genes	salmon	TCGA	Epithelioid	57	246	228	0.13753	0.052346	98.246
+all genes	salmon	TCGA	Biphasic	23	246	228	0.13753	0.074035	86.957
+all genes	salmon	TCGA	Sarcomatoid	2	246	228	0.13753	0.11759	50
+all genes	salmon	MESOMICS	all	109	246	228	0.13753	0.041007	96.33
+all genes	salmon	MESOMICS	Epithelioid	71	246	228	0.13753	0.034695	100
+all genes	salmon	MESOMICS	Biphasic	25	246	228	0.13753	0.054486	96
+all genes	salmon	MESOMICS	Sarcomatoid	13	246	228	0.13753	0.094477	76.923
+all genes	salmon	GSE327166	all	79	246	228	0.13753	0.050688	98.734
+all genes	salmon	GSE327166	Epithelioid	40	246	228	0.13753	0.042968	100
+all genes	salmon	GSE327166	Biphasic	23	246	228	0.13753	0.05281	95.652
+all genes	salmon	GSE327166	Sarcomatoid	16	246	228	0.13753	0.059674	100
+all genes	vendor	TCGA	all	87	246	228	0.13955	0.058578	94.253
+all genes	vendor	TCGA	Epithelioid	57	246	228	0.13955	0.052346	98.246
+all genes	vendor	TCGA	Biphasic	23	246	228	0.13955	0.074035	86.957
+all genes	vendor	TCGA	Sarcomatoid	2	246	228	0.13955	0.11759	50
+all genes	vendor	MESOMICS	all	109	246	228	0.13955	0.041007	96.33
+all genes	vendor	MESOMICS	Epithelioid	71	246	228	0.13955	0.034695	100
+all genes	vendor	MESOMICS	Biphasic	25	246	228	0.13955	0.054486	96
+all genes	vendor	MESOMICS	Sarcomatoid	13	246	228	0.13955	0.094477	76.923
+all genes	vendor	GSE327166	all	79	246	228	0.13955	0.050688	100
+all genes	vendor	GSE327166	Epithelioid	40	246	228	0.13955	0.042968	100
+all genes	vendor	GSE327166	Biphasic	23	246	228	0.13955	0.05281	100
+all genes	vendor	GSE327166	Sarcomatoid	16	246	228	0.13955	0.059674	100
+panel removed	salmon	TCGA	all	87	230	216	0.13317	0.052144	94.253
+panel removed	salmon	TCGA	Epithelioid	57	230	216	0.13317	0.048732	98.246
+panel removed	salmon	TCGA	Biphasic	23	230	216	0.13317	0.067492	86.957
+panel removed	salmon	TCGA	Sarcomatoid	2	230	216	0.13317	0.11005	50
+panel removed	salmon	MESOMICS	all	109	230	216	0.13317	0.037238	96.33
+panel removed	salmon	MESOMICS	Epithelioid	71	230	216	0.13317	0.030435	100
+panel removed	salmon	MESOMICS	Biphasic	25	230	216	0.13317	0.052637	96
+panel removed	salmon	MESOMICS	Sarcomatoid	13	230	216	0.13317	0.091184	76.923
+panel removed	salmon	GSE327166	all	79	230	216	0.13317	0.039754	100
+panel removed	salmon	GSE327166	Epithelioid	40	230	216	0.13317	0.03123	100
+panel removed	salmon	GSE327166	Biphasic	23	230	216	0.13317	0.041204	100
+panel removed	salmon	GSE327166	Sarcomatoid	16	230	216	0.13317	0.048259	100
+panel removed	vendor	TCGA	all	87	230	216	0.13601	0.052144	94.253
+panel removed	vendor	TCGA	Epithelioid	57	230	216	0.13601	0.048732	98.246
+panel removed	vendor	TCGA	Biphasic	23	230	216	0.13601	0.067492	86.957
+panel removed	vendor	TCGA	Sarcomatoid	2	230	216	0.13601	0.11005	50
+panel removed	vendor	MESOMICS	all	109	230	216	0.13601	0.037238	96.33
+panel removed	vendor	MESOMICS	Epithelioid	71	230	216	0.13601	0.030435	100
+panel removed	vendor	MESOMICS	Biphasic	25	230	216	0.13601	0.052637	96
+panel removed	vendor	MESOMICS	Sarcomatoid	13	230	216	0.13601	0.091184	76.923
+panel removed	vendor	GSE327166	all	79	230	216	0.13601	0.039754	100
+panel removed	vendor	GSE327166	Epithelioid	40	230	216	0.13601	0.03123	100
+panel removed	vendor	GSE327166	Biphasic	23	230	216	0.13601	0.041204	100
+panel removed	vendor	GSE327166	Sarcomatoid	16	230	216	0.13601	0.048259	100
+assay-robust	salmon	TCGA	all	87	160	155	0.15036	0.075887	93.103
+assay-robust	salmon	TCGA	Epithelioid	57	160	155	0.15036	0.070363	96.491
+assay-robust	salmon	TCGA	Biphasic	23	160	155	0.15036	0.083669	86.957
+assay-robust	salmon	TCGA	Sarcomatoid	2	160	155	0.15036	0.1362	50
+assay-robust	salmon	MESOMICS	all	109	160	155	0.15036	0.061714	95.413
+assay-robust	salmon	MESOMICS	Epithelioid	71	160	155	0.15036	0.05371	100
+assay-robust	salmon	MESOMICS	Biphasic	25	160	155	0.15036	0.079718	96
+assay-robust	salmon	MESOMICS	Sarcomatoid	13	160	155	0.15036	0.10982	69.231
+assay-robust	salmon	GSE327166	all	79	160	155	0.15036	0.075423	97.468
+assay-robust	salmon	GSE327166	Epithelioid	40	160	155	0.15036	0.065212	100
+assay-robust	salmon	GSE327166	Biphasic	23	160	155	0.15036	0.080202	91.304
+assay-robust	salmon	GSE327166	Sarcomatoid	16	160	155	0.15036	0.077621	100
+assay-robust	vendor	TCGA	all	87	160	155	0.16363	0.075887	95.402
+assay-robust	vendor	TCGA	Epithelioid	57	160	155	0.16363	0.070363	98.246
+assay-robust	vendor	TCGA	Biphasic	23	160	155	0.16363	0.083669	91.304
+assay-robust	vendor	TCGA	Sarcomatoid	2	160	155	0.16363	0.1362	50
+assay-robust	vendor	MESOMICS	all	109	160	155	0.16363	0.061714	97.248
+assay-robust	vendor	MESOMICS	Epithelioid	71	160	155	0.16363	0.05371	100
+assay-robust	vendor	MESOMICS	Biphasic	25	160	155	0.16363	0.079718	96
+assay-robust	vendor	MESOMICS	Sarcomatoid	13	160	155	0.16363	0.10982	84.615
+assay-robust	vendor	GSE327166	all	79	160	155	0.16363	0.075423	100
+assay-robust	vendor	GSE327166	Epithelioid	40	160	155	0.16363	0.065212	100
+assay-robust	vendor	GSE327166	Biphasic	23	160	155	0.16363	0.080202	100
+assay-robust	vendor	GSE327166	Sarcomatoid	16	160	155	0.16363	0.077621	100
+strict (level 5, panel removed)	salmon	TCGA	all	87	138	140	0.15487	0.084757	93.103
+strict (level 5, panel removed)	salmon	TCGA	Epithelioid	57	138	140	0.15487	0.080254	96.491
+strict (level 5, panel removed)	salmon	TCGA	Biphasic	23	138	140	0.15487	0.090192	86.957
+strict (level 5, panel removed)	salmon	TCGA	Sarcomatoid	2	138	140	0.15487	0.13667	50
+strict (level 5, panel removed)	salmon	MESOMICS	all	109	138	140	0.15487	0.075155	95.413
+strict (level 5, panel removed)	salmon	MESOMICS	Epithelioid	71	138	140	0.15487	0.072024	100
+strict (level 5, panel removed)	salmon	MESOMICS	Biphasic	25	138	140	0.15487	0.092805	96
+strict (level 5, panel removed)	salmon	MESOMICS	Sarcomatoid	13	138	140	0.15487	0.11897	69.231
+strict (level 5, panel removed)	salmon	GSE327166	all	79	138	140	0.15487	0.082195	97.468
+strict (level 5, panel removed)	salmon	GSE327166	Epithelioid	40	138	140	0.15487	0.077148	100
+strict (level 5, panel removed)	salmon	GSE327166	Biphasic	23	138	140	0.15487	0.088613	91.304
+strict (level 5, panel removed)	salmon	GSE327166	Sarcomatoid	16	138	140	0.15487	0.080629	100
+strict (level 5, panel removed)	vendor	TCGA	all	87	138	140	0.16853	0.084757	94.253
+strict (level 5, panel removed)	vendor	TCGA	Epithelioid	57	138	140	0.16853	0.080254	96.491
+strict (level 5, panel removed)	vendor	TCGA	Biphasic	23	138	140	0.16853	0.090192	91.304
+strict (level 5, panel removed)	vendor	TCGA	Sarcomatoid	2	138	140	0.16853	0.13667	50
+strict (level 5, panel removed)	vendor	MESOMICS	all	109	138	140	0.16853	0.075155	98.165
+strict (level 5, panel removed)	vendor	MESOMICS	Epithelioid	71	138	140	0.16853	0.072024	100
+strict (level 5, panel removed)	vendor	MESOMICS	Biphasic	25	138	140	0.16853	0.092805	100
+strict (level 5, panel removed)	vendor	MESOMICS	Sarcomatoid	13	138	140	0.16853	0.11897	84.615
+strict (level 5, panel removed)	vendor	GSE327166	all	79	138	140	0.16853	0.082195	100
+strict (level 5, panel removed)	vendor	GSE327166	Epithelioid	40	138	140	0.16853	0.077148	100
+strict (level 5, panel removed)	vendor	GSE327166	Biphasic	23	138	140	0.16853	0.088613	100
+strict (level 5, panel removed)	vendor	GSE327166	Sarcomatoid	16	138	140	0.16853	0.080629	100

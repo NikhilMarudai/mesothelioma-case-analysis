@@ -1,0 +1,1447 @@
+cohort	gene	direction	contribution_vs_mean
+Brain - Cerebellum	AASS	positive	-0.0006748243715823575
+Brain - Cerebellum	ABAT	positive	-0.001964772248448448
+Brain - Cerebellum	ACAT2	positive	3.0761754784401496e-05
+Brain - Cerebellum	ADAMTS1	positive	-0.00022790480237488191
+Brain - Cerebellum	ADM	positive	0.001047722305939823
+Brain - Cerebellum	ADRB2	positive	-0.00023750157714438067
+Brain - Cerebellum	AMOT	positive	-0.0004478494892432801
+Brain - Cerebellum	ANXA3	positive	0.00222619136891371
+Brain - Cerebellum	ARHGAP11A	positive	0.002393167810542704
+Brain - Cerebellum	ARHGDIB	positive	0.0015160300359707945
+Brain - Cerebellum	AURKB	positive	0.002764615069644315
+Brain - Cerebellum	AVPI1	positive	-0.00197496417204086
+Brain - Cerebellum	AXL	positive	0.002211647419553733
+Brain - Cerebellum	AZIN1	positive	-0.0006103995115018462
+Brain - Cerebellum	B4GALT4	positive	0.00016016942696690721
+Brain - Cerebellum	BCAT1	positive	0.002680699085613348
+Brain - Cerebellum	BIRC5	positive	0.0015438904402434873
+Brain - Cerebellum	BTG3	positive	0.0011991132877687397
+Brain - Cerebellum	C4BPB	positive	0.0008285587519015004
+Brain - Cerebellum	CAP2	positive	0.00038747908051887426
+Brain - Cerebellum	CAV1	positive	0.002419726326765271
+Brain - Cerebellum	PTRF	positive	0.0004969120703323075
+Brain - Cerebellum	CCBE1	positive	0.001403249334028467
+Brain - Cerebellum	CCDC80	positive	-0.00020127189254945084
+Brain - Cerebellum	CYR61	positive	0.0014286547494066367
+Brain - Cerebellum	CTGF	positive	0.0016183956335121157
+Brain - Cerebellum	CDC25A	positive	-0.00033034479351906734
+Brain - Cerebellum	CDC6	positive	0.00152659392757753
+Brain - Cerebellum	CDCA3	positive	-0.0006829704710960022
+Brain - Cerebellum	CDCA4	positive	0.00019264223461718834
+Brain - Cerebellum	CDCA5	positive	0.0007990616883657926
+Brain - Cerebellum	CDCA8	positive	-0.0004103923102010888
+Brain - Cerebellum	CDH4	positive	0.0009077507421505821
+Brain - Cerebellum	CDK2	positive	3.0129409160054452e-05
+Brain - Cerebellum	CDK6	positive	0.002707294798637347
+Brain - Cerebellum	CDV3	positive	0.000981846770603457
+Brain - Cerebellum	CENPA	positive	0.00037408823200329474
+Brain - Cerebellum	CENPI	positive	0.0009688278901021988
+Brain - Cerebellum	CENPM	positive	0.0004002375834101074
+Brain - Cerebellum	CENPN	positive	0.0011056749225711376
+Brain - Cerebellum	CHRNB1	positive	-0.0014303658022725165
+Brain - Cerebellum	CHST13	positive	-0.0001169839405041625
+Brain - Cerebellum	CKS2	positive	0.0006745639939723327
+Brain - Cerebellum	CLDN1	positive	0.002622039729754822
+Brain - Cerebellum	CLIC3	positive	0.0025660585435994124
+Brain - Cerebellum	CNN3	positive	-0.0006084280810259415
+Brain - Cerebellum	COBL	positive	-0.002671734656468197
+Brain - Cerebellum	COL8A1	positive	0.0024679333814213583
+Brain - Cerebellum	COTL1	positive	6.182108398025944e-05
+Brain - Cerebellum	CPA4	positive	0.0032705659627246387
+Brain - Cerebellum	CRIM1	positive	0.0018824557268790631
+Brain - Cerebellum	CRY1	positive	-0.0009776435320416222
+Brain - Cerebellum	CTH	positive	-0.0014447981612281966
+Brain - Cerebellum	CXCL1	positive	0.0012194971349535667
+Brain - Cerebellum	CYTH3	positive	0.000644137010400821
+Brain - Cerebellum	DAPK1	positive	0.00198868979176933
+Brain - Cerebellum	DCLRE1B	positive	-0.0007761856554850108
+Brain - Cerebellum	DDAH1	positive	-0.0008496121415121063
+Brain - Cerebellum	DHCR7	positive	0.00013033759221830964
+Brain - Cerebellum	DHFR	positive	-0.00044063330976543965
+Brain - Cerebellum	DIAPH3	positive	0.0017613057446144982
+Brain - Cerebellum	DKK1	positive	0.0010158446471124568
+Brain - Cerebellum	DLL1	positive	-0.0009324494183015403
+Brain - Cerebellum	DONSON	positive	-0.0011454383033021238
+Brain - Cerebellum	DUSP14	positive	-0.00096782357646353
+Brain - Cerebellum	DUT	positive	-0.000952200919862021
+Brain - Cerebellum	EBP	positive	-0.0007935937585552644
+Brain - Cerebellum	EIF2AK3	positive	-0.0004618354865817745
+Brain - Cerebellum	EMG1	positive	0.0003300844159090428
+Brain - Cerebellum	EPHA2	positive	0.002958931160325951
+Brain - Cerebellum	EPS8L2	positive	-0.0003528488583855284
+Brain - Cerebellum	ESM1	positive	-8.607339851403243e-05
+Brain - Cerebellum	ETS1	positive	0.0022783784813230393
+Brain - Cerebellum	EXO1	positive	0.0020288995341175013
+Brain - Cerebellum	EXOSC2	positive	0.00013201144828275688
+Brain - Cerebellum	F3	positive	0.00013368530434720502
+Brain - Cerebellum	FAHD2A	positive	-0.0011654873792740614
+Brain - Cerebellum	FAM83D	positive	0.0003919426966907346
+Brain - Cerebellum	FANCA	positive	0.0013973350426007534
+Brain - Cerebellum	FAT4	positive	0.00010619686808883424
+Brain - Cerebellum	FDPS	positive	-0.00020778133280008058
+Brain - Cerebellum	FEN1	positive	0.0001733742914753259
+Brain - Cerebellum	FMR1	positive	0.00034366124843178316
+Brain - Cerebellum	FST	positive	0.0006900378633681138
+Brain - Cerebellum	FSTL1	positive	0.002248286268964417
+Brain - Cerebellum	FSTL3	positive	0.0014392186410133719
+Brain - Cerebellum	GADD45A	positive	0.0004938991294163018
+Brain - Cerebellum	GADD45B	positive	0.0003061668725881594
+Brain - Cerebellum	GINS1	positive	-0.0003753529232519881
+Brain - Cerebellum	GPC6	positive	0.0012203526613865064
+Brain - Cerebellum	GPR176	positive	-0.0018663867086603674
+Brain - Cerebellum	GPRC5A	positive	0.0027063648786015432
+Brain - Cerebellum	GPRC5B	positive	-0.002967635211861078
+Brain - Cerebellum	GRAMD3	positive	0.0010243627146404228
+Brain - Cerebellum	GSG2	positive	4.500812973292085e-06
+Brain - Cerebellum	HEG1	positive	0.0025208644298593307
+Brain - Cerebellum	HEXB	positive	0.00014131064864079883
+Brain - Cerebellum	HPS5	positive	0.0007395468060743265
+Brain - Cerebellum	HSPB11	positive	-0.001065130409010077
+Brain - Cerebellum	IDI1	positive	-0.0008116342072498655
+Brain - Cerebellum	IGFBP7	positive	0.0007930358065337812
+Brain - Cerebellum	IKBIP	positive	0.0013183290363588318
+Brain - Cerebellum	IL6	positive	0.00025487248341320227
+Brain - Cerebellum	ITGB2	positive	0.0026385179127892716
+Brain - Cerebellum	JDP2	positive	0.0009061512796889991
+Brain - Cerebellum	JPH2	positive	0.001358278401096978
+Brain - Cerebellum	KPNA2	positive	0.000961276939411469
+Brain - Cerebellum	KRT8	positive	0.00253957442097971
+Brain - Cerebellum	KRT80	positive	0.0007255980055372645
+Brain - Cerebellum	LCA5	positive	-0.00134972313676758
+Brain - Cerebellum	LHFP	positive	-0.0012280152024815338
+Brain - Cerebellum	LMCD1	positive	-0.0008286331455043647
+Brain - Cerebellum	LMNB2	positive	-0.0003388628610470326
+Brain - Cerebellum	LRP8	positive	-0.0007999172147987321
+Brain - Cerebellum	LRRFIP2	positive	-7.699737896459029e-06
+Brain - Cerebellum	LSM5	positive	-0.0015985325415473388
+Brain - Cerebellum	LYPD6	positive	-0.0007851872814315948
+Brain - Cerebellum	LYRM1	positive	-0.0013835350292694193
+Brain - Cerebellum	MAD2L1	positive	0.0005524840916719635
+Brain - Cerebellum	MAP6D1	positive	-0.003137773381611806
+Brain - Cerebellum	MATN2	positive	-4.828144825895101e-05
+Brain - Cerebellum	MATN3	positive	0.0002619398756853138
+Brain - Cerebellum	MCM10	positive	0.0012938907378178986
+Brain - Cerebellum	MCM2	positive	0.0009235593827592528
+Brain - Cerebellum	MCM5	positive	0.0006731505155179104
+Brain - Cerebellum	MDC1	positive	0.0006660087296429341
+Brain - Cerebellum	METRNL	positive	0.0007115376145959061
+Brain - Cerebellum	MICB	positive	1.8003251893168562e-05
+Brain - Cerebellum	MID1	positive	0.0009976926080135602
+Brain - Cerebellum	MRPL33	positive	-0.00079128755686647
+Brain - Cerebellum	MSRB3	positive	0.00011073487786355816
+Brain - Cerebellum	MVD	positive	-0.0015197497161140115
+Brain - Cerebellum	MXRA7	positive	-0.0005152128966369336
+Brain - Cerebellum	NCAPD3	positive	0.00033730059538688255
+Brain - Cerebellum	NEDD4	positive	0.001331124736051497
+Brain - Cerebellum	NEDD4L	positive	-0.0004356489383735299
+Brain - Cerebellum	NEK2	positive	0.0014533162287561627
+Brain - Cerebellum	NEXN	positive	0.0006523575035173296
+Brain - Cerebellum	NFIB	positive	0.001162957996776674
+Brain - Cerebellum	NNMT	positive	0.0025727167710557705
+Brain - Cerebellum	NOC3L	positive	-9.001625946583947e-06
+Brain - Cerebellum	NTN4	positive	0.001535372372715521
+Brain - Cerebellum	NUAK1	positive	0.00044803547325044095
+Brain - Cerebellum	NUAK2	positive	-0.0015793761888097738
+Brain - Cerebellum	NUDCD1	positive	0.0013858784277596455
+Brain - Cerebellum	NUP107	positive	0.00037907260339520516
+Brain - Cerebellum	NUP37	positive	0.00032152915157964394
+Brain - Cerebellum	OGFRL1	positive	-0.001895325820174592
+Brain - Cerebellum	OLFML3	positive	-0.00046283980022044307
+Brain - Cerebellum	OLR1	positive	0.0017199057046204975
+Brain - Cerebellum	OXCT1	positive	-0.0004839675834339137
+Brain - Cerebellum	PAK2	positive	0.001506656442009889
+Brain - Cerebellum	PCBD1	positive	-0.0016244959089469916
+Brain - Cerebellum	PCNA	positive	-4.392942249138826e-05
+Brain - Cerebellum	PDLIM2	positive	-0.0006728901379078855
+Brain - Cerebellum	PDZD2	positive	0.001003904473852731
+Brain - Cerebellum	PEPD	positive	-0.0006418308087120266
+Brain - Cerebellum	PHLPP1	positive	-0.0004411168681840578
+Brain - Cerebellum	PKMYT1	positive	-0.001043928232193742
+Brain - Cerebellum	PKP2	positive	0.00010891223459338247
+Brain - Cerebellum	PKP4	positive	-0.0004912581565146187
+Brain - Cerebellum	PLCE1	positive	0.00028236091967157295
+Brain - Cerebellum	PLEKHA7	positive	-0.00020435922706832084
+Brain - Cerebellum	PLK2	positive	0.001641011288782873
+Brain - Cerebellum	PLOD2	positive	0.0020731265310203464
+Brain - Cerebellum	PPIH	positive	-0.0014594908977939023
+Brain - Cerebellum	PRPS1	positive	0.00025260347852583995
+Brain - Cerebellum	PRPS2	positive	0.0015735734877863558
+Brain - Cerebellum	PRSS23	positive	0.002766846877730245
+Brain - Cerebellum	PSG2	positive	0.0004499325101234814
+Brain - Cerebellum	PSG6	positive	0.0008449625413330856
+Brain - Cerebellum	PSG7	positive	0.0006229348335844861
+Brain - Cerebellum	PSG9	positive	0.0003153172857404722
+Brain - Cerebellum	PVR	positive	0.0003780682897565369
+Brain - Cerebellum	PXMP2	positive	-0.001724518107998086
+Brain - Cerebellum	QDPR	positive	-0.0018427667397509422
+Brain - Cerebellum	QKI	positive	0.0007803516972454137
+Brain - Cerebellum	RAB11FIP1	positive	0.0018862126038237121
+Brain - Cerebellum	RAB32	positive	0.0006819289606559013
+Brain - Cerebellum	RACGAP1	positive	0.0005604442071784473
+Brain - Cerebellum	RBM24	positive	-0.00016109934700271142
+Brain - Cerebellum	RBMS2	positive	0.0020836160290242174
+Brain - Cerebellum	RCN2	positive	3.834990227656336e-05
+Brain - Cerebellum	RFC4	positive	5.233589961505822e-05
+Brain - Cerebellum	RND3	positive	0.002375462133060993
+Brain - Cerebellum	RNF144B	positive	-0.0008121921592713473
+Brain - Cerebellum	ROR1	positive	0.002151537388439353
+Brain - Cerebellum	RPS24	positive	-0.00020707459357286874
+Brain - Cerebellum	SCD5	positive	-0.003058209423348403
+Brain - Cerebellum	SCML1	positive	0.000988728178868408
+Brain - Cerebellum	SDC2	positive	0.0011396727990801376
+Brain - Cerebellum	SEC14L1	positive	-0.00039428609518096173
+Brain - Cerebellum	SGK1	positive	0.0009776063352401902
+Brain - Cerebellum	SGMS2	positive	0.001310145740043755
+Brain - Cerebellum	SGTB	positive	-0.00016723681923901874
+Brain - Cerebellum	SH3RF1	positive	0.0007704573480644568
+Brain - Cerebellum	SHCBP1	positive	0.0006896658953537921
+Brain - Cerebellum	SKP2	positive	0.0017297628570000208
+Brain - Cerebellum	SLC25A23	positive	-0.0019816595962986504
+Brain - Cerebellum	SLC25A3	positive	-0.00040384567314902774
+Brain - Cerebellum	SLC38A5	positive	-0.0018252842430778239
+Brain - Cerebellum	SLC3A2	positive	-1.0043136386684819e-05
+Brain - Cerebellum	SLC7A1	positive	-0.000422555664269407
+Brain - Cerebellum	SLC7A5	positive	-0.0006991882765204275
+Brain - Cerebellum	SMPD4	positive	-0.0007374637851941266
+Brain - Cerebellum	SNAPC1	positive	0.0014895459133510926
+Brain - Cerebellum	SNX24	positive	0.0008997534298426665
+Brain - Cerebellum	SORT1	positive	-0.0009179426657429957
+Brain - Cerebellum	SPAG1	positive	-0.0005992404710721963
+Brain - Cerebellum	SPATA5	positive	0.0008141635897472521
+Brain - Cerebellum	STK3	positive	0.002310888485774753
+Brain - Cerebellum	STX11	positive	-0.00022905790321927898
+Brain - Cerebellum	STXBP6	positive	0.0010963757222130963
+Brain - Cerebellum	SUSD2	positive	0.0016588657534703122
+Brain - Cerebellum	SUV39H1	positive	-0.0006241251312303154
+Brain - Cerebellum	SYDE2	positive	-4.0879284773950534e-05
+Brain - Cerebellum	TACC3	positive	0.0017674432168508054
+Brain - Cerebellum	TAGLN	positive	0.0003616273035235191
+Brain - Cerebellum	TEAD1	positive	0.0014137760288337703
+Brain - Cerebellum	TEAD4	positive	0.0006455132920538106
+Brain - Cerebellum	FAM46B	positive	-0.00011798825414283087
+Brain - Cerebellum	TGM2	positive	0.0011299644339063425
+Brain - Cerebellum	THBS1	positive	0.002993710169665026
+Brain - Cerebellum	TK1	positive	0.001349983514377605
+Brain - Cerebellum	TMEM139	positive	-0.000549471150755958
+Brain - Cerebellum	TMEM160	positive	-0.0020980483879798977
+Brain - Cerebellum	TNFAIP3	positive	0.00299824817943975
+Brain - Cerebellum	TNFRSF12A	positive	0.0014243399204405052
+Brain - Cerebellum	TNNC1	positive	0.00032338899165125224
+Brain - Cerebellum	TPM1	positive	0.00010790792095471377
+Brain - Cerebellum	TPX2	positive	0.0015999460200017614
+Brain - Cerebellum	TRIP13	positive	0.001657824243030212
+Brain - Cerebellum	TSPAN2	positive	-0.00035124939592394476
+Brain - Cerebellum	TTF2	positive	0.001057728245525076
+Brain - Cerebellum	TUBB6	positive	0.0009907740029471764
+Brain - Cerebellum	TUFT1	positive	0.0001952460107174404
+Brain - Cerebellum	TYMS	positive	0.001985862834860485
+Brain - Cerebellum	UAP1	positive	0.0007448287518776945
+Brain - Cerebellum	UBE2C	positive	0.0021965083213708416
+Brain - Cerebellum	UGCG	positive	0.0008816757843466338
+Brain - Cerebellum	UHRF1	positive	0.0027519681571573787
+Brain - Cerebellum	VKORC1L1	positive	-0.0006414588406977047
+Brain - Cerebellum	WWC1	positive	0.0010740948381552297
+Brain - Cerebellum	WWC2	positive	0.0019651814132642005
+Brain - Cerebellum	YAP1	positive	0.0020105615110114433
+Brain - Cerebellum	ZBED2	positive	-3.2621594856009684e-05
+Brain - Cerebellum	ZDHHC18	positive	-0.001953910782430255
+Brain - Cerebellum	ZNF488	positive	-0.0015195265353054185
+Brain - Cerebellum	ZNF704	positive	-0.0003664256909082683
+Brain - Cerebellum	AASDH	negative	0.0011241210239371512
+Brain - Cerebellum	ABCA1	negative	-0.0016968149520061263
+Brain - Cerebellum	ABCC5	negative	0.0017731370413996458
+Brain - Cerebellum	ABI3BP	negative	-0.0032504067331347265
+Brain - Cerebellum	ABLIM3	negative	0.0022241926394976994
+Brain - Cerebellum	ACADVL	negative	0.0006238535786155684
+Brain - Cerebellum	ACOT11	negative	0.0011528213096361722
+Brain - Cerebellum	ACOX2	negative	0.0011307594556708583
+Brain - Cerebellum	ACSL5	negative	0.0007671960027577717
+Brain - Cerebellum	ADAM28	negative	-0.0007097954313597289
+Brain - Cerebellum	AGL	negative	0.0012476674061429101
+Brain - Cerebellum	AGPAT4	negative	0.001012102457316871
+Brain - Cerebellum	ALDH3A2	negative	0.0009580807284180206
+Brain - Cerebellum	ANKRD12	negative	-0.0009132415008993287
+Brain - Cerebellum	ANKRD22	negative	6.63445662488456e-05
+Brain - Cerebellum	ANKRD29	negative	0.00036022436150212085
+Brain - Cerebellum	ANKRD42	negative	0.00012394389308801722
+Brain - Cerebellum	ANTXR2	negative	-0.001065090657921851
+Brain - Cerebellum	APBB3	negative	0.0022152883957351215
+Brain - Cerebellum	ARAP3	negative	0.001959768400619735
+Brain - Cerebellum	ARHGEF2	negative	0.0002817159622561834
+Brain - Cerebellum	ASF1A	negative	0.0006116499945302497
+Brain - Cerebellum	ATP7A	negative	-0.0015930248606485851
+Brain - Cerebellum	ATXN1	negative	0.0008144202955700112
+Brain - Cerebellum	BCL11B	negative	-0.0011123149507340914
+Brain - Cerebellum	BHLHE41	negative	0.0009517205543018945
+Brain - Cerebellum	BMF	negative	-6.574829992545876e-05
+Brain - Cerebellum	CA2	negative	0.00038085517629130646
+Brain - Cerebellum	CASP1	negative	-0.0016027638772639038
+Brain - Cerebellum	CBR3	negative	0.0007357528919711706
+Brain - Cerebellum	CCNG2	negative	0.0020641547583006635
+Brain - Cerebellum	CDC42EP4	negative	0.0021351899529601526
+Brain - Cerebellum	CDK1	negative	-0.00042609191469225653
+Brain - Cerebellum	CEBPB	negative	-0.0002390630445899088
+Brain - Cerebellum	CELSR3	negative	0.0026605800860404357
+Brain - Cerebellum	CLCN3	negative	-0.0007811486347250246
+Brain - Cerebellum	CLDN4	negative	0.0009796655693246259
+Brain - Cerebellum	COL6A1	negative	0.00012330787567640502
+Brain - Cerebellum	COL6A2	negative	-0.0019392170880070015
+Brain - Cerebellum	CPE	negative	0.0019196198015116862
+Brain - Cerebellum	CRABP2	negative	-0.000392979258200173
+Brain - Cerebellum	CROT	negative	0.0019250259495103936
+Brain - Cerebellum	CSRNP2	negative	0.0010946257164736143
+Brain - Cerebellum	CSTA	negative	-0.0014697567360604064
+Brain - Cerebellum	CTNNBIP1	negative	0.002763058391486525
+Brain - Cerebellum	CTSB	negative	-0.00014970259825832988
+Brain - Cerebellum	CTSK	negative	0.0015349087696624783
+Brain - Cerebellum	CXXC5	negative	0.003049822741947383
+Brain - Cerebellum	CYP1B1	negative	0.0003379240010074515
+Brain - Cerebellum	CYP27C1	negative	-0.00019422381707121615
+Brain - Cerebellum	DDR1	negative	-0.0006521563534323311
+Brain - Cerebellum	DEDD2	negative	0.001970222936823119
+Brain - Cerebellum	DHX32	negative	0.0006043357942967047
+Brain - Cerebellum	DIAPH2	negative	-0.001363144317438834
+Brain - Cerebellum	DSC2	negative	-0.0011916183717445448
+Brain - Cerebellum	DSG3	negative	0.00014258715346591327
+Brain - Cerebellum	DUSP6	negative	-0.0009313679971302893
+Brain - Cerebellum	DYNC2LI1	negative	0.00012318862241172742
+Brain - Cerebellum	ELN	negative	0.0032162605483487725
+Brain - Cerebellum	EPS8L3	negative	-0.00041265604687193923
+Brain - Cerebellum	ERAP2	negative	0.00014620450249446036
+Brain - Cerebellum	FAM102A	negative	0.00014020208817236554
+Brain - Cerebellum	FAM117B	negative	0.0005428011097231797
+Brain - Cerebellum	FAM83B	negative	-8.745239409673899e-07
+Brain - Cerebellum	FAM89B	negative	0.0027263681370541205
+Brain - Cerebellum	FERMT1	negative	0.00026394722581925403
+Brain - Cerebellum	FKBP2	negative	0.0003413425945948701
+Brain - Cerebellum	FOS	negative	-0.0006578805101368451
+Brain - Cerebellum	FTH1	negative	0.00025309517873361233
+Brain - Cerebellum	FXYD3	negative	0.0011116789333224784
+Brain - Cerebellum	GDPD1	negative	0.0020827582675903332
+Brain - Cerebellum	GOLGA5	negative	-0.0008060725670425954
+Brain - Cerebellum	GOLPH3L	negative	-4.782055913562673e-05
+Brain - Cerebellum	GPNMB	negative	-0.002489213144699049
+Brain - Cerebellum	GPRC5C	negative	0.002495374563374047
+Brain - Cerebellum	GRB10	negative	0.0012574859249346818
+Brain - Cerebellum	GSN	negative	0.0002937207909003723
+Brain - Cerebellum	HAS3	negative	0.0009450026203917356
+Brain - Cerebellum	HBP1	negative	0.0008781015389077294
+Brain - Cerebellum	HDAC1	negative	-0.0012567704053466167
+Brain - Cerebellum	HDHD2	negative	0.001136920874345857
+Brain - Cerebellum	HEY1	negative	0.002270144897486714
+Brain - Cerebellum	HOXA5	negative	-5.791733554497785e-05
+Brain - Cerebellum	IFI44	negative	-0.0004416743412767669
+Brain - Cerebellum	IGSF3	negative	0.0002460194850294224
+Brain - Cerebellum	IGSF9	negative	-6.240920851449224e-05
+Brain - Cerebellum	INTS3	negative	0.0010796793073007173
+Brain - Cerebellum	IRAK2	negative	0.001040723240839441
+Brain - Cerebellum	IRF9	negative	0.00016834585863622614
+Brain - Cerebellum	IRX5	negative	1.2124081908866294e-05
+Brain - Cerebellum	ITGA2	negative	-0.00027376574461102456
+Brain - Cerebellum	KCNMA1	negative	-0.0006985061223036045
+Brain - Cerebellum	KCNMB3	negative	0.0003058051217210121
+Brain - Cerebellum	KCNN4	negative	-4.646902213595018e-05
+Brain - Cerebellum	KIFAP3	negative	0.0017410976642896578
+Brain - Cerebellum	KLF10	negative	-0.0016728847968941998
+Brain - Cerebellum	KLF13	negative	0.0017741705696935157
+Brain - Cerebellum	KLHL3	negative	0.003091004869349304
+Brain - Cerebellum	KLK11	negative	-0.0010217222206675132
+Brain - Cerebellum	KRCC1	negative	0.0006065618552373492
+Brain - Cerebellum	KRIT1	negative	0.00047355471403385087
+Brain - Cerebellum	KRTDAP	negative	0.0008613265796764452
+Brain - Cerebellum	LMTK3	negative	0.0020816849882082373
+Brain - Cerebellum	LRP10	negative	-0.000332517853008744
+Brain - Cerebellum	LTBP4	negative	-0.0001381350315846249
+Brain - Cerebellum	LXN	negative	0.0005943582711520311
+Brain - Cerebellum	LYPD3	negative	0.00015017961131703943
+Brain - Cerebellum	MALL	negative	-0.002157848073248853
+Brain - Cerebellum	MANSC1	negative	0.0020207863210463246
+Brain - Cerebellum	MAPK13	negative	0.0019355599878902283
+Brain - Cerebellum	MARCKSL1	negative	0.0029949264891075663
+Brain - Cerebellum	MFSD1	negative	-0.0010182241249036433
+Brain - Cerebellum	MFSD5	negative	0.001197660537154865
+Brain - Cerebellum	MGST2	negative	0.0019816314991439204
+Brain - Cerebellum	MGST3	negative	0.001091008367445067
+Brain - Cerebellum	MLLT11	negative	0.003299101816211321
+Brain - Cerebellum	MLPH	negative	-0.0004760590325920763
+Brain - Cerebellum	MMP13	negative	-4.106287413724238e-05
+Brain - Cerebellum	MSX2	negative	0.0005453849304578562
+Brain - Cerebellum	MTMR11	negative	0.0012967202490135371
+Brain - Cerebellum	MTMR9	negative	0.0006046935540907365
+Brain - Cerebellum	MTSS1	negative	0.0008591800209122528
+Brain - Cerebellum	MYO1A	negative	-8.653811906754764e-05
+Brain - Cerebellum	NAGK	negative	0.0007388534768527833
+Brain - Cerebellum	NAPEPLD	negative	0.0023574780383187775
+Brain - Cerebellum	NCOA3	negative	-0.0018760128577279928
+Brain - Cerebellum	NFIL3	negative	0.001371293290525121
+Brain - Cerebellum	NPAS2	negative	-0.0007368261713532677
+Brain - Cerebellum	NRIP1	negative	0.0004019630041392013
+Brain - Cerebellum	OAS1	negative	-0.00035915108212002404
+Brain - Cerebellum	OAS2	negative	-0.0007893771099877631
+Brain - Cerebellum	OASL	negative	-0.00027197694564086384
+Brain - Cerebellum	OFD1	negative	0.0004055803531677485
+Brain - Cerebellum	OSBPL7	negative	0.002135388708401281
+Brain - Cerebellum	OTUB2	negative	0.0002847767960495687
+Brain - Cerebellum	OVOL1	negative	0.00048619556008965296
+Brain - Cerebellum	PAG1	negative	0.0005229255656102839
+Brain - Cerebellum	PAK1	negative	0.0003564877592088963
+Brain - Cerebellum	PCDHB2	negative	-0.00025400945376280617
+Brain - Cerebellum	PCDHB9	negative	-0.00042080501995822643
+Brain - Cerebellum	PCGF3	negative	0.0011044044841771604
+Brain - Cerebellum	PCMTD2	negative	0.0011365233634635986
+Brain - Cerebellum	PERP	negative	8.292077003900077e-05
+Brain - Cerebellum	PHF21A	negative	-0.0004818626914730415
+Brain - Cerebellum	PIK3C2B	negative	-0.0007111469683594062
+Brain - Cerebellum	PIK3R1	negative	-0.0016098395709680953
+Brain - Cerebellum	PIK3R2	negative	-0.00113584759496376
+Brain - Cerebellum	PIK3R3	negative	0.003304706719651157
+Brain - Cerebellum	TMEM55A	negative	0.0004149218589008097
+Brain - Cerebellum	PJA2	negative	0.0004273639495154821
+Brain - Cerebellum	PKIA	negative	0.0022178324653815726
+Brain - Cerebellum	PLA2G4C	negative	0.0021324868789607994
+Brain - Cerebellum	PNRC1	negative	0.0009528733358604427
+Brain - Cerebellum	PPP1R11	negative	0.0012485419300838783
+Brain - Cerebellum	PRRX2	negative	-0.0007397280007937498
+Brain - Cerebellum	PTPRE	negative	-0.0012424600135853318
+Brain - Cerebellum	PYGB	negative	0.0004184199546646793
+Brain - Cerebellum	RAC2	negative	-0.0026334698438704456
+Brain - Cerebellum	RALGPS1	negative	0.0026612558545402744
+Brain - Cerebellum	RAPGEFL1	negative	0.002444811179150841
+Brain - Cerebellum	RBM23	negative	-0.0002800464165506992
+Brain - Cerebellum	RBM45	negative	0.0006455576727868503
+Brain - Cerebellum	RBM47	negative	-0.0003937345288764625
+Brain - Cerebellum	RBP1	negative	0.0016129799069379328
+Brain - Cerebellum	REEP6	negative	0.002067851609505662
+Brain - Cerebellum	RGL2	negative	0.0014733740850889536
+Brain - Cerebellum	RGS17	negative	0.001690375275713548
+Brain - Cerebellum	RHOC	negative	-0.0003776750892332427
+Brain - Cerebellum	S100A14	negative	0.0010223979891673515
+Brain - Cerebellum	SAMD9	negative	-0.0005813199142139716
+Brain - Cerebellum	SEC14L2	negative	0.0011329855166115025
+Brain - Cerebellum	SECISBP2	negative	0.0013346825382691686
+Brain - Cerebellum	SH3PXD2A	negative	8.904243762577261e-05
+Brain - Cerebellum	SH3TC1	negative	-0.0023573587850541002
+Brain - Cerebellum	SHROOM2	negative	-0.0018297028399449466
+Brain - Cerebellum	SLC14A1	negative	0.000824040058920653
+Brain - Cerebellum	SLC1A2	negative	0.0015674649109194013
+Brain - Cerebellum	SLC30A9	negative	-2.321463552386202e-05
+Brain - Cerebellum	SLC35C1	negative	0.00040689213907919966
+Brain - Cerebellum	SLC37A2	negative	0.0001293102899984989
+Brain - Cerebellum	SLC39A11	negative	-0.0008283331764490386
+Brain - Cerebellum	SLFN5	negative	-0.0011043249820007074
+Brain - Cerebellum	SLITRK6	negative	-1.2640846055801818e-05
+Brain - Cerebellum	SLK	negative	-0.00017494453928170746
+Brain - Cerebellum	SMOC1	negative	-0.00041345106863645493
+Brain - Cerebellum	SNCG	negative	0.003049504733241577
+Brain - Cerebellum	SP1	negative	0.00038816937652485156
+Brain - Cerebellum	SPIRE2	negative	0.00287428193634229
+Brain - Cerebellum	SPRY4	negative	0.00037584653917485656
+Brain - Cerebellum	SQSTM1	negative	0.0002483250481465184
+Brain - Cerebellum	SRD5A3	negative	0.0003460332230055132
+Brain - Cerebellum	SSPN	negative	0.0014536972964171867
+Brain - Cerebellum	STMN3	negative	0.0013976482620188207
+Brain - Cerebellum	STX1A	negative	0.0021536742089851455
+Brain - Cerebellum	TBX3	negative	-0.0007508583054969712
+Brain - Cerebellum	TCF25	negative	0.0001204457973241476
+Brain - Cerebellum	TDO2	negative	0.00011503964932543994
+Brain - Cerebellum	TET2	negative	-0.0027344773590521816
+Brain - Cerebellum	TFF1	negative	0.00020372432715718027
+Brain - Cerebellum	TLR3	negative	-0.0001520876635518774
+Brain - Cerebellum	TMC4	negative	-0.0009340710711296432
+Brain - Cerebellum	TMC7	negative	0.0013868359660214056
+Brain - Cerebellum	TMEM140	negative	0.0013042332046882116
+Brain - Cerebellum	TMEM144	negative	0.001995345624581819
+Brain - Cerebellum	TMEM45B	negative	0.00025746779843845017
+Brain - Cerebellum	TP53INP1	negative	0.0013130181951861112
+Brain - Cerebellum	TP63	negative	-0.0005699511029813952
+Brain - Cerebellum	TPD52L1	negative	-0.000569354836658008
+Brain - Cerebellum	TRAPPC6B	negative	0.00014238839802478478
+Brain - Cerebellum	TRIB1	negative	0.0001111837937675385
+Brain - Cerebellum	TRIB2	negative	0.0011873252542161596
+Brain - Cerebellum	TRIM13	negative	0.0011994493361250258
+Brain - Cerebellum	TRIM31	negative	7.556681871722923e-05
+Brain - Cerebellum	TRIM38	negative	-0.00013698225002607676
+Brain - Cerebellum	TRIOBP	negative	-0.0014099313482805902
+Brain - Cerebellum	TRIP11	negative	-0.0010435058170152462
+Brain - Cerebellum	TSC22D1	negative	0.0015991465282353577
+Brain - Cerebellum	TSPAN1	negative	0.0020587486103019557
+Brain - Cerebellum	TTC17	negative	-0.00011738496353076048
+Brain - Cerebellum	TTLL3	negative	0.0011072665625294158
+Brain - Cerebellum	TUBB3	negative	0.00024864305685232374
+Brain - Cerebellum	UBC	negative	-4.102312304901692e-05
+Brain - Cerebellum	ULK1	negative	0.001116210557380219
+Brain - Cerebellum	VAMP8	negative	-0.0009938964589094588
+Brain - Cerebellum	VGF	negative	0.001071013570067494
+Brain - Cerebellum	VPS52	negative	0.0005839832371251005
+Brain - Cerebellum	VSNL1	negative	0.003771941010657108
+Brain - Cerebellum	WDR13	negative	0.0004479550132164419
+Brain - Cerebellum	ZCWPW1	negative	0.0021945780787694844
+Brain - Cerebellum	ZNF292	negative	0.0006564097198724915
+Brain - Cerebellum	ZNF467	negative	0.0011828731323348706
+Brain - Cerebellum	ZNF75D	negative	0.0009441280964507682
+Brain - Cerebellum	ZSWIM7	negative	0.0016377050838143744
+Brain - Cerebellar Hemisphere	AASS	positive	-0.0004712834741455448
+Brain - Cerebellar Hemisphere	ABAT	positive	-0.0020185774217200752
+Brain - Cerebellar Hemisphere	ACAT2	positive	-0.00010514915818182845
+Brain - Cerebellar Hemisphere	ADAMTS1	positive	3.779814972198612e-05
+Brain - Cerebellar Hemisphere	ADM	positive	0.0011411482722036138
+Brain - Cerebellar Hemisphere	ADRB2	positive	-0.00020331151716131471
+Brain - Cerebellar Hemisphere	AMOT	positive	-0.00037064752787081926
+Brain - Cerebellar Hemisphere	ANXA3	positive	0.002264721055730529
+Brain - Cerebellar Hemisphere	ARHGAP11A	positive	0.00232946828809012
+Brain - Cerebellar Hemisphere	ARHGDIB	positive	0.0012812748226654887
+Brain - Cerebellar Hemisphere	AURKB	positive	0.002762953612513678
+Brain - Cerebellar Hemisphere	AVPI1	positive	-0.0020212245940886644
+Brain - Cerebellar Hemisphere	AXL	positive	0.002448721233481644
+Brain - Cerebellar Hemisphere	AZIN1	positive	-0.0007951498247485102
+Brain - Cerebellar Hemisphere	B4GALT4	positive	5.31604287134709e-05
+Brain - Cerebellar Hemisphere	BCAT1	positive	0.002655851622256661
+Brain - Cerebellar Hemisphere	BIRC5	positive	0.0015072391918989933
+Brain - Cerebellar Hemisphere	BTG3	positive	0.0012080219217117435
+Brain - Cerebellar Hemisphere	C4BPB	positive	0.0008474857243635678
+Brain - Cerebellar Hemisphere	CAP2	positive	-2.7773611736017273e-05
+Brain - Cerebellar Hemisphere	CAV1	positive	0.00237420984074611
+Brain - Cerebellar Hemisphere	PTRF	positive	0.0005213627678070513
+Brain - Cerebellar Hemisphere	CCBE1	positive	0.0014112032500680452
+Brain - Cerebellar Hemisphere	CCDC80	positive	9.612273436762284e-05
+Brain - Cerebellar Hemisphere	CYR61	positive	0.0016541789564898598
+Brain - Cerebellar Hemisphere	CTGF	positive	0.0017672696317774551
+Brain - Cerebellar Hemisphere	CDC25A	positive	-0.0003811928210768385
+Brain - Cerebellar Hemisphere	CDC6	positive	0.0014603712220944637
+Brain - Cerebellar Hemisphere	CDCA3	positive	-0.0005155910641181598
+Brain - Cerebellar Hemisphere	CDCA4	positive	0.00010441142162009016
+Brain - Cerebellar Hemisphere	CDCA5	positive	0.0007866875524226921
+Brain - Cerebellar Hemisphere	CDCA8	positive	-0.0004428155221161271
+Brain - Cerebellar Hemisphere	CDH4	positive	0.0010120877701678078
+Brain - Cerebellar Hemisphere	CDK2	positive	6.249062640603909e-05
+Brain - Cerebellar Hemisphere	CDK6	positive	0.002671647863931521
+Brain - Cerebellar Hemisphere	CDV3	positive	0.000874781977147872
+Brain - Cerebellar Hemisphere	CENPA	positive	0.00034838524221366795
+Brain - Cerebellar Hemisphere	CENPI	positive	0.0009739424502991217
+Brain - Cerebellar Hemisphere	CENPM	positive	0.0002860682008809788
+Brain - Cerebellar Hemisphere	CENPN	positive	0.001021461364128714
+Brain - Cerebellar Hemisphere	CHRNB1	positive	-0.0014616731101445891
+Brain - Cerebellar Hemisphere	CHST13	positive	-9.859632166286169e-05
+Brain - Cerebellar Hemisphere	CKS2	positive	0.0004927646269726209
+Brain - Cerebellar Hemisphere	CLDN1	positive	0.0025478383103645563
+Brain - Cerebellar Hemisphere	CLIC3	positive	0.002601562890566415
+Brain - Cerebellar Hemisphere	CNN3	positive	-0.0006098477589472693
+Brain - Cerebellar Hemisphere	COBL	positive	-0.002696210151810562
+Brain - Cerebellar Hemisphere	COL8A1	positive	0.0026377553783599127
+Brain - Cerebellar Hemisphere	COTL1	positive	8.319064640303914e-05
+Brain - Cerebellar Hemisphere	CPA4	positive	0.0033297088770017826
+Brain - Cerebellar Hemisphere	CRIM1	positive	0.0018546697162092353
+Brain - Cerebellar Hemisphere	CRY1	positive	-0.0009334971282085464
+Brain - Cerebellar Hemisphere	CTH	positive	-0.001509061835169169
+Brain - Cerebellar Hemisphere	CXCL1	positive	0.0013726673637843212
+Brain - Cerebellar Hemisphere	CYTH3	positive	0.0007724101801396457
+Brain - Cerebellar Hemisphere	DAPK1	positive	0.0022385531059230003
+Brain - Cerebellar Hemisphere	DCLRE1B	positive	-0.0009622254578479895
+Brain - Cerebellar Hemisphere	DDAH1	positive	-0.0009578858310142367
+Brain - Cerebellar Hemisphere	DHCR7	positive	0.00021602662378421002
+Brain - Cerebellar Hemisphere	DHFR	positive	-0.0005628062040693892
+Brain - Cerebellar Hemisphere	DIAPH3	positive	0.0017769036033483865
+Brain - Cerebellar Hemisphere	DKK1	positive	0.0009975500202747364
+Brain - Cerebellar Hemisphere	DLL1	positive	-0.0008287385364417558
+Brain - Cerebellar Hemisphere	DONSON	positive	-0.0011994728568492498
+Brain - Cerebellar Hemisphere	DUSP14	positive	-0.0010615161198042518
+Brain - Cerebellar Hemisphere	DUT	positive	-0.0010088764463108315
+Brain - Cerebellar Hemisphere	EBP	positive	-0.000839587603526138
+Brain - Cerebellar Hemisphere	EIF2AK3	positive	-0.00046802875402023004
+Brain - Cerebellar Hemisphere	EMG1	positive	0.0002707059218894945
+Brain - Cerebellar Hemisphere	EPHA2	positive	0.0031002294100329394
+Brain - Cerebellar Hemisphere	EPS8L2	positive	-0.00030342670821599006
+Brain - Cerebellar Hemisphere	ESM1	positive	-3.892645269876185e-05
+Brain - Cerebellar Hemisphere	ETS1	positive	0.002248968210324007
+Brain - Cerebellar Hemisphere	EXO1	positive	0.001986290598076955
+Brain - Cerebellar Hemisphere	EXOSC2	positive	8.583781877162816e-05
+Brain - Cerebellar Hemisphere	F3	positive	0.0004055381276141912
+Brain - Cerebellar Hemisphere	FAHD2A	positive	-0.0011212293850366888
+Brain - Cerebellar Hemisphere	FAM83D	positive	0.0003422663683780767
+Brain - Cerebellar Hemisphere	FANCA	positive	0.001430341004404895
+Brain - Cerebellar Hemisphere	FAT4	positive	0.00020830208802013022
+Brain - Cerebellar Hemisphere	FDPS	positive	-0.00024119645941997656
+Brain - Cerebellar Hemisphere	FEN1	positive	5.26830697617571e-05
+Brain - Cerebellar Hemisphere	FMR1	positive	0.0002592927033167248
+Brain - Cerebellar Hemisphere	FST	positive	0.0007067516261449672
+Brain - Cerebellar Hemisphere	FSTL1	positive	0.0023712588944991586
+Brain - Cerebellar Hemisphere	FSTL3	positive	0.0016505336699495074
+Brain - Cerebellar Hemisphere	GADD45A	positive	0.0005901892493903695
+Brain - Cerebellar Hemisphere	GADD45B	positive	0.0003193531386958617
+Brain - Cerebellar Hemisphere	GINS1	positive	-0.0006320666483360828
+Brain - Cerebellar Hemisphere	GPC6	positive	0.0013458484699517294
+Brain - Cerebellar Hemisphere	GPR176	positive	-0.001906701841945931
+Brain - Cerebellar Hemisphere	GPRC5A	positive	0.0027681611647141814
+Brain - Cerebellar Hemisphere	GPRC5B	positive	-0.002896266948846562
+Brain - Cerebellar Hemisphere	GRAMD3	positive	0.0011282161842390303
+Brain - Cerebellar Hemisphere	GSG2	positive	1.3756617062996084e-05
+Brain - Cerebellar Hemisphere	HEG1	positive	0.0026233044210035163
+Brain - Cerebellar Hemisphere	HEXB	positive	8.201894715792936e-06
+Brain - Cerebellar Hemisphere	HPS5	positive	0.0006355817460714223
+Brain - Cerebellar Hemisphere	HSPB11	positive	-0.001172523774211646
+Brain - Cerebellar Hemisphere	IDI1	positive	-0.0009091518216711943
+Brain - Cerebellar Hemisphere	IGFBP7	positive	0.0008404121326245506
+Brain - Cerebellar Hemisphere	IKBIP	positive	0.0012125785298871834
+Brain - Cerebellar Hemisphere	IL6	positive	0.00031813804318241135
+Brain - Cerebellar Hemisphere	ITGB2	positive	0.002416130635960161
+Brain - Cerebellar Hemisphere	JDP2	positive	0.0008804668883000881
+Brain - Cerebellar Hemisphere	JPH2	positive	0.0014015258822287766
+Brain - Cerebellar Hemisphere	KPNA2	positive	0.0009143593738716971
+Brain - Cerebellar Hemisphere	KRT8	positive	0.0024611325662261766
+Brain - Cerebellar Hemisphere	KRT80	positive	0.0007605196026151631
+Brain - Cerebellar Hemisphere	LCA5	positive	-0.0014950014442278103
+Brain - Cerebellar Hemisphere	LHFP	positive	-0.0013421597871430405
+Brain - Cerebellar Hemisphere	LMCD1	positive	-0.0006826666972176399
+Brain - Cerebellar Hemisphere	LMNB2	positive	-0.0003026889716542513
+Brain - Cerebellar Hemisphere	LRP8	positive	-0.0005842005643597903
+Brain - Cerebellar Hemisphere	LRRFIP2	positive	-4.573966682775367e-05
+Brain - Cerebellar Hemisphere	LSM5	positive	-0.001721052605997989
+Brain - Cerebellar Hemisphere	LYPD6	positive	-0.0007475007221139049
+Brain - Cerebellar Hemisphere	LYRM1	positive	-0.0014704391563487706
+Brain - Cerebellar Hemisphere	MAD2L1	positive	0.0003489927899703932
+Brain - Cerebellar Hemisphere	MAP6D1	positive	-0.003185589869852855
+Brain - Cerebellar Hemisphere	MATN2	positive	0.0002391568348081118
+Brain - Cerebellar Hemisphere	MATN3	positive	0.00022323040432823974
+Brain - Cerebellar Hemisphere	MCM10	positive	0.0012913427569197953
+Brain - Cerebellar Hemisphere	MCM2	positive	0.000844231004238253
+Brain - Cerebellar Hemisphere	MCM5	positive	0.0006424817527370897
+Brain - Cerebellar Hemisphere	MDC1	positive	0.0007820007554422391
+Brain - Cerebellar Hemisphere	METRNL	positive	0.0008916631255311703
+Brain - Cerebellar Hemisphere	MICB	positive	3.2460408716470415e-05
+Brain - Cerebellar Hemisphere	MID1	positive	0.0009819707599415647
+Brain - Cerebellar Hemisphere	MRPL33	positive	-0.0008101215373249566
+Brain - Cerebellar Hemisphere	MSRB3	positive	-1.2150955134507557e-06
+Brain - Cerebellar Hemisphere	MVD	positive	-0.0015408279035922388
+Brain - Cerebellar Hemisphere	MXRA7	positive	-0.000572830742055359
+Brain - Cerebellar Hemisphere	NCAPD3	positive	0.000405928694029229
+Brain - Cerebellar Hemisphere	NEDD4	positive	0.0013380371416509744
+Brain - Cerebellar Hemisphere	NEDD4L	positive	-0.0004953250068045346
+Brain - Cerebellar Hemisphere	NEK2	positive	0.0014565523504807612
+Brain - Cerebellar Hemisphere	NEXN	positive	0.0007679837607692177
+Brain - Cerebellar Hemisphere	NFIB	positive	0.0011237897648686025
+Brain - Cerebellar Hemisphere	NNMT	positive	0.0026156666777761113
+Brain - Cerebellar Hemisphere	NOC3L	positive	-2.573398712415384e-05
+Brain - Cerebellar Hemisphere	NTN4	positive	0.0014920504979808581
+Brain - Cerebellar Hemisphere	NUAK1	positive	0.00030872105295316814
+Brain - Cerebellar Hemisphere	NUAK2	positive	-0.0016155996739377983
+Brain - Cerebellar Hemisphere	NUDCD1	positive	0.0013041880523477032
+Brain - Cerebellar Hemisphere	NUP107	positive	0.0002754795114066222
+Brain - Cerebellar Hemisphere	NUP37	positive	0.00022492285879340318
+Brain - Cerebellar Hemisphere	OGFRL1	positive	-0.0020670510534530934
+Brain - Cerebellar Hemisphere	OLFML3	positive	-0.0005019646358601763
+Brain - Cerebellar Hemisphere	OLR1	positive	0.0014656221705633043
+Brain - Cerebellar Hemisphere	OXCT1	positive	-0.0005731779122020583
+Brain - Cerebellar Hemisphere	PAK2	positive	0.0013378635565776248
+Brain - Cerebellar Hemisphere	PCBD1	positive	-0.0016683695362362315
+Brain - Cerebellar Hemisphere	PCNA	positive	-0.00014763410488426705
+Brain - Cerebellar Hemisphere	PDLIM2	positive	-0.0007121327634188213
+Brain - Cerebellar Hemisphere	PDZD2	positive	0.0010319198647980577
+Brain - Cerebellar Hemisphere	PEPD	positive	-0.000642525149005427
+Brain - Cerebellar Hemisphere	PHLPP1	positive	-0.000308026712659767
+Brain - Cerebellar Hemisphere	PKMYT1	positive	-0.0010386028901220366
+Brain - Cerebellar Hemisphere	PKP2	positive	0.0001094019924789061
+Brain - Cerebellar Hemisphere	PKP4	positive	-0.0005404137296072258
+Brain - Cerebellar Hemisphere	PLCE1	positive	0.0001968888694473605
+Brain - Cerebellar Hemisphere	PLEKHA7	positive	1.1890577524482396e-05
+Brain - Cerebellar Hemisphere	PLK2	positive	0.0016771789787087491
+Brain - Cerebellar Hemisphere	PLOD2	positive	0.002096560515922611
+Brain - Cerebellar Hemisphere	PPIH	positive	-0.0015691656668166438
+Brain - Cerebellar Hemisphere	PRPS1	positive	0.00020157566642781366
+Brain - Cerebellar Hemisphere	PRPS2	positive	0.0013205484455109508
+Brain - Cerebellar Hemisphere	PRSS23	positive	0.0027794441944819386
+Brain - Cerebellar Hemisphere	PSG2	positive	0.000470068378632094
+Brain - Cerebellar Hemisphere	PSG6	positive	0.000856989507129486
+Brain - Cerebellar Hemisphere	PSG7	positive	0.0006290723058207934
+Brain - Cerebellar Hemisphere	PSG9	positive	0.0003236493692612774
+Brain - Cerebellar Hemisphere	PVR	positive	0.0003833192382253776
+Brain - Cerebellar Hemisphere	PXMP2	positive	-0.0016979657912424245
+Brain - Cerebellar Hemisphere	QDPR	positive	-0.0018616131191432396
+Brain - Cerebellar Hemisphere	QKI	positive	0.0009283763685447184
+Brain - Cerebellar Hemisphere	RAB11FIP1	positive	0.001821558363467702
+Brain - Cerebellar Hemisphere	RAB32	positive	0.0006043798291367405
+Brain - Cerebellar Hemisphere	RACGAP1	positive	0.000580945844234476
+Brain - Cerebellar Hemisphere	RBM24	positive	-0.00028563423819760373
+Brain - Cerebellar Hemisphere	RBMS2	positive	0.002101377501708077
+Brain - Cerebellar Hemisphere	RCN2	positive	-6.218685252767651e-05
+Brain - Cerebellar Hemisphere	RFC4	positive	5.945288762241086e-06
+Brain - Cerebellar Hemisphere	RND3	positive	0.002475106164630861
+Brain - Cerebellar Hemisphere	RNF144B	positive	-0.0007754479189232724
+Brain - Cerebellar Hemisphere	ROR1	positive	0.002122815258266815
+Brain - Cerebellar Hemisphere	RPS24	positive	-0.00022878512667544274
+Brain - Cerebellar Hemisphere	SCD5	positive	-0.0030905520421936716
+Brain - Cerebellar Hemisphere	SCML1	positive	0.0009259895737861542
+Brain - Cerebellar Hemisphere	SDC2	positive	0.0010170349447582861
+Brain - Cerebellar Hemisphere	SEC14L1	positive	-0.0004380853288673373
+Brain - Cerebellar Hemisphere	SGK1	positive	0.0010033651202319646
+Brain - Cerebellar Hemisphere	SGMS2	positive	0.0012202596693829258
+Brain - Cerebellar Hemisphere	SGTB	positive	-0.00045444572203058445
+Brain - Cerebellar Hemisphere	SH3RF1	positive	0.0008163705999655607
+Brain - Cerebellar Hemisphere	SHCBP1	positive	0.0008349875990823598
+Brain - Cerebellar Hemisphere	SKP2	positive	0.0016165109955728857
+Brain - Cerebellar Hemisphere	SLC25A23	positive	-0.0020184038366467248
+Brain - Cerebellar Hemisphere	SLC25A3	positive	-0.0004220721058507891
+Brain - Cerebellar Hemisphere	SLC38A5	positive	-0.0016969242808023237
+Brain - Cerebellar Hemisphere	SLC3A2	positive	2.282643714553853e-05
+Brain - Cerebellar Hemisphere	SLC7A1	positive	-0.0003363644758841727
+Brain - Cerebellar Hemisphere	SLC7A5	positive	-0.0004687230943136307
+Brain - Cerebellar Hemisphere	SMPD4	positive	-0.000689913874030007
+Brain - Cerebellar Hemisphere	SNAPC1	positive	0.001385773036822254
+Brain - Cerebellar Hemisphere	SNX24	positive	0.0007976234120437492
+Brain - Cerebellar Hemisphere	SORT1	positive	-0.0008076913462980548
+Brain - Cerebellar Hemisphere	SPAG1	positive	-0.0007925026523799208
+Brain - Cerebellar Hemisphere	SPATA5	positive	0.0007280591938986929
+Brain - Cerebellar Hemisphere	STK3	positive	0.0024005513756269895
+Brain - Cerebellar Hemisphere	STX11	positive	-0.00025716628616818596
+Brain - Cerebellar Hemisphere	STXBP6	positive	0.0010343500558249593
+Brain - Cerebellar Hemisphere	SUSD2	positive	0.0016928884278469337
+Brain - Cerebellar Hemisphere	SUV39H1	positive	-0.0006484270414993305
+Brain - Cerebellar Hemisphere	SYDE2	positive	-1.8226432701761392e-05
+Brain - Cerebellar Hemisphere	TACC3	positive	0.0016901978592100074
+Brain - Cerebellar Hemisphere	TAGLN	positive	0.0004781400845428744
+Brain - Cerebellar Hemisphere	TEAD1	positive	0.0014600674482161005
+Brain - Cerebellar Hemisphere	TEAD4	positive	0.0005562099712820854
+Brain - Cerebellar Hemisphere	FAM46B	positive	-0.00019259263888194545
+Brain - Cerebellar Hemisphere	TGM2	positive	0.0015049825859454415
+Brain - Cerebellar Hemisphere	THBS1	positive	0.003102052053303115
+Brain - Cerebellar Hemisphere	TK1	positive	0.0013162088186771982
+Brain - Cerebellar Hemisphere	TMEM139	positive	-0.0005805118815511007
+Brain - Cerebellar Hemisphere	TMEM160	positive	-0.0020419246140856643
+Brain - Cerebellar Hemisphere	TNFAIP3	positive	0.003106999227893593
+Brain - Cerebellar Hemisphere	TNFRSF12A	positive	0.0014329881767734837
+Brain - Cerebellar Hemisphere	TNNC1	positive	0.0003636607286684775
+Brain - Cerebellar Hemisphere	TPM1	positive	8.644536652835421e-05
+Brain - Cerebellar Hemisphere	TPX2	positive	0.0015225146783538024
+Brain - Cerebellar Hemisphere	TRIP13	positive	0.001553195840068434
+Brain - Cerebellar Hemisphere	TSPAN2	positive	-0.00037989093302671266
+Brain - Cerebellar Hemisphere	TTF2	positive	0.0011146331522493846
+Brain - Cerebellar Hemisphere	TUBB6	positive	0.0010738840562804467
+Brain - Cerebellar Hemisphere	TUFT1	positive	0.00010940199247890633
+Brain - Cerebellar Hemisphere	TYMS	positive	0.002007294391952318
+Brain - Cerebellar Hemisphere	UAP1	positive	0.0006465176056924796
+Brain - Cerebellar Hemisphere	UBE2C	positive	0.0021536266087864597
+Brain - Cerebellar Hemisphere	UGCG	positive	0.0005681439450749056
+Brain - Cerebellar Hemisphere	UHRF1	positive	0.0027876026929293937
+Brain - Cerebellar Hemisphere	VKORC1L1	positive	-0.0007691554600143307
+Brain - Cerebellar Hemisphere	WWC1	positive	0.0012849635054741784
+Brain - Cerebellar Hemisphere	WWC2	positive	0.0020038660867536533
+Brain - Cerebellar Hemisphere	YAP1	positive	0.0022149455359473857
+Brain - Cerebellar Hemisphere	ZBED2	positive	-2.4041532658990035e-05
+Brain - Cerebellar Hemisphere	ZDHHC18	positive	-0.0019059207091158543
+Brain - Cerebellar Hemisphere	ZNF488	positive	-0.0016068770240019554
+Brain - Cerebellar Hemisphere	ZNF704	positive	-0.0003776777233414988
+Brain - Cerebellar Hemisphere	AASDH	negative	0.0010731468784689448
+Brain - Cerebellar Hemisphere	ABCA1	negative	-0.0018670622376958193
+Brain - Cerebellar Hemisphere	ABCC5	negative	0.0017705068443953724
+Brain - Cerebellar Hemisphere	ABI3BP	negative	-0.003349757952973721
+Brain - Cerebellar Hemisphere	ABLIM3	negative	0.002194246819700937
+Brain - Cerebellar Hemisphere	ACADVL	negative	0.0006329433274565326
+Brain - Cerebellar Hemisphere	ACOT11	negative	0.001156948797630284
+Brain - Cerebellar Hemisphere	ACOX2	negative	0.0010688802616660436
+Brain - Cerebellar Hemisphere	ACSL5	negative	0.0007221248938910952
+Brain - Cerebellar Hemisphere	ADAM28	negative	-0.0006406881644791906
+Brain - Cerebellar Hemisphere	AGL	negative	0.0012673243192705642
+Brain - Cerebellar Hemisphere	AGPAT4	negative	0.0010253793207842857
+Brain - Cerebellar Hemisphere	ALDH3A2	negative	0.0010513036554888726
+Brain - Cerebellar Hemisphere	ANKRD12	negative	-0.0009920347829442183
+Brain - Cerebellar Hemisphere	ANKRD22	negative	6.4184757121911e-05
+Brain - Cerebellar Hemisphere	ANKRD29	negative	0.0002807155598691673
+Brain - Cerebellar Hemisphere	ANKRD42	negative	0.0003153586332579439
+Brain - Cerebellar Hemisphere	ANTXR2	negative	-0.001169887776847779
+Brain - Cerebellar Hemisphere	APBB3	negative	0.0021516270279415173
+Brain - Cerebellar Hemisphere	ARAP3	negative	0.001689951264105806
+Brain - Cerebellar Hemisphere	ARHGEF2	negative	0.0002637882214663514
+Brain - Cerebellar Hemisphere	ASF1A	negative	0.0008329641782273434
+Brain - Cerebellar Hemisphere	ATP7A	negative	-0.0015484572655661021
+Brain - Cerebellar Hemisphere	ATXN1	negative	0.0008116774704824315
+Brain - Cerebellar Hemisphere	BCL11B	negative	-0.0010972161623896616
+Brain - Cerebellar Hemisphere	BHLHE41	negative	0.0009852174713134946
+Brain - Cerebellar Hemisphere	BMF	negative	-2.342001614636206e-05
+Brain - Cerebellar Hemisphere	CA2	negative	0.0002215858161333024
+Brain - Cerebellar Hemisphere	CASP1	negative	-0.001628688211968491
+Brain - Cerebellar Hemisphere	CBR3	negative	0.0008015210674407426
+Brain - Cerebellar Hemisphere	CCNG2	negative	0.0022683560985165543
+Brain - Cerebellar Hemisphere	CDC42EP4	negative	0.0019739131628467464
+Brain - Cerebellar Hemisphere	CDK1	negative	-0.00035167125235220447
+Brain - Cerebellar Hemisphere	CEBPB	negative	-0.00040815754872105414
+Brain - Cerebellar Hemisphere	CELSR3	negative	0.0025425326043725777
+Brain - Cerebellar Hemisphere	CLCN3	negative	-0.0006360969137891125
+Brain - Cerebellar Hemisphere	CLDN4	negative	0.0010269097376809787
+Brain - Cerebellar Hemisphere	COL6A1	negative	0.0001261898295727743
+Brain - Cerebellar Hemisphere	COL6A2	negative	-0.0022380260182002744
+Brain - Cerebellar Hemisphere	CPE	negative	0.0019378324251004702
+Brain - Cerebellar Hemisphere	CRABP2	negative	-0.0003336308834790661
+Brain - Cerebellar Hemisphere	CROT	negative	0.002026967615265435
+Brain - Cerebellar Hemisphere	CSRNP2	negative	0.0011265723410444082
+Brain - Cerebellar Hemisphere	CSTA	negative	-0.0015630657904890806
+Brain - Cerebellar Hemisphere	CTNNBIP1	negative	0.0027802109860559543
+Brain - Cerebellar Hemisphere	CTSB	negative	-0.0001255869380680166
+Brain - Cerebellar Hemisphere	CTSK	negative	0.0015239705952190148
+Brain - Cerebellar Hemisphere	CXXC5	negative	0.003099882612386397
+Brain - Cerebellar Hemisphere	CYP1B1	negative	0.000150259113493491
+Brain - Cerebellar Hemisphere	CYP27C1	negative	-0.00019635712547266693
+Brain - Cerebellar Hemisphere	DDR1	negative	-0.000823642548038395
+Brain - Cerebellar Hemisphere	DEDD2	negative	0.0019912115114063367
+Brain - Cerebellar Hemisphere	DHX32	negative	0.0007117366095014212
+Brain - Cerebellar Hemisphere	DIAPH2	negative	-0.001379369386616328
+Brain - Cerebellar Hemisphere	DSC2	negative	-0.0012069887925251841
+Brain - Cerebellar Hemisphere	DSG3	negative	0.00010193504057367074
+Brain - Cerebellar Hemisphere	DUSP6	negative	-0.0010034433452650203
+Brain - Cerebellar Hemisphere	DYNC2LI1	negative	0.00016180680462308316
+Brain - Cerebellar Hemisphere	ELN	negative	0.0031900380804824923
+Brain - Cerebellar Hemisphere	EPS8L3	negative	-0.00043825574768934883
+Brain - Cerebellar Hemisphere	ERAP2	negative	0.0001009147626425421
+Brain - Cerebellar Hemisphere	FAM102A	negative	3.515321235434105e-05
+Brain - Cerebellar Hemisphere	FAM117B	negative	0.0007803734885046213
+Brain - Cerebellar Hemisphere	FAM83B	negative	-2.5135938121442012e-05
+Brain - Cerebellar Hemisphere	FAM89B	negative	0.002708374144450578
+Brain - Cerebellar Hemisphere	FERMT1	negative	0.0003295497717545516
+Brain - Cerebellar Hemisphere	FKBP2	negative	0.0003534799268664783
+Brain - Cerebellar Hemisphere	FOS	negative	-0.0008085702604194493
+Brain - Cerebellar Hemisphere	FTH1	negative	0.0002679620857300592
+Brain - Cerebellar Hemisphere	FXYD3	negative	0.0010710599463370908
+Brain - Cerebellar Hemisphere	GDPD1	negative	0.0022989180601808157
+Brain - Cerebellar Hemisphere	GOLGA5	negative	-0.0007348319917606061
+Brain - Cerebellar Hemisphere	GOLPH3L	negative	0.00010717555903810397
+Brain - Cerebellar Hemisphere	GPNMB	negative	-0.002236727482651565
+Brain - Cerebellar Hemisphere	GPRC5C	negative	0.0025262545337441165
+Brain - Cerebellar Hemisphere	GRB10	negative	0.0011788847731495494
+Brain - Cerebellar Hemisphere	GSN	negative	0.0001251695516416459
+Brain - Cerebellar Hemisphere	HAS3	negative	0.0009474208115921383
+Brain - Cerebellar Hemisphere	HBP1	negative	0.0008674681228073297
+Brain - Cerebellar Hemisphere	HDAC1	negative	-0.0014680871903549229
+Brain - Cerebellar Hemisphere	HDHD2	negative	0.0012881472643195087
+Brain - Cerebellar Hemisphere	HEY1	negative	0.002430765794644394
+Brain - Cerebellar Hemisphere	HOXA5	negative	-2.8150395645231143e-05
+Brain - Cerebellar Hemisphere	IFI44	negative	-0.0005468225948153555
+Brain - Cerebellar Hemisphere	IGSF3	negative	0.0001853659495782356
+Brain - Cerebellar Hemisphere	IGSF9	negative	-7.332088223247197e-05
+Brain - Cerebellar Hemisphere	INTS3	negative	0.0010054375248576813
+Brain - Cerebellar Hemisphere	IRAK2	negative	0.0011370997542428725
+Brain - Cerebellar Hemisphere	IRF9	negative	7.308900088448844e-05
+Brain - Cerebellar Hemisphere	IRX5	negative	-0.00012860139559180573
+Brain - Cerebellar Hemisphere	ITGA2	negative	-0.00027774747861497454
+Brain - Cerebellar Hemisphere	KCNMA1	negative	-0.0011063059112306258
+Brain - Cerebellar Hemisphere	KCNMB3	negative	0.0005980683727197715
+Brain - Cerebellar Hemisphere	KCNN4	negative	2.731562279248947e-05
+Brain - Cerebellar Hemisphere	KIFAP3	negative	0.0017836777049608506
+Brain - Cerebellar Hemisphere	KLF10	negative	-0.0016523864857324335
+Brain - Cerebellar Hemisphere	KLF13	negative	0.0017831675659952869
+Brain - Cerebellar Hemisphere	KLHL3	negative	0.003034770329872551
+Brain - Cerebellar Hemisphere	KLK11	negative	-0.0010601615229818531
+Brain - Cerebellar Hemisphere	KRCC1	negative	0.0007917356745558269
+Brain - Cerebellar Hemisphere	KRIT1	negative	0.0005828569562920358
+Brain - Cerebellar Hemisphere	KRTDAP	negative	0.0007593186621076939
+Brain - Cerebellar Hemisphere	LMTK3	negative	0.001987223152221015
+Brain - Cerebellar Hemisphere	LRP10	negative	-0.0007675272618263199
+Brain - Cerebellar Hemisphere	LTBP4	negative	-0.00033344537840067936
+Brain - Cerebellar Hemisphere	LXN	negative	0.0007843154714203454
+Brain - Cerebellar Hemisphere	LYPD3	negative	8.384829543093571e-05
+Brain - Cerebellar Hemisphere	MALL	negative	-0.0021636848580366737
+Brain - Cerebellar Hemisphere	MANSC1	negative	0.0021016797855858095
+Brain - Cerebellar Hemisphere	MAPK13	negative	0.0017914689182531062
+Brain - Cerebellar Hemisphere	MARCKSL1	negative	0.003016405327112235
+Brain - Cerebellar Hemisphere	MFSD1	negative	-0.0009188994057901322
+Brain - Cerebellar Hemisphere	MFSD5	negative	0.0011518010317050436
+Brain - Cerebellar Hemisphere	MGST2	negative	0.0020719525967742894
+Brain - Cerebellar Hemisphere	MGST3	negative	0.001122908615746265
+Brain - Cerebellar Hemisphere	MLLT11	negative	0.003397293629310396
+Brain - Cerebellar Hemisphere	MLPH	negative	-0.0006856731459880446
+Brain - Cerebellar Hemisphere	MMP13	negative	-4.994724235570673e-05
+Brain - Cerebellar Hemisphere	MSX2	negative	0.0002943038068610168
+Brain - Cerebellar Hemisphere	MTMR11	negative	0.001041750143951941
+Brain - Cerebellar Hemisphere	MTMR9	negative	0.000824152687003959
+Brain - Cerebellar Hemisphere	MTSS1	negative	0.0009123139755073936
+Brain - Cerebellar Hemisphere	MYO1A	negative	-7.397015000682662e-05
+Brain - Cerebellar Hemisphere	NAGK	negative	0.0007342291002558493
+Brain - Cerebellar Hemisphere	NAPEPLD	negative	0.0024223253135777843
+Brain - Cerebellar Hemisphere	NCOA3	negative	-0.0018089527718910833
+Brain - Cerebellar Hemisphere	NFIL3	negative	0.0013999140740476907
+Brain - Cerebellar Hemisphere	NPAS2	negative	-0.0008217874972545252
+Brain - Cerebellar Hemisphere	NRIP1	negative	0.0006545546690886208
+Brain - Cerebellar Hemisphere	OAS1	negative	-0.00038218683774687037
+Brain - Cerebellar Hemisphere	OAS2	negative	-0.000788628464492844
+Brain - Cerebellar Hemisphere	OASL	negative	-0.0002991269388990793
+Brain - Cerebellar Hemisphere	OFD1	negative	0.0004844001359381215
+Brain - Cerebellar Hemisphere	OSBPL7	negative	0.0019607423022812674
+Brain - Cerebellar Hemisphere	OTUB2	negative	0.0002022932879810518
+Brain - Cerebellar Hemisphere	OVOL1	negative	0.0005029506437768239
+Brain - Cerebellar Hemisphere	PAG1	negative	0.000490011664559329
+Brain - Cerebellar Hemisphere	PAK1	negative	0.0004164589009788736
+Brain - Cerebellar Hemisphere	PCDHB2	negative	-0.0001345839343697873
+Brain - Cerebellar Hemisphere	PCDHB9	negative	-0.00039229686451896297
+Brain - Cerebellar Hemisphere	PCGF3	negative	0.0011403460931146453
+Brain - Cerebellar Hemisphere	PCMTD2	negative	0.0012190929988899382
+Brain - Cerebellar Hemisphere	PERP	negative	0.00015814307932493976
+Brain - Cerebellar Hemisphere	PHF21A	negative	-0.000444145533928137
+Brain - Cerebellar Hemisphere	PIK3C2B	negative	-0.0008021703352150967
+Brain - Cerebellar Hemisphere	PIK3R1	negative	-0.0014459193334876734
+Brain - Cerebellar Hemisphere	PIK3R2	negative	-0.0012227567241880806
+Brain - Cerebellar Hemisphere	PIK3R3	negative	0.003372714206424115
+Brain - Cerebellar Hemisphere	TMEM55A	negative	0.0005906481695842903
+Brain - Cerebellar Hemisphere	PJA2	negative	0.000722449527778272
+Brain - Cerebellar Hemisphere	PKIA	negative	0.00245284089897245
+Brain - Cerebellar Hemisphere	PLA2G4C	negative	0.002095743623077426
+Brain - Cerebellar Hemisphere	PNRC1	negative	0.000956788818050683
+Brain - Cerebellar Hemisphere	PPP1R11	negative	0.0012322638594554167
+Brain - Cerebellar Hemisphere	PRRX2	negative	-0.0007631678924842247
+Brain - Cerebellar Hemisphere	PTPRE	negative	-0.001175406552929793
+Brain - Cerebellar Hemisphere	PYGB	negative	0.0004297688903531428
+Brain - Cerebellar Hemisphere	RAC2	negative	-0.0025728626846888555
+Brain - Cerebellar Hemisphere	RALGPS1	negative	0.002586775565567883
+Brain - Cerebellar Hemisphere	RAPGEFL1	negative	0.0023845750301260244
+Brain - Cerebellar Hemisphere	RBM23	negative	-0.00033242510046955023
+Brain - Cerebellar Hemisphere	RBM45	negative	0.0007911327830510685
+Brain - Cerebellar Hemisphere	RBM47	negative	-0.00039322438991089823
+Brain - Cerebellar Hemisphere	RBP1	negative	0.0015098258329920042
+Brain - Cerebellar Hemisphere	REEP6	negative	0.001997008545105931
+Brain - Cerebellar Hemisphere	RGL2	negative	0.001334848167803442
+Brain - Cerebellar Hemisphere	RGS17	negative	0.001840906021643249
+Brain - Cerebellar Hemisphere	RHOC	negative	-0.0005099070842163378
+Brain - Cerebellar Hemisphere	S100A14	negative	0.0009913391389002664
+Brain - Cerebellar Hemisphere	SAMD9	negative	-0.0006133725416867012
+Brain - Cerebellar Hemisphere	SEC14L2	negative	0.001049680486052986
+Brain - Cerebellar Hemisphere	SECISBP2	negative	0.0013559957467395632
+Brain - Cerebellar Hemisphere	SH3PXD2A	negative	-4.744292379748135e-05
+Brain - Cerebellar Hemisphere	SH3TC1	negative	-0.0024280759710077825
+Brain - Cerebellar Hemisphere	SHROOM2	negative	-0.0018015789450251992
+Brain - Cerebellar Hemisphere	SLC14A1	negative	0.0007582520079069688
+Brain - Cerebellar Hemisphere	SLC1A2	negative	0.0013981517758030143
+Brain - Cerebellar Hemisphere	SLC30A9	negative	0.00014019546299099493
+Brain - Cerebellar Hemisphere	SLC35C1	negative	0.00023586970716910356
+Brain - Cerebellar Hemisphere	SLC37A2	negative	0.00015698367258502072
+Brain - Cerebellar Hemisphere	SLC39A11	negative	-0.0008861577594548233
+Brain - Cerebellar Hemisphere	SLFN5	negative	-0.0010583992247371764
+Brain - Cerebellar Hemisphere	SLITRK6	negative	7.485129912916494e-05
+Brain - Cerebellar Hemisphere	SLK	negative	-0.00016802122474904874
+Brain - Cerebellar Hemisphere	SMOC1	negative	-0.0003492596863331729
+Brain - Cerebellar Hemisphere	SNCG	negative	0.0028418914246196403
+Brain - Cerebellar Hemisphere	SP1	negative	0.0003760187938905021
+Brain - Cerebellar Hemisphere	SPIRE2	negative	0.002865914332270761
+Brain - Cerebellar Hemisphere	SPRY4	negative	0.0003020486438836745
+Brain - Cerebellar Hemisphere	SQSTM1	negative	0.0002670809366077212
+Brain - Cerebellar Hemisphere	SRD5A3	negative	0.00039855766091452494
+Brain - Cerebellar Hemisphere	SSPN	negative	0.001382012833983343
+Brain - Cerebellar Hemisphere	STMN3	negative	0.0014150791142058306
+Brain - Cerebellar Hemisphere	STX1A	negative	0.0021437894383796647
+Brain - Cerebellar Hemisphere	TBX3	negative	-0.0009631423669854384
+Brain - Cerebellar Hemisphere	TCF25	negative	0.0001253086804504358
+Brain - Cerebellar Hemisphere	TDO2	negative	8.296714630859737e-05
+Brain - Cerebellar Hemisphere	TET2	negative	-0.002742599831412984
+Brain - Cerebellar Hemisphere	TFF1	negative	0.00010852047085641016
+Brain - Cerebellar Hemisphere	TLR3	negative	-0.000155406879418731
+Brain - Cerebellar Hemisphere	TMC4	negative	-0.0009523366961693943
+Brain - Cerebellar Hemisphere	TMC7	negative	0.001434000632201307
+Brain - Cerebellar Hemisphere	TMEM140	negative	0.001284900925447735
+Brain - Cerebellar Hemisphere	TMEM144	negative	0.0019325919066360362
+Brain - Cerebellar Hemisphere	TMEM45B	negative	0.00026133027917772287
+Brain - Cerebellar Hemisphere	TP53INP1	negative	0.0013644362278061727
+Brain - Cerebellar Hemisphere	TP63	negative	-0.0005987640167637229
+Brain - Cerebellar Hemisphere	TPD52L1	negative	-0.0007113655993446476
+Brain - Cerebellar Hemisphere	TRAPPC6B	negative	0.0003002863456389982
+Brain - Cerebellar Hemisphere	TRIB1	negative	0.00012118119245632485
+Brain - Cerebellar Hemisphere	TRIB2	negative	0.0009781682783347877
+Brain - Cerebellar Hemisphere	TRIM13	negative	0.0012436260455066218
+Brain - Cerebellar Hemisphere	TRIM31	negative	9.67872746484308e-05
+Brain - Cerebellar Hemisphere	TRIM38	negative	-0.00015489674045316662
+Brain - Cerebellar Hemisphere	TRIOBP	negative	-0.0015298140051882058
+Brain - Cerebellar Hemisphere	TRIP11	negative	-0.0010820047459619252
+Brain - Cerebellar Hemisphere	TSC22D1	negative	0.0016104623380169653
+Brain - Cerebellar Hemisphere	TSPAN1	negative	0.0020837321692518656
+Brain - Cerebellar Hemisphere	TTC17	negative	-8.097296671593581e-05
+Brain - Cerebellar Hemisphere	TTLL3	negative	0.0010160576905953378
+Brain - Cerebellar Hemisphere	TUBB3	negative	0.0002555332454781285
+Brain - Cerebellar Hemisphere	UBC	negative	-1.8596884108299164e-05
+Brain - Cerebellar Hemisphere	ULK1	negative	0.0009943072201544592
+Brain - Cerebellar Hemisphere	VAMP8	negative	-0.0009629104856374548
+Brain - Cerebellar Hemisphere	VGF	negative	0.0011141435007924775
+Brain - Cerebellar Hemisphere	VPS52	negative	0.000541813957698907
+Brain - Cerebellar Hemisphere	VSNL1	negative	0.0038077236152416916
+Brain - Cerebellar Hemisphere	WDR13	negative	0.0004532352827691013
+Brain - Cerebellar Hemisphere	ZCWPW1	negative	0.002328320615105159
+Brain - Cerebellar Hemisphere	ZNF292	negative	0.0004867189494179591
+Brain - Cerebellar Hemisphere	ZNF467	negative	0.0011889484236520457
+Brain - Cerebellar Hemisphere	ZNF75D	negative	0.0010095186365821948
+Brain - Cerebellar Hemisphere	ZSWIM7	negative	0.00172807255771434
+Mesothelioma	AASS	positive	-0.0001929308304903688
+Mesothelioma	ABAT	positive	0.0007446679932875969
+Mesothelioma	ACAT2	positive	0.0006975007388738433
+Mesothelioma	ADAMTS1	positive	-0.00017866094032255347
+Mesothelioma	ADM	positive	0.00021558068971646612
+Mesothelioma	ADRB2	positive	-0.0001501690455243973
+Mesothelioma	AMOT	positive	2.9066521247866548e-05
+Mesothelioma	ANXA3	positive	0.00032246120936265673
+Mesothelioma	ARHGAP11A	positive	0.002000609870205293
+Mesothelioma	ARHGDIB	positive	-0.0003700594336136938
+Mesothelioma	AURKB	positive	0.001087767869302363
+Mesothelioma	AVPI1	positive	-0.0018162984364605836
+Mesothelioma	AXL	positive	0.0014692240608353186
+Mesothelioma	AZIN1	positive	-0.0004938435479888752
+Mesothelioma	B4GALT4	positive	-0.0010549183905939
+Mesothelioma	BCAT1	positive	0.0008219073652362113
+Mesothelioma	BIRC5	positive	0.0002936820013396463
+Mesothelioma	BTG3	positive	-0.0004630052618543998
+Mesothelioma	C4BPB	positive	-0.0003926135217648383
+Mesothelioma	CAP2	positive	0.0012467478537223245
+Mesothelioma	CAV1	positive	0.00043216697571992586
+Mesothelioma	PTRF	positive	-0.0005324392911944426
+Mesothelioma	CCBE1	positive	0.00116194256685252
+Mesothelioma	CCDC80	positive	-0.0017560584303159112
+Mesothelioma	CYR61	positive	-0.0004146887545412246
+Mesothelioma	CTGF	positive	-0.000121581379651291
+Mesothelioma	CDC25A	positive	-0.0003139854692294239
+Mesothelioma	CDC6	positive	0.0009057549413564976
+Mesothelioma	CDCA3	positive	0.00012636993339887838
+Mesothelioma	CDCA4	positive	-0.00023660244066838225
+Mesothelioma	CDCA5	positive	4.472509200248375e-05
+Mesothelioma	CDCA8	positive	-0.0011131472041645857
+Mesothelioma	CDH4	positive	0.0008057699391068352
+Mesothelioma	CDK2	positive	-0.0010508481199084502
+Mesothelioma	CDK6	positive	0.0019222212453572577
+Mesothelioma	CDV3	positive	0.0002903778992538096
+Mesothelioma	CENPA	positive	-0.0004572589973572929
+Mesothelioma	CENPI	positive	0.0007156014720397303
+Mesothelioma	CENPM	positive	-6.857208966547752e-05
+Mesothelioma	CENPN	positive	0.000337545153667563
+Mesothelioma	CHRNB1	positive	-0.001098302687547059
+Mesothelioma	CHST13	positive	-0.00033615647308076195
+Mesothelioma	CKS2	positive	-0.0007629602686033877
+Mesothelioma	CLDN1	positive	0.0005756799315351734
+Mesothelioma	CLIC3	positive	-2.097386541444023e-05
+Mesothelioma	CNN3	positive	-0.00068064502968233
+Mesothelioma	COBL	positive	-0.0014283776973683829
+Mesothelioma	COL8A1	positive	0.0006561276344946726
+Mesothelioma	COTL1	positive	-0.00025187792712319263
+Mesothelioma	CPA4	positive	0.0004030525689345836
+Mesothelioma	CRIM1	positive	0.0005201327080631402
+Mesothelioma	CRY1	positive	0.0002940650856394531
+Mesothelioma	CTH	positive	-0.0007960012894617531
+Mesothelioma	CXCL1	positive	0.00020020943218670525
+Mesothelioma	CYTH3	positive	0.0008136710527903566
+Mesothelioma	DAPK1	positive	0.0009506715755088843
+Mesothelioma	DCLRE1B	positive	-0.0001893873007171529
+Mesothelioma	DDAH1	positive	0.0006468857257618254
+Mesothelioma	DHCR7	positive	-0.0003902671304285208
+Mesothelioma	DHFR	positive	-0.0003617752356303645
+Mesothelioma	DIAPH3	positive	0.0007426089151761336
+Mesothelioma	DKK1	positive	0.00018344949407014195
+Mesothelioma	DLL1	positive	-0.0005926792973391154
+Mesothelioma	DONSON	positive	-0.00028970750172914667
+Mesothelioma	DUSP14	positive	-0.0011338337563541712
+Mesothelioma	DUT	positive	-0.000755442239219673
+Mesothelioma	EBP	positive	-0.0006173403491392003
+Mesothelioma	EIF2AK3	positive	-0.00016712052579086293
+Mesothelioma	EMG1	positive	-0.00020260370906049926
+Mesothelioma	EPHA2	positive	0.0010702417625861867
+Mesothelioma	EPS8L2	positive	5.923440985767896e-05
+Mesothelioma	ESM1	positive	-0.0007817313992939374
+Mesothelioma	ETS1	positive	0.0011760688004079083
+Mesothelioma	EXO1	positive	0.0013651209023627297
+Mesothelioma	EXOSC2	positive	0.0008773588176332935
+Mesothelioma	F3	positive	0.0005555680057952986
+Mesothelioma	FAHD2A	positive	-0.00030048174766122244
+Mesothelioma	FAM83D	positive	-0.00018479028911946735
+Mesothelioma	FANCA	positive	0.002029484849303256
+Mesothelioma	FAT4	positive	-1.4222004630339988e-05
+Mesothelioma	FDPS	positive	-0.0001590278699574375
+Mesothelioma	FEN1	positive	0.00017090348325145806
+Mesothelioma	FMR1	positive	0.0008190821185251331
+Mesothelioma	FST	positive	-0.0004194294227513383
+Mesothelioma	FSTL1	positive	0.0002649985643915863
+Mesothelioma	FSTL3	positive	3.974499610498516e-06
+Mesothelioma	GADD45A	positive	-0.00037235793941253645
+Mesothelioma	GADD45B	positive	4.103790561683956e-05
+Mesothelioma	GINS1	positive	-0.00011305775398058085
+Mesothelioma	GPC6	positive	0.0007740218277603187
+Mesothelioma	GPR176	positive	-0.00041392258594161006
+Mesothelioma	GPRC5A	positive	0.0001231616023879946
+Mesothelioma	GPRC5B	positive	-0.0016029204814680099
+Mesothelioma	GRAMD3	positive	0.0015290809826801837
+Mesothelioma	GSG2	positive	-0.00020849363017003377
+Mesothelioma	HEG1	positive	0.0006278272818464203
+Mesothelioma	HEXB	positive	-0.0005229100692367415
+Mesothelioma	HPS5	positive	0.00046578262302800157
+Mesothelioma	HSPB11	positive	-0.0012964051560848248
+Mesothelioma	IDI1	positive	0.000303642193134631
+Mesothelioma	IGFBP7	positive	-4.549126060209849e-06
+Mesothelioma	IKBIP	positive	-0.0008393377008774356
+Mesothelioma	IL6	positive	-0.000723981441098011
+Mesothelioma	ITGB2	positive	0.00024747245767541053
+Mesothelioma	JDP2	positive	0.0008084036436680094
+Mesothelioma	JPH2	positive	0.0007735429723855597
+Mesothelioma	KPNA2	positive	-3.620146633177472e-05
+Mesothelioma	KRT8	positive	-0.00017238793491321027
+Mesothelioma	KRT80	positive	-0.0007293446212953115
+Mesothelioma	LCA5	positive	-0.0002636098838047856
+Mesothelioma	LHFP	positive	-4.922633252521747e-05
+Mesothelioma	LMCD1	positive	-0.000999802136959149
+Mesothelioma	LMNB2	positive	-8.557145546941901e-05
+Mesothelioma	LRP8	positive	0.0011490613572715052
+Mesothelioma	LRRFIP2	positive	0.001056690155480509
+Mesothelioma	LSM5	positive	-0.002212647030148543
+Mesothelioma	LYPD6	positive	-0.0005130456485167072
+Mesothelioma	LYRM1	positive	-0.0014348422449276287
+Mesothelioma	MAD2L1	positive	4.4198351090248324e-05
+Mesothelioma	MAP6D1	positive	-0.00011095079033164182
+Mesothelioma	MATN2	positive	-0.0008140062515526888
+Mesothelioma	MATN3	positive	0.0004954716562630548
+Mesothelioma	MCM10	positive	0.0010140720271269654
+Mesothelioma	MCM2	positive	0.0005707956067126331
+Mesothelioma	MCM5	positive	0.00019714475778824807
+Mesothelioma	MDC1	positive	0.001591523723548748
+Mesothelioma	METRNL	positive	-0.0002805613640712508
+Mesothelioma	MICB	positive	0.0004214885008628018
+Mesothelioma	MID1	positive	0.002258042519675689
+Mesothelioma	MRPL33	positive	-0.0006799746321576672
+Mesothelioma	MSRB3	positive	-0.00012828535489791488
+Mesothelioma	MVD	positive	-0.0004608504126679845
+Mesothelioma	MXRA7	positive	-0.0002372728381930454
+Mesothelioma	NCAPD3	positive	0.0013527185481564737
+Mesothelioma	NEDD4	positive	0.0008369434240036409
+Mesothelioma	NEDD4L	positive	0.0005454162718504099
+Mesothelioma	NEK2	positive	0.00038183927583276275
+Mesothelioma	NEXN	positive	7.862805253541424e-05
+Mesothelioma	NFIB	positive	0.002355776901663984
+Mesothelioma	NNMT	positive	-0.00010032020101199354
+Mesothelioma	NOC3L	positive	-0.00016807823654038109
+Mesothelioma	NTN4	positive	0.0009421958353756512
+Mesothelioma	NUAK1	positive	0.001609624456714634
+Mesothelioma	NUAK2	positive	-0.0009359228299663096
+Mesothelioma	NUDCD1	positive	0.0008617960179536286
+Mesothelioma	NUP107	positive	0.00028803150791749057
+Mesothelioma	NUP37	positive	-0.0009510546598086915
+Mesothelioma	OGFRL1	positive	-0.0007850833869172502
+Mesothelioma	OLFML3	positive	-0.0024834876301121876
+Mesothelioma	OLR1	positive	0.00022965903773437883
+Mesothelioma	OXCT1	positive	0.0007745964542100296
+Mesothelioma	PAK2	positive	0.001036099374365875
+Mesothelioma	PCBD1	positive	-0.001509256370165164
+Mesothelioma	PCNA	positive	-0.0003458293516508923
+Mesothelioma	PDLIM2	positive	-0.0003413759966656347
+Mesothelioma	PDZD2	positive	0.0008613171625788693
+Mesothelioma	PEPD	positive	-0.0008337350929927545
+Mesothelioma	PHLPP1	positive	0.000961014851603677
+Mesothelioma	PKMYT1	positive	-0.0007846524170799665
+Mesothelioma	PKP2	positive	-0.0008284197983329321
+Mesothelioma	PKP4	positive	0.0008004546444470115
+Mesothelioma	PLCE1	positive	0.00036445682572901395
+Mesothelioma	PLEKHA7	positive	5.420642842270959e-05
+Mesothelioma	PLK2	positive	-0.00011976172922720608
+Mesothelioma	PLOD2	positive	0.00035076156201090765
+Mesothelioma	PPIH	positive	-0.0018927237542721081
+Mesothelioma	PRPS1	positive	0.0004529971845219383
+Mesothelioma	PRPS2	positive	0.0007842214472426838
+Mesothelioma	PRSS23	positive	0.0005770207265844984
+Mesothelioma	PSG2	positive	0.0004855114644680692
+Mesothelioma	PSG6	positive	0.0009812225484185032
+Mesothelioma	PSG7	positive	0.0007526648780460707
+Mesothelioma	PSG9	positive	0.00048110599502028715
+Mesothelioma	PVR	positive	0.000641426774489574
+Mesothelioma	PXMP2	positive	-0.0015492886794950106
+Mesothelioma	QDPR	positive	-0.000589231538640851
+Mesothelioma	QKI	positive	0.001243922607011247
+Mesothelioma	RAB11FIP1	positive	0.0005173553468895375
+Mesothelioma	RAB32	positive	-0.001364737818062923
+Mesothelioma	RACGAP1	positive	0.00044241448073976687
+Mesothelioma	RBM24	positive	0.0002097386541444071
+Mesothelioma	RBMS2	positive	0.0018535533846168284
+Mesothelioma	RCN2	positive	0.00023042520633399335
+Mesothelioma	RFC4	positive	0.00044030751709082694
+Mesothelioma	RND3	positive	0.0007987786506353552
+Mesothelioma	RNF144B	positive	-0.0005901892493903691
+Mesothelioma	ROR1	positive	0.0014215779510468069
+Mesothelioma	RPS24	positive	-0.00022621127903611307
+Mesothelioma	SCD5	positive	-0.0010581267216047863
+Mesothelioma	SCML1	positive	0.0017077898085402134
+Mesothelioma	SDC2	positive	0.0009942953001494215
+Mesothelioma	SEC14L1	positive	0.0004847931814059305
+Mesothelioma	SGK1	positive	0.0005760151302975052
+Mesothelioma	SGMS2	positive	0.0007737824000729394
+Mesothelioma	SGTB	positive	0.0012686794298862835
+Mesothelioma	SH3RF1	positive	0.0005001644389356923
+Mesothelioma	SHCBP1	positive	0.0007226885315861622
+Mesothelioma	SKP2	positive	0.0013529579758438533
+Mesothelioma	SLC25A23	positive	-0.001312398925601772
+Mesothelioma	SLC25A3	positive	-0.0003838504684067506
+Mesothelioma	SLC38A5	positive	-0.0008784601849952388
+Mesothelioma	SLC3A2	positive	-0.00013345699294531197
+Mesothelioma	SLC7A1	positive	0.00045223101592232405
+Mesothelioma	SLC7A5	positive	0.00047172042967501184
+Mesothelioma	SMPD4	positive	-0.0001462424314513743
+Mesothelioma	SNAPC1	positive	0.001567293641585946
+Mesothelioma	SNX24	positive	0.0004260376269230115
+Mesothelioma	SORT1	positive	-0.00012833324043539035
+Mesothelioma	SPAG1	positive	0.0003678566988898026
+Mesothelioma	SPATA5	positive	0.0012143293448511456
+Mesothelioma	STK3	positive	0.0015995206083072215
+Mesothelioma	STX11	positive	-0.0010534818244696245
+Mesothelioma	STXBP6	positive	0.0007923619886135852
+Mesothelioma	SUSD2	positive	0.001153993567631521
+Mesothelioma	SUV39H1	positive	-4.7598224251036625e-05
+Mesothelioma	SYDE2	positive	-0.00016664167041610423
+Mesothelioma	TACC3	positive	0.0011004575367334745
+Mesothelioma	TAGLN	positive	-0.00014504529301447619
+Mesothelioma	TEAD1	positive	0.0006297427033454562
+Mesothelioma	TEAD4	positive	-0.0007092805810929127
+Mesothelioma	FAM46B	positive	-0.0002854456888937922
+Mesothelioma	TGM2	positive	0.0006789211503331968
+Mesothelioma	THBS1	positive	0.0013826470090789061
+Mesothelioma	TK1	positive	-0.00040664398424527533
+Mesothelioma	TMEM139	positive	-4.180407421645369e-05
+Mesothelioma	TMEM160	positive	-0.0017041983932295217
+Mesothelioma	TNFAIP3	positive	0.001886546519937718
+Mesothelioma	TNFRSF12A	positive	-0.0008680690233629707
+Mesothelioma	TNNC1	positive	0.0010776640208949497
+Mesothelioma	TPM1	positive	0.00020327410658516198
+Mesothelioma	TPX2	positive	0.00037034674683854876
+Mesothelioma	TRIP13	positive	0.0007965759159114636
+Mesothelioma	TSPAN2	positive	-0.0004943224033636335
+Mesothelioma	TTF2	positive	0.0007151226166649718
+Mesothelioma	TUBB6	positive	-8.820516003059347e-05
+Mesothelioma	TUFT1	positive	0.00015218023809838457
+Mesothelioma	TYMS	positive	0.00042077021780066346
+Mesothelioma	UAP1	positive	0.00011813362095302656
+Mesothelioma	UBE2C	positive	-7.403104093772894e-05
+Mesothelioma	UGCG	positive	0.0006460237860872589
+Mesothelioma	UHRF1	positive	0.0017898656197738918
+Mesothelioma	VKORC1L1	positive	-0.0006816027404318463
+Mesothelioma	WWC1	positive	0.0003649835666412485
+Mesothelioma	WWC2	positive	0.001407930572866177
+Mesothelioma	YAP1	positive	0.0008299521355321606
+Mesothelioma	ZBED2	positive	-0.0010050695460814974
+Mesothelioma	ZDHHC18	positive	-0.0007315952415566783
+Mesothelioma	ZNF488	positive	-0.0002011192573987465
+Mesothelioma	ZNF704	positive	0.0014616102603766524
+Mesothelioma	AASDH	negative	-0.00020285300157963328
+Mesothelioma	ABCA1	negative	-0.0012368199281478703
+Mesothelioma	ABCC5	negative	-0.0004986376507043258
+Mesothelioma	ABI3BP	negative	-0.0018260352309197928
+Mesothelioma	ABLIM3	negative	-0.0005786734969380658
+Mesothelioma	ACADVL	negative	0.0004764282151126103
+Mesothelioma	ACOT11	negative	0.0002751104279748004
+Mesothelioma	ACOX2	negative	0.0009205145793174678
+Mesothelioma	ACSL5	negative	0.0009241990939778456
+Mesothelioma	ADAM28	negative	-0.00030259076648344376
+Mesothelioma	AGL	negative	-0.00016355151186894754
+Mesothelioma	AGPAT4	negative	-0.0004391225041762952
+Mesothelioma	ALDH3A2	negative	0.0008128448731309023
+Mesothelioma	ANKRD12	negative	-0.0025168817297404403
+Mesothelioma	ANKRD22	negative	0.0007010812617661395
+Mesothelioma	ANKRD29	negative	0.0003650739942656669
+Mesothelioma	ANKRD42	negative	-0.00017388862244389325
+Mesothelioma	ANTXR2	negative	0.0002598606311860185
+Mesothelioma	APBB3	negative	0.0003732618046220607
+Mesothelioma	ARAP3	negative	0.00035990543897819417
+Mesothelioma	ARHGEF2	negative	-0.0002679972677276829
+Mesothelioma	ASF1A	negative	-0.0002258812182069885
+Mesothelioma	ATP7A	negative	-0.001189177106636609
+Mesothelioma	ATXN1	negative	-3.085781028065542e-05
+Mesothelioma	BCL11B	negative	-0.0010021368138077597
+Mesothelioma	BHLHE41	negative	-0.0003468561162226934
+Mesothelioma	BMF	negative	-0.0002033647397269081
+Mesothelioma	CA2	negative	-0.0010058725022828638
+Mesothelioma	CASP1	negative	0.00011114952558803275
+Mesothelioma	CBR3	negative	0.0006506238804448683
+Mesothelioma	CCNG2	negative	0.0005933603817648451
+Mesothelioma	CDC42EP4	negative	0.0014090198147057574
+Mesothelioma	CDK1	negative	0.0012917294313504293
+Mesothelioma	CEBPB	negative	0.0015015420717329972
+Mesothelioma	CELSR3	negative	-0.0005092818041676364
+Mesothelioma	CLCN3	negative	-0.0016184230645705055
+Mesothelioma	CLDN4	negative	0.00040545013408562944
+Mesothelioma	COL6A1	negative	0.00010823261814856877
+Mesothelioma	COL6A2	negative	0.00010009598160690315
+Mesothelioma	CPE	negative	0.000996661215631922
+Mesothelioma	CRABP2	negative	0.000631382526107344
+Mesothelioma	CROT	negative	0.0013400886862678756
+Mesothelioma	CSRNP2	negative	-0.0002535150781598144
+Mesothelioma	CSTA	negative	-6.969873565879402e-05
+Mesothelioma	CTNNBIP1	negative	0.0017074655021962776
+Mesothelioma	CTSB	negative	4.216722333542284e-05
+Mesothelioma	CTSK	negative	0.0022819939201414196
+Mesothelioma	CXXC5	negative	0.0014515964285590009
+Mesothelioma	CYP1B1	negative	0.0018024441023304352
+Mesothelioma	CYP27C1	negative	-0.00021431593607858335
+Mesothelioma	DDR1	negative	-0.0004562657321099921
+Mesothelioma	DEDD2	negative	0.0013461271964057147
+Mesothelioma	DHX32	negative	0.00044899905041869353
+Mesothelioma	DIAPH2	negative	-0.0007481611713153984
+Mesothelioma	DSC2	negative	-0.000405757176973994
+Mesothelioma	DSG3	negative	0.00016170925453875914
+Mesothelioma	DUSP6	negative	0.00016370503331312994
+Mesothelioma	DYNC2LI1	negative	0.00010557157978274023
+Mesothelioma	ELN	negative	0.002061332431036632
+Mesothelioma	EPS8L3	negative	-0.0005744772441304147
+Mesothelioma	ERAP2	negative	0.001200384172061922
+Mesothelioma	FAM102A	negative	0.0001623233403154887
+Mesothelioma	FAM117B	negative	-0.0005707415556553104
+Mesothelioma	FAM83B	negative	3.167659131629487e-05
+Mesothelioma	FAM89B	negative	0.002660936018198227
+Mesothelioma	FERMT1	negative	0.00031349078902039203
+Mesothelioma	FKBP2	negative	0.00047366482911732725
+Mesothelioma	FOS	negative	-0.00024143805788413465
+Mesothelioma	FTH1	negative	0.0002724493896089725
+Mesothelioma	FXYD3	negative	0.0002697371774284177
+Mesothelioma	GDPD1	negative	0.00020878916408801796
+Mesothelioma	GOLGA5	negative	-0.0003583702245363698
+Mesothelioma	GOLPH3L	negative	0.000590341126695926
+Mesothelioma	GPNMB	negative	-4.160431137342113e-05
+Mesothelioma	GPRC5C	negative	0.0012558054134117562
+Mesothelioma	GRB10	negative	-0.000174758577294261
+Mesothelioma	GSN	negative	0.0006718610135567622
+Mesothelioma	HAS3	negative	0.00013550826139830193
+Mesothelioma	HBP1	negative	0.0007544043767121482
+Mesothelioma	HDAC1	negative	-0.0003205016016380531
+Mesothelioma	HDHD2	negative	-8.863304710795235e-05
+Mesothelioma	HEY1	negative	-2.0060135373162703e-05
+Mesothelioma	HOXA5	negative	0.0010694303801743637
+Mesothelioma	IFI44	negative	0.00048108503225280873
+Mesothelioma	IGSF3	negative	0.00038129609353427065
+Mesothelioma	IGSF9	negative	0.0018282868787678002
+Mesothelioma	INTS3	negative	0.00037188011162441945
+Mesothelioma	IRAK2	negative	0.0001880637691233986
+Mesothelioma	IRF9	negative	0.0002995715114145225
+Mesothelioma	IRX5	negative	-0.0004427046712072169
+Mesothelioma	ITGA2	negative	-0.00026840665824550363
+Mesothelioma	KCNMA1	negative	-0.002186401234230533
+Mesothelioma	KCNMB3	negative	-1.4738058641507196e-05
+Mesothelioma	KCNN4	negative	0.0010472209445826482
+Mesothelioma	KIFAP3	negative	0.0009979917348148354
+Mesothelioma	KLF10	negative	0.0001281392320775481
+Mesothelioma	KLF13	negative	0.0005473551223248631
+Mesothelioma	KLHL3	negative	-0.00021191076678639308
+Mesothelioma	KLK11	negative	0.0019820130182090752
+Mesothelioma	KRCC1	negative	0.0007413550539566465
+Mesothelioma	KRIT1	negative	-0.00040314731242289416
+Mesothelioma	KRTDAP	negative	0.0002302821662735494
+Mesothelioma	LMTK3	negative	-0.0007134653249301835
+Mesothelioma	LRP10	negative	0.001022401644439832
+Mesothelioma	LTBP4	negative	0.0014033395212710103
+Mesothelioma	LXN	negative	0.0022500102859367593
+Mesothelioma	LYPD3	negative	0.00017358157955552894
+Mesothelioma	MALL	negative	-0.001036423269675155
+Mesothelioma	MANSC1	negative	0.0009007103130179428
+Mesothelioma	MAPK13	negative	0.0013374276479020477
+Mesothelioma	MARCKSL1	negative	0.0026284918196610215
+Mesothelioma	MFSD1	negative	7.624898394390898e-06
+Mesothelioma	MFSD5	negative	0.0017840727028432784
+Mesothelioma	MGST2	negative	0.0021888575773374506
+Mesothelioma	MGST3	negative	0.001105354398113036
+Mesothelioma	MLLT11	negative	0.0009160112836214521
+Mesothelioma	MLPH	negative	0.00042612435523552085
+Mesothelioma	MMP13	negative	0.00024020988633067575
+Mesothelioma	MSX2	negative	-0.0005466386889186788
+Mesothelioma	MTMR11	negative	0.0005432100433319393
+Mesothelioma	MTMR9	negative	-0.0008056293652543309
+Mesothelioma	MTSS1	negative	-0.0009448221413130096
+Mesothelioma	MYO1A	negative	-0.00020469525890982182
+Mesothelioma	NAGK	negative	0.000833877310983886
+Mesothelioma	NAPEPLD	negative	0.0007882814420617233
+Mesothelioma	NCOA3	negative	-0.0021388607603487274
+Mesothelioma	NFIL3	negative	0.0013019641942959204
+Mesothelioma	NPAS2	negative	-0.0012475664292406353
+Mesothelioma	NRIP1	negative	-0.00027290995394151996
+Mesothelioma	OAS1	negative	0.001627071439259445
+Mesothelioma	OAS2	negative	0.0005559523231990753
+Mesothelioma	OASL	negative	0.0008894520737779027
+Mesothelioma	OFD1	negative	-0.0003355978769826525
+Mesothelioma	OSBPL7	negative	0.0005750401560924166
+Mesothelioma	OTUB2	negative	1.9599571040615337e-05
+Mesothelioma	OVOL1	negative	3.167659131629487e-05
+Mesothelioma	PAG1	negative	-0.0018190244183021308
+Mesothelioma	PAK1	negative	-0.0007919147829073726
+Mesothelioma	PCDHB2	negative	-0.00037362002132515206
+Mesothelioma	PCDHB9	negative	-0.0008007166790404952
+Mesothelioma	PCGF3	negative	7.527668146408749e-05
+Mesothelioma	PCMTD2	negative	0.0002266488254279001
+Mesothelioma	PERP	negative	0.0008930342408088249
+Mesothelioma	PHF21A	negative	-0.001189791192413338
+Mesothelioma	PIK3C2B	negative	-0.0011330906056953177
+Mesothelioma	PIK3R1	negative	-0.002452300375554391
+Mesothelioma	PIK3R2	negative	-0.0010050025474324965
+Mesothelioma	PIK3R3	negative	0.0009135549405145341
+Mesothelioma	TMEM55A	negative	-0.001044815775290457
+Mesothelioma	PJA2	negative	-0.000169180631488968
+Mesothelioma	PKIA	negative	6.560483048059772e-05
+Mesothelioma	PLA2G4C	negative	-0.00014676650063834206
+Mesothelioma	PNRC1	negative	0.0009317728185575075
+Mesothelioma	PPP1R11	negative	0.001211744758931416
+Mesothelioma	PRRX2	negative	0.0003832406984939138
+Mesothelioma	PTPRE	negative	-0.0015310181890160115
+Mesothelioma	PYGB	negative	-0.0005047273346568925
+Mesothelioma	RAC2	negative	-0.00023893054096248901
+Mesothelioma	RALGPS1	negative	-1.5966230194966278e-05
+Mesothelioma	RAPGEFL1	negative	-0.00014778997693289139
+Mesothelioma	RBM23	negative	-0.0009101774687425225
+Mesothelioma	RBM45	negative	0.0003056100215523636
+Mesothelioma	RBM47	negative	0.0013258111919589154
+Mesothelioma	RBP1	negative	0.0017992201520026052
+Mesothelioma	REEP6	negative	8.233866789647583e-05
+Mesothelioma	RGL2	negative	0.0006645943318654631
+Mesothelioma	RGS17	negative	0.0002746498636422532
+Mesothelioma	RHOC	negative	0.000247374220392519
+Mesothelioma	S100A14	negative	0.0010052584165061345
+Mesothelioma	SAMD9	negative	0.000931261080410234
+Mesothelioma	SEC14L2	negative	-9.656498839070856e-05
+Mesothelioma	SECISBP2	negative	0.0002778226401553561
+Mesothelioma	SH3PXD2A	negative	-0.0006833239480557125
+Mesothelioma	SH3TC1	negative	-0.0009729677394131102
+Mesothelioma	SHROOM2	negative	-0.0018623686393762853
+Mesothelioma	SLC14A1	negative	0.00012143546234825181
+Mesothelioma	SLC1A2	negative	-0.001277144894153105
+Mesothelioma	SLC30A9	negative	-0.0006270839256702388
+Mesothelioma	SLC35C1	negative	0.0011081177841083195
+Mesothelioma	SLC37A2	negative	0.00047463713159714874
+Mesothelioma	SLC39A11	negative	2.4563431069181638e-06
+Mesothelioma	SLFN5	negative	-2.4358735810268655e-05
+Mesothelioma	SLITRK6	negative	-0.00012798571063336593
+Mesothelioma	SLK	negative	-0.001057097490825047
+Mesothelioma	SMOC1	negative	-0.0019052011223031657
+Mesothelioma	SNCG	negative	0.002416785748133538
+Mesothelioma	SP1	negative	0.00014584537197324804
+Mesothelioma	SPIRE2	negative	0.0004885564092030169
+Mesothelioma	SPRY4	negative	0.0003700890281089575
+Mesothelioma	SQSTM1	negative	0.00023509250485793007
+Mesothelioma	SRD5A3	negative	0.001234875323188227
+Mesothelioma	SSPN	negative	0.0007751809454914945
+Mesothelioma	STMN3	negative	0.0008129472207603568
+Mesothelioma	STX1A	negative	-0.0007922218257957376
+Mesothelioma	TBX3	negative	-0.0008440609001146499
+Mesothelioma	TCF25	negative	-0.000230538035347187
+Mesothelioma	TDO2	negative	0.0011273079646311156
+Mesothelioma	TET2	negative	-0.0032344409598488205
+Mesothelioma	TFF1	negative	1.601740400969354e-05
+Mesothelioma	TLR3	negative	0.00034194343000885696
+Mesothelioma	TMC4	negative	-0.00038973977296430015
+Mesothelioma	TMC7	negative	-0.0005287278537640695
+Mesothelioma	TMEM140	negative	0.0020105168330122694
+Mesothelioma	TMEM144	negative	0.0005491973796550516
+Mesothelioma	TMEM45B	negative	-8.315744893211509e-05
+Mesothelioma	TP53INP1	negative	0.001520885773699975
+Mesothelioma	TP63	negative	-0.0006900788915997365
+Mesothelioma	TPD52L1	negative	0.0005746307655745969
+Mesothelioma	TRAPPC6B	negative	-0.0014762110334429074
+Mesothelioma	TRIB1	negative	0.0006040557090428839
+Mesothelioma	TRIB2	negative	0.00019446049596433067
+Mesothelioma	TRIM13	negative	0.0006132158218790979
+Mesothelioma	TRIM31	negative	-5.936162508384832e-05
+Mesothelioma	TRIM38	negative	0.0008646327736350867
+Mesothelioma	TRIOBP	negative	-0.0006186914200549367
+Mesothelioma	TRIP11	negative	-0.0014638269702788626
+Mesothelioma	TSC22D1	negative	0.0009332568591846046
+Mesothelioma	TSPAN1	negative	0.0009685667913465489
+Mesothelioma	TTC17	negative	-0.0007404339252915518
+Mesothelioma	TTLL3	negative	0.00038477591293573706
+Mesothelioma	TUBB3	negative	-0.00032904762869753756
+Mesothelioma	UBC	negative	-3.423528205266759e-05
+Mesothelioma	ULK1	negative	-0.0002563296379698246
+Mesothelioma	VAMP8	negative	0.0014514940809295463
+Mesothelioma	VGF	negative	-0.00011191713280894512
+Mesothelioma	VPS52	negative	-0.00012077020275679503
+Mesothelioma	VSNL1	negative	0.00018110413032046467
+Mesothelioma	WDR13	negative	0.000458261510884364
+Mesothelioma	ZCWPW1	negative	0.0005909040386579277
+Mesothelioma	ZNF292	negative	-0.0009454874009044662
+Mesothelioma	ZNF467	negative	0.0017683623417219503
+Mesothelioma	ZNF75D	negative	-4.7591647696534365e-06
+Mesothelioma	ZSWIM7	negative	0.0014734988212623517

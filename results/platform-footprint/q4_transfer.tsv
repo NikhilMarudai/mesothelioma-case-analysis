@@ -1,0 +1,24 @@
+tested_on	trained_on	correction	tumours	truth_error	hallmark_r	tead_error	tead_r	extreme
+TE	BG+V7+SU+TF	M0 none	79	29.6	0.59333	35.354	0.54238	0.417
+TE	BG+V7+SU+TF	M1 covariate model	79	29.56	0.58272	38.139	0.55275	0.396
+TE	BG+V7+SU+TF	M2 mean paired shift, all other kits	79	30.08	0.58853	23.987	0.5473	0.393
+TE	BG+V7+TF	M2 mean paired shift, unnormalised FFPE kits only	79	30.38	0.59178	18.886	0.54618	0.3922
+TE	BG+V7+SU+TF	M3 shift + RUV-III, k=3	79	23.04	0.59362	15.658	0.5372	0.3986
+TE	BG+V7+SU+TF	M4 per-gene ridge from BostonGene	79	30.3	0.59354	19.582	0.5462	0.3824
+SU	BG+V7+TE+TF	M0 none	146	9.36	0.91962	7.6849	0.95261	0.3853
+SU	BG+V7+TE+TF	M1 covariate model	146	12.52	0.91561	7.4041	0.95271	0.3999
+SU	BG+V7+TE+TF	M2 mean paired shift, all other kits	146	17.22	0.91045	13.836	0.95195	0.421
+SU	BG+V7+TF	M2 mean paired shift, unnormalised FFPE kits only	146	15.04	0.91155	12.233	0.95111	0.4304
+SU	BG+V7+TE+TF	M3 shift + RUV-III, k=3	146	12.93	0.90386	11.082	0.93955	0.4176
+SU	BG+V7+TE+TF	M4 per-gene ridge from BostonGene	146	13.99	0.91028	11.5	0.95337	0.4162
+TF	BG+V7+TE+SU	M0 none	51	19.1	0.68145	26	0.8571	0.4182
+TF	BG+V7+TE+SU	M1 covariate model	51	19.68	0.68434	25.176	0.8581	0.3982
+TF	BG+V7+TE+SU	M2 mean paired shift, all other kits	51	20.14	0.67819	18.431	0.86317	0.3942
+TF	BG+V7	M2 mean paired shift, unnormalised FFPE kits only	51	18.54	0.66615	19.588	0.84769	0.373
+TF	BG+V7+TE+SU	M3 shift + RUV-III, k=3	51	19.04	0.66606	25.686	0.8676	0.3796
+TF	BG+V7+TE+SU	M4 per-gene ridge from BostonGene	51	17.54	0.6671	17.941	0.85611	0.3494
+BG	TE+SU+TF	M0 none	60	20.762	0.77652	14.063	0.71125	0.2848
+BG	TE+SU+TF	M1 covariate model	60	18.29	0.78275	13.867	0.71342	0.2573
+BG	TE+SU+TF	M2 mean paired shift, all other kits	60	18.59	0.78163	17.866	0.70308	0.2774
+BG	TF	M2 mean paired shift, unnormalised FFPE kits only	60	17.175	0.78469	21.779	0.7152	0.2351
+BG	TE+SU+TF	M3 shift + RUV-III, k=3	60	17.05	0.77519	16.187	0.71153	0.2509

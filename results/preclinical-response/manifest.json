@@ -1,0 +1,231 @@
+{
+ "FunGeST_AACR_SuppTable7.xlsx": {
+  "bytes": 512422,
+  "path": "references/preclinical/panels/FunGeST_AACR_SuppTable7.xlsx",
+  "retrieved": "2026-12-28",
+  "sha256": "702ae57a9cc930f981a510eb3dcb3a6b7dbc5ec37b4f9fc526af7e4d0bf56ee5",
+  "url": "https://ndownloader.figshare.com/files/60748929"
+ },
+ "FunGeST_PM_cellline_annotation.xlsx": {
+  "bytes": 26975,
+  "path": "references/preclinical/panels/FunGeST_PM_cellline_annotation.xlsx",
+  "retrieved": "2026-12-28",
+  "sha256": "a10ff775295be0bc155543441f3dbf3b33aab40c60a91aa6da34b99f4065734a",
+  "url": "https://zenodo.org/api/records/15065200/files/Pleural%20mesothelioma%20cell%20lines%20annotation.xlsx/content"
+ },
+ "GDSC2_fitted_dose_response_27Oct23.xlsx": {
+  "bytes": 21330376,
+  "path": "references/preclinical/GDSC2_fitted_dose_response_27Oct23.xlsx",
+  "retrieved": "2026-12-28",
+  "sha256": "f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560",
+  "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC2_fitted_dose_response_27Oct23.xlsx"
+ },
+ "GSE215114_fpkm_genename.txt.gz": {
+  "bytes": 3786762,
+  "path": "references/preclinical/geo/GSE215114_fpkm_genename.txt.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "1242ee860169d39c9f2403aa5123dbdb6af439984f50843c5305eb13e026be05",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE215nnn/GSE215114/suppl/GSE215114_fpkm_genename.txt.gz"
+ },
+ "GSE222960_ACHN_Counts.txt.gz": {
+  "bytes": 284262,
+  "path": "references/preclinical/geo/GSE222960_ACHN_Counts.txt.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "ff6b598a1f12bd8658f8f8d3195cf2e335a187bc908777e4011db4c322839232",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222960/suppl/GSE222960_ACHN_Counts.txt.gz"
+ },
+ "GSE222960_H226_Counts.txt.gz": {
+  "bytes": 284762,
+  "path": "references/preclinical/geo/GSE222960_H226_Counts.txt.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "ae21aceb03c815ffe58c8b9eccd2caa6fcb8ada300a72302b0d7005146e6a3ae",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222960/suppl/GSE222960_H226_Counts.txt.gz"
+ },
+ "GSE240145_expression_read_counts.csv.gz": {
+  "bytes": 843787,
+  "path": "references/preclinical/geo/GSE240145_expression_read_counts.csv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "d4d03128a6010bead179ea13a8c9335f289451ccf524adabe7bb0e23e625f20a",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE240nnn/GSE240145/suppl/GSE240145_expression_read_counts.csv.gz"
+ },
+ "GSE262853_CountData.csv.gz": {
+  "bytes": 2002332,
+  "path": "references/preclinical/geo/GSE262853_CountData.csv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "61b620eee01cc2af50b09e7011f3c4f905656b6a388865d4443b5dd1d314a8df",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE262nnn/GSE262853/suppl/GSE262853_CountData.csv.gz"
+ },
+ "GSE262853_series_matrix.txt.gz": {
+  "bytes": 2648,
+  "path": "references/preclinical/geo/GSE262853_series_matrix.txt.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "a369e1c0edc8775106f8a8bfef53132e869c6cb9a23430ea1cf622c99fd2d27d",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE262nnn/GSE262853/matrix/GSE262853_series_matrix.txt.gz"
+ },
+ "GSE269899_H2052_sgNF1_TEADi_RNAseq.tsv.gz": {
+  "bytes": 1493932,
+  "path": "references/preclinical/geo/GSE269899_H2052_sgNF1_TEADi_RNAseq.tsv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "b449dc69b76c734005702ba203cb9b2c16eddb9cd5c484417d3ffbea4f1798b4",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE269nnn/GSE269899/suppl/GSE269899_H2052_sgNF1_TEADi_RNAseq.tsv.gz"
+ },
+ "GSE269899_H226_TEADivDMSO.txt.gz": {
+  "bytes": 1194619,
+  "path": "references/preclinical/geo/GSE269899_H226_TEADivDMSO.txt.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "cda95713389d8318aa3eb4beadff7a02f6ccb8b2bd423f800d20567a7ebff13d",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE269nnn/GSE269899/suppl/GSE269899_H226_TEADivDMSO.txt.gz"
+ },
+ "GSE273376_colData.csv.gz": {
+  "bytes": 253,
+  "path": "references/preclinical/geo/GSE273376_colData.csv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "0cc98e6c0f14b1c0ac9d8f6fd96bb1d692d98ce8b80c7238d3ff0e8aa06802fe",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE273nnn/GSE273376/suppl/GSE273376_pancreas_cell_lines.AM9747.colData.csv.gz"
+ },
+ "GSE273376_count_matrix.csv.gz": {
+  "bytes": 1207053,
+  "path": "references/preclinical/geo/GSE273376_count_matrix.csv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "90b9ffe38d467ed1389025bed44df821e21173572bb3804ba7f8eaa6a1ce407b",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE273nnn/GSE273376/suppl/GSE273376_pancreas_cell_lines.AM9747.count_matrix.csv.gz"
+ },
+ "GSE305224_NGS4277_counts.tsv.gz": {
+  "bytes": 1143461,
+  "path": "references/preclinical/geo/GSE305224_NGS4277_counts.tsv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "f17a16703cbd2dc17034ceb4e2ede12e99cd87d5135c61d276b4dd1ed3d753d3",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305224/suppl/GSE305224_NGS4277_counts.tsv.gz"
+ },
+ "GSE305224_NGS4406_counts.tsv.gz": {
+  "bytes": 1169074,
+  "path": "references/preclinical/geo/GSE305224_NGS4406_counts.tsv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "632135f2463a7f2f0c79fb22c247ad949950cf03e61a2491f5bde07d7819ad4c",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305224/suppl/GSE305224_NGS4406_counts.tsv.gz"
+ },
+ "GSE305224_NGS4463_counts.tsv.gz": {
+  "bytes": 1700342,
+  "path": "references/preclinical/geo/GSE305224_NGS4463_counts.tsv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "6d5950d01c58c1f85a461c123b33e512ed5cc3cd97f0202a38e2686aa941175e",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305224/suppl/GSE305224_NGS4463_counts.tsv.gz"
+ },
+ "GSE305224_NGS4967_counts.tsv.gz": {
+  "bytes": 1730129,
+  "path": "references/preclinical/geo/GSE305224_NGS4967_counts.tsv.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "e33366ea8cd9c44693f26b25eff9a68d79b318213a7d551a66033255b7070064",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305224/suppl/GSE305224_NGS4967_counts.tsv.gz"
+ },
+ "GSE305224_series_matrix.txt.gz": {
+  "bytes": 13172,
+  "path": "references/preclinical/geo/GSE305224_series_matrix.txt.gz",
+  "retrieved": "2026-12-28",
+  "sha256": "fae972dca37e52c1f1a97320bb2b44d9e5e171fbf75dbf8b382e01dd22fdad04",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305224/matrix/GSE305224_series_matrix.txt.gz"
+ },
+ "MRTX1719_SuppTableS3.xlsx": {
+  "bytes": 29250,
+  "path": "references/preclinical/panels/MRTX1719_SuppTableS3.xlsx",
+  "retrieved": "2026-12-28",
+  "sha256": "77c309a8b427137888d814b3e975f7636221e1a7445b6a6f75790d8ac62b592c",
+  "url": "https://ndownloader.figshare.com/files/43002701"
+ },
+ "Model.csv": {
+  "bytes": 645696,
+  "path": "references/preclinical/Model.csv",
+  "retrieved": "2026-12-28",
+  "sha256": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa",
+  "url": "https://ndownloader.figshare.com/files/51065297"
+ },
+ "Repurposing_Public_24Q2_Treatment_Meta_Data.csv": {
+  "bytes": 1510417,
+  "path": "references/preclinical/Repurposing_Public_24Q2_Treatment_Meta_Data.csv",
+  "retrieved": "2026-12-28",
+  "sha256": "6be6422ba804ad0775e78b457677bdf088707b9354746a03e110ae63f5eb2061",
+  "url": "https://ndownloader.figshare.com/files/46631146"
+ },
+ "_depmap_full_files_on_dgx": {
+  "CRISPRGeneEffect.csv": {
+   "bytes": 428678699,
+   "sha256": "3d8f3ec6dbf2db7ff834b79b508622ec0b226f3518003fe96ecf5a4fcf167e3b"
+  },
+  "CRISPRInferredCommonEssentials.csv": {
+   "bytes": 20795,
+   "sha256": "0352de5335ae3bf72250dd136d1b0df87a6b72f653df34c2560cce17c0e7d928"
+  },
+  "Model.csv": {
+   "bytes": 645696,
+   "sha256": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa"
+  },
+  "OmicsAbsoluteCNGene.csv": {
+   "bytes": 238808692,
+   "sha256": "5f530c797bf12bce68cccc3e763b29491c368bbbced8971733bed807a13b8c13"
+  },
+  "OmicsCNGene.csv": {
+   "bytes": 1394554236,
+   "sha256": "4851d3e939d48837a39a0f01294deb90fa507a85703586a927b77474f999134c"
+  },
+  "OmicsExpressionProteinCodingGenesTPMLogp1.csv": {
+   "bytes": 506628654,
+   "sha256": "2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56"
+  },
+  "OmicsLoH.csv": {
+   "bytes": 236555989,
+   "sha256": "b229b14d8d57f3cb3461b7d29ce480e016899184ce93d80a76d863ced9c6b2d9"
+  },
+  "OmicsSomaticMutations.csv": {
+   "bytes": 338945382,
+   "sha256": "92e86ab6a8457ef99908daf2a2c82d9529320e23cd6c6b7adc128adc1e0f41c8"
+  },
+  "README.txt": {
+   "bytes": 43103,
+   "sha256": "f744a5cf5c112e01276e772679157aac8e85cdc4a8f6d3b86d808e3bfd332891"
+  },
+  "Repurposing_Public_24Q2_Cell_Line_Meta_Data.csv": {
+   "bytes": 157294,
+   "sha256": "13a85da9e45656c455d3911a4491f3636d7d0975a9d2333dc3d0a3e2cd3b0526"
+  },
+  "Repurposing_Public_24Q2_Extended_Primary_Data_Matrix.csv": {
+   "bytes": 72456953,
+   "sha256": "3b6554cfc6c765af53088a676edc7bce00ee7d84fe808b93bbfa892de607bc3d"
+  },
+  "Repurposing_Public_24Q2_LFC_COLLAPSED.csv": {
+   "bytes": 150056831,
+   "sha256": "4e9cb6933d6cccc32f83e89383ddc79c79edccfc07aacddc64b9a680ce5bde31"
+  },
+  "Repurposing_Public_24Q2_Readme.txt": {
+   "bytes": 12930,
+   "sha256": "008d6d204f033dcb2e9dc558f3b371087370de341e334a456a762bb0768d717b"
+  },
+  "Repurposing_Public_24Q2_Treatment_Meta_Data.csv": {
+   "bytes": 1510417,
+   "sha256": "6be6422ba804ad0775e78b457677bdf088707b9354746a03e110ae63f5eb2061"
+  },
+  "chronos26q3_gene_effect.csv": {
+   "bytes": 447458513,
+   "sha256": "bcdcd3c13574313e80e8875444ccbe4c5f52babe4ed9eafa99ee98c7231b2599"
+  },
+  "manifest_urls.txt": {
+   "bytes": 1180,
+   "sha256": "5dbebe0c9735298e524a1dfb0ca924aff80d78f42aeaa7f9c5e1ba30ea73afac"
+  }
+ },
+ "_notes": {
+  "date": "2026-12-28",
+  "depmap_current_release": "26Q3 Public is the current portal release (forum.depmap.org announcement, 5 Oct 2026). Of 26Q3, only the Chronos parameters are on figshare (article 35199892, gene_effect.csv) and that file is used here as a release robustness check. The 26Q3 portal download page sits behind a bot challenge which was not circumvented, so the matched 26Q3 omics were not obtained.",
+  "depmap_release_used": "DepMap 24Q4 Public \u2014 figshare article 27993248, DOI 10.25452/figshare.plus.27993248.v1",
+  "disclaimer": "Public preclinical data only. Cell-line dependency and model transcriptomes are not patient response. No treatment recommendation.",
+  "gdsc": "GDSC release 8.5 \u2014 cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5",
+  "heavy_step": "The 3.4 GB DepMap pull and the per-gene extraction run on the DGX (spark); only the compact extracts in references/preclinical/depmap-24q4/ are held locally.",
+  "prism": "PRISM Repurposing Public 24Q2 \u2014 figshare article 25917643"
+ },
+ "screened_compounds_rel_8.5.csv": {
+  "bytes": 46414,
+  "path": "references/preclinical/screened_compounds_rel_8.5.csv",
+  "retrieved": "2026-12-28",
+  "sha256": "d3cbb8b595980b36bf92d54af1da1dd995d2e2ce624c7cc70aacf2a754dce782",
+  "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/screened_compounds_rel_8.5.csv"
+ }
+}

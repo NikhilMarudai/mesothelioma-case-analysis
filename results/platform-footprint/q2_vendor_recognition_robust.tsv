@@ -1,0 +1,15 @@
+made by	BostonGene	CMI breast	CMI prostate	Caris hybrid	Caris older	Exceptional Responders	GSE245467 brain mets	GSE271259 lung	GSE345865 breast	SU2C	TCGA-FFPE	Tempus	Treehouse capture	Vareslija breast
+BostonGene	60	0	0	0	0	0	0	0	0	0	0	0	0	0
+CMI breast	0	53	0	0	0	0	0	0	0	0	0	0	0	0
+CMI prostate	0	8	30	0	0	0	0	0	0	0	0	0	0	0
+Caris hybrid	0	0	0	2	0	0	0	0	0	0	0	0	0	0
+Caris older	0	0	0	0	11	0	0	0	0	0	0	0	0	0
+Exceptional Responders	0	2	0	0	0	52	0	0	0	0	0	0	0	0
+GSE245467 brain mets	0	0	0	0	0	0	54	0	0	0	0	0	0	0
+GSE271259 lung	0	0	0	0	0	0	0	34	0	0	0	0	0	0
+GSE345865 breast	0	0	0	0	0	0	0	0	42	0	0	0	0	0
+SU2C	0	0	0	0	0	0	0	0	0	146	0	0	0	0
+TCGA-FFPE	0	0	0	0	0	0	0	0	0	0	51	0	0	0
+Tempus	0	0	0	0	0	0	0	0	0	0	0	368	0	0
+Treehouse capture	0	0	0	0	0	0	0	0	0	0	0	0	45	0
+Vareslija breast	0	0	0	0	0	0	0	0	0	0	0	0	0	44

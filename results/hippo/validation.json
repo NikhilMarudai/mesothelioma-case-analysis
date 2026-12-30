@@ -1,0 +1,10 @@
+{
+  "full_signature_coverage": true,
+  "authors_same_donor_spearman": 0.9950608733688123,
+  "authors_matched_n": 87,
+  "wang_leave_one_out_percentile_range": [
+    100.0,
+    100.0
+  ],
+  "donor_unique_meso": true
+}

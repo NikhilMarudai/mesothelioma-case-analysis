@@ -1,0 +1,10 @@
+file	bytes	status
+Log.final.out	2045	MATCH
+Chimeric.out.junction	127361635	MATCH
+SJ.out.tab	7511802	MATCH
+CASE.all.vcf	135976481	MATCH
+Caris_Hybrid_WES_720Gene_bed_20230224.zip	1777095	MATCH
+star-fusion.fusion_candidates.preliminary	2491438	MATCH
+star-fusion.fusion_predictions.tsv	151162	MATCH
+CASE_MITrans_WTSFusion_ETL.tsv	1792387	MATCH
+CASE.cns.segmetrics.call	638442	MATCH

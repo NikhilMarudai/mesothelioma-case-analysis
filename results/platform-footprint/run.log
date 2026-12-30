@@ -1,0 +1,549 @@
+[   12s] loaded 17710 genes; {'Tempus paired pancreas': (79, 336), 'SU2C paired prostate': (146, 50), 'TCGA FFPE paired': (51, 0), 'Exceptional Responders': (54, 0), 'CMI breast': (53, 0), 'CMI prostate': (38, 0), 'Tempus pancreas (GSE205154)': (289, 13), 'Treehouse capture': (45, 0), 'Vareslija breast': (44, 14), 'GSE345865 breast': (42, 44), 'GSE271259 lung': (34, 8), 'GSE245467 brain mets': (54, 191)} {'Caris hybrid: pancreatic (TN25)': 0, 'Caris hybrid: rectal (youngcrc)': 0, 'Caris older assay: lung (GSM8146597)': 129, 'Caris older assay: thyroid 05_1': 0, 'Caris older assay: thyroid 05_2': 0, 'Caris older assay: thyroid 09_2': 0, 'Caris older assay: thyroid 10': 0, 'Caris older assay: thyroid 11_1': 0, 'Caris older assay: thyroid 11_2': 0, 'Caris older assay: thyroid 12_1': 0, 'Caris older assay: thyroid 12_2': 0, 'Caris older assay: prostate primary': 0, 'Caris older assay: prostate brain neuroendocrine metastasis': 0, 'Caris older assay: prostate dural metastasis': 0}
+[   31s] loaded; BostonGene pairs 101 of a TCGA type 60
+                                  platform      compared_with  libraries  genes  spread_sd_log2  share_off_2fold  share_off_4fold  rho_mean_level  rho_gc  rho_tx_len  rho_utr3_share  rho_exons  rho_v7utr_cov  rho_caris_cov
+0        Agilent V7+UTR, FFPE (BostonGene)      same specimen        101  12170            0.98             0.27             0.04           -0.26   -0.57        0.59            0.16       0.36           0.00          -0.10
+1            Agilent V7, FFPE (BostonGene)      same specimen         28  12157            1.23             0.39             0.10           -0.22   -0.46        0.45           -0.06       0.39           0.00           0.10
+2                 IDT exome, FFPE (Tempus)      same specimen         79  11967            1.39             0.43             0.14           -0.69    0.13        0.01           -0.09      -0.04           0.05           0.10
+3        Agilent V4 capture, frozen (SU2C)      same specimen        146  12156            0.16             0.00             0.00            0.19   -0.51        0.12            0.22       0.03          -0.06          -0.19
+4                Ribo-depleted FFPE (TCGA)      same specimen         51  12170            0.93             0.28             0.03           -0.43   -0.58        0.45            0.19       0.21          -0.07          -0.17
+5       Capture alone (same frozen tissue)      same specimen         54  12157            0.92             0.25             0.03           -0.23   -0.57        0.50            0.10       0.30           0.02          -0.06
+6        Fixation alone (same capture kit)      same specimen         54  12157            0.41             0.02             0.00           -0.37   -0.18        0.29            0.15       0.07           0.02          -0.16
+7   Ribo-depleted, fresh cells (Treehouse)           same RNA          3  12170            0.37             0.02             0.00           -0.27   -0.18        0.49            0.13       0.20          -0.01          -0.10
+8     Caris older assay (Agilent V7), FFPE  against TCGA type         11  12170            1.47             0.50             0.17           -0.34   -0.60        0.54            0.09       0.39          -0.04          -0.04
+9                 Caris hybrid assay, FFPE  against TCGA type          2  12170            1.52             0.49             0.17           -0.40   -0.45        0.44            0.03       0.43          -0.05           0.03
+10  Outside-lab polyA (BostonGene), frozen  against TCGA type         60  12170            0.44             0.02             0.00           -0.34   -0.13        0.31            0.07       0.17           0.03          -0.06
+platform                             Agilent V4 capture, frozen (SU2C)  Agilent V7+UTR, FFPE (BostonGene)  Agilent V7, FFPE (BostonGene)  Capture alone (same frozen tissue)  Caris hybrid assay, FFPE  Caris older assay (Agilent V7), FFPE  Fixation alone (same capture kit)  IDT exome, FFPE (Tempus)  Outside-lab polyA (BostonGene), frozen  Ribo-depleted FFPE (TCGA)  Ribo-depleted, fresh cells (Treehouse)
+gene_class                                                                                                                                                                                                                                                                                                                                                                                                          
+Caris panel genes                                                 1.02                               1.39                           1.47                                1.34                      7.14                                  1.57                               1.02                      0.74                                    1.05                       1.22                                    1.11
+GC over 60%                                                       0.86                               0.59                           0.59                                0.57                      0.53                                  0.46                               0.98                      1.16                                    1.08                       0.50                                    0.94
+GC under 38%                                                      1.05                               1.72                           1.85                                1.56                      2.19                                  2.63                               1.09                      0.85                                    1.12                       1.56                                    1.08
+mitochondrial-encoded                                              NaN                               0.00                            NaN                                 NaN                      0.01                                  0.02                                NaN                       NaN                                    1.19                       2.73                                    0.76
+non-polyadenylated (published list)                               0.94                               1.33                           9.29                                2.44                      3.06                                  1.45                               2.58                     10.42                                    0.87                       5.70                                    1.64
+over 70% 3′UTR                                                    1.03                               1.25                           0.89                                1.13                      1.01                                  1.18                               1.08                      0.89                                    1.03                       1.28                                    1.06
+ribosomal proteins                                                0.99                               0.20                           0.22                                0.26                      0.10                                  0.10                               0.72                      0.04                                    0.62                       0.36                                    0.78
+transcript under 1 kb                                             0.99                               0.52                           0.53                                0.64                      0.38                                  0.36                               0.83                      0.66                                    0.81                       0.57                                    0.88
+under 15% 3′UTR                                                   0.97                               0.91                           1.08                                0.94                      1.01                                  0.93                               0.96                      1.12                                    0.98                       0.88                                    0.98
+                                        Agilent V7+UTR, FFPE (BostonGene)  Agilent V7, FFPE (BostonGene)  IDT exome, FFPE (Tempus)  Agilent V4 capture, frozen (SU2C)  Ribo-depleted FFPE (TCGA)  Capture alone (same frozen tissue)  Fixation alone (same capture kit)  Ribo-depleted, fresh cells (Treehouse)  Caris older assay (Agilent V7), FFPE  Caris hybrid assay, FFPE  Outside-lab polyA (BostonGene), frozen
+Agilent V7+UTR, FFPE (BostonGene)                                    1.00                           0.73                     -0.06                               0.29                       0.69                                0.84                               0.36                                    0.53                                  0.86                      0.67                                    0.34
+Agilent V7, FFPE (BostonGene)                                        0.73                           1.00                      0.01                               0.20                       0.53                                0.84                               0.15                                    0.39                                  0.72                      0.60                                    0.21
+IDT exome, FFPE (Tempus)                                            -0.06                           0.01                      1.00                              -0.27                       0.04                               -0.05                               0.12                                   -0.01                                  0.01                      0.14                                   -0.06
+Agilent V4 capture, frozen (SU2C)                                    0.29                           0.20                     -0.27                               1.00                       0.20                                0.35                              -0.09                                    0.05                                  0.27                      0.14                                   -0.03
+Ribo-depleted FFPE (TCGA)                                            0.69                           0.53                      0.04                               0.20                       1.00                                0.60                               0.51                                    0.48                                  0.70                      0.61                                    0.49
+Capture alone (same frozen tissue)                                   0.84                           0.84                     -0.05                               0.35                       0.60                                1.00                               0.11                                    0.44                                  0.74                      0.56                                    0.23
+Fixation alone (same capture kit)                                    0.36                           0.15                      0.12                              -0.09                       0.51                                0.11                               1.00                                    0.36                                  0.35                      0.34                                    0.38
+Ribo-depleted, fresh cells (Treehouse)                               0.53                           0.39                     -0.01                               0.05                       0.48                                0.44                               0.36                                    1.00                                  0.46                      0.38                                    0.31
+Caris older assay (Agilent V7), FFPE                                 0.86                           0.72                      0.01                               0.27                       0.70                                0.74                               0.35                                    0.46                                  1.00                      0.76                                    0.45
+Caris hybrid assay, FFPE                                             0.67                           0.60                      0.14                               0.14                       0.61                                0.56                               0.34                                    0.38                                  0.76                      1.00                                    0.39
+Outside-lab polyA (BostonGene), frozen                               0.34                           0.21                     -0.06                              -0.03                       0.49                                0.23                               0.38                                    0.31                                  0.45                      0.39                                    1.00
+platform                           Agilent V4 capture, frozen (SU2C)  Agilent V7+UTR, FFPE (BostonGene)  Agilent V7, FFPE (BostonGene)  Capture alone (same frozen tissue)  Caris hybrid assay, FFPE  Caris older assay (Agilent V7), FFPE  Fixation alone (same capture kit)  IDT exome, FFPE (Tempus)  Ribo-depleted FFPE (TCGA)
+term                                                                                                                                                                                                                                                                                                                              
+GC content                                                     0.252                              0.138                          0.113                               0.169                     0.087                                 0.190                              0.011                     0.033                      0.184
+coding and 3′UTR share                                         0.003                              0.006                          0.013                               0.014                     0.001                                 0.002                              0.005                     0.002                      0.001
+expression level                                               0.057                              0.029                          0.012                               0.012                     0.093                                 0.048                              0.096                     0.480                      0.103
+length and exon count                                          0.002                              0.147                          0.122                               0.110                     0.107                                 0.118                              0.014                     0.011                      0.042
+polyA status, histones                                         0.000                              0.000                          0.000                               0.000                     0.000                                 0.000                             -0.000                    -0.000                     -0.000
+share of transcript under a probe                              0.000                              0.018                         -0.000                               0.021                     0.001                                 0.001                              0.002                     0.002                      0.000
+platform                           Agilent V4 capture, frozen (SU2C)  Agilent V7+UTR, FFPE (BostonGene)  Agilent V7, FFPE (BostonGene)  Capture alone (same frozen tissue)  Caris hybrid assay, FFPE  Caris older assay (Agilent V7), FFPE  Fixation alone (same capture kit)  IDT exome, FFPE (Tempus)  Ribo-depleted FFPE (TCGA)
+term                                                                                                                                                                                                                                                                                                                              
+GC content                                                     0.291                              0.274                          0.186                               0.276                     0.196                                 0.344                              0.038                     0.013                      0.325
+coding and 3′UTR share                                         0.044                              0.071                          0.066                               0.054                     0.064                                 0.069                              0.024                     0.010                      0.063
+expression level                                               0.053                              0.166                          0.088                               0.108                     0.194                                 0.189                              0.161                     0.486                      0.219
+length and exon count                                          0.034                              0.346                          0.235                               0.248                     0.262                                 0.319                              0.081                     0.024                      0.205
+polyA status, histones                                         0.007                              0.002                          0.002                               0.002                     0.000                                 0.002                              0.000                     0.010                     -0.000
+share of transcript under a probe                              0.030                              0.016                          0.012                               0.016                     0.002                                 0.001                              0.000                     0.009                      0.035
+{
+ "Agilent V7+UTR, FFPE (BostonGene)": {
+  "heldout_r2": 0.564,
+  "share_of_mean_shift_that_is_sampling_noise": 0.005
+ },
+ "Agilent V7, FFPE (BostonGene)": {
+  "heldout_r2": 0.428,
+  "share_of_mean_shift_that_is_sampling_noise": 0.022
+ },
+ "IDT exome, FFPE (Tempus)": {
+  "heldout_r2": 0.553,
+  "share_of_mean_shift_that_is_sampling_noise": 0.004
+ },
+ "Agilent V4 capture, frozen (SU2C)": {
+  "heldout_r2": 0.364,
+  "share_of_mean_shift_that_is_sampling_noise": 0.071
+ },
+ "Ribo-depleted FFPE (TCGA)": {
+  "heldout_r2": 0.532,
+  "share_of_mean_shift_that_is_sampling_noise": 0.022
+ },
+ "Capture alone (same frozen tissue)": {
+  "heldout_r2": 0.486,
+  "share_of_mean_shift_that_is_sampling_noise": 0.013
+ },
+ "Fixation alone (same capture kit)": {
+  "heldout_r2": 0.205,
+  "share_of_mean_shift_that_is_sampling_noise": 0.075
+ },
+ "Caris older assay (Agilent V7), FFPE": {
+  "heldout_r2": 0.609,
+  "share_of_mean_shift_that_is_sampling_noise": 0.03
+ },
+ "Caris hybrid assay, FFPE": {
+  "heldout_r2": 0.483,
+  "share_of_mean_shift_that_is_sampling_noise": 0.104
+ }
+}
+                          specimens  pairs  total_mean_square_log2  shared_gene_shift  whole_sample_offset  top3_shared_directions  counting_noise   rest
+0        patient tissue, two pieces     75                   1.522              0.682                0.001                   0.089           0.100  0.129
+1  cell lines, no tissue difference     26                   1.095              0.765                0.001                   0.072           0.234  0.000
+{'spearman_panel_genes': 0.906453119858048, 'spearman_other_genes': 0.813947169207933}
+                               platform  panel_genes  median_fold   q10    q90
+0              Caris hybrid assay, FFPE          636         7.14  1.34  47.07
+1  Caris older assay (Agilent V7), FFPE          636         1.57  0.40   5.36
+2         Agilent V7, FFPE (BostonGene)          636         1.47  0.50   4.46
+group                 Caris hybrid  Caris older  V7+UTR capture, FFPE (BostonGene)      patient  polyA, frozen (BostonGene)
+coding                       0.844        0.775                              0.640        0.897                       0.548
+utr3                         0.028        0.037                              0.256        0.028                       0.260
+utr5                         0.019        0.011                              0.028        0.016                       0.032
+intron                       0.062        0.134                              0.042        0.034                       0.100
+intergenic                   0.008        0.015                              0.003        0.004                       0.018
+ncRNA                        0.039        0.020                              0.011        0.021                       0.033
+mito                         0.016        0.003                              0.003        0.011                       0.065
+duplicates                   0.275        0.316                              0.133        0.272                       0.094
+spliced_pairs                0.431        0.471                              0.396        0.542                       0.437
+on_caris_probe               0.959        0.877                              0.783        0.973                       0.715
+on_v7utr_probe               0.942        0.886                              0.960        0.949                       0.862
+coverage_cv                  1.292        1.228                              0.932        1.343                       0.619
+bases_never_covered          0.305        0.291                              0.082        0.331                       0.053
+last_tenth_vs_middle         0.000        0.000                              0.342        0.000                       0.423
+sense                        0.908        0.975                              0.963        0.965                       0.994
+sense_intronic               0.696        0.896                              0.941        0.787                       0.920
+pairs                  4000000.000  4000000.000                        4000000.000  4000000.000                 4000000.000
+[   34s] Q1
+footprint most like     BostonGene  CMI breast  CMI prostate  Caris hybrid  Caris older  Exceptional Responders  GSE245467 brain mets  GSE271259 lung  GSE345865 breast  SU2C  TCGA-FFPE  Tempus  Treehouse capture  Vareslija breast
+made by                                                                                                                                                                                                                              
+BostonGene                      60           0             0             0            0                       0                     0               0                 0     0          0       0                  0                 0
+CMI breast                       0          53             0             0            0                       0                     0               0                 0     0          0       0                  0                 0
+CMI prostate                     0           6            32             0            0                       0                     0               0                 0     0          0       0                  0                 0
+Caris hybrid                     0           0             0             2            0                       0                     0               0                 0     0          0       0                  0                 0
+Caris older                      0           0             0             0           11                       0                     0               0                 0     0          0       0                  0                 0
+Exceptional Responders           0           2             0             0            0                      52                     0               0                 0     0          0       0                  0                 0
+GSE245467 brain mets             0           0             0             0            0                       0                    54               0                 0     0          0       0                  0                 0
+GSE271259 lung                   0           0             0             0            0                       0                     0              34                 0     0          0       0                  0                 0
+GSE345865 breast                 0           0             0             0            0                       0                     0               0                42     0          0       0                  0                 0
+SU2C                             0           0             0             0            0                       0                     0               1                 0   145          0       0                  0                 0
+TCGA-FFPE                        0           0             0             0            0                       0                     0               0                 0     0         51       0                  0                 0
+Tempus                           0           0             0             0            0                       0                     0               0                 0     0          0     368                  0                 0
+Treehouse capture                0           0             0             0            0                       0                     0               0                 0     0          0       0                 45                 0
+Vareslija breast                 0           0             0             0            0                       0                     0               0                 0     0          0       0                  0                44
+footprint most like     BostonGene  CMI breast  CMI prostate  Caris hybrid  Caris older  Exceptional Responders  GSE245467 brain mets  GSE271259 lung  GSE345865 breast  SU2C  TCGA-FFPE  Tempus  Treehouse capture  Vareslija breast
+made by                                                                                                                                                                                                                              
+BostonGene                      60           0             0             0            0                       0                     0               0                 0     0          0       0                  0                 0
+CMI breast                       0          53             0             0            0                       0                     0               0                 0     0          0       0                  0                 0
+CMI prostate                     0           8            30             0            0                       0                     0               0                 0     0          0       0                  0                 0
+Caris hybrid                     0           0             0             2            0                       0                     0               0                 0     0          0       0                  0                 0
+Caris older                      0           0             0             0           11                       0                     0               0                 0     0          0       0                  0                 0
+Exceptional Responders           0           2             0             0            0                      52                     0               0                 0     0          0       0                  0                 0
+GSE245467 brain mets             0           0             0             0            0                       0                    54               0                 0     0          0       0                  0                 0
+GSE271259 lung                   0           0             0             0            0                       0                     0              34                 0     0          0       0                  0                 0
+GSE345865 breast                 0           0             0             0            0                       0                     0               0                42     0          0       0                  0                 0
+SU2C                             0           0             0             0            0                       0                     0               0                 0   146          0       0                  0                 0
+TCGA-FFPE                        0           0             0             0            0                       0                     0               0                 0     0         51       0                  0                 0
+Tempus                           0           0             0             0            0                       0                     0               0                 0     0          0     368                  0                 0
+Treehouse capture                0           0             0             0            0                       0                     0               0                 0     0          0       0                 45                 0
+Vareslija breast                 0           0             0             0            0                       0                     0               0                 0     0          0       0                  0                44
+                      genes           tested_on  standard_libraries  capture_or_ffpe    auc  balanced_accuracy
+0       all off-panel genes          BostonGene                  60               60  1.000              0.900
+1       all off-panel genes              Tempus                  79              368  0.998              0.500
+2       all off-panel genes                SU2C                 146              146  0.512              0.503
+3       all off-panel genes           TCGA-FFPE                  51               51  0.991              0.873
+4       all off-panel genes   Caris older assay                   0               11    NaN              1.000
+5       all off-panel genes  Caris hybrid assay                   0                2    NaN              1.000
+6   assay-robust genes only          BostonGene                  60               60  1.000              0.842
+7   assay-robust genes only              Tempus                  79              368  0.990              0.589
+8   assay-robust genes only                SU2C                 146              146  0.505              0.503
+9   assay-robust genes only           TCGA-FFPE                  51               51  0.994              0.873
+10  assay-robust genes only   Caris older assay                   0               11    NaN              1.000
+11  assay-robust genes only  Caris hybrid assay                   0                2    NaN              1.000
+{'utr3_share': -0.16, 'cds_share': 0.24, 'tx_len': 0.23, 'gc': -0.19, 'exons': 0.26, 'mean_level': -0.16, 'caris_cov': 0.21}
+                        tx_len  utr3_share     gc  exons  caris_cov  histone  non_polyA
+direction                                                                              
+marks capture or FFPE  4314.52        0.16  45.52  12.61       0.79      0.0       0.11
+marks standard polyA   2146.02        0.43  50.64   5.36       0.49      0.0       0.00
+['SERF1B', 'FAM156B', 'PLGLB1', 'HIGD1A', 'GRAPL', 'FTCDNL1', 'GNG10', 'PLGLB2', 'MXRA7', 'TSPO', 'HSFX1', 'MAGED4B', 'ANAPC11', 'MESP1', 'MAGED4', 'LRRC24', 'PNMA6A', 'RPS28', 'DES', 'RPL41', 'GNG5', 'HYI', 'GSTT2B', 'RSL24D1', 'DMRTC1B', 'MT1M', 'NREP', 'AREG', 'SERF1A', 'SLX1B'] ['OR1L6', 'TAS2R39', 'BLID', 'ANKRD36', 'IFNK', 'OR52H1', 'SPDYE3', 'TAS2R3', 'UTP14C', 'SPDYE1', 'PRB1', 'MUC4', 'EEF1G', 'PTPRCAP', 'TAS2R50', 'SPDYE2', 'OR1L4', 'TAS2R31', 'TAS2R43', 'TAS2R46', 'ZNF460', 'CD68', 'PRB4', 'PRSS48', 'GPR52', 'SPDYE6', 'TAS2R30', 'BDP1', 'NPIPB3', 'NPIPA1']
+[   55s] Q2
+                     correction  tumours  extreme_platform_only  extreme_with_lab_term  truth_error  hallmark_r  tead_error  tead_r  own_type
+0                       M0 none       60                  0.285                  0.261       20.762       0.777      14.063   0.711     0.817
+1          M2 mean paired shift       60                  0.183                  0.160       14.110       0.777      14.312   0.706     0.833
+2            M1 covariate model       60                  0.233                  0.215       16.610       0.785      13.961   0.720     0.817
+3       M3 shift + RUV-III, k=1       60                  0.182                  0.158       14.118       0.782      14.162   0.700     0.817
+4       M3 shift + RUV-III, k=3       60                  0.184                  0.164       14.757       0.775      13.027   0.748     0.817
+5       M3 shift + RUV-III, k=5       60                  0.183                  0.168       15.990       0.771      13.023   0.754     0.800
+6      M3 shift + RUV-III, k=10       60                  0.187                  0.173       16.458       0.747      13.606   0.744     0.833
+7        M4 per-gene ridge, 0.1       60                  0.143                  0.122       14.230       0.779      13.718   0.713     0.850
+8        M4 per-gene ridge, 0.5       60                  0.165                  0.140       14.020       0.786      14.171   0.707     0.850
+9  (polyA partner, uncorrected)       60                  0.183                    NaN          NaN         NaN         NaN     NaN     0.783
+{'selected': 'M4 per-gene ridge, 0.5', 'truth_error': [20.761702094078064, 14.02], 'extreme': [0.2848, 0.1397], 'E0': 0.18309999999999998, 'passed': False}
+[   78s] Q3
+   tested_on   trained_on                                         correction  tumours  truth_error  hallmark_r  tead_error  tead_r  extreme
+0         TE  BG+V7+SU+TF                                            M0 none       79       29.600       0.593      35.354   0.542    0.417
+1         TE  BG+V7+SU+TF                                 M1 covariate model       79       29.560       0.583      38.139   0.553    0.396
+2         TE  BG+V7+SU+TF               M2 mean paired shift, all other kits       79       30.080       0.589      23.987   0.547    0.393
+3         TE     BG+V7+TF  M2 mean paired shift, unnormalised FFPE kits only       79       30.380       0.592      18.886   0.546    0.392
+4         TE  BG+V7+SU+TF                            M3 shift + RUV-III, k=3       79       23.040       0.594      15.658   0.537    0.399
+5         TE  BG+V7+SU+TF                  M4 per-gene ridge from BostonGene       79       30.300       0.594      19.582   0.546    0.382
+6         SU  BG+V7+TE+TF                                            M0 none      146        9.360       0.920       7.685   0.953    0.385
+7         SU  BG+V7+TE+TF                                 M1 covariate model      146       12.520       0.916       7.404   0.953    0.400
+8         SU  BG+V7+TE+TF               M2 mean paired shift, all other kits      146       17.220       0.910      13.836   0.952    0.421
+9         SU     BG+V7+TF  M2 mean paired shift, unnormalised FFPE kits only      146       15.040       0.912      12.233   0.951    0.430
+10        SU  BG+V7+TE+TF                            M3 shift + RUV-III, k=3      146       12.930       0.904      11.082   0.940    0.418
+11        SU  BG+V7+TE+TF                  M4 per-gene ridge from BostonGene      146       13.990       0.910      11.500   0.953    0.416
+12        TF  BG+V7+TE+SU                                            M0 none       51       19.100       0.681      26.000   0.857    0.418
+13        TF  BG+V7+TE+SU                                 M1 covariate model       51       19.680       0.684      25.176   0.858    0.398
+14        TF  BG+V7+TE+SU               M2 mean paired shift, all other kits       51       20.140       0.678      18.431   0.863    0.394
+15        TF        BG+V7  M2 mean paired shift, unnormalised FFPE kits only       51       18.540       0.666      19.588   0.848    0.373
+16        TF  BG+V7+TE+SU                            M3 shift + RUV-III, k=3       51       19.040       0.666      25.686   0.868    0.380
+17        TF  BG+V7+TE+SU                  M4 per-gene ridge from BostonGene       51       17.540       0.667      17.941   0.856    0.349
+18        BG     TE+SU+TF                                            M0 none       60       20.762       0.777      14.063   0.711    0.285
+19        BG     TE+SU+TF                                 M1 covariate model       60       18.290       0.783      13.867   0.713    0.257
+20        BG     TE+SU+TF               M2 mean paired shift, all other kits       60       18.590       0.782      17.866   0.703    0.277
+21        BG           TF  M2 mean paired shift, unnormalised FFPE kits only       60       17.175       0.785      21.779   0.715    0.235
+22        BG     TE+SU+TF                            M3 shift + RUV-III, k=3       60       17.050       0.775      16.187   0.712    0.251
+{
+ "M1 covariate model": {
+  "falls_by_quarter": [],
+  "rises_over_1_point": [
+   "SU"
+  ],
+  "passed": false
+ },
+ "M2 mean paired shift, all other kits": {
+  "falls_by_quarter": [],
+  "rises_over_1_point": [
+   "SU",
+   "TF"
+  ],
+  "passed": false
+ },
+ "M2 mean paired shift, unnormalised FFPE kits only": {
+  "falls_by_quarter": [],
+  "rises_over_1_point": [
+   "SU"
+  ],
+  "passed": false
+ },
+ "M3 shift + RUV-III, k=3": {
+  "falls_by_quarter": [],
+  "rises_over_1_point": [
+   "SU"
+  ],
+  "passed": false
+ },
+ "M4 per-gene ridge from BostonGene": {
+  "falls_by_quarter": [],
+  "rises_over_1_point": [
+   "SU"
+  ],
+  "passed": false
+ }
+}
+[   85s] Q4
+       control                                  correction  extreme  limit_outside_lab_polyA  limit_own_cohort_q95  own_family_of_15  deviation_removed
+0   pancreatic                                        none    0.480                    0.183                 0.307                15              0.000
+1   pancreatic                   other hybrid control only    0.354                    0.183                 0.307                15              0.459
+2   pancreatic                            older Caris only    0.420                    0.183                 0.307                15              0.205
+3   pancreatic                       BostonGene pairs only    0.449                    0.183                 0.307                14              0.145
+4   pancreatic                               V7 pairs only    0.440                    0.183                 0.307                15              0.094
+5   pancreatic           three unnormalised FFPE pair sets    0.440                    0.183                 0.307                14              0.154
+6   pancreatic                         pairs + older Caris    0.421                    0.183                 0.307                15              0.208
+7   pancreatic                pairs + other hybrid control    0.345                    0.183                 0.307                15              0.468
+8   pancreatic  pairs + older Caris + other hybrid control    0.340                    0.183                 0.307                15              0.477
+9   pancreatic      three pair sets + older + other hybrid    0.338                    0.183                 0.307                15              0.478
+10      rectal                                        none    0.409                    0.183                 0.192                15              0.000
+11      rectal                   other hybrid control only    0.309                    0.183                 0.192                15              0.363
+12      rectal                            older Caris only    0.327                    0.183                 0.192                15              0.238
+13      rectal                       BostonGene pairs only    0.354                    0.183                 0.192                15              0.185
+14      rectal                               V7 pairs only    0.352                    0.183                 0.192                15              0.106
+15      rectal           three unnormalised FFPE pair sets    0.331                    0.183                 0.192                15              0.200
+16      rectal                         pairs + older Caris    0.326                    0.183                 0.192                15              0.248
+17      rectal                pairs + other hybrid control    0.300                    0.183                 0.192                15              0.389
+18      rectal  pairs + older Caris + other hybrid control    0.298                    0.183                 0.192                15              0.399
+19      rectal      three pair sets + older + other hybrid    0.295                    0.183                 0.192                15              0.400
+                                   extreme  deviation_removed  own_family_of_15
+correction                                                                     
+BostonGene pairs only                0.346              0.407              15.0
+V7 pairs only                        0.379              0.227              15.0
+none                                 0.469              0.000              15.0
+three unnormalised FFPE pair sets    0.339              0.403              15.0
+{
+ "pancreatic": {
+  "extreme": [
+   0.4486,
+   0.4214
+  ],
+  "deviation_removed": [
+   0.14499810645144295,
+   0.20822490360709045
+  ],
+  "random_datasets_doing_worse": 0.9333333333333333
+ },
+ "rectal": {
+  "extreme": [
+   0.3544,
+   0.3262
+  ],
+  "deviation_removed": [
+   0.18469991918523743,
+   0.24762813332497025
+  ],
+  "random_datasets_doing_worse": 0.9666666666666667
+ },
+ "passed": true
+}
+[   94s] Q5
+[  103s] M0 all robust genes
+[  104s] M5 reliable genes
+[  112s] M7 anchor pairs
+[  119s] M9 self-fitted curve
+[  121s] M5+M9
+features                           M0 all robust genes  M5 reliable genes  M7 anchor pairs  M9 self-fitted curve     M5+M9
+genes                                        11172.000           1123.000        11172.000             11172.000  1123.000
+E0_outside_polyA                                 0.185              0.159            0.184                 0.162     0.146
+T_BG                                            20.762             16.298           13.245                16.310    16.748
+E_BG                                             0.286              0.165            0.186                 0.179     0.155
+set_r_BG                                         0.777              0.754            0.791                 0.776     0.750
+tead_error_BG                                   14.063             20.225           14.072                12.930    20.697
+tead_r_BG                                        0.711              0.687            0.713                 0.718     0.654
+N_BG                                             0.817              0.800            0.833                 0.750     0.833
+T_TE                                            29.600             16.600           13.300                19.960    15.400
+E_TE                                             0.429              0.203            0.254                 0.195     0.166
+set_r_TE                                         0.593              0.670            0.582                 0.569     0.657
+tead_error_TE                                   35.354             17.152           14.797                14.089    16.367
+tead_r_TE                                        0.542              0.423            0.531                 0.487     0.550
+N_TE                                             0.873              0.848            0.975                 0.949     0.899
+T_SU                                             9.360              9.430            8.560                 6.700     7.830
+E_SU                                             0.386              0.343            0.384                 0.322     0.336
+set_r_SU                                         0.920              0.887            0.930                 0.929     0.909
+tead_error_SU                                    7.685              9.538            8.315                 5.178     8.486
+tead_r_SU                                        0.953              0.905            0.936                 0.957     0.897
+N_SU                                             0.822              0.760            0.822                 0.815     0.795
+T_TF                                            19.100             17.700           18.960                18.980    15.380
+E_TF                                             0.423              0.233            0.366                 0.177     0.160
+set_r_TF                                         0.681              0.735            0.724                 0.734     0.727
+tead_error_TF                                   26.000             13.824           18.647                29.314    20.333
+tead_r_TF                                        0.857              0.844            0.786                 0.790     0.851
+N_TF                                             0.824              0.863            0.804                 0.745     0.902
+E_older                                          0.475              0.349            0.387                 0.298     0.287
+N_older                                          0.909              0.909            0.909                 0.909     0.909
+E_pancreatic                                     0.483              0.392            0.460                 0.248     0.271
+E_pancreatic_hybrid                              0.361              0.324            0.373                 0.229     0.255
+fam_pancreatic_hybrid                           15.000             15.000           15.000                15.000    15.000
+E_pancreatic_older+hybrid                        0.348              0.318            0.363                 0.226     0.248
+fam_pancreatic_older+hybrid                     15.000             15.000           15.000                15.000    15.000
+E_pancreatic_pairs+older+hybrid                  0.348              0.317            0.361                 0.230     0.256
+fam_pancreatic_pairs+older+hybrid               15.000             15.000           15.000                15.000    15.000
+E_rectal                                         0.404              0.344            0.372                 0.204     0.208
+E_rectal_hybrid                                  0.312              0.261            0.298                 0.205     0.178
+fam_rectal_hybrid                               15.000             15.000           15.000                15.000    15.000
+E_rectal_older+hybrid                            0.299              0.253            0.292                 0.202     0.170
+fam_rectal_older+hybrid                         15.000             15.000           15.000                15.000    15.000
+E_rectal_pairs+older+hybrid                      0.297              0.252            0.293                 0.201     0.170
+fam_rectal_pairs+older+hybrid                   15.000             15.000           15.000                15.000    15.000
+NF2_auc                                          0.769              0.709            0.754                 0.754     0.761
+{
+ "M5 reliable genes": {
+  "T_better": {
+   "SU": false,
+   "TF": true
+  },
+  "E_better": {
+   "SU": true,
+   "TF": true,
+   "older": true,
+   "pancreatic": true,
+   "rectal": true
+  },
+  "own_type_loss": {
+   "SU": 0.06164383561643827,
+   "TF": -0.03921568627450989,
+   "older": 0.0
+  },
+  "nf2_auc": [
+   0.7685185185185185,
+   0.7094017094017094
+  ],
+  "passed": false
+ },
+ "M7 anchor pairs": {
+  "T_better": {
+   "SU": true,
+   "TF": true
+  },
+  "E_better": {
+   "SU": true,
+   "TF": true,
+   "older": true,
+   "pancreatic": true,
+   "rectal": true
+  },
+  "own_type_loss": {
+   "SU": 0.0,
+   "TF": 0.019607843137254832,
+   "older": 0.0
+  },
+  "nf2_auc": [
+   0.7685185185185185,
+   0.7535612535612535
+  ],
+  "passed": true
+ },
+ "M9 self-fitted curve": {
+  "T_better": {
+   "SU": true,
+   "TF": true
+  },
+  "E_better": {
+   "SU": true,
+   "TF": true,
+   "older": true,
+   "pancreatic": true,
+   "rectal": true
+  },
+  "own_type_loss": {
+   "SU": 0.006849315068493067,
+   "TF": 0.07843137254901955,
+   "older": 0.0
+  },
+  "nf2_auc": [
+   0.7685185185185185,
+   0.7542735042735043
+  ],
+  "passed": false
+ },
+ "M5+M9": {
+  "T_better": {
+   "SU": true,
+   "TF": true
+  },
+  "E_better": {
+   "SU": true,
+   "TF": true,
+   "older": true,
+   "pancreatic": true,
+   "rectal": true
+  },
+  "own_type_loss": {
+   "SU": 0.0273972602739726,
+   "TF": -0.07843137254901966,
+   "older": 0.0
+  },
+  "nf2_auc": [
+   0.7685185185185185,
+   0.7606837606837606
+  ],
+  "passed": true
+ }
+}
+                                  sample                         reference  tumours  extreme  ordinary_member_median  ordinary_member_q95  extreme_against_tcga     E0
+0                             pancreatic         Tempus pancreatic capture      289    0.459                   0.086                0.267                 0.480  0.183
+1                             pancreatic  Tempus paired pancreatic capture       79    0.577                   0.078                0.247                 0.480  0.183
+2                   prostate_SRR30758321             SU2C prostate capture      146    0.314                   0.091                0.250                 0.436  0.183
+3                   prostate_SRR30758321              CMI prostate capture       38    0.227                   0.056                0.312                 0.436  0.183
+4  Tempus paired pancreas (median of 79)       Tempus pancreas (GSE205154)      289    0.377                     NaN                  NaN                 0.417  0.183
+5            CMI prostate (median of 38)              SU2C paired prostate      146    0.373                     NaN                  NaN                 0.537  0.183
+6   SU2C paired prostate (median of 146)                      CMI prostate       38    0.227                     NaN                  NaN                 0.385  0.183
+7              CMI breast (median of 53)                  GSE345865 breast       42    0.342                     NaN                  NaN                 0.419  0.183
+8        Vareslija breast (median of 44)                  GSE345865 breast       42    0.302                     NaN                  NaN                 0.336  0.183
+{'pancreatic': 0.459, 'prostate': 0.3136, 'E0': 0.18309999999999998, 'passed': False}
+[  124s] Q7
+{
+ "Caris older assay (Agilent V7), FFPE": {
+  "off_panel": 0.7947881604027445,
+  "panel": 0.7965661229370696,
+  "panel_boost_fold": 1.5513383464908372
+ },
+ "Caris hybrid assay, FFPE": {
+  "off_panel": 0.6570620896239034,
+  "panel": 0.5347079395977031,
+  "panel_boost_fold": 7.180968134036879
+ },
+ "Agilent V7, FFPE (BostonGene)": {
+  "off_panel": 0.7129007864715946,
+  "panel": 0.7667243120513036,
+  "panel_boost_fold": 1.4393468468935824
+ },
+ "Agilent V7+UTR, FFPE (BostonGene)": {
+  "off_panel": 0.7415799227296157,
+  "panel": 0.7413174867213262,
+  "panel_boost_fold": 1.3635690422075593
+ },
+ "IDT exome, FFPE (Tempus)": {
+  "off_panel": 0.05631146128659719,
+  "panel": 0.16364446014860393,
+  "panel_boost_fold": 0.7642498291413561
+ },
+ "Ribo-depleted FFPE (TCGA)": {
+  "off_panel": 0.605255877334273,
+  "panel": 0.6417726307901851,
+  "panel_boost_fold": 1.2471157074065675
+ },
+ "published model": {
+  "genes": 9732,
+  "off_panel_genes": 9231,
+  "panel_boost_fold": 1.3039944712960982,
+  "off_panel_spread_sd_log2": 1.0606418937914257
+ }
+}
+correction                none  M10 published Caris shift  M9 self-fitted curve  M10 then M9
+genes                 6548.000                   6548.000              6548.000     6548.000
+E0                       0.178                      0.178                 0.156        0.156
+thyroid_SRR13448218      0.456                      0.352                 0.289        0.269
+thyroid_SRR13448220      0.489                      0.377                 0.293        0.267
+thyroid_SRR13448222      0.505                      0.382                 0.337        0.306
+thyroid_SRR13448224      0.433                      0.297                 0.253        0.222
+thyroid_SRR13448227      0.487                      0.379                 0.307        0.282
+thyroid_SRR13448229      0.527                      0.424                 0.330        0.311
+thyroid_SRR13448233      0.519                      0.442                 0.359        0.353
+thyroid_SRR13448235      0.455                      0.333                 0.269        0.249
+prostate_SRR30758321     0.470                      0.364                 0.306        0.281
+prostate_SRR30758319     0.573                      0.522                 0.438        0.420
+prostate_SRR30758317     0.509                      0.442                 0.343        0.330
+pancreatic               0.466                      0.422                 0.256        0.253
+rectal                   0.391                      0.336                 0.210        0.207
+older_median             0.489                      0.379                 0.307        0.282
+correction                none  M10 published Caris shift  M9 self-fitted curve  M10 then M9
+own_thyroid_SRR13448218     15                         15                    15           15
+own_thyroid_SRR13448220     15                         15                    15           15
+own_thyroid_SRR13448222     15                         15                    15           15
+own_thyroid_SRR13448224     15                         15                    15           15
+own_thyroid_SRR13448227     15                         15                    15           15
+own_thyroid_SRR13448229     15                         15                    15           15
+own_thyroid_SRR13448233     15                         15                    15           15
+own_thyroid_SRR13448235     15                         15                    15           15
+own_prostate_SRR30758321    15                         15                    15           15
+own_prostate_SRR30758319     1                          1                     0            0
+own_prostate_SRR30758317    15                         15                    15           15
+own_pancreatic               3                         14                     5           11
+own_rectal                  14                         15                    15           15
+{'older': 0.5075000000000001, 'pancreatic': 0.4813, 'rectal': 0.4235}
+[  143s] M10
+                                     counted_over  genes  older_median  pancreatic  rectal  pairs  shared_shift_sd  pair_rms      T  tead_error  tead_r  E_capture  E0_polyA
+0                      transcript TPM (as before)   9509         0.481       0.458   0.396     12            0.255     0.365  19.18      14.455   0.409      0.244     0.191
+1                            whole gene, recount3   9509         0.520       0.544   0.482     12            0.258     0.367  17.46      14.455   0.491      0.356     0.281
+2                                common territory   9509         0.525       0.545   0.482     12            0.273     0.392  18.24      14.500   0.582      0.374     0.307
+3  transcript TPM (as before) + self-fitted curve   9509         0.315       0.239   0.210     12            0.213     0.332  16.26       9.818   0.691      0.180     0.153
+4        whole gene, recount3 + self-fitted curve   9509         0.294       0.253   0.207     12            0.210     0.325  13.44       9.864   0.618      0.189     0.190
+5            common territory + self-fitted curve   9509         0.299       0.245   0.201     12            0.223     0.349  13.48      10.273   0.818      0.188     0.177
+{'pancreatic': [0.4578, 0.5442, 0.545], 'rectal': [0.3958, 0.482, 0.482], 'older_median': [0.4812, 0.5198, 0.525], 'helps': False, 'helps_with_curve': False}
+[  179s] M8
+                                        method  own_rule_a  controls_b  tead_c                                                      detail best_control_rates              earns
+0  same-kit pairs, then Caris terms (Q3 to Q5)       False       False   False                 TEAD error 14.2 points, r 0.71; limit 18.3%      33.8% / 29.5%            nothing
+1                            M5 reliable genes       False       False   False  TEAD error BG 20.2 (r 0.69), TE 17.2 (r 0.42); limit 15.9%      31.7% / 25.2%            nothing
+2                              M7 anchor pairs        True       False   False  TEAD error BG 14.1 (r 0.71), TE 14.8 (r 0.53); limit 18.4%      36.1% / 29.2%            nothing
+3                         M9 self-fitted curve       False       False   False  TEAD error BG 12.9 (r 0.72), TE 14.1 (r 0.49); limit 16.2%      22.6% / 20.1%            nothing
+4                                        M5+M9        True       False   False  TEAD error BG 20.7 (r 0.65), TE 16.4 (r 0.55); limit 14.6%      24.8% / 17.0%            nothing
+5                    M10 published Caris shift        True       False   False        TEAD error cannot be measured for Caris; limit 17.8%      42.2% / 33.6%  extreme rate only
+6                                  M10 then M9        True       False   False        TEAD error cannot be measured for Caris; limit 15.6%      25.3% / 20.7%  extreme rate only
+7                          M8 common territory       False       False   False                 TEAD error 14.5 points, r 0.58; limit 30.7%      54.5% / 48.2%            nothing
+8      M8 common territory + self-fitted curve       False       False    True                 TEAD error 10.3 points, r 0.82; limit 17.7%      24.5% / 20.1%            nothing
+                      method  patient_extreme_rate_uncorrected  patient_extreme_rate  limit  ordinary_mesothelioma_median  ordinary_mesothelioma_q95
+0  M10 published Caris shift                             0.371                 0.325  0.178                         0.105                      0.218
+1                M10 then M9                             0.371                 0.225  0.156                         0.108                      0.175
+[  189s] done
+EXIT 0

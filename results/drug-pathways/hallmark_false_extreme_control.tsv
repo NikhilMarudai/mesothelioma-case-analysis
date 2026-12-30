@@ -1,0 +1,4 @@
+cohort_scored	against	n	median_extreme_sets	q95_extreme_sets	max_extreme_sets	patient_extreme_sets	share_of_tumours_at_or_above_patient
+TCGA	MESOMICS and GSE327166	87	5	13	22	13	0.091954
+MESOMICS	TCGA and GSE327166	109	8	18.2	28	13	0.19266
+GSE327166	TCGA and MESOMICS	79	3	10	12	16	0

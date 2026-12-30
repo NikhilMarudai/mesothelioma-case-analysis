@@ -1,0 +1,47 @@
+{
+  "status": "Exploratory diagnostic audit; no diagnosis or calibrated probability",
+  "feature_universe": 17719,
+  "primary_selected": 500,
+  "swapped_selected": 500,
+  "shared_selected": 175,
+  "jaccard": 0.21212121212121213,
+  "primary_margin": 3.2830756658558946,
+  "swapped_margin": -1.8372359791094448,
+  "margin_change": -5.120311644965339,
+  "anchor_change": 1.0548328229810382,
+  "gene_contribution_change": -6.17514446794638,
+  "source_shift_median_all": 0.05590044584908854,
+  "source_shift_median_primary_features": 0.10265816355324792,
+  "source_shift_median_swapped_features": 0.1845758789999436,
+  "reference_cv": {
+    "MEN_source": 1.0,
+    "TCGA_MESO_vs_LUSC": 0.9942528735632183
+  },
+  "equal_size_logistic_counts": {
+    "LUSC": 20
+  },
+  "equal_size_centroid_counts": {
+    "MESO": 20
+  },
+  "cohort_shift_warning": "Study is confounded with processing and biological composition. Source predictability cannot identify technical batch alone.",
+  "patient_used_for_fitting": false,
+  "analysis_design": "Post-hoc diagnostic sensitivity analysis; scenarios are not independently validated candidate replacements",
+  "contribution_change_by_membership": {
+    "dropped": -5.5493526015699945,
+    "added": -2.27168012011327,
+    "shared": 1.6458882537368862
+  },
+  "length_perturbation": {
+    "annotation_url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/wgEncodeGencodeCompV39.txt.gz",
+    "shared_genes_with_factor": 17702,
+    "unresolved_factor": 1,
+    "median_MEN_rank_gap_before": 0.05590044584908854,
+    "median_MEN_rank_gap_after": 0.01382696540436823,
+    "fingerprint_tolerance": 0.0001,
+    "fingerprint_median": {
+      "exon_union": 0.0284472049689441,
+      "genomic_span": 0.9963419926839854
+    },
+    "caution": "Approximate exon unions, not transcript effective lengths; correction status unverified; diagnostic perturbation only"
+  }
+}

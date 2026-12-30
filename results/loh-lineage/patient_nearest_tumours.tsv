@@ -1,0 +1,251 @@
+view	rank	sample	distance	cancer_type	histology	sample_code	loh	ploidy	purity	loh_makeup
+primary	1	TCGA-MQ-A6BR	7.7621	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.93371	2.1075	0.59	doubled near-haploid
+primary	2	TCGA-33-4533	8.6661	LUSC	Lung Squamous Cell Carcinoma	01	0.50663	4.215	0.65	n/a (LOH <=70%)
+primary	3	TCGA-06-5858	8.9025	GBM	Glioblastoma Multiforme	01	0.91451	2.171	0.72	doubled near-haploid
+primary	4	TCGA-3B-A9HT	9.003	SARC	Leiomyosarcoma	01	0.86761	3.2549	0.28	doubled near-haploid
+primary	5	TCGA-32-1987	9.0382	GBM	Glioblastoma Multiforme	01	0.97597	2.1848	0.85	mixed
+primary	6	TCGA-AC-A6IW	9.0491	BRCA	Breast Invasive Ductal Carcinoma	01	0.78639	2.5835	0.38	mixed
+primary	7	TCGA-SC-A6LP	9.1628	MESO	Pleural Mesothelioma, Biphasic Type	01	0.87531	2.1802	0.44	mixed
+primary	8	TCGA-X7-A8M3	9.2223	THYM	Thymoma	01	0.77684	2.8017	0.77	doubled near-haploid
+primary	9	TCGA-58-A46N	9.2607	LUSC	Lung Squamous Cell Carcinoma	01	0.5927	2.9401	0.67	n/a (LOH <=70%)
+primary	10	TCGA-DX-AB2V	9.2854	SARC	Myxofibrosarcoma	01	0.77019	3.6273	0.58	doubled near-haploid
+primary	11	TCGA-BP-4770	9.3586	KIRC	Renal Clear Cell Carcinoma	01	0.82278	3.469	0.5	doubled near-haploid
+primary	12	TCGA-DX-A8BT	9.5523	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.86175	2.0035	0.61	mixed
+primary	13	TCGA-UD-AAC1	9.5822	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.87524	2.2495	0.7	doubled near-haploid
+primary	14	TCGA-43-A475	9.5938	LUSC	Lung Squamous Cell Carcinoma	01	0.61017	5.0251	0.2	n/a (LOH <=70%)
+primary	15	TCGA-Z6-A8JE	9.729	ESCA	Esophageal Squamous Cell Carcinoma	01	0.63181	2.4825	0.64	n/a (LOH <=70%)
+primary	16	TCGA-X9-A973	9.9027	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.84914	2.305	0.64	doubled near-haploid
+primary	17	TCGA-12-1090	9.9459	GBM	Glioblastoma Multiforme	01	0.87717	5.4176	0.72	doubled near-haploid
+primary	18	TCGA-58-8393	10.049	LUSC	Lung Squamous Cell Carcinoma	01	0.49735	1.7787	0.4	n/a (LOH <=70%)
+primary	19	TCGA-37-5819	10.113	LUSC	Lung Squamous Cell Carcinoma	01	0.5554	2.9805	0.69	n/a (LOH <=70%)
+primary	20	TCGA-QQ-A5VC	10.17	SARC	Leiomyosarcoma	01	0.66802	2.5875	0.77	n/a (LOH <=70%)
+primary	21	TCGA-06-6698	10.171	GBM	Glioblastoma Multiforme	01	0.89131	2.3287	0.69	doubled near-haploid
+primary	22	TCGA-19-1787	10.229	GBM	Glioblastoma Multiforme	01	0.79714	4.5864	0.56	doubled near-haploid
+primary	23	TCGA-A8-A07R	10.25	BRCA	Breast Invasive Ductal Carcinoma	01	0.71965	2.7486	0.72	mixed
+primary	24	TCGA-63-A5M9	10.313	LUSC	Lung Squamous Cell Carcinoma	01	0.60159	3.1927	0.54	n/a (LOH <=70%)
+primary	25	TCGA-QC-A6FX	10.419	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.78602	4.2514	0.47	doubled near-haploid
+primary	26	TCGA-QK-AA3K	10.446	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.49709	2.3613	0.43	n/a (LOH <=70%)
+primary	27	TCGA-QQ-A5VA	10.478	SARC	Dedifferentiated Liposarcoma	01	0.72486	2.4261	0.31	mixed
+primary	28	TCGA-52-7809	10.491	LUSC	Lung Squamous Cell Carcinoma	01	0.54612	2.7846	0.52	n/a (LOH <=70%)
+primary	29	TCGA-LN-A7HW	10.579	ESCA	Esophageal Squamous Cell Carcinoma	01	0.49639	3.1953	0.59	n/a (LOH <=70%)
+primary	30	TCGA-OR-A5J8	10.729	ACC	Adrenocortical Carcinoma	01	0.66098	4.2615	0.46	n/a (LOH <=70%)
+primary	31	TCGA-B6-A400	10.737	BRCA	Breast Invasive Ductal Carcinoma	01	0.64193	2.8408	0.49	n/a (LOH <=70%)
+primary	32	TCGA-77-7465	10.738	LUSC	Lung Squamous Cell Carcinoma	01	0.53643	1.5874	0.66	n/a (LOH <=70%)
+primary	33	TCGA-UE-A6QT	10.743	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.92666	2.0953	0.29	mixed
+primary	34	TCGA-39-5019	10.791	LUSC	Lung Squamous Cell Carcinoma	01	0.52629	4.1753	0.28	n/a (LOH <=70%)
+primary	35	TCGA-DX-AB30	10.854	SARC	Myxofibrosarcoma	01	0.92446	4.2991	0.76	doubled near-haploid
+primary	36	TCGA-22-4595	10.858	LUSC	Lung Squamous Cell Carcinoma	01	0.62461	1.5998	0.47	n/a (LOH <=70%)
+primary	37	TCGA-56-7582-b	10.859	LUSC	Lung Squamous Cell Carcinoma	01	0.50362	3.4532	0.54	n/a (LOH <=70%)
+primary	38	TCGA-58-8392	10.869	LUSC	Lung Squamous Cell Carcinoma	01	0.48122	1.7862	0.71	n/a (LOH <=70%)
+primary	39	TCGA-A2-A0D2	10.879	BRCA	Breast Invasive Ductal Carcinoma	01	0.7158	1.5501	0.53	mixed
+primary	40	TCGA-62-8399	10.881	LUAD	Lung Adenocarcinoma	01	0.48579	4.6991	0.28	n/a (LOH <=70%)
+primary	41	TCGA-QQ-A5VB	10.942	SARC	Leiomyosarcoma	01	0.8578	2.4778	0.47	mixed
+primary	42	TCGA-43-8118-b	10.982	LUSC	Lung Squamous Cell Carcinoma	01	0.65353	1.4371	0.52	n/a (LOH <=70%)
+primary	43	TCGA-55-6970	10.985	LUAD	Lung Adenocarcinoma	01	0.68261	3.9851	0.3	n/a (LOH <=70%)
+primary	44	TCGA-AW-A1PO	11.017	UCEC	Uterine Endometrioid Carcinoma	01	0.46178	1.7133	0.9	n/a (LOH <=70%)
+primary	45	TCGA-DX-A1KX	11.036	SARC	Dedifferentiated Liposarcoma	01	0.62844	3.9632	0.53	n/a (LOH <=70%)
+primary	46	TCGA-43-A56V	11.074	LUSC	Lung Squamous Cell Carcinoma	01	0.52957	1.7043	0.55	n/a (LOH <=70%)
+primary	47	TCGA-FD-A6TK	11.104	BLCA	Bladder Urothelial Carcinoma	01	0.62269	1.4992	0.37	n/a (LOH <=70%)
+primary	48	TCGA-L5-A8NW	11.172	ESCA	Esophageal Adenocarcinoma	01	0.56753	2.2301	0.61	n/a (LOH <=70%)
+primary	49	TCGA-VQ-AA6F	11.198	STAD	Intestinal Type Stomach Adenocarcinoma	01	0.54674	1.8679	0.31	n/a (LOH <=70%)
+primary	50	TCGA-66-2754	11.222	LUSC	Lung Squamous Cell Carcinoma	01	0.43009	2.7065	0.78	n/a (LOH <=70%)
+LOH_only	1	TCGA-MQ-A6BR	7.7931	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.93371	2.1075	0.59	doubled near-haploid
+LOH_only	2	TCGA-06-5858	8.191	GBM	Glioblastoma Multiforme	01	0.91451	2.171	0.72	doubled near-haploid
+LOH_only	3	TCGA-X7-A8M3	8.4423	THYM	Thymoma	01	0.77684	2.8017	0.77	doubled near-haploid
+LOH_only	4	TCGA-DX-A8BT	9.0301	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.86175	2.0035	0.61	mixed
+LOH_only	5	TCGA-32-1987	9.0594	GBM	Glioblastoma Multiforme	01	0.97597	2.1848	0.85	mixed
+LOH_only	6	TCGA-AC-A6IW	9.1661	BRCA	Breast Invasive Ductal Carcinoma	01	0.78639	2.5835	0.38	mixed
+LOH_only	7	TCGA-SC-A6LP	9.5657	MESO	Pleural Mesothelioma, Biphasic Type	01	0.87531	2.1802	0.44	mixed
+LOH_only	8	TCGA-UD-AAC1	9.5657	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.87524	2.2495	0.7	doubled near-haploid
+LOH_only	9	TCGA-3B-A9HT	9.5948	SARC	Leiomyosarcoma	01	0.86761	3.2549	0.28	doubled near-haploid
+LOH_only	10	TCGA-X9-A973	9.771	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.84914	2.305	0.64	doubled near-haploid
+LOH_only	11	TCGA-DX-AB2V	10.044	SARC	Myxofibrosarcoma	01	0.77019	3.6273	0.58	doubled near-haploid
+LOH_only	12	TCGA-06-6698	10.191	GBM	Glioblastoma Multiforme	01	0.89131	2.3287	0.69	doubled near-haploid
+LOH_only	13	TCGA-Z6-A8JE	10.322	ESCA	Esophageal Squamous Cell Carcinoma	01	0.63181	2.4825	0.64	n/a (LOH <=70%)
+LOH_only	14	TCGA-19-1787	10.466	GBM	Glioblastoma Multiforme	01	0.79714	4.5864	0.56	doubled near-haploid
+LOH_only	15	TCGA-58-A46N	10.476	LUSC	Lung Squamous Cell Carcinoma	01	0.5927	2.9401	0.67	n/a (LOH <=70%)
+LOH_only	16	TCGA-33-4533	10.734	LUSC	Lung Squamous Cell Carcinoma	01	0.50663	4.215	0.65	n/a (LOH <=70%)
+LOH_only	17	TCGA-12-1090	10.744	GBM	Glioblastoma Multiforme	01	0.87717	5.4176	0.72	doubled near-haploid
+LOH_only	18	TCGA-BP-4770	10.78	KIRC	Renal Clear Cell Carcinoma	01	0.82278	3.469	0.5	doubled near-haploid
+LOH_only	19	TCGA-43-A475	11.316	LUSC	Lung Squamous Cell Carcinoma	01	0.61017	5.0251	0.2	n/a (LOH <=70%)
+LOH_only	20	TCGA-OR-A5J8	11.566	ACC	Adrenocortical Carcinoma	01	0.66098	4.2615	0.46	n/a (LOH <=70%)
+LOH_only	21	TCGA-QC-A6FX	11.603	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.78602	4.2514	0.47	doubled near-haploid
+LOH_only	22	TCGA-CR-6474	11.69	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.62403	1.9203	0.36	n/a (LOH <=70%)
+LOH_only	23	TCGA-UE-A6QT	11.985	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.92666	2.0953	0.29	mixed
+LOH_only	24	TCGA-DX-A1KX	12.251	SARC	Dedifferentiated Liposarcoma	01	0.62844	3.9632	0.53	n/a (LOH <=70%)
+LOH_only	25	TCGA-QQ-A5VA	12.379	SARC	Dedifferentiated Liposarcoma	01	0.72486	2.4261	0.31	mixed
+LOH_only	26	TCGA-L5-A8NQ	12.387	ESCA	Esophageal Squamous Cell Carcinoma	01	0.72626	1.6481	0.28	mixed
+LOH_only	27	TCGA-A8-A07R	12.389	BRCA	Breast Invasive Ductal Carcinoma	01	0.71965	2.7486	0.72	mixed
+LOH_only	28	TCGA-DX-AB30	12.405	SARC	Myxofibrosarcoma	01	0.92446	4.2991	0.76	doubled near-haploid
+LOH_only	29	TCGA-D8-A1JL	12.495	BRCA	Breast Invasive Ductal Carcinoma	01	0.65525	2.4738	0.42	n/a (LOH <=70%)
+LOH_only	30	TCGA-A2-A0D2	12.519	BRCA	Breast Invasive Ductal Carcinoma	01	0.7158	1.5501	0.53	mixed
+LOH_only	31	TCGA-QQ-A5VC	12.537	SARC	Leiomyosarcoma	01	0.66802	2.5875	0.77	n/a (LOH <=70%)
+LOH_only	32	TCGA-QK-AA3K	12.693	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.49709	2.3613	0.43	n/a (LOH <=70%)
+LOH_only	33	TCGA-QQ-A5VB	12.72	SARC	Leiomyosarcoma	01	0.8578	2.4778	0.47	mixed
+LOH_only	34	TCGA-55-6970	12.759	LUAD	Lung Adenocarcinoma	01	0.68261	3.9851	0.3	n/a (LOH <=70%)
+LOH_only	35	TCGA-37-5819	12.89	LUSC	Lung Squamous Cell Carcinoma	01	0.5554	2.9805	0.69	n/a (LOH <=70%)
+LOH_only	36	TCGA-B6-A400	12.895	BRCA	Breast Invasive Ductal Carcinoma	01	0.64193	2.8408	0.49	n/a (LOH <=70%)
+LOH_only	37	TCGA-62-8399	12.94	LUAD	Lung Adenocarcinoma	01	0.48579	4.6991	0.28	n/a (LOH <=70%)
+LOH_only	38	TCGA-2J-AABP	12.971	PAAD	Pancreatic Adenocarcinoma	01	0.73561	3.7177	0.37	mixed
+LOH_only	39	TCGA-39-5019	12.993	LUSC	Lung Squamous Cell Carcinoma	01	0.52629	4.1753	0.28	n/a (LOH <=70%)
+LOH_only	40	TCGA-OR-A5J3	13.146	ACC	Adrenocortical Carcinoma	01	0.73403	2.5318	0.8	doubled near-haploid
+LOH_only	41	TCGA-JY-A6FE	13.162	ESCA	Esophageal Squamous Cell Carcinoma	01	0.71663	2.6207	0.62	mixed
+LOH_only	42	TCGA-A6-A5ZU	13.168	COAD	Colon Adenocarcinoma	01	0.8846	4.3017	0.58	doubled near-haploid
+LOH_only	43	TCGA-06-0176-a	13.191	GBM	Glioblastoma Multiforme	01	0.90663	2.4322	0.42	doubled near-haploid
+LOH_only	44	TCGA-BR-6801	13.191	STAD	Stomach Adenocarcinoma	01	0.90569	2.3012	0.61	mixed
+LOH_only	45	TCGA-73-4676	13.194	LUAD	Lung Adenocarcinoma	01	0.7539	2.6216	0.52	doubled near-haploid
+LOH_only	46	TCGA-LN-A7HW	13.196	ESCA	Esophageal Squamous Cell Carcinoma	01	0.49639	3.1953	0.59	n/a (LOH <=70%)
+LOH_only	47	TCGA-R6-A6L4	13.224	ESCA	Esophageal Adenocarcinoma	01	0.70123	2.7347	0.45	doubled near-haploid
+LOH_only	48	TCGA-DX-AATS	13.236	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.59545	3.7338	0.71	n/a (LOH <=70%)
+LOH_only	49	TCGA-BR-4196	13.329	STAD		01	0.6982	1.5055	0.51	n/a (LOH <=70%)
+LOH_only	50	TCGA-52-7809	13.329	LUSC	Lung Squamous Cell Carcinoma	01	0.54612	2.7846	0.52	n/a (LOH <=70%)
+copy_only	1	TCGA-CZ-5465	4.5039	KIRC	Renal Clear Cell Carcinoma	01	0.23092	1.7691	0.74	n/a (LOH <=70%)
+copy_only	2	TCGA-66-2754	4.7422	LUSC	Lung Squamous Cell Carcinoma	01	0.43009	2.7065	0.78	n/a (LOH <=70%)
+copy_only	3	TCGA-21-1075	4.9365	LUSC	Lung Squamous Cell Carcinoma	01	0.39785	1.7295	0.8	n/a (LOH <=70%)
+copy_only	4	TCGA-22-5472	5.0014	LUSC	Lung Squamous Cell Carcinoma	01	0.23494	1.7999	0.63	n/a (LOH <=70%)
+copy_only	5	TCGA-22-4607	5.0115	LUSC	Lung Squamous Cell Carcinoma	01	0.3126	1.8156	0.6	n/a (LOH <=70%)
+copy_only	6	TCGA-DK-AA6Q	5.0304	BLCA	Bladder Urothelial Carcinoma	01	0.31184	1.7767	0.69	n/a (LOH <=70%)
+copy_only	7	TCGA-33-AAS8	5.0637	LUSC	Lung Squamous Cell Carcinoma	01	0.43293	1.6805	0.64	n/a (LOH <=70%)
+copy_only	8	TCGA-EU-5907	5.0898	KIRC	Renal Clear Cell Carcinoma	01	0.29833	1.8019	0.77	n/a (LOH <=70%)
+copy_only	9	TCGA-TS-A8AI	5.1839	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.26016	1.7356	0.53	n/a (LOH <=70%)
+copy_only	10	TCGA-FU-A5XV	5.1972	CESC	Cervical Squamous Cell Carcinoma	01	0.1827	1.8706	0.67	n/a (LOH <=70%)
+copy_only	11	TCGA-W5-AA2O-a	5.3361	CHOL	Intrahepatic Cholangiocarcinoma	01	0.33021	1.7829	0.72	n/a (LOH <=70%)
+copy_only	12	TCGA-KK-A6E1	5.3362	PRAD	Prostate Adenocarcinoma	01	0.17534	3.549	0.63	n/a (LOH <=70%)
+copy_only	13	TCGA-IQ-A61J	5.3964	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.16271	3.7424	0.27	n/a (LOH <=70%)
+copy_only	14	TCGA-58-8393	5.3993	LUSC	Lung Squamous Cell Carcinoma	01	0.49735	1.7787	0.4	n/a (LOH <=70%)
+copy_only	15	TCGA-22-1011	5.4204	LUSC	Lung Squamous Cell Carcinoma	01	0.26378	1.8178	0.38	n/a (LOH <=70%)
+copy_only	16	TCGA-FG-5962	5.4266	LGG	Oligodendroglioma	01	0.16196	1.838	0.78	n/a (LOH <=70%)
+copy_only	17	TCGA-56-7823-b	5.4328	LUSC	Lung Squamous Cell Carcinoma	01	0.37852	3.5137	0.74	n/a (LOH <=70%)
+copy_only	18	TCGA-68-7755	5.5084	LUSC	Lung Squamous Cell Carcinoma	01	0.34411	3.5973	0.59	n/a (LOH <=70%)
+copy_only	19	TCGA-WB-A80V	5.5089	PCPG	Pheochromocytoma	01	0.23092	1.7691	0.84	n/a (LOH <=70%)
+copy_only	20	TCGA-MY-A913	5.5443	CESC	Cervical Squamous Cell Carcinoma	01	0.13147	3.6592	0.47	n/a (LOH <=70%)
+copy_only	21	TCGA-C5-A0TN	5.5571	CESC	Cervical Squamous Cell Carcinoma	01	0.33665	1.8253	0.81	n/a (LOH <=70%)
+copy_only	22	TCGA-FG-5964	5.5666	LGG	Oligodendroglioma	01	0.17192	1.8484	0.64	n/a (LOH <=70%)
+copy_only	23	TCGA-CJ-4643-a	5.5808	KIRC	Renal Clear Cell Carcinoma	01	0.11021	1.8898	0.48	n/a (LOH <=70%)
+copy_only	24	TCGA-W5-AA38	5.6382	CHOL	Intrahepatic Cholangiocarcinoma	01	0.33646	1.701	0.66	n/a (LOH <=70%)
+copy_only	25	TCGA-21-1080	5.6485	LUSC	Lung Squamous Cell Carcinoma	01	0.35068	1.8381	0.71	n/a (LOH <=70%)
+copy_only	26	TCGA-S7-A7WT	5.6793	PCPG	Pheochromocytoma	01	0.096419	1.9036	0.65	n/a (LOH <=70%)
+copy_only	27	TCGA-52-7812	5.7046	LUSC	Lung Squamous Cell Carcinoma	01	0.28689	1.8916	0.56	n/a (LOH <=70%)
+copy_only	28	TCGA-EX-A1H5	5.7245	CESC	Cervical Squamous Cell Carcinoma	01	0.35755	1.7464	0.75	n/a (LOH <=70%)
+copy_only	29	TCGA-ZS-A9CF-a	5.7323	LIHC	Hepatocellular Carcinoma	01	0.16372	1.897	0.84	n/a (LOH <=70%)
+copy_only	30	TCGA-33-A5GW	5.7325	LUSC	Lung Squamous Cell Carcinoma	01	0.33747	3.4591	0.67	n/a (LOH <=70%)
+copy_only	31	TCGA-43-2581	5.7393	LUSC	Lung Squamous Cell Carcinoma	01	0.33991	1.7257	0.45	n/a (LOH <=70%)
+copy_only	32	TCGA-MQ-A6BL	5.7414	MESO	Pleural Mesothelioma, Biphasic Type	01	0.29088	1.7929	0.31	n/a (LOH <=70%)
+copy_only	33	TCGA-18-3406	5.7425	LUSC	Lung Squamous Cell Carcinoma	01	0.34548	1.8196	0.46	n/a (LOH <=70%)
+copy_only	34	TCGA-ED-A7XO	5.7438	LIHC	Hepatocellular Carcinoma	01	0.26841	1.7528	0.45	n/a (LOH <=70%)
+copy_only	35	TCGA-B8-5162	5.7508	KIRC	Renal Clear Cell Carcinoma	01	0.17377	1.8262	0.37	n/a (LOH <=70%)
+copy_only	36	TCGA-CJ-4878	5.7693	KIRC	Renal Clear Cell Carcinoma	01	0.10414	1.911	0.74	n/a (LOH <=70%)
+copy_only	37	TCGA-CJ-4894	5.77	KIRC	Renal Clear Cell Carcinoma	01	0.16881	1.8312	0.54	n/a (LOH <=70%)
+copy_only	38	TCGA-4G-AAZO	5.776	CHOL	Intrahepatic Cholangiocarcinoma	01	0.10547	3.5961	0.69	n/a (LOH <=70%)
+copy_only	39	TCGA-C5-A1BN	5.7809	CESC	Cervical Squamous Cell Carcinoma	01	0.29093	1.9402	0.76	n/a (LOH <=70%)
+copy_only	40	TCGA-YL-A8HK	5.7844	PRAD	Prostate Adenocarcinoma	01	0.14683	1.8673	0.41	n/a (LOH <=70%)
+copy_only	41	TCGA-66-2777	5.8266	LUSC	Lung Squamous Cell Carcinoma	01	0.3874	3.4078	0.3	n/a (LOH <=70%)
+copy_only	42	TCGA-BA-A6D8	5.8466	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.36357	3.5344	0.52	n/a (LOH <=70%)
+copy_only	43	TCGA-PR-A5PG	5.8535	PCPG	Pheochromocytoma	01	0.09822	1.9556	0.79	n/a (LOH <=70%)
+copy_only	44	TCGA-BH-A0B8-a	5.8644	BRCA	Breast Invasive Ductal Carcinoma	01	0.3817	1.6184	0.78	n/a (LOH <=70%)
+copy_only	45	TCGA-HT-7471	5.8783	LGG	Oligodendroglioma	01	0.055766	3.6508	0.78	n/a (LOH <=70%)
+copy_only	46	TCGA-G6-A8L8	5.8835	KIRC	Renal Clear Cell Carcinoma	01	0.20283	1.7972	0.78	n/a (LOH <=70%)
+copy_only	47	TCGA-60-2722	5.9	LUSC	Lung Squamous Cell Carcinoma	01	0.36053	3.6078	0.74	n/a (LOH <=70%)
+copy_only	48	TCGA-EA-A44S	5.9168	CESC	Cervical Squamous Cell Carcinoma	01	0.2663	1.7803	0.7	n/a (LOH <=70%)
+copy_only	49	TCGA-WB-A819	5.9224	PCPG	Pheochromocytoma	01	0.15694	1.8431	0.68	n/a (LOH <=70%)
+copy_only	50	TCGA-G3-AAV4	5.9265	LIHC	Hepatocellular Carcinoma	01	0.26174	1.793	0.79	n/a (LOH <=70%)
+length_weighted	1	TCGA-MQ-A6BR	7.6252	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.93371	2.1075	0.59	doubled near-haploid
+length_weighted	2	TCGA-X7-A8M3	8.7078	THYM	Thymoma	01	0.77684	2.8017	0.77	doubled near-haploid
+length_weighted	3	TCGA-32-1987	8.7726	GBM	Glioblastoma Multiforme	01	0.97597	2.1848	0.85	mixed
+length_weighted	4	TCGA-06-5858	8.8347	GBM	Glioblastoma Multiforme	01	0.91451	2.171	0.72	doubled near-haploid
+length_weighted	5	TCGA-3B-A9HT	8.8844	SARC	Leiomyosarcoma	01	0.86761	3.2549	0.28	doubled near-haploid
+length_weighted	6	TCGA-BP-4770	9.0895	KIRC	Renal Clear Cell Carcinoma	01	0.82278	3.469	0.5	doubled near-haploid
+length_weighted	7	TCGA-SC-A6LP	9.2119	MESO	Pleural Mesothelioma, Biphasic Type	01	0.87531	2.1802	0.44	mixed
+length_weighted	8	TCGA-DX-AB2V	9.2348	SARC	Myxofibrosarcoma	01	0.77019	3.6273	0.58	doubled near-haploid
+length_weighted	9	TCGA-AC-A6IW	9.2579	BRCA	Breast Invasive Ductal Carcinoma	01	0.78639	2.5835	0.38	mixed
+length_weighted	10	TCGA-Z6-A8JE	9.4123	ESCA	Esophageal Squamous Cell Carcinoma	01	0.63181	2.4825	0.64	n/a (LOH <=70%)
+length_weighted	11	TCGA-QQ-A5VA	9.4588	SARC	Dedifferentiated Liposarcoma	01	0.72486	2.4261	0.31	mixed
+length_weighted	12	TCGA-UE-A6QT	9.6298	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.92666	2.0953	0.29	mixed
+length_weighted	13	TCGA-06-6698	9.6313	GBM	Glioblastoma Multiforme	01	0.89131	2.3287	0.69	doubled near-haploid
+length_weighted	14	TCGA-DX-AB30	9.6682	SARC	Myxofibrosarcoma	01	0.92446	4.2991	0.76	doubled near-haploid
+length_weighted	15	TCGA-DX-A8BT	9.6838	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.86175	2.0035	0.61	mixed
+length_weighted	16	TCGA-63-A5M9	9.6991	LUSC	Lung Squamous Cell Carcinoma	01	0.60159	3.1927	0.54	n/a (LOH <=70%)
+length_weighted	17	TCGA-UD-AAC1	9.7288	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.87524	2.2495	0.7	doubled near-haploid
+length_weighted	18	TCGA-QQ-A5VC	9.7717	SARC	Leiomyosarcoma	01	0.66802	2.5875	0.77	n/a (LOH <=70%)
+length_weighted	19	TCGA-58-A46N	9.7727	LUSC	Lung Squamous Cell Carcinoma	01	0.5927	2.9401	0.67	n/a (LOH <=70%)
+length_weighted	20	TCGA-QC-A6FX	9.7955	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.78602	4.2514	0.47	doubled near-haploid
+length_weighted	21	TCGA-12-1090	9.8197	GBM	Glioblastoma Multiforme	01	0.87717	5.4176	0.72	doubled near-haploid
+length_weighted	22	TCGA-43-A475	9.9417	LUSC	Lung Squamous Cell Carcinoma	01	0.61017	5.0251	0.2	n/a (LOH <=70%)
+length_weighted	23	TCGA-A8-A07R	9.9792	BRCA	Breast Invasive Ductal Carcinoma	01	0.71965	2.7486	0.72	mixed
+length_weighted	24	TCGA-X9-A973	10.034	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.84914	2.305	0.64	doubled near-haploid
+length_weighted	25	TCGA-BB-A5HY	10.068	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.72465	1.7456	0.61	mixed
+length_weighted	26	TCGA-33-4533	10.211	LUSC	Lung Squamous Cell Carcinoma	01	0.50663	4.215	0.65	n/a (LOH <=70%)
+length_weighted	27	TCGA-58-8393	10.22	LUSC	Lung Squamous Cell Carcinoma	01	0.49735	1.7787	0.4	n/a (LOH <=70%)
+length_weighted	28	TCGA-L5-A8NW	10.248	ESCA	Esophageal Adenocarcinoma	01	0.56753	2.2301	0.61	n/a (LOH <=70%)
+length_weighted	29	TCGA-BR-6801	10.272	STAD	Stomach Adenocarcinoma	01	0.90569	2.3012	0.61	mixed
+length_weighted	30	TCGA-19-1787	10.292	GBM	Glioblastoma Multiforme	01	0.79714	4.5864	0.56	doubled near-haploid
+length_weighted	31	TCGA-VQ-AA6F	10.311	STAD	Intestinal Type Stomach Adenocarcinoma	01	0.54674	1.8679	0.31	n/a (LOH <=70%)
+length_weighted	32	TCGA-37-5819	10.377	LUSC	Lung Squamous Cell Carcinoma	01	0.5554	2.9805	0.69	n/a (LOH <=70%)
+length_weighted	33	TCGA-DX-A6Z0	10.411	SARC	Myxofibrosarcoma	01	0.78102	3.4546	0.49	doubled near-haploid
+length_weighted	34	TCGA-JY-A6FE	10.573	ESCA	Esophageal Squamous Cell Carcinoma	01	0.71663	2.6207	0.62	mixed
+length_weighted	35	TCGA-43-8118-b	10.586	LUSC	Lung Squamous Cell Carcinoma	01	0.65353	1.4371	0.52	n/a (LOH <=70%)
+length_weighted	36	TCGA-L9-A5IP	10.588	LUAD	Lung Adenocarcinoma	01	0.70858	2.6676	0.5	doubled near-haploid
+length_weighted	37	TCGA-55-8301-b	10.599	LUAD	Lung Adenocarcinoma	01	0.70785	1.4075	0.36	undoubled near-haploid
+length_weighted	38	TCGA-56-7582-b	10.619	LUSC	Lung Squamous Cell Carcinoma	01	0.50362	3.4532	0.54	n/a (LOH <=70%)
+length_weighted	39	TCGA-OR-A5J8	10.64	ACC	Adrenocortical Carcinoma	01	0.66098	4.2615	0.46	n/a (LOH <=70%)
+length_weighted	40	TCGA-06-0176-a	10.662	GBM	Glioblastoma Multiforme	01	0.90663	2.4322	0.42	doubled near-haploid
+length_weighted	41	TCGA-OR-A5J3	10.662	ACC	Adrenocortical Carcinoma	01	0.73403	2.5318	0.8	doubled near-haploid
+length_weighted	42	TCGA-39-5019	10.686	LUSC	Lung Squamous Cell Carcinoma	01	0.52629	4.1753	0.28	n/a (LOH <=70%)
+length_weighted	43	TCGA-LN-A7HW	10.7	ESCA	Esophageal Squamous Cell Carcinoma	01	0.49639	3.1953	0.59	n/a (LOH <=70%)
+length_weighted	44	TCGA-58-8392	10.706	LUSC	Lung Squamous Cell Carcinoma	01	0.48122	1.7862	0.71	n/a (LOH <=70%)
+length_weighted	45	TCGA-55-6970	10.715	LUAD	Lung Adenocarcinoma	01	0.68261	3.9851	0.3	n/a (LOH <=70%)
+length_weighted	46	TCGA-BR-4197	10.752	STAD		01	0.57796	2.5898	0.54	n/a (LOH <=70%)
+length_weighted	47	TCGA-A6-A5ZU	10.759	COAD	Colon Adenocarcinoma	01	0.8846	4.3017	0.58	doubled near-haploid
+length_weighted	48	TCGA-DX-A8BJ	10.854	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.83893	2.9386	0.7	mixed
+length_weighted	49	TCGA-B0-5109	10.882	KIRC	Renal Clear Cell Carcinoma	01	0.70083	1.4786	0.4	mixed
+length_weighted	50	TCGA-QQ-A5VB	10.885	SARC	Leiomyosarcoma	01	0.8578	2.4778	0.47	mixed
+absolute_sign_copy	1	TCGA-MQ-A6BR	7.2645	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.93371	2.1075	0.59	doubled near-haploid
+absolute_sign_copy	2	TCGA-06-5858	8.6145	GBM	Glioblastoma Multiforme	01	0.91451	2.171	0.72	doubled near-haploid
+absolute_sign_copy	3	TCGA-UD-AAC1	8.8018	MESO	Pleural Mesothelioma, Epithelioid Type	01	0.87524	2.2495	0.7	doubled near-haploid
+absolute_sign_copy	4	TCGA-SC-A6LP	8.8266	MESO	Pleural Mesothelioma, Biphasic Type	01	0.87531	2.1802	0.44	mixed
+absolute_sign_copy	5	TCGA-32-1987	9.2781	GBM	Glioblastoma Multiforme	01	0.97597	2.1848	0.85	mixed
+absolute_sign_copy	6	TCGA-DX-A8BT	9.4436	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.86175	2.0035	0.61	mixed
+absolute_sign_copy	7	TCGA-X9-A973	9.7307	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.84914	2.305	0.64	doubled near-haploid
+absolute_sign_copy	8	TCGA-X7-A8M3	9.9342	THYM	Thymoma	01	0.77684	2.8017	0.77	doubled near-haploid
+absolute_sign_copy	9	TCGA-QK-AA3K	10.14	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.49709	2.3613	0.43	n/a (LOH <=70%)
+absolute_sign_copy	10	TCGA-06-6698	10.419	GBM	Glioblastoma Multiforme	01	0.89131	2.3287	0.69	doubled near-haploid
+absolute_sign_copy	11	TCGA-58-8393	10.707	LUSC	Lung Squamous Cell Carcinoma	01	0.49735	1.7787	0.4	n/a (LOH <=70%)
+absolute_sign_copy	12	TCGA-UE-A6QT	10.781	SARC	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma	01	0.92666	2.0953	0.29	mixed
+absolute_sign_copy	13	TCGA-77-7465	11.116	LUSC	Lung Squamous Cell Carcinoma	01	0.53643	1.5874	0.66	n/a (LOH <=70%)
+absolute_sign_copy	14	TCGA-AC-A6IW	11.323	BRCA	Breast Invasive Ductal Carcinoma	01	0.78639	2.5835	0.38	mixed
+absolute_sign_copy	15	TCGA-58-A46N	11.333	LUSC	Lung Squamous Cell Carcinoma	01	0.5927	2.9401	0.67	n/a (LOH <=70%)
+absolute_sign_copy	16	TCGA-QQ-A5VC	11.376	SARC	Leiomyosarcoma	01	0.66802	2.5875	0.77	n/a (LOH <=70%)
+absolute_sign_copy	17	TCGA-FD-A6TK	11.382	BLCA	Bladder Urothelial Carcinoma	01	0.62269	1.4992	0.37	n/a (LOH <=70%)
+absolute_sign_copy	18	TCGA-QQ-A5VA	11.39	SARC	Dedifferentiated Liposarcoma	01	0.72486	2.4261	0.31	mixed
+absolute_sign_copy	19	TCGA-43-A56V	11.462	LUSC	Lung Squamous Cell Carcinoma	01	0.52957	1.7043	0.55	n/a (LOH <=70%)
+absolute_sign_copy	20	TCGA-58-8392	11.505	LUSC	Lung Squamous Cell Carcinoma	01	0.48122	1.7862	0.71	n/a (LOH <=70%)
+absolute_sign_copy	21	TCGA-22-4595	11.525	LUSC	Lung Squamous Cell Carcinoma	01	0.62461	1.5998	0.47	n/a (LOH <=70%)
+absolute_sign_copy	22	TCGA-OR-A5J3	11.58	ACC	Adrenocortical Carcinoma	01	0.73403	2.5318	0.8	doubled near-haploid
+absolute_sign_copy	23	TCGA-22-5474	11.619	LUSC	Lung Squamous Cell Carcinoma	01	0.54817	1.89	0.55	n/a (LOH <=70%)
+absolute_sign_copy	24	TCGA-AW-A1PO	11.632	UCEC	Uterine Endometrioid Carcinoma	01	0.46178	1.7133	0.9	n/a (LOH <=70%)
+absolute_sign_copy	25	TCGA-77-A5GF	11.679	LUSC	Lung Squamous Cell Carcinoma	01	0.60048	1.5874	0.62	n/a (LOH <=70%)
+absolute_sign_copy	26	TCGA-CR-6474	11.737	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.62403	1.9203	0.36	n/a (LOH <=70%)
+absolute_sign_copy	27	TCGA-B6-A0RU	11.808	BRCA	Breast Invasive Carcinoma (NOS)	01	0.56456	1.5894	0.53	n/a (LOH <=70%)
+absolute_sign_copy	28	TCGA-J1-A4AH	11.809	LUSC	Lung Squamous Cell Carcinoma	01	0.62041	1.608	0.53	n/a (LOH <=70%)
+absolute_sign_copy	29	TCGA-OR-A5LH	11.851	ACC	Adrenocortical Carcinoma	01	0.75735	2.4694	0.67	doubled near-haploid
+absolute_sign_copy	30	TCGA-QQ-A5VB	11.931	SARC	Leiomyosarcoma	01	0.8578	2.4778	0.47	mixed
+absolute_sign_copy	31	TCGA-VQ-AA6F	11.986	STAD	Intestinal Type Stomach Adenocarcinoma	01	0.54674	1.8679	0.31	n/a (LOH <=70%)
+absolute_sign_copy	32	TCGA-66-2791-b	12.006	LUSC	Lung Squamous Cell Carcinoma	01	0.5309	1.6389	0.46	n/a (LOH <=70%)
+absolute_sign_copy	33	TCGA-44-7660-b	12.022	LUAD	Lung Adenocarcinoma	01	0.43189	1.7165	0.67	n/a (LOH <=70%)
+absolute_sign_copy	34	TCGA-21-1075	12.059	LUSC	Lung Squamous Cell Carcinoma	01	0.39785	1.7295	0.8	n/a (LOH <=70%)
+absolute_sign_copy	35	TCGA-CN-5360	12.062	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.43784	1.7176	0.55	n/a (LOH <=70%)
+absolute_sign_copy	36	TCGA-13-1494	12.066	OV	Serous Ovarian Cancer	01	0.50884	1.727	0.62	n/a (LOH <=70%)
+absolute_sign_copy	37	TCGA-L5-A8NQ	12.071	ESCA	Esophageal Squamous Cell Carcinoma	01	0.72626	1.6481	0.28	mixed
+absolute_sign_copy	38	TCGA-A2-A0D2	12.09	BRCA	Breast Invasive Ductal Carcinoma	01	0.7158	1.5501	0.53	mixed
+absolute_sign_copy	39	TCGA-43-8118-b	12.094	LUSC	Lung Squamous Cell Carcinoma	01	0.65353	1.4371	0.52	n/a (LOH <=70%)
+absolute_sign_copy	40	TCGA-E2-A10B	12.11	BRCA	Breast Invasive Ductal Carcinoma	01	0.714	1.3931	0.71	undoubled near-haploid
+absolute_sign_copy	41	TCGA-BH-A0B8-a	12.125	BRCA	Breast Invasive Ductal Carcinoma	01	0.3817	1.6184	0.78	n/a (LOH <=70%)
+absolute_sign_copy	42	TCGA-R6-A6L4	12.126	ESCA	Esophageal Adenocarcinoma	01	0.70123	2.7347	0.45	doubled near-haploid
+absolute_sign_copy	43	TCGA-Z6-A8JE	12.187	ESCA	Esophageal Squamous Cell Carcinoma	01	0.63181	2.4825	0.64	n/a (LOH <=70%)
+absolute_sign_copy	44	TCGA-BR-6801	12.197	STAD	Stomach Adenocarcinoma	01	0.90569	2.3012	0.61	mixed
+absolute_sign_copy	45	TCGA-10-0928	12.216	OV	Serous Ovarian Cancer	01	0.53697	1.744	0.87	n/a (LOH <=70%)
+absolute_sign_copy	46	TCGA-31-1959	12.232	OV	Serous Ovarian Cancer	01	0.59768	1.5673	0.65	n/a (LOH <=70%)
+absolute_sign_copy	47	TCGA-D8-A1JL	12.261	BRCA	Breast Invasive Ductal Carcinoma	01	0.65525	2.4738	0.42	n/a (LOH <=70%)
+absolute_sign_copy	48	TCGA-56-A49D	12.311	LUSC	Lung Squamous Cell Carcinoma	01	0.6195	1.6111	0.55	n/a (LOH <=70%)
+absolute_sign_copy	49	TCGA-77-8153	12.314	LUSC	Lung Squamous Cell Carcinoma	01	0.51224	1.6484	0.76	n/a (LOH <=70%)
+absolute_sign_copy	50	TCGA-CV-7101-a	12.352	HNSC	Head and Neck Squamous Cell Carcinoma	01	0.53913	1.701	0.52	n/a (LOH <=70%)

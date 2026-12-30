@@ -1,0 +1,15 @@
+dataset	description	decision
+MET500 (UCSC Xena, public hub)	metastases, exome-capture and polyA RNA of the same tumours; capture values were harmonised to polyA by the authors	used
+Treehouse Hybrid Capture Compendium 21.02	45 grade 3-4 astrocytomas, hybrid capture, same Treehouse pipeline as the TCGA references	used
+github npriedig/jnci_2018 (Vareslija 2019)	22 primary breast / brain-metastasis pairs, RNA exome capture, Salmon counts	used
+GSE345865	42 FFPE breast cancers, Agilent SureSelect RNA capture, author TPM	used
+GSE271259	FFPE lung adenocarcinoma, Illumina RNA Exome; Table2 = 34 brain metastases	used (Table2 only; Table3 drops about 5,300 genes)
+GSE245467	54 FFPE brain metastases (breast, lung, melanoma, kidney), ribosomal depletion	used
+GSE184869 / GSE173661	45 breast primary / brain-metastasis pairs, RNA Access	not used: only batch-corrected, expression-filtered values are posted, and its 21 PITT-RCSI pairs carry the same patient IDs as the Vareslija set
+GSE193103 (AURORA)	metastatic breast, ribosomal depletion, mostly frozen	not used: not capture; brain metastases already covered
+GSE256463	46 brain metastases, polyA	not used: polyA, and the GEO sample records do not state the primary site
+GSE164150	47 frozen brain metastases, standard Illumina libraries	not used: not capture, and the GEO sample records do not state the primary site
+GSE322943	100 breast brain metastases, TruSeq stranded	not used: not capture; type already covered
+GSE173506	21 libraries, 3-prime QuantSeq	not used: 3-prime counting, not capture
+EGAS00001005255	32 FFPE samples from 11 patients on three exome-capture kits with matched frozen RNA (from a search result, record not opened)	not used: controlled access
+Open tumour cohort on a cancer-gene-boosted RNA capture	the closest possible match to this assay	none found

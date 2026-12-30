@@ -1,0 +1,17 @@
+filter	genes_flagged
+OncoKB	1170
+TruSight RNA Pan-Cancer	1319
+Caris 2021 menu	251
+Caris menu not in OncoKB	12
+any list	1739
+histone	1
+MT	13
+short or missing length	904
+silent	921
+capture-shifted	4431
+retained: 0 all shared genes	17724
+retained: 1 minus OncoKB cancer list	16554
+retained: 2 minus other panel lists	15985
+retained: 3 minus histone, MT, short	15088
+retained: 4 minus silent in TCGA	14489
+retained: 5 minus capture-shifted	10749

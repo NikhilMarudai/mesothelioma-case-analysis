@@ -1,0 +1,507 @@
+{
+ "genes": {
+  "assay_robust": 11478,
+  "TEAD_positive": 160,
+  "TEAD_negative": 155
+ },
+ "selected_correction": "C4 shrunken shift + 10 directions",
+ "median_of_cohort_medians": {
+  "C0 none": 0.3676,
+  "C1 paired-capture shift": 0.4056,
+  "C2 mean shift, all cohorts": 0.324,
+  "C3 shrunken shift": 0.3321,
+  "C4 shrunken shift + 10 directions": 0.3179
+ },
+ "validation": {
+  "V1": {
+   "median_before": 0.36755,
+   "median_after": 0.31789999999999996,
+   "cohorts_starting_at_15pct": 12,
+   "of_those_half_excess_removed": 0,
+   "passed": false
+  },
+  "V2": {
+   "samples": {
+    "Caris hybrid: pancreatic (TN25)": [
+     0.464,
+     0.312
+    ],
+    "Caris hybrid: rectal (youngcrc)": [
+     0.37,
+     0.192
+    ]
+   },
+   "passed": false
+  },
+  "V3": {
+   "label_accuracy_before": 0.844994617868676,
+   "label_accuracy_after": 0.8891280947255114,
+   "same_vendor_family_neighbours": {
+    "Caris hybrid: pancreatic (TN25)": 15,
+    "Caris hybrid: rectal (youngcrc)": 15
+   },
+   "passed": true
+  },
+  "V4": {
+   "rows": {
+    "Tempus paired pancreas": {
+     "C0 none": [
+      37.79999923706055,
+      0.542
+     ],
+     "C4 shrunken shift + 10 directions": [
+      21.200000762939453,
+      0.546
+     ]
+    },
+    "SU2C paired prostate": {
+     "C0 none": [
+      8.699999809265137,
+      0.952
+     ],
+     "C4 shrunken shift + 10 directions": [
+      17.100000381469727,
+      0.963
+     ]
+    }
+   },
+   "passed": false
+  }
+ },
+ "valid": false,
+ "binomial": {
+  "tumours_needed_to_exclude_below_95th_if_patient_tops_all": 59,
+  "tumours_needed_below_90th": 29,
+  "half_width_95pct_CI_at_95th": {
+   "10": 13.5,
+   "20": 9.6,
+   "40": 6.8,
+   "60": 5.5,
+   "100": 4.3,
+   "200": 3.0
+  }
+ },
+ "within_sample_matching": {
+  "pos": {
+   "genes": 160,
+   "mean_covariate_gap": {
+    "expression": -0.067,
+    "variability": -0.094,
+    "GC": -0.009,
+    "length": -0.007,
+    "capture shift": 0.008
+   }
+  },
+  "neg": {
+   "genes": 155,
+   "mean_covariate_gap": {
+    "expression": -0.04,
+    "variability": -0.048,
+    "GC": -0.013,
+    "length": -0.021,
+    "capture shift": 0.001
+   }
+  }
+ },
+ "within_sample_pairs": {
+  "Tempus paired pancreas": {
+   "spearman": 0.5069133398247322,
+   "median_shift": -0.6536702401760182,
+   "sd_of_difference": 1.0964448767859256,
+   "polyA_sd": 1.26119494081273
+  },
+  "SU2C paired prostate": {
+   "spearman": 0.9581309708578757,
+   "median_shift": 0.12462469072072457,
+   "sd_of_difference": 0.40913197998258977,
+   "polyA_sd": 1.4252680862496294
+  },
+  "TCGA FFPE paired": {
+   "spearman": 0.9040723981900453,
+   "median_shift": -1.2863135014355418,
+   "sd_of_difference": 0.773541518343897,
+   "polyA_sd": 1.8633784498128523
+  }
+ },
+ "patient_within_sample": {
+  "salmon": {
+   "z": 5.1822,
+   "p": 0.0002,
+   "z_posneg": 4.1411,
+   "p_posneg": 0.0002
+  },
+  "vendor": {
+   "z": 5.9617,
+   "p": 0.0002,
+   "z_posneg": 4.7614,
+   "p_posneg": 0.0002
+  }
+ },
+ "stress": {
+  "W1_weakest_gene_set_p": 0.0001999600079984003,
+  "W1_weakest_tumour_level_p": 0.13636363636363635,
+  "W4": {
+   "without Calvet genes": {
+    "salmon": {
+     "z": 0.7455835084893818,
+     "above_error": false
+    },
+    "vendor": {
+     "z": 1.3627131660597311,
+     "above_error": true
+    }
+   },
+   "all": {
+    "salmon": {
+     "z": 2.809344268156643,
+     "above_error": true
+    },
+    "vendor": {
+     "z": 3.7587836073656407,
+     "above_error": true
+    }
+   }
+  },
+  "W5_z": {
+   "salmon": 5.29946852022509,
+   "vendor": 6.202084485576879
+  },
+  "supported": false
+ },
+ "vendor": {
+  "genes": 11415,
+  "anchors_H1": [
+   "MRPS5",
+   "BCL7B",
+   "FARS2",
+   "NUBP1",
+   "INO80E",
+   "MAP2K7",
+   "VPS33B",
+   "HPS6",
+   "PLRG1",
+   "HDAC8",
+   "ZFPL1",
+   "ALG9",
+   "TTC9C",
+   "MED7",
+   "ACAD9",
+   "OTUD5",
+   "BRAP",
+   "NDUFV3",
+   "CCDC174",
+   "ARFGAP2",
+   "RNF123",
+   "UBE2R2",
+   "PEX14",
+   "AAAS",
+   "TUT1",
+   "EIF2B1",
+   "RNF113A",
+   "ZNF394",
+   "NAA60",
+   "ZNF317",
+   "INTS5",
+   "COX15",
+   "CWC15",
+   "NAGPA",
+   "APBA3",
+   "IMMT",
+   "PRPF31",
+   "KAT5",
+   "TRPC4AP",
+   "STX5",
+   "VRK3",
+   "ZNF277",
+   "AP3B1",
+   "PPID",
+   "PCGF1",
+   "EEF2KMT",
+   "VPS4A",
+   "TMEM11",
+   "MRPS9",
+   "CLK3",
+   "CIAO1",
+   "RANBP3",
+   "SAR1A",
+   "ZCCHC10",
+   "WDR55",
+   "GMPR2",
+   "EPS15L1",
+   "VIPAS39",
+   "CSNK2A2",
+   "TIMM44",
+   "SNRNP35",
+   "LAS1L",
+   "BCS1L",
+   "TIMM22",
+   "EAPP",
+   "FAM149B1",
+   "SGTA",
+   "COPS5",
+   "ATG2A",
+   "LENG1",
+   "ERAL1",
+   "LEMD2",
+   "BANP",
+   "COQ6",
+   "E4F1",
+   "TARS2",
+   "DHX16",
+   "MAEA",
+   "PANK4",
+   "CACTIN",
+   "BET1L",
+   "L3MBTL2",
+   "EEFSEC",
+   "PPIL2",
+   "SFSWAP",
+   "SNAP29",
+   "NFYC",
+   "ZNF622",
+   "MTHFSD",
+   "MRPL16",
+   "ASCC2",
+   "JMJD4",
+   "INTS4",
+   "AP3D1",
+   "CTDP1",
+   "SMYD5",
+   "RPAP1",
+   "RIOK2",
+   "PIGO",
+   "SNX12"
+  ],
+  "anchors_H2_found": 9,
+  "A_passed": false,
+  "B_passed": false,
+  "B_primary": {
+   "pancreatic": {
+    "before": 0.4846,
+    "after": 0.3154,
+    "limit": 0.31006,
+    "removed": 0.6388775323786611,
+    "P1": false,
+    "P2": true,
+    "P3": true
+   },
+   "rectal": {
+    "before": 0.409,
+    "after": 0.2658,
+    "limit": 0.19577999999999982,
+    "removed": 0.521651890264725,
+    "P1": false,
+    "P2": true,
+    "P3": true
+   }
+  },
+  "patient_scores": "not computed: validation failed, as addendum 2 requires"
+ },
+ "sensitivity": {
+  "label": "SENSITIVITY ANALYSIS UNDER UNVALIDATED CORRECTIONS",
+  "reference_sizes": {
+   "TCGA": 3041,
+   "MENINGIOMA": 493,
+   "CUP": 29
+  },
+  "anchor_genes_not_measured_in_meningioma_or_CUP": 0,
+  "genes": {
+   "M1 TCGA, assay-robust genes": 11415,
+   "M2 TCGA, all genes": 17581,
+   "M3 TCGA + meningioma + CUP, assay-robust genes": 11415,
+   "M4 TCGA + meningioma + CUP, all genes": 17581
+  },
+  "exploratory_genes": {
+   "TIS18": 14,
+   "axis": 200,
+   "heldout_axis_AUC": 0.99375
+  },
+  "reverse_test": [
+   {
+    "added": "nothing added",
+    "tumours": 2954,
+    "MESO_majority": 2,
+    "newly_acquired": 0,
+    "all_15_MESO": 0,
+    "any_MESO_neighbour": 105,
+    "newly_acquired_types": "",
+    "majority_types": "1 KICH, 1 SARC"
+   },
+   {
+    "added": "Caris hybrid bias, 2 controls",
+    "tumours": 2954,
+    "MESO_majority": 1,
+    "newly_acquired": 1,
+    "all_15_MESO": 0,
+    "any_MESO_neighbour": 75,
+    "newly_acquired_types": "1 STAD",
+    "majority_types": "1 STAD"
+   },
+   {
+    "added": "Caris older-assay bias, 3 tumour types",
+    "tumours": 2954,
+    "MESO_majority": 2,
+    "newly_acquired": 1,
+    "all_15_MESO": 0,
+    "any_MESO_neighbour": 124,
+    "newly_acquired_types": "1 SARC",
+    "majority_types": "1 KICH, 1 SARC"
+   },
+   {
+    "added": "Caris hybrid bias x2",
+    "tumours": 2954,
+    "MESO_majority": 0,
+    "newly_acquired": 0,
+    "all_15_MESO": 0,
+    "any_MESO_neighbour": 51,
+    "newly_acquired_types": "",
+    "majority_types": ""
+   },
+   {
+    "added": "pancreatic control alone",
+    "tumours": 2954,
+    "MESO_majority": 0,
+    "newly_acquired": 0,
+    "all_15_MESO": 0,
+    "any_MESO_neighbour": 61,
+    "newly_acquired_types": "",
+    "majority_types": ""
+   },
+   {
+    "added": "rectal control alone",
+    "tumours": 2954,
+    "MESO_majority": 0,
+    "newly_acquired": 0,
+    "all_15_MESO": 0,
+    "any_MESO_neighbour": 98,
+    "newly_acquired_types": "",
+    "majority_types": ""
+   }
+  ],
+  "verdict": {
+   "M1 TCGA, assay-robust genes": {
+    "verdict": "AMBIGUOUS",
+    "patient_lowest_MESO_x1": 4,
+    "patient_lost_under": [
+     [
+      "patient, Salmon",
+      "d1 pancreatic alone",
+      7
+     ],
+     [
+      "patient, vendor",
+      "d1 pancreatic alone",
+      4
+     ]
+    ],
+    "worst_share_of_nonmesothelioma_moved_onto_MESO": 0.0,
+    "Caris_controls_moved_onto_MESO": [],
+    "external_mesothelioma_kept": {
+     "a anchor": 1.0,
+     "b Caris hybrid": 0.97,
+     "d1 pancreatic alone": 0.852,
+     "d2 rectal alone": 0.97,
+     "e generic capture": 1.0,
+     "f level/GC/length": 0.994,
+     "f-both": 0.982,
+     "f2 control curve": 0.994
+    }
+   },
+   "M2 TCGA, all genes": {
+    "verdict": "AMBIGUOUS",
+    "patient_lowest_MESO_x1": 5,
+    "patient_lost_under": [
+     [
+      "patient, vendor",
+      "d1 pancreatic alone",
+      5
+     ]
+    ],
+    "worst_share_of_nonmesothelioma_moved_onto_MESO": 0.001076426264800861,
+    "Caris_controls_moved_onto_MESO": [],
+    "external_mesothelioma_kept": {
+     "a anchor": 1.0,
+     "b Caris hybrid": 0.933,
+     "d1 pancreatic alone": 0.86,
+     "d2 rectal alone": 0.97,
+     "e generic capture": 0.982,
+     "f level/GC/length": 1.0,
+     "f-both": 0.988,
+     "f2 control curve": 0.982
+    }
+   },
+   "M3 TCGA + meningioma + CUP, assay-robust genes": {
+    "verdict": "AMBIGUOUS",
+    "patient_lowest_MESO_x1": 4,
+    "patient_lost_under": [
+     [
+      "patient, Salmon",
+      "d1 pancreatic alone",
+      7
+     ],
+     [
+      "patient, vendor",
+      "d1 pancreatic alone",
+      4
+     ]
+    ],
+    "worst_share_of_nonmesothelioma_moved_onto_MESO": 0.0,
+    "Caris_controls_moved_onto_MESO": [],
+    "external_mesothelioma_kept": {
+     "a anchor": 1.0,
+     "b Caris hybrid": 0.964,
+     "d1 pancreatic alone": 0.851,
+     "d2 rectal alone": 0.97,
+     "e generic capture": 1.0,
+     "f level/GC/length": 0.994,
+     "f-both": 0.976,
+     "f2 control curve": 0.994
+    }
+   },
+   "M4 TCGA + meningioma + CUP, all genes": {
+    "verdict": "AMBIGUOUS",
+    "patient_lowest_MESO_x1": 5,
+    "patient_lost_under": [
+     [
+      "patient, vendor",
+      "d1 pancreatic alone",
+      5
+     ]
+    ],
+    "worst_share_of_nonmesothelioma_moved_onto_MESO": 0.001076426264800861,
+    "Caris_controls_moved_onto_MESO": [],
+    "external_mesothelioma_kept": {
+     "a anchor": 1.0,
+     "b Caris hybrid": 0.939,
+     "d1 pancreatic alone": 0.865,
+     "d2 rectal alone": 0.969,
+     "e generic capture": 0.982,
+     "f level/GC/length": 1.0,
+     "f-both": 0.988,
+     "f2 control curve": 0.982
+    }
+   }
+  }
+ },
+ "NCI": {
+  "genes_measured": 17694,
+  "N1": {
+   "NCI": 0.6416074605234919,
+   "MESOMICS": 0.15208871439377697,
+   "GSE327166": 0.32407532898553765,
+   "capture_like": true
+  },
+  "anchor_genes_missing": 0,
+  "N2": {
+   "M1 TCGA, assay-robust genes": {
+    "share": 0.92,
+    "adequate": true
+   },
+   "M2 TCGA, all genes": {
+    "share": 0.86,
+    "adequate": true
+   }
+  }
+ },
+ "patient_scores": "not computed: validation failed, as the protocol requires"
+}

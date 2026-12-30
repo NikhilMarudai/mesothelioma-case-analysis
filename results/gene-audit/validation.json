@@ -1,0 +1,30 @@
+{
+  "TCGA": {
+    "reference_n": 87,
+    "TEAD_case": 0.1398124687591567,
+    "Wang22_case": 1.2871375916050647,
+    "TEAD_delta_vs_mean": 0.07537881782172842,
+    "TEAD_reconstruction_error": 1.1102230246251565e-16,
+    "Wang_reconstruction_error": 2.220446049250313e-16,
+    "all_reference_scores_match_previous": true,
+    "donors_unique": true,
+    "independent_pairwise_score": 0.13981246875915676
+  },
+  "MESOMICS": {
+    "reference_n": 109,
+    "TEAD_case": 0.1398124687591567,
+    "Wang22_case": 0.5982041393498677,
+    "TEAD_delta_vs_mean": 0.0931131700879195,
+    "TEAD_reconstruction_error": 0.0,
+    "Wang_reconstruction_error": 1.1102230246251565e-16,
+    "all_reference_scores_match_previous": true,
+    "donors_unique": true,
+    "independent_pairwise_score": 0.13981246875915676
+  },
+  "edge_cases": [
+    "all ties = 0",
+    "all positive above negative = 0.5",
+    "reverse = -0.5",
+    "TPM/log rank invariance"
+  ]
+}

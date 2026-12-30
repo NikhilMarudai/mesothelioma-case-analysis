@@ -1,0 +1,59 @@
+{
+ "patient": {
+  "covered_bp": 2661633286.0,
+  "ploidy": 1.7784395453341202,
+  "loh": 0.8193111964260279,
+  "cnloh_abs2": 0.4953081771009983,
+  "loh_cn1": 0.32400301932502956,
+  "rel_het_neutral": 0.07824623891482246,
+  "rel_loss_LOH": 0.32400301932502956,
+  "rel_cn_neutral_LOH": 0.4953081771009983,
+  "rel_gain_LOH": 0.0,
+  "rel_gain_noLOH": 0.10244256465914967,
+  "rel_loss_noLOH": 0.0,
+  "rel_homdel": 0.0,
+  "het22_share": 0.0
+ },
+ "patient_upper_bound_loh": 0.9217537610851775,
+ "outlier": {
+  "patient_d15": 9.729031193404847,
+  "pct_of_reference_d15_below": 99.3176801123821,
+  "pct_of_highLOH_d15_below": 87.5
+ },
+ "absolute": {
+  "n": 10940,
+  "unlabelled": 2,
+  "concordance": {
+   "n_shared": 10227,
+   "spearman": 0.9411392550794081,
+   "both_gt70": 45,
+   "ascat_only_gt70": 8,
+   "absolute_only_gt70": 3
+  }
+ },
+ "retained_set_calibration": {
+  "n": 46,
+  "own_type_ranked_first": 30,
+  "chance": 0.14285714285714285,
+  "types": [
+   "ACC",
+   "SARC",
+   "GBM",
+   "BRCA",
+   "LUAD",
+   "ESCA",
+   "MESO"
+  ],
+  "patient_best_type_r": 0.23940160690520695,
+  "pct_reference_best_r_below_patient": 6.521739130434782
+ },
+ "n_ascat": 10674,
+ "n_pass": 9966,
+ "n_high_loh": 56,
+ "sample_codes": {
+  "01": 10129,
+  "06": 359,
+  "03": 183,
+  "02": 3
+ }
+}

@@ -1,0 +1,7 @@
+source	what_it_holds	status
+NCI-MATCH arms (GDC)	472 FFPE hybrid-selection RNA profiles, 3 of them labelled mesothelioma, one arm selected for NF2 loss	expression files are controlled access (dbGaP); not requested
+MET500 raw capture values	372 paired tumours	open matrix was already adjusted by its authors to look like polyA; used only as a negative control elsewhere
+EGAS00001005255	FFPE on three capture kits with matched frozen RNA	controlled access
+SU2C 2019 bulk download	cBioPortal datahub folder returned 404 and the S3 mirror 403	obtained through the public cBioPortal API instead
+Any open mesothelioma on the Caris hybrid RNA assay	the ideal reference	none found
+Any open Caris hybrid-assay RNA beyond the pancreatic and rectal cases	same-assay reference	none found; the lung, thyroid and prostate Caris files are the older RNA-only assay

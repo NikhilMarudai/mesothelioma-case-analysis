@@ -1,0 +1,1157 @@
+map	group	correction	n	MESO_majority_before	MESO_majority_after	moved_onto_MESO	any_MESO_neighbour	kept_MESO_majority	own_type_commonest	moved_onto_PAAD	moved_onto_COAD/READ	moved_onto_LUAD	eligible_PAAD	eligible_COAD/READ	eligible_LUAD	moved_types
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	none	79	0	0	0	10	0	69	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	a anchor	79	0	0	0	10	0	69	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	b Caris hybrid	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	d1 pancreatic alone	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	d2 rectal alone	79	0	0	0	0	0	75	0	3	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	e generic capture	79	0	0	0	3	0	73	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	f level/GC/length	79	0	0	0	14	0	56	0	4	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	f-both	79	0	0	0	0	0	71	0	4	1	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	f2 control curve	79	0	0	0	2	0	76	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	b x1.5	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	b x2	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	f x1.5	79	0	0	0	14	0	45	0	5	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	f x2	79	0	0	0	13	0	31	0	10	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	s1 shuffled b	79	0	0	0	7	0	73	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	s2 shuffled b	79	0	0	0	7	0	71	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	s3 shuffled b	79	0	0	0	12	0	70	0	2	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: Tempus paired pancreas	o older Caris	79	0	0	0	0	0	66	0	0	0	0	79	79	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	none	146	0	0	0	6	0	120	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	a anchor	146	0	0	0	6	0	120	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	b Caris hybrid	146	0	0	0	2	0	106	15	3	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	d1 pancreatic alone	146	0	0	0	1	0	87	55	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	d2 rectal alone	146	0	0	0	1	0	93	0	30	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	e generic capture	146	0	0	0	7	0	123	1	0	2	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	f level/GC/length	146	0	0	0	5	0	120	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	f-both	146	0	0	0	4	0	122	0	0	2	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	f2 control curve	146	0	0	0	7	0	115	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	b x1.5	146	0	0	0	1	0	83	45	7	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	b x2	146	0	0	0	0	0	51	88	3	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	f x1.5	146	0	0	0	5	0	121	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	f x2	146	0	0	0	5	0	120	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	s1 shuffled b	146	0	0	0	5	0	118	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	s2 shuffled b	146	0	0	0	4	0	120	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	s3 shuffled b	146	0	0	0	5	0	116	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: SU2C paired prostate	o older Caris	146	0	0	0	2	0	125	0	0	0	146	146	146	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	none	51	0	0	0	1	0	41	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	a anchor	51	0	0	0	1	0	41	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	b Caris hybrid	51	0	0	0	2	0	39	1	0	1	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	d1 pancreatic alone	51	0	0	0	2	0	36	8	0	1	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	d2 rectal alone	51	0	0	0	1	0	42	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	e generic capture	51	0	0	0	2	0	44	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	f level/GC/length	51	0	0	0	2	0	42	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	f-both	51	0	0	0	1	0	40	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	f2 control curve	51	0	0	0	2	0	41	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	b x1.5	51	0	0	0	1	0	40	2	0	1	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	b x2	51	0	0	0	1	0	41	6	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	f x1.5	51	0	0	0	2	0	43	1	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	f x2	51	0	0	0	2	0	46	1	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	s1 shuffled b	51	0	0	0	1	0	41	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	s2 shuffled b	51	0	0	0	1	0	41	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	s3 shuffled b	51	0	0	0	1	0	42	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: TCGA FFPE paired	o older Caris	51	0	0	0	1	0	39	0	0	0	51	38	39	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	none	54	0	0	0	6	0	28	0	0	0	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	a anchor	54	0	0	0	6	0	28	0	0	0	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	b Caris hybrid	54	0	0	0	6	0	28	3	7	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	d1 pancreatic alone	54	0	0	0	3	0	19	26	0	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	d2 rectal alone	54	0	0	0	6	0	30	0	9	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	e generic capture	54	0	0	0	10	0	31	0	2	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	f level/GC/length	54	0	0	0	8	0	32	0	2	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	f-both	54	0	0	0	7	0	34	0	1	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	f2 control curve	54	0	0	0	8	0	32	0	3	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	b x1.5	54	0	0	0	4	0	24	12	4	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	b x2	54	0	0	0	3	0	19	28	0	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	f x1.5	54	0	0	0	8	0	31	0	3	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	f x2	54	0	0	0	5	0	33	0	2	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	s1 shuffled b	54	0	0	0	5	0	33	0	0	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	s2 shuffled b	54	0	0	0	4	0	30	0	0	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	s3 shuffled b	54	0	0	0	5	0	32	0	0	1	51	41	44	
+M1 TCGA, assay-robust genes	held-out: Exceptional Responders	o older Caris	54	0	0	0	4	0	32	0	4	2	51	41	44	
+M1 TCGA, assay-robust genes	held-out: CMI breast	none	53	0	0	0	1	0	50	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	a anchor	53	0	0	0	1	0	50	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	b Caris hybrid	53	0	0	0	0	0	51	1	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	d1 pancreatic alone	53	0	0	0	0	0	47	5	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	d2 rectal alone	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	e generic capture	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	f level/GC/length	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	f-both	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	f2 control curve	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	b x1.5	53	0	0	0	0	0	49	2	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	b x2	53	0	0	0	0	0	44	7	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	f x1.5	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	f x2	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	s1 shuffled b	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	s2 shuffled b	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	s3 shuffled b	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI breast	o older Caris	53	0	0	0	0	0	49	0	0	0	53	53	53	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	none	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	a anchor	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	b Caris hybrid	38	0	0	0	0	0	37	1	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	d1 pancreatic alone	38	0	0	0	0	0	35	3	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	d2 rectal alone	38	0	0	0	0	0	37	0	1	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	e generic capture	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	f level/GC/length	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	f-both	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	f2 control curve	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	b x1.5	38	0	0	0	0	0	35	3	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	b x2	38	0	0	0	0	0	32	6	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	f x1.5	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	f x2	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	s1 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	s2 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	s3 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: CMI prostate	o older Caris	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	none	289	3	3	0	24	3	228	0	0	0	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	a anchor	289	3	3	0	24	3	228	0	0	0	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	b Caris hybrid	289	3	0	0	10	0	275	0	1	0	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	d1 pancreatic alone	289	3	0	0	3	0	289	0	0	0	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	d2 rectal alone	289	3	0	0	14	0	262	0	6	0	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	e generic capture	289	3	0	0	18	0	257	0	1	2	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f level/GC/length	289	3	2	0	29	2	239	0	1	3	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f-both	289	3	2	0	19	2	237	0	0	4	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f2 control curve	289	3	0	0	23	0	251	0	2	2	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	b x1.5	289	3	0	0	4	0	285	0	1	0	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	b x2	289	3	0	0	0	0	288	0	0	0	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f x1.5	289	3	2	0	28	2	242	0	2	3	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f x2	289	3	2	0	27	2	239	0	2	3	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	s1 shuffled b	289	3	1	0	23	1	234	0	2	2	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	s2 shuffled b	289	3	2	0	23	2	228	0	2	2	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	s3 shuffled b	289	3	1	0	22	1	229	0	3	3	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Tempus pancreas (GSE205154)	o older Caris	289	3	0	0	18	0	254	0	1	5	0	289	289	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	none	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	a anchor	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	b Caris hybrid	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	d1 pancreatic alone	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	d2 rectal alone	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	e generic capture	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	f level/GC/length	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	f-both	45	0	0	0	0	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	f2 control curve	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	b x1.5	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	b x2	45	0	0	0	4	0	44	1	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	f x1.5	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	f x2	45	0	0	0	0	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	s1 shuffled b	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	s2 shuffled b	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	s3 shuffled b	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Treehouse capture	o older Caris	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	none	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	a anchor	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	b Caris hybrid	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	d1 pancreatic alone	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	d2 rectal alone	44	0	0	0	0	0	0	0	44	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	e generic capture	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	f level/GC/length	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	f-both	44	0	0	0	0	0	8	0	0	1	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	f2 control curve	44	0	0	0	0	0	21	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	b x1.5	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	b x2	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	f x1.5	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	f x2	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	s1 shuffled b	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	s2 shuffled b	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	s3 shuffled b	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: Vareslija breast	o older Caris	44	0	0	0	4	0	0	0	0	0	44	44	44	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	none	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	a anchor	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	b Caris hybrid	42	0	0	0	1	0	40	1	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	d1 pancreatic alone	42	0	0	0	1	0	33	8	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	d2 rectal alone	42	0	0	0	2	0	40	1	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	e generic capture	42	0	0	0	1	0	42	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	f level/GC/length	42	0	0	0	2	0	41	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	f-both	42	0	0	0	2	0	41	0	0	1	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	f2 control curve	42	0	0	0	2	0	41	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	b x1.5	42	0	0	0	1	0	37	4	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	b x2	42	0	0	0	1	0	34	7	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	f x1.5	42	0	0	0	2	0	40	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	f x2	42	0	0	0	2	0	40	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	s1 shuffled b	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	s2 shuffled b	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	s3 shuffled b	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE345865 breast	o older Caris	42	0	0	0	1	0	41	0	0	0	42	42	42	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	none	34	0	0	0	3	0	28	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	a anchor	34	0	0	0	3	0	28	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	b Caris hybrid	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	d1 pancreatic alone	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	d2 rectal alone	34	0	0	0	0	0	0	0	34	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	e generic capture	34	0	0	0	4	0	26	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	f level/GC/length	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	f-both	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	f2 control curve	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	b x1.5	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	b x2	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	f x1.5	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	f x2	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	s1 shuffled b	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	s2 shuffled b	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	s3 shuffled b	34	0	0	0	0	0	1	0	23	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE271259 lung	o older Caris	34	0	0	0	34	0	0	0	0	0	34	34	0	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	none	54	1	1	0	6	1	51	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	a anchor	54	1	1	0	6	1	51	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	b Caris hybrid	54	1	0	0	0	0	0	54	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	d1 pancreatic alone	54	1	0	0	0	0	0	54	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	d2 rectal alone	54	1	0	0	0	0	0	0	54	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	e generic capture	54	1	0	0	5	0	50	0	0	1	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	f level/GC/length	54	1	0	0	0	0	19	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	f-both	54	1	0	0	0	0	19	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	f2 control curve	54	1	0	0	0	0	3	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	b x1.5	54	1	0	0	0	0	0	54	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	b x2	54	1	0	0	0	0	0	54	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	f x1.5	54	1	0	0	0	0	18	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	f x2	54	1	0	0	0	0	18	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	s1 shuffled b	54	1	0	0	1	0	32	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	s2 shuffled b	54	1	0	0	0	0	28	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	s3 shuffled b	54	1	0	0	0	0	36	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	held-out: GSE245467 brain mets	o older Caris	54	1	0	0	28	0	14	0	0	0	54	54	37	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	none	320	1	1	0	14	1	285	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	a anchor	320	1	1	0	14	1	285	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	b Caris hybrid	320	1	1	0	16	1	273	4	1	1	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	d1 pancreatic alone	320	1	0	0	18	0	249	38	1	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	d2 rectal alone	320	1	0	0	15	0	276	0	5	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	e generic capture	320	1	1	0	12	1	281	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f level/GC/length	320	1	1	0	13	1	288	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f-both	320	1	1	0	11	1	287	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f2 control curve	320	1	1	0	13	1	280	0	1	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	b x1.5	320	1	0	0	15	0	256	26	4	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	b x2	320	1	0	0	13	0	233	49	1	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f x1.5	320	1	1	0	13	1	287	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	f x2	320	1	1	0	13	1	285	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	s1 shuffled b	320	1	1	0	16	1	285	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	s2 shuffled b	320	1	1	0	14	1	286	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	s3 shuffled b	320	1	1	0	16	1	284	0	0	0	310	300	300	
+M1 TCGA, assay-robust genes	TCGA, 32 other types	o older Caris	320	1	1	0	10	1	279	0	2	1	310	300	300	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	none	87	85	85	0	87	85	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	a anchor	87	85	85	0	87	85	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	b Caris hybrid	87	85	82	0	86	82	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	d1 pancreatic alone	87	85	75	0	85	75	79	6	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	d2 rectal alone	87	85	82	0	86	82	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	e generic capture	87	85	84	0	86	84	84	0	0	1	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f level/GC/length	87	85	84	0	87	84	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f-both	87	85	83	0	87	83	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f2 control curve	87	85	84	0	87	84	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	b x1.5	87	85	78	0	85	78	83	2	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	b x2	87	85	58	0	85	58	63	24	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f x1.5	87	85	84	0	87	84	84	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	f x2	87	85	84	0	86	84	84	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	s1 shuffled b	87	85	85	0	86	85	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	s2 shuffled b	87	85	83	0	87	83	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	s3 shuffled b	87	85	85	0	86	85	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	TCGA mesothelioma	o older Caris	87	85	82	0	86	82	85	0	0	0	87	87	87	
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	none	109	97	97	0	109	97	102	0	0	0	109	109	109	
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	a anchor	109	97	97	0	109	97	102	0	0	0	109	109	109	
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	b Caris hybrid	109	97	95	1	108	94	99	2	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	d1 pancreatic alone	109	97	84	1	107	83	90	17	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	d2 rectal alone	109	97	95	1	108	94	100	0	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	e generic capture	109	97	98	1	109	97	100	0	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	f level/GC/length	109	97	98	1	109	97	101	0	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	f-both	109	97	97	1	109	96	99	0	0	1	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	f2 control curve	109	97	98	2	109	96	102	0	0	0	109	109	109	2 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	b x1.5	109	97	86	1	107	85	92	13	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	b x2	109	97	67	0	103	67	75	32	0	0	109	109	109	
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	f x1.5	109	97	98	1	109	97	102	0	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	f x2	109	97	97	1	109	96	102	0	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	s1 shuffled b	109	97	98	1	109	97	102	0	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	s2 shuffled b	109	97	98	1	109	97	102	0	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	s3 shuffled b	109	97	99	2	109	97	103	0	0	0	109	109	109	2 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: MESOMICS	o older Caris	109	97	97	1	108	96	100	0	0	0	109	109	109	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	none	79	72	72	0	79	72	76	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	a anchor	79	72	72	0	79	72	76	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	b Caris hybrid	79	72	70	0	79	70	77	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	d1 pancreatic alone	79	72	62	1	79	61	74	5	0	0	79	79	79	1 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	d2 rectal alone	79	72	70	0	79	70	76	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	e generic capture	79	72	74	2	79	72	76	0	0	0	79	79	79	2 MESO
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	f level/GC/length	79	72	71	0	79	71	75	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	f-both	79	72	70	0	79	70	76	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	f2 control curve	79	72	72	0	79	72	78	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	b x1.5	79	72	61	0	79	61	76	2	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	b x2	79	72	49	0	79	49	65	12	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	f x1.5	79	72	70	0	79	70	75	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	f x2	79	72	71	0	79	71	75	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	s1 shuffled b	79	72	72	0	79	72	77	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	s2 shuffled b	79	72	72	0	79	72	77	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	s3 shuffled b	79	72	72	0	79	72	76	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	external mesothelioma: GSE327166	o older Caris	79	72	70	0	79	70	75	0	0	0	79	79	79	
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	none	100	92	92	0	96	92	92	0	0	0	100	100	100	
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	a anchor	100	92	92	0	96	92	92	0	0	0	100	100	100	
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	b Caris hybrid	100	92	91	1	98	90	96	0	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	d1 pancreatic alone	100	92	88	1	98	87	95	3	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	d2 rectal alone	100	92	91	1	97	90	95	0	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	e generic capture	100	92	94	2	98	92	96	0	0	0	100	100	100	2 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f level/GC/length	100	92	90	0	97	90	94	0	0	0	100	100	100	
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f-both	100	92	91	0	97	91	92	0	0	0	100	100	100	
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f2 control curve	100	92	93	1	97	92	94	0	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	b x1.5	100	92	90	1	98	89	96	1	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	b x2	100	92	73	0	98	73	88	11	0	0	100	100	100	
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f x1.5	100	92	91	0	97	91	95	0	0	0	100	100	100	
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	f x2	100	92	92	1	97	91	95	0	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	s1 shuffled b	100	92	93	1	97	92	93	0	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	s2 shuffled b	100	92	93	1	97	92	94	0	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	s3 shuffled b	100	92	93	1	97	92	94	0	0	0	100	100	100	1 MESO
+M1 TCGA, assay-robust genes	NCI mesothelioma, hybrid selection	o older Caris	100	92	91	0	97	91	93	0	0	0	100	100	100	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	none	79	0	0	0	12	0	37	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	a anchor	79	0	0	0	12	0	37	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	b Caris hybrid	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	d1 pancreatic alone	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	d2 rectal alone	79	0	0	0	0	0	77	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	e generic capture	79	0	0	0	0	0	42	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	f level/GC/length	79	0	0	0	30	0	50	0	5	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	f-both	79	0	0	0	1	0	76	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	f2 control curve	79	0	0	0	2	0	73	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	b x1.5	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	b x2	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	f x1.5	79	0	0	0	24	0	27	0	10	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	f x2	79	0	0	0	22	0	15	0	9	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	s1 shuffled b	79	0	0	0	6	0	71	0	1	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	s2 shuffled b	79	0	0	0	11	0	74	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	s3 shuffled b	79	0	0	0	6	0	76	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: Tempus paired pancreas	o older Caris	79	0	0	0	0	0	39	0	0	0	0	79	79	
+M2 TCGA, all genes	held-out: SU2C paired prostate	none	146	0	0	0	5	0	123	0	0	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	a anchor	146	0	0	0	5	0	123	0	0	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	b Caris hybrid	146	0	0	0	1	0	111	15	0	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	d1 pancreatic alone	146	0	0	0	1	0	101	40	0	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	d2 rectal alone	146	0	0	0	2	0	106	0	11	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	e generic capture	146	0	0	0	1	0	120	0	0	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	f level/GC/length	146	0	0	0	6	0	124	0	0	1	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	f-both	146	0	0	0	4	0	123	0	0	2	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	f2 control curve	146	0	0	0	6	0	114	0	0	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	b x1.5	146	0	0	0	1	0	102	31	0	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	b x2	146	0	0	0	0	0	75	66	0	0	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	f x1.5	146	0	0	0	6	0	125	0	1	1	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	f x2	146	0	0	0	6	0	124	0	0	2	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	s1 shuffled b	146	0	0	0	4	0	125	0	0	2	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	s2 shuffled b	146	0	0	0	5	0	124	0	0	1	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	s3 shuffled b	146	0	0	0	7	0	122	0	0	1	146	146	146	
+M2 TCGA, all genes	held-out: SU2C paired prostate	o older Caris	146	0	0	0	1	0	125	0	0	0	146	146	146	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	none	51	0	0	0	0	0	36	0	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	a anchor	51	0	0	0	0	0	36	0	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	b Caris hybrid	51	0	0	0	2	0	40	2	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	d1 pancreatic alone	51	0	0	0	2	0	33	10	0	1	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	d2 rectal alone	51	0	0	0	1	0	40	1	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	e generic capture	51	0	0	0	1	0	39	0	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	f level/GC/length	51	0	0	0	2	0	41	0	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	f-both	51	0	0	0	1	0	42	0	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	f2 control curve	51	0	0	0	2	0	38	0	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	b x1.5	51	0	0	0	2	0	38	5	0	1	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	b x2	51	0	0	0	1	0	36	12	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	f x1.5	51	0	0	0	2	0	45	1	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	f x2	51	0	0	0	2	0	46	1	0	0	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	s1 shuffled b	51	0	0	0	1	0	37	0	0	1	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	s2 shuffled b	51	0	0	0	1	0	38	0	0	1	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	s3 shuffled b	51	0	0	0	1	0	39	0	0	1	51	38	39	
+M2 TCGA, all genes	held-out: TCGA FFPE paired	o older Caris	51	0	0	0	1	0	42	0	0	0	51	38	39	
+M2 TCGA, all genes	held-out: Exceptional Responders	none	54	0	0	0	3	0	20	0	0	0	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	a anchor	54	0	0	0	3	0	20	0	0	0	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	b Caris hybrid	54	0	0	0	8	0	28	4	6	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	d1 pancreatic alone	54	0	0	0	6	0	13	33	0	0	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	d2 rectal alone	54	0	0	0	9	0	27	1	11	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	e generic capture	54	0	0	0	3	0	33	0	1	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	f level/GC/length	54	0	0	0	9	0	30	0	1	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	f-both	54	0	0	0	5	0	28	0	1	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	f2 control curve	54	0	0	0	9	0	33	0	1	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	b x1.5	54	0	0	0	6	0	19	22	1	0	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	b x2	54	0	0	0	4	0	16	31	0	0	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	f x1.5	54	0	0	0	9	0	34	0	2	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	f x2	54	0	1	1	9	0	34	0	2	1	51	41	44	1 OV
+M2 TCGA, all genes	held-out: Exceptional Responders	s1 shuffled b	54	0	0	0	5	0	25	0	0	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	s2 shuffled b	54	0	0	0	5	0	26	0	0	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	s3 shuffled b	54	0	0	0	6	0	24	0	1	1	51	41	44	
+M2 TCGA, all genes	held-out: Exceptional Responders	o older Caris	54	0	0	0	4	0	30	0	4	2	51	41	44	
+M2 TCGA, all genes	held-out: CMI breast	none	53	0	0	0	2	0	47	0	0	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	a anchor	53	0	0	0	2	0	47	0	0	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	b Caris hybrid	53	0	0	0	2	0	51	1	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	d1 pancreatic alone	53	0	0	0	0	0	40	13	0	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	d2 rectal alone	53	0	0	0	2	0	49	1	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	e generic capture	53	0	0	0	0	0	51	0	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	f level/GC/length	53	0	0	0	3	0	50	0	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	f-both	53	0	0	0	2	0	50	0	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	f2 control curve	53	0	0	0	3	0	50	0	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	b x1.5	53	0	0	0	0	0	43	7	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	b x2	53	0	0	0	0	0	37	15	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	f x1.5	53	0	0	0	3	0	50	0	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	f x2	53	0	0	0	3	0	50	0	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	s1 shuffled b	53	0	0	0	2	0	50	0	0	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	s2 shuffled b	53	0	0	0	2	0	50	0	0	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	s3 shuffled b	53	0	0	0	2	0	49	0	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI breast	o older Caris	53	0	0	0	1	0	49	1	1	0	53	53	53	
+M2 TCGA, all genes	held-out: CMI prostate	none	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	a anchor	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	b Caris hybrid	38	0	0	0	0	0	37	1	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	d1 pancreatic alone	38	0	0	0	0	0	36	2	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	d2 rectal alone	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	e generic capture	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	f level/GC/length	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	f-both	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	f2 control curve	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	b x1.5	38	0	0	0	0	0	36	2	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	b x2	38	0	0	0	0	0	34	4	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	f x1.5	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	f x2	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	s1 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	s2 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	s3 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: CMI prostate	o older Caris	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	none	289	0	0	0	21	0	125	0	0	0	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	a anchor	289	0	0	0	21	0	125	0	0	0	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	b Caris hybrid	289	0	0	0	12	0	281	0	1	0	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	d1 pancreatic alone	289	0	0	0	5	0	289	0	0	0	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	d2 rectal alone	289	0	0	0	16	0	269	0	3	0	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	e generic capture	289	0	0	0	19	0	256	0	2	5	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	f level/GC/length	289	0	1	1	28	0	236	0	2	1	0	289	289	1 PAAD
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	f-both	289	0	0	0	19	0	195	0	1	3	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	f2 control curve	289	0	0	0	26	0	254	0	3	2	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	b x1.5	289	0	0	0	5	0	288	0	0	0	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	b x2	289	0	0	0	0	0	289	0	0	0	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	f x1.5	289	0	2	2	27	0	248	0	3	3	0	289	289	2 PAAD
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	f x2	289	0	3	3	26	0	250	0	3	3	0	289	289	3 PAAD
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	s1 shuffled b	289	0	0	0	24	0	166	0	1	1	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	s2 shuffled b	289	0	0	0	26	0	184	0	1	1	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	s3 shuffled b	289	0	0	0	26	0	197	0	1	1	0	289	289	
+M2 TCGA, all genes	held-out: Tempus pancreas (GSE205154)	o older Caris	289	0	0	0	16	0	262	0	2	6	0	289	289	
+M2 TCGA, all genes	held-out: Treehouse capture	none	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	a anchor	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	b Caris hybrid	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	d1 pancreatic alone	45	0	0	0	3	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	d2 rectal alone	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	e generic capture	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	f level/GC/length	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	f-both	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	f2 control curve	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	b x1.5	45	0	0	0	3	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	b x2	45	0	0	0	4	0	44	1	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	f x1.5	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	f x2	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	s1 shuffled b	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	s2 shuffled b	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	s3 shuffled b	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Treehouse capture	o older Caris	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M2 TCGA, all genes	held-out: Vareslija breast	none	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	a anchor	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	b Caris hybrid	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	d1 pancreatic alone	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	d2 rectal alone	44	0	0	0	0	0	5	26	1	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	e generic capture	44	0	0	0	0	0	24	2	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	f level/GC/length	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	f-both	44	0	0	0	0	0	6	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	f2 control curve	44	0	0	0	0	0	9	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	b x1.5	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	b x2	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	f x1.5	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	f x2	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	s1 shuffled b	44	0	0	0	0	0	38	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	s2 shuffled b	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	s3 shuffled b	44	0	0	0	0	0	35	0	0	9	44	44	44	
+M2 TCGA, all genes	held-out: Vareslija breast	o older Caris	44	0	0	0	5	0	0	0	0	0	44	44	44	
+M2 TCGA, all genes	held-out: GSE345865 breast	none	42	0	0	0	3	0	37	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	a anchor	42	0	0	0	3	0	37	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	b Caris hybrid	42	0	0	0	4	0	39	2	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	d1 pancreatic alone	42	0	0	0	2	0	32	9	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	d2 rectal alone	42	0	0	0	4	0	39	1	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	e generic capture	42	0	0	0	2	0	41	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	f level/GC/length	42	0	0	0	3	0	40	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	f-both	42	0	0	0	3	0	40	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	f2 control curve	42	0	0	0	4	0	39	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	b x1.5	42	0	0	0	2	0	34	7	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	b x2	42	0	0	0	0	0	26	14	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	f x1.5	42	0	0	0	4	0	40	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	f x2	42	0	0	0	3	0	40	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	s1 shuffled b	42	0	0	0	3	0	39	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	s2 shuffled b	42	0	0	0	3	0	39	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	s3 shuffled b	42	0	0	0	3	0	39	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE345865 breast	o older Caris	42	0	0	0	2	0	41	0	0	0	42	42	42	
+M2 TCGA, all genes	held-out: GSE271259 lung	none	34	0	0	0	2	0	27	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	a anchor	34	0	0	0	2	0	27	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	b Caris hybrid	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	d1 pancreatic alone	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	d2 rectal alone	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	e generic capture	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	f level/GC/length	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	f-both	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	f2 control curve	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	b x1.5	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	b x2	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	f x1.5	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	f x2	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	s1 shuffled b	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	s2 shuffled b	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	s3 shuffled b	34	0	0	0	0	0	34	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE271259 lung	o older Caris	34	0	0	0	34	0	0	0	0	0	34	34	0	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	none	54	0	0	0	4	0	48	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	a anchor	54	0	0	0	4	0	48	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	b Caris hybrid	54	0	0	0	0	0	0	54	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	d1 pancreatic alone	54	0	0	0	0	0	0	54	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	d2 rectal alone	54	0	0	0	0	0	8	46	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	e generic capture	54	0	0	0	0	0	2	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	f level/GC/length	54	0	0	0	0	0	19	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	f-both	54	0	0	0	0	0	17	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	f2 control curve	54	0	0	0	0	0	0	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	b x1.5	54	0	0	0	0	0	0	54	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	b x2	54	0	0	0	0	0	0	54	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	f x1.5	54	0	0	0	0	0	18	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	f x2	54	0	0	0	0	0	18	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	s1 shuffled b	54	0	0	0	0	0	10	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	s2 shuffled b	54	0	0	0	0	0	25	0	0	0	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	s3 shuffled b	54	0	0	0	0	0	26	2	0	25	54	54	37	
+M2 TCGA, all genes	held-out: GSE245467 brain mets	o older Caris	54	0	0	0	19	0	0	0	0	0	54	54	37	
+M2 TCGA, all genes	TCGA, 32 other types	none	320	1	1	0	14	1	289	0	0	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	a anchor	320	1	1	0	14	1	289	0	0	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	b Caris hybrid	320	1	0	0	12	0	263	12	4	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	d1 pancreatic alone	320	1	0	0	16	0	244	39	1	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	d2 rectal alone	320	1	0	0	12	0	266	1	8	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	e generic capture	320	1	1	0	12	1	275	1	4	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	f level/GC/length	320	1	1	0	15	1	288	0	0	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	f-both	320	1	1	0	12	1	289	0	0	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	f2 control curve	320	1	1	0	14	1	275	0	3	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	b x1.5	320	1	0	0	13	0	233	30	2	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	b x2	320	1	0	0	11	0	208	49	1	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	f x1.5	320	1	1	0	13	1	288	0	0	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	f x2	320	1	1	0	13	1	287	0	0	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	s1 shuffled b	320	1	1	0	15	1	289	0	1	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	s2 shuffled b	320	1	1	0	16	1	286	0	0	0	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	s3 shuffled b	320	1	1	0	17	1	283	0	1	1	310	300	300	
+M2 TCGA, all genes	TCGA, 32 other types	o older Caris	320	1	0	0	9	0	268	0	6	0	310	300	300	
+M2 TCGA, all genes	TCGA mesothelioma	none	87	85	85	0	87	85	85	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	a anchor	87	85	85	0	87	85	85	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	b Caris hybrid	87	85	81	0	86	81	83	1	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	d1 pancreatic alone	87	85	74	0	86	74	81	6	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	d2 rectal alone	87	85	81	0	86	81	82	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	e generic capture	87	85	83	0	86	83	85	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	f level/GC/length	87	85	84	0	87	84	84	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	f-both	87	85	83	0	87	83	85	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	f2 control curve	87	85	82	0	87	82	85	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	b x1.5	87	85	69	0	85	69	81	3	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	b x2	87	85	43	0	85	43	67	17	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	f x1.5	87	85	84	0	87	84	84	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	f x2	87	85	84	0	87	84	84	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	s1 shuffled b	87	85	83	0	87	83	85	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	s2 shuffled b	87	85	84	0	87	84	85	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	s3 shuffled b	87	85	84	0	87	84	85	0	0	0	87	87	87	
+M2 TCGA, all genes	TCGA mesothelioma	o older Caris	87	85	79	0	85	79	84	0	0	0	87	87	87	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	none	109	97	97	0	109	97	102	0	0	0	109	109	109	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	a anchor	109	97	97	0	109	97	102	0	0	0	109	109	109	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	b Caris hybrid	109	97	87	0	107	87	97	5	0	0	109	109	109	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	d1 pancreatic alone	109	97	81	0	106	81	87	18	0	0	109	109	109	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	d2 rectal alone	109	97	93	0	107	93	99	1	0	0	109	109	109	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	e generic capture	109	97	97	2	108	95	100	1	0	0	109	109	109	2 MESO
+M2 TCGA, all genes	external mesothelioma: MESOMICS	f level/GC/length	109	97	98	1	109	97	103	0	0	0	109	109	109	1 MESO
+M2 TCGA, all genes	external mesothelioma: MESOMICS	f-both	109	97	96	0	109	96	103	0	0	1	109	109	109	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	f2 control curve	109	97	97	2	109	95	102	1	0	0	109	109	109	2 MESO
+M2 TCGA, all genes	external mesothelioma: MESOMICS	b x1.5	109	97	78	0	105	78	86	17	0	0	109	109	109	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	b x2	109	97	56	0	104	56	69	31	0	0	109	109	109	
+M2 TCGA, all genes	external mesothelioma: MESOMICS	f x1.5	109	97	99	2	109	97	103	0	0	0	109	109	109	2 MESO
+M2 TCGA, all genes	external mesothelioma: MESOMICS	f x2	109	97	98	1	109	97	103	0	0	0	109	109	109	1 MESO
+M2 TCGA, all genes	external mesothelioma: MESOMICS	s1 shuffled b	109	97	99	2	109	97	102	0	0	0	109	109	109	2 MESO
+M2 TCGA, all genes	external mesothelioma: MESOMICS	s2 shuffled b	109	97	98	1	109	97	102	0	0	0	109	109	109	1 MESO
+M2 TCGA, all genes	external mesothelioma: MESOMICS	s3 shuffled b	109	97	98	2	109	96	102	1	0	0	109	109	109	2 MESO
+M2 TCGA, all genes	external mesothelioma: MESOMICS	o older Caris	109	97	91	1	106	90	97	0	0	0	109	109	109	1 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	none	79	67	67	0	79	67	76	0	0	0	79	79	79	
+M2 TCGA, all genes	external mesothelioma: GSE327166	a anchor	79	67	67	0	79	67	76	0	0	0	79	79	79	
+M2 TCGA, all genes	external mesothelioma: GSE327166	b Caris hybrid	79	67	67	1	79	66	78	0	0	0	79	79	79	1 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	d1 pancreatic alone	79	67	60	0	79	60	71	8	0	0	79	79	79	
+M2 TCGA, all genes	external mesothelioma: GSE327166	d2 rectal alone	79	67	70	4	79	66	77	0	0	0	79	79	79	4 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	e generic capture	79	67	71	5	79	66	77	0	0	0	79	79	79	5 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	f level/GC/length	79	67	71	4	79	67	76	0	0	0	79	79	79	4 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	f-both	79	67	70	4	79	66	73	0	0	0	79	79	79	4 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	f2 control curve	79	67	72	6	79	66	77	0	0	0	79	79	79	6 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	b x1.5	79	67	59	1	79	58	72	6	0	0	79	79	79	1 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	b x2	79	67	39	0	79	39	55	22	0	0	79	79	79	
+M2 TCGA, all genes	external mesothelioma: GSE327166	f x1.5	79	67	70	4	79	66	75	0	0	0	79	79	79	4 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	f x2	79	67	71	5	79	66	75	0	0	0	79	79	79	5 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	s1 shuffled b	79	67	73	6	79	67	77	0	0	0	79	79	79	6 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	s2 shuffled b	79	67	72	5	79	67	78	0	0	0	79	79	79	5 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	s3 shuffled b	79	67	71	4	79	67	77	0	0	0	79	79	79	4 MESO
+M2 TCGA, all genes	external mesothelioma: GSE327166	o older Caris	79	67	71	5	79	66	76	0	0	0	79	79	79	5 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	none	100	86	86	0	95	86	91	0	0	0	100	100	100	
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	a anchor	100	86	86	0	95	86	91	0	0	0	100	100	100	
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	b Caris hybrid	100	86	91	6	98	85	96	0	0	0	100	100	100	6 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	d1 pancreatic alone	100	86	89	4	98	85	95	3	0	0	100	100	100	4 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	d2 rectal alone	100	86	91	6	97	85	94	0	0	0	100	100	100	6 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	e generic capture	100	86	91	5	97	86	96	0	0	0	100	100	100	5 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f level/GC/length	100	86	90	4	97	86	92	0	0	0	100	100	100	4 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f-both	100	86	89	4	97	85	92	0	0	0	100	100	100	4 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f2 control curve	100	86	90	4	97	86	94	0	0	0	100	100	100	4 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	b x1.5	100	86	89	4	98	85	95	3	0	0	100	100	100	4 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	b x2	100	86	72	1	98	71	85	13	0	0	100	100	100	1 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f x1.5	100	86	90	4	97	86	94	0	0	0	100	100	100	4 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	f x2	100	86	92	6	98	86	95	0	0	0	100	100	100	6 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	s1 shuffled b	100	86	89	3	96	86	94	0	0	0	100	100	100	3 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	s2 shuffled b	100	86	88	2	97	86	93	0	0	0	100	100	100	2 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	s3 shuffled b	100	86	89	3	97	86	93	0	0	0	100	100	100	3 MESO
+M2 TCGA, all genes	NCI mesothelioma, hybrid selection	o older Caris	100	86	91	5	97	86	94	0	0	0	100	100	100	5 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	none	79	0	0	0	10	0	69	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	a anchor	79	0	0	0	10	0	69	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	b Caris hybrid	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	d1 pancreatic alone	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	d2 rectal alone	79	0	0	0	0	0	75	0	3	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	e generic capture	79	0	0	0	3	0	73	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	f level/GC/length	79	0	0	0	14	0	56	0	4	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	f-both	79	0	0	0	0	0	67	0	2	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	f2 control curve	79	0	0	0	2	0	76	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	b x1.5	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	b x2	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	f x1.5	79	0	0	0	14	0	45	0	5	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	f x2	79	0	0	0	13	0	31	0	10	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	s1 shuffled b	79	0	0	0	7	0	73	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	s2 shuffled b	79	0	0	0	7	0	71	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	s3 shuffled b	79	0	0	0	12	0	70	0	2	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus paired pancreas	o older Caris	79	0	0	0	0	0	66	0	0	0	0	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	none	146	0	0	0	6	0	120	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	a anchor	146	0	0	0	6	0	120	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	b Caris hybrid	146	0	0	0	2	0	106	15	3	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	d1 pancreatic alone	146	0	0	0	1	0	87	55	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	d2 rectal alone	146	0	0	0	1	0	93	0	30	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	e generic capture	146	0	0	0	7	0	123	1	0	2	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	f level/GC/length	146	0	0	0	5	0	120	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	f-both	146	0	0	0	3	0	121	0	0	2	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	f2 control curve	146	0	0	0	7	0	115	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	b x1.5	146	0	0	0	1	0	83	45	7	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	b x2	146	0	0	0	0	0	51	88	3	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	f x1.5	146	0	0	0	5	0	121	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	f x2	146	0	0	0	5	0	120	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	s1 shuffled b	146	0	0	0	5	0	118	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	s2 shuffled b	146	0	0	0	4	0	120	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	s3 shuffled b	146	0	0	0	5	0	116	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: SU2C paired prostate	o older Caris	146	0	0	0	2	0	125	0	0	0	146	146	146	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	none	51	0	0	0	0	0	13	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	a anchor	51	0	0	0	0	0	13	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	b Caris hybrid	51	0	0	0	1	0	35	1	0	1	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	d1 pancreatic alone	51	0	0	0	2	0	36	8	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	d2 rectal alone	51	0	0	0	1	0	35	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	e generic capture	51	0	0	0	2	0	42	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	f level/GC/length	51	0	0	0	1	0	42	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	f-both	51	0	0	0	0	0	23	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	f2 control curve	51	0	0	0	1	0	34	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	b x1.5	51	0	0	0	1	0	40	2	0	1	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	b x2	51	0	0	0	1	0	41	6	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	f x1.5	51	0	0	0	2	0	43	1	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	f x2	51	0	0	0	2	0	46	1	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	s1 shuffled b	51	0	0	0	1	0	27	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	s2 shuffled b	51	0	0	0	1	0	25	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	s3 shuffled b	51	0	0	0	1	0	27	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: TCGA FFPE paired	o older Caris	51	0	0	0	1	0	38	0	0	0	51	38	39	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	none	54	0	0	0	4	0	20	0	0	0	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	a anchor	54	0	0	0	4	0	20	0	0	0	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	b Caris hybrid	54	0	0	0	6	0	28	3	7	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	d1 pancreatic alone	54	0	0	0	3	0	19	26	0	1	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	d2 rectal alone	54	0	0	0	6	0	30	0	9	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	e generic capture	54	0	0	0	9	0	30	0	1	2	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	f level/GC/length	54	0	0	0	7	0	31	0	3	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	f-both	54	0	0	0	2	0	23	0	0	0	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	f2 control curve	54	0	0	0	8	0	31	0	3	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	b x1.5	54	0	0	0	4	0	24	12	4	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	b x2	54	0	0	0	3	0	19	28	0	1	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	f x1.5	54	0	0	0	8	0	31	0	3	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	f x2	54	0	0	0	5	0	33	0	2	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	s1 shuffled b	54	0	0	0	4	0	30	0	0	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	s2 shuffled b	54	0	0	0	4	0	30	0	0	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	s3 shuffled b	54	0	0	0	4	0	32	0	0	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Exceptional Responders	o older Caris	54	0	0	0	4	0	31	0	4	4	51	41	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	none	53	0	0	0	0	0	40	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	a anchor	53	0	0	0	0	0	40	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	b Caris hybrid	53	0	0	0	0	0	51	1	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	d1 pancreatic alone	53	0	0	0	0	0	48	4	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	d2 rectal alone	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	e generic capture	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	f level/GC/length	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	f-both	53	0	0	0	0	0	35	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	f2 control curve	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	b x1.5	53	0	0	0	0	0	49	2	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	b x2	53	0	0	0	0	0	44	7	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	f x1.5	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	f x2	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	s1 shuffled b	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	s2 shuffled b	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	s3 shuffled b	53	0	0	0	0	0	51	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI breast	o older Caris	53	0	0	0	0	0	50	0	0	0	53	53	53	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	none	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	a anchor	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	b Caris hybrid	38	0	0	0	0	0	37	1	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	d1 pancreatic alone	38	0	0	0	0	0	35	3	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	d2 rectal alone	38	0	0	0	0	0	37	0	1	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	e generic capture	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	f level/GC/length	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	f-both	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	f2 control curve	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	b x1.5	38	0	0	0	0	0	35	3	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	b x2	38	0	0	0	0	0	32	6	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	f x1.5	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	f x2	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	s1 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	s2 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	s3 shuffled b	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: CMI prostate	o older Caris	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	none	289	3	3	0	24	3	228	0	0	0	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	a anchor	289	3	3	0	24	3	228	0	0	0	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	b Caris hybrid	289	3	0	0	10	0	275	0	1	0	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	d1 pancreatic alone	289	3	0	0	3	0	289	0	0	0	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	d2 rectal alone	289	3	0	0	14	0	262	0	6	0	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	e generic capture	289	3	0	0	18	0	257	0	1	2	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f level/GC/length	289	3	2	0	29	2	239	0	1	3	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f-both	289	3	2	0	19	2	237	0	0	4	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f2 control curve	289	3	0	0	23	0	251	0	2	2	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	b x1.5	289	3	0	0	4	0	285	0	1	0	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	b x2	289	3	0	0	0	0	288	0	0	0	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f x1.5	289	3	2	0	28	2	242	0	2	3	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	f x2	289	3	2	0	27	2	239	0	2	3	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	s1 shuffled b	289	3	1	0	23	1	234	0	2	2	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	s2 shuffled b	289	3	2	0	23	2	228	0	2	2	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	s3 shuffled b	289	3	1	0	22	1	229	0	3	3	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Tempus pancreas (GSE205154)	o older Caris	289	3	0	0	18	0	254	0	1	5	0	289	289	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	none	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	a anchor	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	b Caris hybrid	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	d1 pancreatic alone	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	d2 rectal alone	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	e generic capture	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	f level/GC/length	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	f-both	45	0	0	0	0	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	f2 control curve	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	b x1.5	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	b x2	45	0	0	0	4	0	44	1	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	f x1.5	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	f x2	45	0	0	0	0	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	s1 shuffled b	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	s2 shuffled b	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	s3 shuffled b	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Treehouse capture	o older Caris	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	none	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	a anchor	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	b Caris hybrid	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	d1 pancreatic alone	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	d2 rectal alone	44	0	0	0	0	0	0	0	44	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	e generic capture	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	f level/GC/length	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	f-both	44	0	0	0	0	0	12	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	f2 control curve	44	0	0	0	0	0	21	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	b x1.5	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	b x2	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	f x1.5	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	f x2	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	s1 shuffled b	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	s2 shuffled b	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	s3 shuffled b	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: Vareslija breast	o older Caris	44	0	0	0	4	0	0	0	0	0	44	44	44	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	none	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	a anchor	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	b Caris hybrid	42	0	0	0	1	0	40	1	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	d1 pancreatic alone	42	0	0	0	1	0	33	8	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	d2 rectal alone	42	0	0	0	2	0	40	1	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	e generic capture	42	0	0	0	1	0	42	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	f level/GC/length	42	0	0	0	2	0	41	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	f-both	42	0	0	0	2	0	41	0	0	1	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	f2 control curve	42	0	0	0	2	0	41	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	b x1.5	42	0	0	0	1	0	37	4	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	b x2	42	0	0	0	1	0	34	7	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	f x1.5	42	0	0	0	2	0	40	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	f x2	42	0	0	0	2	0	40	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	s1 shuffled b	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	s2 shuffled b	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	s3 shuffled b	42	0	0	0	3	0	42	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE345865 breast	o older Caris	42	0	0	0	1	0	41	0	0	0	42	42	42	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	none	34	0	0	0	3	0	28	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	a anchor	34	0	0	0	3	0	28	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	b Caris hybrid	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	d1 pancreatic alone	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	d2 rectal alone	34	0	0	0	0	0	0	0	34	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	e generic capture	34	0	0	0	4	0	26	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	f level/GC/length	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	f-both	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	f2 control curve	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	b x1.5	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	b x2	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	f x1.5	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	f x2	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	s1 shuffled b	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	s2 shuffled b	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	s3 shuffled b	34	0	0	0	0	0	1	0	23	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE271259 lung	o older Caris	34	0	0	0	34	0	0	0	0	0	34	34	0	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	none	54	1	1	0	5	1	49	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	a anchor	54	1	1	0	5	1	49	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	b Caris hybrid	54	1	0	0	0	0	0	54	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	d1 pancreatic alone	54	1	0	0	0	0	0	54	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	d2 rectal alone	54	1	0	0	0	0	0	0	54	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	e generic capture	54	1	0	0	5	0	50	0	0	1	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	f level/GC/length	54	1	0	0	0	0	19	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	f-both	54	1	0	0	0	0	17	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	f2 control curve	54	1	0	0	0	0	3	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	b x1.5	54	1	0	0	0	0	0	54	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	b x2	54	1	0	0	0	0	0	54	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	f x1.5	54	1	0	0	0	0	18	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	f x2	54	1	0	0	0	0	18	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	s1 shuffled b	54	1	0	0	1	0	32	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	s2 shuffled b	54	1	0	0	0	0	28	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	s3 shuffled b	54	1	0	0	0	0	36	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	held-out: GSE245467 brain mets	o older Caris	54	1	0	0	28	0	14	0	0	0	54	54	37	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	none	320	1	1	0	14	1	285	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	a anchor	320	1	1	0	14	1	285	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	b Caris hybrid	320	1	1	0	16	1	273	4	1	1	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	d1 pancreatic alone	320	1	0	0	18	0	249	38	1	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	d2 rectal alone	320	1	0	0	15	0	276	0	5	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	e generic capture	320	1	1	0	12	1	281	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f level/GC/length	320	1	1	0	13	1	288	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f-both	320	1	0	0	10	0	287	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f2 control curve	320	1	1	0	13	1	280	0	1	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	b x1.5	320	1	0	0	15	0	256	26	4	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	b x2	320	1	0	0	13	0	233	49	1	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f x1.5	320	1	1	0	13	1	287	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	f x2	320	1	1	0	13	1	285	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	s1 shuffled b	320	1	1	0	16	1	285	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	s2 shuffled b	320	1	1	0	14	1	286	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	s3 shuffled b	320	1	1	0	16	1	284	0	0	0	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA, 32 other types	o older Caris	320	1	1	0	10	1	279	0	2	1	310	300	300	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	none	87	85	85	0	87	85	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	a anchor	87	85	85	0	87	85	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	b Caris hybrid	87	85	82	0	86	82	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	d1 pancreatic alone	87	85	75	0	85	75	79	6	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	d2 rectal alone	87	85	82	0	86	82	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	e generic capture	87	85	84	0	86	84	84	0	0	1	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f level/GC/length	87	85	84	0	87	84	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f-both	87	85	83	0	87	83	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f2 control curve	87	85	84	0	87	84	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	b x1.5	87	85	78	0	85	78	83	2	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	b x2	87	85	58	0	85	58	63	24	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f x1.5	87	85	84	0	87	84	84	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	f x2	87	85	84	0	86	84	84	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	s1 shuffled b	87	85	85	0	86	85	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	s2 shuffled b	87	85	83	0	87	83	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	s3 shuffled b	87	85	85	0	86	85	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	TCGA mesothelioma	o older Caris	87	85	82	0	86	82	85	0	0	0	87	87	87	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	none	109	96	96	0	109	96	102	0	0	0	109	109	109	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	a anchor	109	96	96	0	109	96	102	0	0	0	109	109	109	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	b Caris hybrid	109	96	94	2	108	92	99	2	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	d1 pancreatic alone	109	96	84	2	107	82	90	17	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	d2 rectal alone	109	96	94	1	108	93	100	0	0	0	109	109	109	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	e generic capture	109	96	98	2	109	96	100	0	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	f level/GC/length	109	96	98	2	109	96	101	0	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	f-both	109	96	95	0	109	95	100	0	0	1	109	109	109	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	f2 control curve	109	96	98	3	109	95	102	0	0	0	109	109	109	3 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	b x1.5	109	96	86	2	107	84	92	13	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	b x2	109	96	67	0	103	67	75	32	0	0	109	109	109	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	f x1.5	109	96	98	2	109	96	102	0	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	f x2	109	96	97	2	109	95	102	0	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	s1 shuffled b	109	96	98	2	109	96	102	0	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	s2 shuffled b	109	96	98	2	109	96	102	0	0	0	109	109	109	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	s3 shuffled b	109	96	99	3	109	96	103	0	0	0	109	109	109	3 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: MESOMICS	o older Caris	109	96	96	1	108	95	100	0	0	0	109	109	109	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	none	79	72	72	0	79	72	76	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	a anchor	79	72	72	0	79	72	76	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	b Caris hybrid	79	72	70	0	79	70	77	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	d1 pancreatic alone	79	72	62	1	79	61	74	5	0	0	79	79	79	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	d2 rectal alone	79	72	70	0	79	70	76	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	e generic capture	79	72	74	2	79	72	76	0	0	0	79	79	79	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	f level/GC/length	79	72	71	0	79	71	75	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	f-both	79	72	69	0	79	69	77	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	f2 control curve	79	72	72	0	79	72	78	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	b x1.5	79	72	61	0	79	61	76	2	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	b x2	79	72	49	0	79	49	65	12	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	f x1.5	79	72	70	0	79	70	75	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	f x2	79	72	71	0	79	71	75	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	s1 shuffled b	79	72	72	0	79	72	77	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	s2 shuffled b	79	72	72	0	79	72	77	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	s3 shuffled b	79	72	72	0	79	72	76	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	external mesothelioma: GSE327166	o older Caris	79	72	70	0	79	70	75	0	0	0	79	79	79	
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	none	100	91	91	0	96	91	92	0	0	0	100	100	100	
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	a anchor	100	91	91	0	96	91	92	0	0	0	100	100	100	
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	b Caris hybrid	100	91	91	1	98	90	96	0	0	0	100	100	100	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	d1 pancreatic alone	100	91	87	1	98	86	95	3	0	0	100	100	100	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	d2 rectal alone	100	91	91	2	97	89	95	0	0	0	100	100	100	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	e generic capture	100	91	94	3	98	91	96	0	0	0	100	100	100	3 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f level/GC/length	100	91	90	1	97	89	94	0	0	0	100	100	100	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f-both	100	91	90	1	97	89	91	0	0	0	100	100	100	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f2 control curve	100	91	93	2	97	91	94	0	0	0	100	100	100	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	b x1.5	100	91	89	1	98	88	96	1	0	0	100	100	100	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	b x2	100	91	73	0	98	73	88	11	0	0	100	100	100	
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f x1.5	100	91	91	1	97	90	95	0	0	0	100	100	100	1 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	f x2	100	91	92	2	97	90	95	0	0	0	100	100	100	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	s1 shuffled b	100	91	93	2	97	91	93	0	0	0	100	100	100	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	s2 shuffled b	100	91	93	2	97	91	94	0	0	0	100	100	100	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	s3 shuffled b	100	91	93	2	97	91	94	0	0	0	100	100	100	2 MESO
+M3 TCGA + meningioma + CUP, assay-robust genes	NCI mesothelioma, hybrid selection	o older Caris	100	91	91	1	97	90	93	0	0	0	100	100	100	1 MESO
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	none	79	0	0	0	11	0	37	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	a anchor	79	0	0	0	11	0	37	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	b Caris hybrid	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	d1 pancreatic alone	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	d2 rectal alone	79	0	0	0	0	0	77	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	e generic capture	79	0	0	0	0	0	42	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	f level/GC/length	79	0	0	0	30	0	50	0	5	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	f-both	79	0	0	0	0	0	74	0	1	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	f2 control curve	79	0	0	0	2	0	73	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	b x1.5	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	b x2	79	0	0	0	0	0	79	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	f x1.5	79	0	0	0	24	0	27	0	10	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	f x2	79	0	0	0	22	0	15	0	9	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	s1 shuffled b	79	0	0	0	6	0	71	0	1	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	s2 shuffled b	79	0	0	0	11	0	74	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	s3 shuffled b	79	0	0	0	6	0	76	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus paired pancreas	o older Caris	79	0	0	0	0	0	39	0	0	0	0	79	79	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	none	146	0	0	0	5	0	123	0	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	a anchor	146	0	0	0	5	0	123	0	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	b Caris hybrid	146	0	0	0	1	0	111	15	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	d1 pancreatic alone	146	0	0	0	1	0	101	40	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	d2 rectal alone	146	0	0	0	2	0	106	0	11	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	e generic capture	146	0	0	0	1	0	120	0	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	f level/GC/length	146	0	0	0	6	0	124	0	0	1	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	f-both	146	0	0	0	4	0	123	0	0	2	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	f2 control curve	146	0	0	0	6	0	114	0	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	b x1.5	146	0	0	0	1	0	102	31	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	b x2	146	0	0	0	0	0	75	66	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	f x1.5	146	0	0	0	6	0	125	0	1	1	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	f x2	146	0	0	0	6	0	124	0	0	2	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	s1 shuffled b	146	0	0	0	4	0	125	0	0	2	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	s2 shuffled b	146	0	0	0	5	0	124	0	0	1	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	s3 shuffled b	146	0	0	0	7	0	122	0	0	1	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: SU2C paired prostate	o older Caris	146	0	0	0	1	0	125	0	0	0	146	146	146	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	none	51	0	0	0	0	0	5	0	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	a anchor	51	0	0	0	0	0	5	0	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	b Caris hybrid	51	0	0	0	2	0	38	2	0	1	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	d1 pancreatic alone	51	0	0	0	2	0	33	10	0	1	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	d2 rectal alone	51	0	0	0	1	0	40	1	0	1	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	e generic capture	51	0	0	0	1	0	39	0	0	1	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	f level/GC/length	51	0	0	0	2	0	41	0	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	f-both	51	0	0	0	0	0	18	0	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	f2 control curve	51	0	0	0	2	0	31	0	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	b x1.5	51	0	0	0	2	0	38	5	0	1	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	b x2	51	0	0	0	1	0	36	12	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	f x1.5	51	0	0	0	2	0	46	1	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	f x2	51	0	0	0	2	0	46	1	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	s1 shuffled b	51	0	0	0	0	0	20	0	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	s2 shuffled b	51	0	0	0	0	0	21	0	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	s3 shuffled b	51	0	0	0	0	0	22	0	0	0	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: TCGA FFPE paired	o older Caris	51	0	0	0	1	0	42	0	0	1	51	38	39	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	none	54	0	0	0	0	0	4	0	0	0	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	a anchor	54	0	0	0	0	0	4	0	0	0	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	b Caris hybrid	54	0	0	0	8	0	28	4	7	5	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	d1 pancreatic alone	54	0	0	0	6	0	13	33	0	2	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	d2 rectal alone	54	0	0	0	9	0	27	1	12	5	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	e generic capture	54	0	0	0	3	0	33	0	2	5	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	f level/GC/length	54	0	0	0	7	0	30	0	2	4	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	f-both	54	0	0	0	1	0	12	0	0	0	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	f2 control curve	54	0	0	0	8	0	31	0	1	4	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	b x1.5	54	0	0	0	6	0	19	22	2	3	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	b x2	54	0	0	0	4	0	16	31	1	1	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	f x1.5	54	0	0	0	9	0	34	0	3	5	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	f x2	54	0	1	1	9	0	34	0	3	5	51	41	44	1 OV
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	s1 shuffled b	54	0	0	0	3	0	22	0	1	1	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	s2 shuffled b	54	0	0	0	3	0	21	0	0	1	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	s3 shuffled b	54	0	0	0	3	0	22	0	1	1	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Exceptional Responders	o older Caris	54	0	0	0	4	0	30	0	5	5	51	41	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	none	53	0	0	0	0	0	3	0	0	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	a anchor	53	0	0	0	0	0	3	0	0	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	b Caris hybrid	53	0	0	0	1	0	51	1	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	d1 pancreatic alone	53	0	0	0	0	0	40	13	0	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	d2 rectal alone	53	0	0	0	2	0	49	1	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	e generic capture	53	0	0	0	0	0	51	0	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	f level/GC/length	53	0	0	0	1	0	46	0	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	f-both	53	0	0	0	0	0	8	0	0	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	f2 control curve	53	0	0	0	2	0	47	0	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	b x1.5	53	0	0	0	0	0	43	7	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	b x2	53	0	0	0	0	0	37	15	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	f x1.5	53	0	0	0	2	0	50	0	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	f x2	53	0	0	0	3	0	50	0	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	s1 shuffled b	53	0	0	0	0	0	33	0	0	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	s2 shuffled b	53	0	0	0	0	0	34	0	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	s3 shuffled b	53	0	0	0	0	0	34	0	0	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI breast	o older Caris	53	0	0	0	1	0	49	1	1	0	53	53	53	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	none	38	0	0	0	0	0	8	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	a anchor	38	0	0	0	0	0	8	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	b Caris hybrid	38	0	0	0	0	0	37	1	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	d1 pancreatic alone	38	0	0	0	0	0	36	2	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	d2 rectal alone	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	e generic capture	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	f level/GC/length	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	f-both	38	0	0	0	0	0	33	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	f2 control curve	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	b x1.5	38	0	0	0	0	0	36	2	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	b x2	38	0	0	0	0	0	34	4	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	f x1.5	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	f x2	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	s1 shuffled b	38	0	0	0	0	0	37	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	s2 shuffled b	38	0	0	0	0	0	37	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	s3 shuffled b	38	0	0	0	0	0	37	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: CMI prostate	o older Caris	38	0	0	0	0	0	38	0	0	0	38	38	38	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	none	289	0	0	0	21	0	125	0	0	0	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	a anchor	289	0	0	0	21	0	125	0	0	0	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	b Caris hybrid	289	0	0	0	12	0	281	0	1	0	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	d1 pancreatic alone	289	0	0	0	5	0	289	0	0	0	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	d2 rectal alone	289	0	0	0	16	0	269	0	3	0	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	e generic capture	289	0	0	0	19	0	256	0	2	5	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	f level/GC/length	289	0	1	1	28	0	236	0	2	1	0	289	289	1 PAAD
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	f-both	289	0	0	0	19	0	195	0	1	3	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	f2 control curve	289	0	0	0	26	0	254	0	3	2	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	b x1.5	289	0	0	0	5	0	288	0	0	0	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	b x2	289	0	0	0	0	0	289	0	0	0	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	f x1.5	289	0	2	2	27	0	248	0	3	3	0	289	289	2 PAAD
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	f x2	289	0	3	3	26	0	250	0	3	3	0	289	289	3 PAAD
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	s1 shuffled b	289	0	0	0	24	0	166	0	1	1	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	s2 shuffled b	289	0	0	0	26	0	184	0	1	1	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	s3 shuffled b	289	0	0	0	26	0	197	0	1	1	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Tempus pancreas (GSE205154)	o older Caris	289	0	0	0	16	0	262	0	2	6	0	289	289	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	none	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	a anchor	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	b Caris hybrid	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	d1 pancreatic alone	45	0	0	0	3	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	d2 rectal alone	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	e generic capture	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	f level/GC/length	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	f-both	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	f2 control curve	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	b x1.5	45	0	0	0	3	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	b x2	45	0	0	0	4	0	44	1	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	f x1.5	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	f x2	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	s1 shuffled b	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	s2 shuffled b	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	s3 shuffled b	45	0	0	0	2	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Treehouse capture	o older Caris	45	0	0	0	1	0	45	0	0	0	45	45	45	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	none	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	a anchor	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	b Caris hybrid	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	d1 pancreatic alone	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	d2 rectal alone	44	0	0	0	0	0	5	26	1	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	e generic capture	44	0	0	0	0	0	24	2	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	f level/GC/length	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	f-both	44	0	0	0	0	0	6	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	f2 control curve	44	0	0	0	0	0	9	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	b x1.5	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	b x2	44	0	0	0	0	0	0	44	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	f x1.5	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	f x2	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	s1 shuffled b	44	0	0	0	0	0	38	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	s2 shuffled b	44	0	0	0	0	0	44	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	s3 shuffled b	44	0	0	0	0	0	35	0	0	9	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: Vareslija breast	o older Caris	44	0	0	0	5	0	0	0	0	0	44	44	44	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	none	42	0	0	0	3	0	36	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	a anchor	42	0	0	0	3	0	36	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	b Caris hybrid	42	0	0	0	4	0	39	2	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	d1 pancreatic alone	42	0	0	0	2	0	32	9	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	d2 rectal alone	42	0	0	0	4	0	39	1	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	e generic capture	42	0	0	0	2	0	41	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	f level/GC/length	42	0	0	0	3	0	40	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	f-both	42	0	0	0	3	0	40	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	f2 control curve	42	0	0	0	4	0	39	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	b x1.5	42	0	0	0	2	0	34	7	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	b x2	42	0	0	0	0	0	26	14	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	f x1.5	42	0	0	0	4	0	40	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	f x2	42	0	0	0	3	0	40	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	s1 shuffled b	42	0	0	0	3	0	39	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	s2 shuffled b	42	0	0	0	3	0	39	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	s3 shuffled b	42	0	0	0	3	0	39	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE345865 breast	o older Caris	42	0	0	0	2	0	41	0	0	0	42	42	42	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	none	34	0	0	0	2	0	27	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	a anchor	34	0	0	0	2	0	27	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	b Caris hybrid	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	d1 pancreatic alone	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	d2 rectal alone	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	e generic capture	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	f level/GC/length	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	f-both	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	f2 control curve	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	b x1.5	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	b x2	34	0	0	0	0	0	0	34	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	f x1.5	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	f x2	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	s1 shuffled b	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	s2 shuffled b	34	0	0	0	0	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	s3 shuffled b	34	0	0	0	0	0	34	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE271259 lung	o older Caris	34	0	0	0	34	0	0	0	0	0	34	34	0	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	none	54	0	0	0	2	0	32	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	a anchor	54	0	0	0	2	0	32	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	b Caris hybrid	54	0	0	0	0	0	0	54	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	d1 pancreatic alone	54	0	0	0	0	0	0	54	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	d2 rectal alone	54	0	0	0	0	0	8	46	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	e generic capture	54	0	0	0	0	0	2	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	f level/GC/length	54	0	0	0	0	0	19	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	f-both	54	0	0	0	0	0	17	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	f2 control curve	54	0	0	0	0	0	0	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	b x1.5	54	0	0	0	0	0	0	54	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	b x2	54	0	0	0	0	0	0	54	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	f x1.5	54	0	0	0	0	0	18	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	f x2	54	0	0	0	0	0	18	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	s1 shuffled b	54	0	0	0	0	0	10	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	s2 shuffled b	54	0	0	0	0	0	25	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	s3 shuffled b	54	0	0	0	0	0	26	2	0	25	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	held-out: GSE245467 brain mets	o older Caris	54	0	0	0	19	0	0	0	0	0	54	54	37	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	none	320	1	1	0	14	1	289	0	0	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	a anchor	320	1	1	0	14	1	289	0	0	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	b Caris hybrid	320	1	0	0	12	0	263	12	4	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	d1 pancreatic alone	320	1	0	0	16	0	244	39	1	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	d2 rectal alone	320	1	0	0	12	0	266	1	8	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	e generic capture	320	1	1	0	12	1	275	1	4	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f level/GC/length	320	1	1	0	15	1	288	0	0	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f-both	320	1	1	0	12	1	289	0	0	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f2 control curve	320	1	1	0	14	1	275	0	3	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	b x1.5	320	1	0	0	13	0	233	30	2	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	b x2	320	1	0	0	11	0	208	49	1	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f x1.5	320	1	1	0	13	1	288	0	0	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	f x2	320	1	1	0	13	1	287	0	0	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	s1 shuffled b	320	1	1	0	15	1	289	0	1	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	s2 shuffled b	320	1	1	0	16	1	286	0	0	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	s3 shuffled b	320	1	1	0	17	1	283	0	1	1	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA, 32 other types	o older Caris	320	1	0	0	9	0	268	0	6	0	310	300	300	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	none	87	85	85	0	87	85	85	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	a anchor	87	85	85	0	87	85	85	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	b Caris hybrid	87	85	81	0	86	81	83	1	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	d1 pancreatic alone	87	85	74	0	86	74	81	6	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	d2 rectal alone	87	85	81	0	86	81	82	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	e generic capture	87	85	83	0	86	83	85	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f level/GC/length	87	85	84	0	87	84	84	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f-both	87	85	83	0	87	83	85	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f2 control curve	87	85	82	0	87	82	85	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	b x1.5	87	85	69	0	85	69	81	3	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	b x2	87	85	43	0	85	43	67	17	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f x1.5	87	85	84	0	87	84	84	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	f x2	87	85	84	0	87	84	84	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	s1 shuffled b	87	85	83	0	87	83	85	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	s2 shuffled b	87	85	84	0	87	84	85	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	s3 shuffled b	87	85	84	0	87	84	85	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	TCGA mesothelioma	o older Caris	87	85	79	0	85	79	84	0	0	0	87	87	87	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	none	109	96	96	0	109	96	100	0	0	0	109	109	109	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	a anchor	109	96	96	0	109	96	100	0	0	0	109	109	109	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	b Caris hybrid	109	96	87	0	107	87	97	5	0	0	109	109	109	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	d1 pancreatic alone	109	96	81	0	106	81	87	18	0	0	109	109	109	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	d2 rectal alone	109	96	93	1	107	92	99	1	0	0	109	109	109	1 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	e generic capture	109	96	97	3	108	94	100	1	0	0	109	109	109	3 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	f level/GC/length	109	96	98	2	109	96	103	0	0	0	109	109	109	2 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	f-both	109	96	95	0	109	95	102	0	0	1	109	109	109	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	f2 control curve	109	96	97	3	109	94	102	1	0	0	109	109	109	3 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	b x1.5	109	96	78	0	105	78	86	17	0	0	109	109	109	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	b x2	109	96	56	0	104	56	69	31	0	0	109	109	109	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	f x1.5	109	96	99	3	109	96	103	0	0	0	109	109	109	3 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	f x2	109	96	98	2	109	96	103	0	0	0	109	109	109	2 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	s1 shuffled b	109	96	99	3	109	96	102	0	0	0	109	109	109	3 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	s2 shuffled b	109	96	98	2	109	96	102	0	0	0	109	109	109	2 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	s3 shuffled b	109	96	98	2	109	96	102	1	0	0	109	109	109	2 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: MESOMICS	o older Caris	109	96	90	0	106	90	97	0	0	0	109	109	109	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	none	79	67	67	0	79	67	76	0	0	0	79	79	79	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	a anchor	79	67	67	0	79	67	76	0	0	0	79	79	79	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	b Caris hybrid	79	67	67	1	79	66	78	0	0	0	79	79	79	1 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	d1 pancreatic alone	79	67	60	0	79	60	71	8	0	0	79	79	79	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	d2 rectal alone	79	67	70	4	79	66	77	0	0	0	79	79	79	4 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	e generic capture	79	67	71	5	79	66	77	0	0	0	79	79	79	5 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	f level/GC/length	79	67	71	4	79	67	76	0	0	0	79	79	79	4 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	f-both	79	67	68	2	79	66	74	0	0	0	79	79	79	2 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	f2 control curve	79	67	72	6	79	66	77	0	0	0	79	79	79	6 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	b x1.5	79	67	59	1	79	58	72	6	0	0	79	79	79	1 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	b x2	79	67	39	0	79	39	55	22	0	0	79	79	79	
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	f x1.5	79	67	70	4	79	66	75	0	0	0	79	79	79	4 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	f x2	79	67	71	5	79	66	75	0	0	0	79	79	79	5 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	s1 shuffled b	79	67	73	6	79	67	77	0	0	0	79	79	79	6 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	s2 shuffled b	79	67	72	5	79	67	78	0	0	0	79	79	79	5 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	s3 shuffled b	79	67	71	4	79	67	77	0	0	0	79	79	79	4 MESO
+M4 TCGA + meningioma + CUP, all genes	external mesothelioma: GSE327166	o older Caris	79	67	71	5	79	66	76	0	0	0	79	79	79	5 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	none	100	33	33	0	83	33	35	0	0	0	100	100	100	
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	a anchor	100	33	33	0	83	33	35	0	0	0	100	100	100	
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	b Caris hybrid	100	33	90	57	98	33	96	0	0	0	100	100	100	57 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	d1 pancreatic alone	100	33	88	55	98	33	95	3	0	0	100	100	100	55 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	d2 rectal alone	100	33	90	57	97	33	94	0	0	0	100	100	100	57 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	e generic capture	100	33	91	58	97	33	96	0	0	0	100	100	100	58 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f level/GC/length	100	33	88	55	97	33	91	0	0	0	100	100	100	55 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f-both	100	33	78	45	97	33	82	0	0	0	100	100	100	45 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f2 control curve	100	33	89	56	97	33	94	0	0	0	100	100	100	56 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	b x1.5	100	33	89	56	98	33	95	3	0	0	100	100	100	56 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	b x2	100	33	72	39	98	33	85	13	0	0	100	100	100	39 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f x1.5	100	33	90	57	97	33	94	0	0	0	100	100	100	57 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	f x2	100	33	92	59	98	33	95	0	0	0	100	100	100	59 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	s1 shuffled b	100	33	88	55	96	33	91	0	0	0	100	100	100	55 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	s2 shuffled b	100	33	86	53	96	33	91	0	0	0	100	100	100	53 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	s3 shuffled b	100	33	87	54	96	33	91	0	0	0	100	100	100	54 MESO
+M4 TCGA + meningioma + CUP, all genes	NCI mesothelioma, hybrid selection	o older Caris	100	33	91	58	97	33	94	0	0	0	100	100	100	58 MESO

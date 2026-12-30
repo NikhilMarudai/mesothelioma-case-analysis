@@ -1,0 +1,25 @@
+map	group	n	MESO_majority	share	median_n_MESO	wrong_label
+M1 TCGA, assay-robust genes	all	100	92	0.92	15	5 DLBC, 1 OV, 1 SARC, 1 LUAD
+M1 TCGA, assay-robust genes	Pleural / Epithelioid	41	38	0.92683	15	3 DLBC
+M1 TCGA, assay-robust genes	Peritoneal / Epithelioid	48	46	0.95833	15	1 DLBC, 1 LUAD
+M1 TCGA, assay-robust genes	Pleural / Biphasic	7	6	0.85714	15	1 DLBC
+M1 TCGA, assay-robust genes	TV / Epithelioid	1	0	0	0	1 OV
+M1 TCGA, assay-robust genes	Pleural / Sarcomatoid	1	0	0	4	1 SARC
+M1 TCGA, assay-robust genes	TV / Unknown	1	1	1	11	
+M1 TCGA, assay-robust genes	not given / not given	1	1	1	15	
+M1 TCGA, assay-robust genes	site Pleural	49	44	0.89796	15	4 DLBC, 1 SARC
+M1 TCGA, assay-robust genes	site Peritoneal	48	46	0.95833	15	1 DLBC, 1 LUAD
+M1 TCGA, assay-robust genes	site TV	2	1	0.5	5.5	1 OV
+M1 TCGA, assay-robust genes	site not given	1	1	1	15	
+M2 TCGA, all genes	all	100	86	0.86	15	5 MESO, 3 DLBC, 3 LAML, 1 OV, 1 SARC, 1 LUAD
+M2 TCGA, all genes	Pleural / Epithelioid	41	35	0.85366	15	3 LAML, 2 MESO, 1 DLBC
+M2 TCGA, all genes	Peritoneal / Epithelioid	48	43	0.89583	14.5	3 MESO, 1 DLBC, 1 LUAD
+M2 TCGA, all genes	Pleural / Biphasic	7	6	0.85714	12	1 DLBC
+M2 TCGA, all genes	TV / Epithelioid	1	0	0	0	1 OV
+M2 TCGA, all genes	Pleural / Sarcomatoid	1	0	0	5	1 SARC
+M2 TCGA, all genes	TV / Unknown	1	1	1	8	
+M2 TCGA, all genes	not given / not given	1	1	1	12	
+M2 TCGA, all genes	site Pleural	49	41	0.83673	15	3 LAML, 2 DLBC, 2 MESO, 1 SARC
+M2 TCGA, all genes	site Peritoneal	48	43	0.89583	14.5	3 MESO, 1 DLBC, 1 LUAD
+M2 TCGA, all genes	site TV	2	1	0.5	4	1 OV
+M2 TCGA, all genes	site not given	1	1	1	12	

@@ -1,0 +1,3 @@
+coding	covered_bp	ploidy	loh	cnloh_abs2	loh_cn1	rel_het_neutral	rel_loss_LOH	rel_cn_neutral_LOH	rel_gain_LOH	rel_gain_noLOH	rel_loss_noLOH	rel_homdel	het22_share
+as reported (gains keep heterozygosity)	2.6616e+09	1.7784	0.81931	0.49531	0.324	0.078246	0.324	0.49531	0	0.10244	0	0	0
+upper bound (every gain is LOH)	2.6616e+09	1.7784	0.92175	0.49531	0.324	0.078246	0.324	0.49531	0.10244	0	0	0	0

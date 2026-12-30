@@ -1,0 +1,20 @@
+{
+  "input_sha256": "d79d9f534e22ed9ccbcbb734e243baba52dc38307a652b956767469fb67baa20",
+  "upstream_commit": "aa799a7d22a5c03faffce5e6807d851449ac0a9d",
+  "rows": 59960,
+  "duplicate_symbols": 0,
+  "sum_TPM": 1000000.000007,
+  "genes_TPM_positive": 28662,
+  "genes_TPM_at_least_1": 17708,
+  "noninteger_NumReads_rows": 13637,
+  "aliases": {
+    "CTGF": "CCN2",
+    "CYR61": "CCN1",
+    "TAZ": "WWTR1"
+  },
+  "limitations": [
+    "Descriptive TPM extraction only; no reference cohort or activation cutoff.",
+    "NumReads contains fractional values; do not silently treat as raw integer counts.",
+    "Cellular source, protein activity, diagnosis and drug response are not inferred."
+  ]
+}

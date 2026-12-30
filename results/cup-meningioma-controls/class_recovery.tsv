@@ -1,0 +1,193 @@
+test	space	true_class	n	top_label_exact_class	top_label_disease	top_label_MESO	MESO_majority_8of15	at_least_14_MESO	top_label_meningioma	top_label_CUP	mean_own_class_neighbours	wrong_labels
+leave-one-out, full reference	all	ACC	77	74	74	0	0	0	0	0	14.3377	SARC 2; BLCA 1
+leave-one-out, full reference	all	BLCA	100	84	84	0	0	0	0	0	11.04	HNSC 4; CESC 4; SARC 2; UCEC 2; UCS 1; DLBC 1; BRCA 1; LUSC 1
+leave-one-out, full reference	all	BRCA	100	100	100	0	0	0	0	0	14.86	
+leave-one-out, full reference	all	CESC	100	91	91	0	0	0	0	0	11.13	UCEC 4; HNSC 2; LUSC 2; PAAD 1
+leave-one-out, full reference	all	CHOL	36	30	30	0	0	0	0	0	10.5	PAAD 2; COAD 2; DLBC 1; LIHC 1
+leave-one-out, full reference	all	COAD	100	62	62	0	0	0	0	0	8.34	READ 38
+leave-one-out, full reference	all	DLBC	47	47	47	0	0	0	0	0	14.8085	
+leave-one-out, full reference	all	ESCA	100	69	69	0	0	0	0	0	8.12	STAD 14; HNSC 9; READ 2; COAD 2; DLBC 1; BLCA 1; PAAD 1; CESC 1
+leave-one-out, full reference	all	GBM	100	93	93	0	0	0	0	0	12.97	LGG 5; UCS 1; SKCM 1
+leave-one-out, full reference	all	HNSC	100	84	84	2	0	0	0	0	10.97	CESC 8; LUSC 4; MESO 2; ESCA 1; SARC 1
+leave-one-out, full reference	all	KICH	66	64	64	1	1	0	0	0	14.2273	MESO 1; SARC 1
+leave-one-out, full reference	all	KIRC	100	93	93	0	0	0	0	0	13.85	KICH 3; KIRP 3; SARC 1
+leave-one-out, full reference	all	KIRP	100	93	93	0	0	0	0	0	13.62	KIRC 5; BLCA 1; KICH 1
+leave-one-out, full reference	all	LAML	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	all	LGG	100	84	84	0	0	0	0	0	12.51	GBM 16
+leave-one-out, full reference	all	LIHC	100	94	94	0	0	0	0	0	14.09	CHOL 4; SARC 2
+leave-one-out, full reference	all	LUAD	100	92	92	0	0	0	0	0	13.01	LUSC 4; PAAD 1; UCEC 1; BLCA 1; SARC 1
+leave-one-out, full reference	all	LUSC	100	89	89	0	0	0	0	0	10.74	LUAD 8; HNSC 3
+leave-one-out, full reference	all	MESO	87	85	85	85	84	80	0	0	14.3678	LUAD 1; SARC 1
+leave-one-out, full reference	all	OV	100	94	94	1	0	0	0	0	13.91	UCEC 3; UCS 2; MESO 1
+leave-one-out, full reference	all	PAAD	100	97	97	0	0	0	0	0	13.73	PCPG 2; COAD 1
+leave-one-out, full reference	all	PCPG	100	99	99	0	0	0	0	0	14.88	ACC 1
+leave-one-out, full reference	all	PRAD	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	all	READ	92	62	62	0	0	0	0	0	8.1413	COAD 30
+leave-one-out, full reference	all	SARC	100	89	89	3	1	0	0	0	11.39	UCS 5; MESO 3; SKCM 2; GBM 1
+leave-one-out, full reference	all	SKCM	100	97	97	0	0	0	0	0	13.98	SARC 2; UVM 1
+leave-one-out, full reference	all	STAD	100	80	80	0	0	0	0	0	8.36	READ 8; COAD 6; ESCA 3; BLCA 1; PAAD 1; LIHC 1
+leave-one-out, full reference	all	TGCT	100	98	98	0	0	0	0	0	14.42	PRAD 1; COAD 1
+leave-one-out, full reference	all	THCA	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	all	THYM	100	98	98	1	0	0	0	0	14.26	DLBC 1; MESO 1
+leave-one-out, full reference	all	UCEC	100	93	93	0	0	0	0	0	12.05	OV 5; DLBC 1; UCS 1
+leave-one-out, full reference	all	UCS	57	43	43	0	0	0	0	0	10.0351	UCEC 13; SARC 1
+leave-one-out, full reference	all	UVM	79	79	79	0	0	0	0	0	15	
+leave-one-out, full reference	all	MEN GSE183653	185	182	182	0	0	0	182	0	14.6757	LGG 2; GBM 1
+leave-one-out, full reference	all	MEN GSE252291	279	278	278	0	0	0	278	0	14.9462	LGG 1
+leave-one-out, full reference	all	MEN-NF2	9	9	9	0	0	0	9	0	7.11111	
+leave-one-out, full reference	all	MEN-BAP1	13	13	13	0	0	0	13	0	10.6154	
+leave-one-out, full reference	all	MEN-H3K27me3loss	7	1	7	0	0	0	7	0	4.28571	
+leave-one-out, full reference	all	CUP	29	28	28	0	0	0	0	28	12.8621	STAD 1
+external cohort placed on full reference	all	MESOMICS | Biphasic	25	0	0	23	20	18	0	0	0	MESO 23; BLCA 2
+external cohort placed on full reference	all	MESOMICS | Epithelioid	71	0	0	67	66	61	0	0	0	MESO 67; LUAD 3; SARC 1
+external cohort placed on full reference	all	MESOMICS | Sarcomatoid	13	0	0	11	10	4	0	0	0	MESO 11; LUAD 1; SARC 1
+external cohort placed on full reference	all	GSE327166 | Epithelioid	40	0	0	40	40	36	0	0	0	MESO 40
+external cohort placed on full reference	all	GSE327166 | Biphasic	23	0	0	22	21	18	0	0	0	MESO 22; LUAD 1
+external cohort placed on full reference	all	GSE327166 | Sarcomatoid	16	0	0	14	11	5	0	0	0	MESO 14; SARC 2
+external cohort placed on full reference	all	BM GSE245467 | all	54	0	0	1	1	0	0	3	0	BRCA 18; LUAD 13; SKCM 13; KIRC 4; CUP 3; GBM 1; MESO 1; KIRP 1
+external cohort placed on full reference	all	BRCA GSE345865 | all	42	0	0	0	0	0	0	0	0	BRCA 42
+leave-one-out, full reference	var2000	ACC	77	74	74	0	0	0	0	0	14.4156	SARC 2; BLCA 1
+leave-one-out, full reference	var2000	BLCA	100	79	79	0	0	0	0	0	10.83	HNSC 6; CESC 5; SARC 2; UCEC 2; ESCA 2; UCS 1; DLBC 1; BRCA 1; LUSC 1
+leave-one-out, full reference	var2000	BRCA	100	100	100	0	0	0	0	0	14.97	
+leave-one-out, full reference	var2000	CESC	100	90	90	0	0	0	0	0	10.87	UCEC 5; HNSC 2; LUSC 2; PAAD 1
+leave-one-out, full reference	var2000	CHOL	36	29	29	0	0	0	0	0	10.3333	PAAD 2; STAD 2; LIHC 2; DLBC 1
+leave-one-out, full reference	var2000	COAD	100	51	51	0	0	0	0	0	7.58	READ 49
+leave-one-out, full reference	var2000	DLBC	47	47	47	0	0	0	0	0	14.6383	
+leave-one-out, full reference	var2000	ESCA	100	63	63	0	0	0	0	0	7.55	STAD 17; HNSC 13; COAD 3; READ 1; DLBC 1; BLCA 1; CESC 1
+leave-one-out, full reference	var2000	GBM	100	92	92	0	0	0	0	0	12.86	LGG 6; UCS 1; SARC 1
+leave-one-out, full reference	var2000	HNSC	100	86	86	0	0	0	0	0	10.96	LUSC 5; ESCA 3; CESC 2; SARC 2; DLBC 1; UCEC 1
+leave-one-out, full reference	var2000	KICH	66	64	64	1	1	0	0	0	14.0455	MESO 1; SARC 1
+leave-one-out, full reference	var2000	KIRC	100	93	93	0	0	0	0	0	13.85	KICH 3; KIRP 3; SARC 1
+leave-one-out, full reference	var2000	KIRP	100	94	94	0	0	0	0	0	13.66	KIRC 4; BLCA 1; KICH 1
+leave-one-out, full reference	var2000	LAML	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	var2000	LGG	100	84	84	0	0	0	0	0	12.52	GBM 16
+leave-one-out, full reference	var2000	LIHC	100	94	94	0	0	0	0	0	14.11	CHOL 4; SARC 2
+leave-one-out, full reference	var2000	LUAD	100	92	92	0	0	0	0	0	13.12	LUSC 4; STAD 1; UCEC 1; BLCA 1; SARC 1
+leave-one-out, full reference	var2000	LUSC	100	85	85	0	0	0	0	0	10.91	LUAD 8; ESCA 3; HNSC 2; TGCT 1; UCS 1
+leave-one-out, full reference	var2000	MESO	87	85	85	85	84	79	0	0	14.3793	LUAD 1; SARC 1
+leave-one-out, full reference	var2000	OV	100	94	94	0	0	0	0	0	13.56	UCS 2; UCEC 2; CESC 1; SARC 1
+leave-one-out, full reference	var2000	PAAD	100	96	96	0	0	0	0	0	13.75	PCPG 2; READ 2
+leave-one-out, full reference	var2000	PCPG	100	99	99	0	0	0	0	0	14.92	ACC 1
+leave-one-out, full reference	var2000	PRAD	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	var2000	READ	92	71	71	0	0	0	0	0	8.5	COAD 21
+leave-one-out, full reference	var2000	SARC	100	88	88	0	0	0	0	0	12.12	UCS 8; SKCM 2; DLBC 1; GBM 1
+leave-one-out, full reference	var2000	SKCM	100	96	96	0	0	0	0	0	14.18	SARC 2; HNSC 1; UVM 1
+leave-one-out, full reference	var2000	STAD	100	82	82	0	0	0	0	0	8.61	COAD 9; READ 4; BLCA 1; PAAD 1; UCEC 1; LIHC 1; ESCA 1
+leave-one-out, full reference	var2000	TGCT	100	97	97	0	0	0	0	0	14.26	PRAD 1; COAD 1; HNSC 1
+leave-one-out, full reference	var2000	THCA	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	var2000	THYM	100	99	99	0	0	0	0	0	14.26	DLBC 1
+leave-one-out, full reference	var2000	UCEC	100	91	91	0	0	0	0	0	11.74	OV 7; UCS 1; DLBC 1
+leave-one-out, full reference	var2000	UCS	57	43	43	0	0	0	0	0	9.87719	UCEC 10; TGCT 1; DLBC 1; OV 1; SARC 1
+leave-one-out, full reference	var2000	UVM	79	79	79	0	0	0	0	0	15	
+leave-one-out, full reference	var2000	MEN GSE183653	185	178	178	0	0	0	178	0	14.4	LGG 2; GBM 2; SARC 2; BRCA 1
+leave-one-out, full reference	var2000	MEN GSE252291	279	276	276	0	0	0	276	0	14.8423	GBM 1; LGG 1; LUAD 1
+leave-one-out, full reference	var2000	MEN-NF2	9	2	9	0	0	0	9	0	5.33333	
+leave-one-out, full reference	var2000	MEN-BAP1	13	13	13	0	0	0	13	0	11	
+leave-one-out, full reference	var2000	MEN-H3K27me3loss	7	1	7	0	0	0	7	0	4	
+leave-one-out, full reference	var2000	CUP	29	21	21	0	0	0	0	21	9.13793	STAD 2; BRCA 1; CHOL 1; PRAD 1; LUAD 1; HNSC 1; ESCA 1
+external cohort placed on full reference	var2000	MESOMICS | Biphasic	25	0	0	23	22	19	0	0	0	MESO 23; BLCA 2
+external cohort placed on full reference	var2000	MESOMICS | Epithelioid	71	0	0	66	66	64	0	0	0	MESO 66; LUAD 3; SARC 2
+external cohort placed on full reference	var2000	MESOMICS | Sarcomatoid	13	0	0	10	8	4	0	0	0	MESO 10; SARC 1; LUAD 1; DLBC 1
+external cohort placed on full reference	var2000	GSE327166 | Epithelioid	40	0	0	40	40	39	0	0	0	MESO 40
+external cohort placed on full reference	var2000	GSE327166 | Biphasic	23	0	0	22	22	20	0	0	0	MESO 22; LUAD 1
+external cohort placed on full reference	var2000	GSE327166 | Sarcomatoid	16	0	0	9	7	4	0	0	0	MESO 9; SARC 5; DLBC 2
+external cohort placed on full reference	var2000	BM GSE245467 | all	54	0	0	0	0	0	0	0	0	BRCA 18; LUAD 14; SKCM 13; KIRC 4; DLBC 1; UVM 1; GBM 1; SARC 1; KIRP 1
+external cohort placed on full reference	var2000	BRCA GSE345865 | all	42	0	0	0	0	0	0	0	0	BRCA 42
+leave-one-out, full reference	pca50	ACC	77	74	74	0	0	0	0	0	14.4156	SARC 2; BLCA 1
+leave-one-out, full reference	pca50	BLCA	100	80	80	0	0	0	0	0	10.97	CESC 5; HNSC 4; UCEC 3; SARC 2; LUSC 2; UCS 1; DLBC 1; BRCA 1; ESCA 1
+leave-one-out, full reference	pca50	BRCA	100	100	100	0	0	0	0	0	14.85	
+leave-one-out, full reference	pca50	CESC	100	87	87	0	0	0	0	0	11.1	UCEC 6; LUSC 2; HNSC 2; ESCA 1; BLCA 1; PAAD 1
+leave-one-out, full reference	pca50	CHOL	36	29	29	0	0	0	0	0	9.75	PAAD 2; STAD 2; LIHC 2; DLBC 1
+leave-one-out, full reference	pca50	COAD	100	47	47	0	0	0	0	0	7.32	READ 52; STAD 1
+leave-one-out, full reference	pca50	DLBC	47	47	47	0	0	0	0	0	14.9149	
+leave-one-out, full reference	pca50	ESCA	100	57	57	0	0	0	0	0	7	STAD 22; HNSC 13; LUSC 3; COAD 2; BLCA 2; DLBC 1
+leave-one-out, full reference	pca50	GBM	100	93	93	0	0	0	0	0	12.8	LGG 5; SARC 2
+leave-one-out, full reference	pca50	HNSC	100	77	77	0	0	0	0	0	9.74	LUSC 8; CESC 6; ESCA 5; SARC 2; DLBC 1; UCEC 1
+leave-one-out, full reference	pca50	KICH	66	64	64	1	0	0	0	0	13.7121	MESO 1; SARC 1
+leave-one-out, full reference	pca50	KIRC	100	93	93	0	0	0	0	0	13.77	KICH 3; KIRP 3; SARC 1
+leave-one-out, full reference	pca50	KIRP	100	93	93	0	0	0	0	0	13.7	KIRC 5; BLCA 1; KICH 1
+leave-one-out, full reference	pca50	LAML	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	pca50	LGG	100	81	81	0	0	0	0	0	12.25	GBM 19
+leave-one-out, full reference	pca50	LIHC	100	94	94	0	0	0	0	0	14.1	CHOL 4; SARC 2
+leave-one-out, full reference	pca50	LUAD	100	92	92	0	0	0	0	0	13	LUSC 4; STAD 1; UCEC 1; BLCA 1; SARC 1
+leave-one-out, full reference	pca50	LUSC	100	83	83	0	0	0	0	0	10.73	LUAD 8; HNSC 3; ESCA 2; CESC 1; BLCA 1; SKCM 1; UCS 1
+leave-one-out, full reference	pca50	MESO	87	83	83	83	82	78	0	0	14.1149	SARC 3; LUAD 1
+leave-one-out, full reference	pca50	OV	100	93	93	0	0	0	0	0	13.46	CESC 2; UCS 2; UCEC 2; SARC 1
+leave-one-out, full reference	pca50	PAAD	100	93	93	0	0	0	0	0	13.51	BLCA 2; STAD 2; PCPG 2; COAD 1
+leave-one-out, full reference	pca50	PCPG	100	99	99	0	0	0	0	0	14.88	ACC 1
+leave-one-out, full reference	pca50	PRAD	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	pca50	READ	92	61	61	0	0	0	0	0	7.96739	COAD 31
+leave-one-out, full reference	pca50	SARC	100	91	91	0	0	0	0	0	12.58	UCS 5; SKCM 2; DLBC 1; GBM 1
+leave-one-out, full reference	pca50	SKCM	100	98	98	0	0	0	0	0	14.32	SARC 2
+leave-one-out, full reference	pca50	STAD	100	84	84	0	0	0	0	0	9.59	ESCA 7; COAD 6; SARC 1; BLCA 1; UCEC 1
+leave-one-out, full reference	pca50	TGCT	100	96	96	0	0	0	0	0	14.11	ESCA 1; COAD 1; HNSC 1; SARC 1
+leave-one-out, full reference	pca50	THCA	100	100	100	0	0	0	0	0	15	
+leave-one-out, full reference	pca50	THYM	100	96	96	0	0	0	0	0	14.13	HNSC 1; DLBC 1; ESCA 1; BRCA 1
+leave-one-out, full reference	pca50	UCEC	100	92	92	0	0	0	0	0	11.55	OV 8
+leave-one-out, full reference	pca50	UCS	57	45	45	0	0	0	0	0	9.80702	UCEC 11; SARC 1
+leave-one-out, full reference	pca50	UVM	79	79	79	0	0	0	0	0	14.9873	
+leave-one-out, full reference	pca50	MEN GSE183653	185	179	179	0	0	0	179	0	14.3784	LGG 2; SARC 2; BRCA 1; GBM 1
+leave-one-out, full reference	pca50	MEN GSE252291	279	276	276	0	0	0	276	0	14.8566	GBM 1; LGG 1; LUAD 1
+leave-one-out, full reference	pca50	MEN-NF2	9	6	9	0	0	0	9	0	5.77778	
+leave-one-out, full reference	pca50	MEN-BAP1	13	13	13	0	0	0	13	0	11.0769	
+leave-one-out, full reference	pca50	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	4.42857	
+leave-one-out, full reference	pca50	CUP	29	24	24	0	0	0	0	24	11.2414	STAD 2; BRCA 1; PRAD 1; HNSC 1
+external cohort placed on full reference	pca50	MESOMICS | Biphasic	25	0	0	21	21	18	0	0	0	MESO 21; BLCA 2; SARC 2
+external cohort placed on full reference	pca50	MESOMICS | Epithelioid	71	0	0	66	66	65	0	0	0	MESO 66; LUAD 3; SARC 2
+external cohort placed on full reference	pca50	MESOMICS | Sarcomatoid	13	0	0	9	8	4	0	0	0	MESO 9; SARC 3; LUAD 1
+external cohort placed on full reference	pca50	GSE327166 | Epithelioid	40	0	0	40	40	36	0	0	0	MESO 40
+external cohort placed on full reference	pca50	GSE327166 | Biphasic	23	0	0	21	21	18	0	1	0	MESO 21; SARC 1; CUP 1
+external cohort placed on full reference	pca50	GSE327166 | Sarcomatoid	16	0	0	5	5	4	0	0	0	SARC 10; MESO 5; DLBC 1
+external cohort placed on full reference	pca50	BM GSE245467 | all	54	0	0	0	0	0	0	1	0	BRCA 16; LUAD 14; SKCM 13; KIRC 4; SARC 3; CESC 2; CUP 1; KIRP 1
+external cohort placed on full reference	pca50	BRCA GSE345865 | all	42	0	0	0	0	0	0	0	0	BRCA 41; SARC 1
+train MEN GSE183653; test MEN GSE252291	all	MEN GSE252291	279	0	276	0	0	0	276	0	0	GBM 1; LGG 1; LUAD 1
+train MEN GSE183653; test MEN GSE252291	var2000	MEN GSE252291	279	0	274	0	0	0	274	0	0	GBM 2; SARC 1; LGG 1; LUAD 1
+train MEN GSE183653; test MEN GSE252291	pca50	MEN GSE252291	279	0	274	0	0	0	274	0	0	GBM 2; SARC 1; LGG 1; LUAD 1
+train MEN GSE252291; test MEN GSE183653	all	MEN GSE183653	185	0	175	3	1	0	175	0	0	MESO 3; LGG 2; GBM 2; SARC 2; THCA 1
+train MEN GSE252291; test MEN GSE183653	var2000	MEN GSE183653	185	0	177	1	1	0	177	0	0	LGG 2; GBM 2; SARC 2; BRCA 1; MESO 1
+train MEN GSE252291; test MEN GSE183653	pca50	MEN GSE183653	185	0	177	0	0	0	177	0	0	SARC 3; LGG 2; GBM 2; BRCA 1
+train MEN GSE183653; test GSE287322	all	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE183653; test GSE287322	all	MEN-BAP1	13	0	13	0	0	0	13	0	0	
+train MEN GSE183653; test GSE287322	all	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train MEN GSE183653; test GSE287322	var2000	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE183653; test GSE287322	var2000	MEN-BAP1	13	0	13	0	0	0	13	0	0	
+train MEN GSE183653; test GSE287322	var2000	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train MEN GSE183653; test GSE287322	pca50	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE183653; test GSE287322	pca50	MEN-BAP1	13	0	13	0	0	0	13	0	0	
+train MEN GSE183653; test GSE287322	pca50	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train MEN GSE252291; test GSE287322	all	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE252291; test GSE287322	all	MEN-BAP1	13	0	12	1	1	0	12	0	0	MESO 1
+train MEN GSE252291; test GSE287322	all	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train MEN GSE252291; test GSE287322	var2000	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE252291; test GSE287322	var2000	MEN-BAP1	13	0	13	0	0	0	13	0	0	
+train MEN GSE252291; test GSE287322	var2000	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train MEN GSE252291; test GSE287322	pca50	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE252291; test GSE287322	pca50	MEN-BAP1	13	0	13	0	0	0	13	0	0	
+train MEN GSE252291; test GSE287322	pca50	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train GSE287322; test MEN GSE183653	all	MEN GSE183653	185	0	170	8	4	0	170	0	0	MESO 8; LGG 2; GBM 2; SARC 2; THCA 1
+train GSE287322; test MEN GSE183653	var2000	MEN GSE183653	185	0	177	1	1	0	177	0	0	LGG 2; GBM 2; SARC 2; BRCA 1; MESO 1
+train GSE287322; test MEN GSE183653	pca50	MEN GSE183653	185	0	176	0	0	0	176	0	0	SARC 4; LGG 2; GBM 2; BRCA 1
+train GSE287322; test MEN GSE252291	all	MEN GSE252291	279	0	248	18	12	1	248	0	0	MESO 18; SARC 5; GBM 3; CESC 1; SKCM 1; LGG 1; UCS 1; LUAD 1
+train GSE287322; test MEN GSE252291	var2000	MEN GSE252291	279	0	268	2	1	0	268	0	0	GBM 3; MESO 2; SARC 1; CESC 1; SKCM 1; LGG 1; UCS 1; LUAD 1
+train GSE287322; test MEN GSE252291	pca50	MEN GSE252291	279	0	268	1	1	0	268	0	0	SARC 5; GBM 2; CESC 1; LGG 1; MESO 1; LUAD 1
+train MEN GSE183653 + MEN GSE252291; test GSE287322	all	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE183653 + MEN GSE252291; test GSE287322	all	MEN-BAP1	13	0	13	0	0	0	13	0	0	
+train MEN GSE183653 + MEN GSE252291; test GSE287322	all	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train MEN GSE183653 + MEN GSE252291; test GSE287322	var2000	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE183653 + MEN GSE252291; test GSE287322	var2000	MEN-BAP1	13	0	13	0	0	0	13	0	0	
+train MEN GSE183653 + MEN GSE252291; test GSE287322	var2000	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train MEN GSE183653 + MEN GSE252291; test GSE287322	pca50	MEN-NF2	9	0	9	0	0	0	9	0	0	
+train MEN GSE183653 + MEN GSE252291; test GSE287322	pca50	MEN-BAP1	13	0	13	0	0	0	13	0	0	
+train MEN GSE183653 + MEN GSE252291; test GSE287322	pca50	MEN-H3K27me3loss	7	0	7	0	0	0	7	0	0	
+train MEN GSE183653 + MEN GSE252291 + GSE287322; test CUP	all	CUP	29	0	0	0	0	0	8	0	0	MENINGIOMA 8; LUAD 8; HNSC 5; ESCA 3; STAD 2; PRAD 1; DLBC 1; THYM 1
+train MEN GSE183653 + MEN GSE252291 + GSE287322; test CUP	var2000	CUP	29	0	0	0	0	0	0	0	0	LUAD 8; HNSC 5; BRCA 2; STAD 2; OV 2; ESCA 2; CHOL 1; BLCA 1; PRAD 1; LIHC 1; LUSC 1; DLBC 1; CESC 1; THYM 1
+train MEN GSE183653 + MEN GSE252291 + GSE287322; test CUP	pca50	CUP	29	0	0	0	0	0	0	0	0	LUAD 7; ESCA 4; HNSC 4; STAD 3; BRCA 2; LUSC 2; OV 2; CHOL 1; PRAD 1; LIHC 1; DLBC 1; THYM 1
+train no meningioma; test GSE287322	all	MEN-NF2	9	0	0	9	8	1	0	0	0	MESO 9
+train no meningioma; test GSE287322	all	MEN-BAP1	13	0	0	13	13	7	0	0	0	MESO 13
+train no meningioma; test GSE287322	all	MEN-H3K27me3loss	7	0	0	4	4	0	0	0	0	MESO 4; SARC 3
+train no meningioma; test GSE287322	var2000	MEN-NF2	9	0	0	7	3	0	0	0	0	MESO 7; SARC 2
+train no meningioma; test GSE287322	var2000	MEN-BAP1	13	0	0	13	10	4	0	0	0	MESO 13
+train no meningioma; test GSE287322	var2000	MEN-H3K27me3loss	7	0	0	3	1	0	0	0	0	MESO 3; SARC 3; TGCT 1
+train no meningioma; test GSE287322	pca50	MEN-NF2	9	0	0	0	0	0	0	0	0	SARC 9
+train no meningioma; test GSE287322	pca50	MEN-BAP1	13	0	0	5	2	0	0	0	0	SARC 8; MESO 5
+train no meningioma; test GSE287322	pca50	MEN-H3K27me3loss	7	0	0	0	0	0	0	0	0	SARC 7

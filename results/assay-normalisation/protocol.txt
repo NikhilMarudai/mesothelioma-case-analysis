@@ -1,0 +1,121 @@
+Protocol, written 2026-12-28 19:45 PST before any correction was computed. Later changes are listed in the note, not edited here.
+Already seen by then: the same-assay neighbour control, and every result in the earlier notes (including the patient's uncorrected TEAD percentiles).
+
+SPACE     x = normal score of the within-sample rank over the assay-robust genes (off the Caris panel; same 11,478 less any gene a dataset lacks).
+          After any correction, values are re-ranked, and a set score is the mean rank, as before.
+MEASURE   extreme rate = share of 5,000 random (positive minus negative) sets, TEAD-sized, that put a sample beyond the 95th or 5th percentile of TCGA
+          tumours of its own type. Ordinary TCGA tumours, scored leave-one-out, give about 10%.
+DATASETS  paired:   GSE313117 (Tempus capture vs whole transcriptome, pancreas), SU2C 2019 (capture vs polyA, prostate), TCGA FFPE vs frozen (ribo-depleted)
+          unpaired, known type: GSE205154 (Tempus), Treehouse capture, Vareslija, GSE345865, GSE271259, GSE245467, Exceptional Responders, CMI breast, CMI prostate
+          same vendor as the patient, known type: pancreatic (TN25), rectal (youngcrc), lung (GSM8146597)
+CORRECTIONS (learned without the test dataset's vendor group; never from the patient)
+          C1 mean capture-minus-polyA shift, capture-paired sets only
+          C2 mean shift over all training datasets, equal weight
+          C3 C2 shrunk gene by gene by its agreement across datasets
+          C4 C3 plus removal of the top 10 directions of within-pair difference (references treated identically)
+SELECTION the one with the lowest median extreme rate over held-out public datasets. The same-vendor samples and the patient do not take part.
+VALID only if all hold for the selected correction:
+  V1  median over held-out datasets of the dataset-median extreme rate <= 15%, and at least half of the excess over 10% removed in >= 80% of datasets that start >= 15%
+  V2  every same-vendor known tumour has an extreme rate <= the 95th percentile of ordinary tumours of its type
+  V3  15-neighbour label accuracy over held-outs falls by no more than 3 points, and same-vendor samples keep their tumour family
+  V4  in the paired capture sets, the capture TEAD percentile gets no farther from the same tumour's polyA percentile (mean absolute error) and does not correlate worse
+IF VALID  patient: TEAD score / halves, TIS18, epithelioid-sarcomatoid; 5,000 draws; nulls A, B1, B2; joint p on the weakest of three cohorts;
+          "distinguishable" needs p <= 0.05 under A, B1 and B2 with the Salmon table.
+IF NOT    patient: only the extreme rate is reported (a quality measure). No corrected score is read as evidence.
+WITHIN-SAMPLE statistic = mean normal score of TEAD positive effectors minus that of control genes in the same sample, matched on reference expression,
+          reference variability, GC, length and capture shift; standardised by 5,000 matched random sets.
+          It has power only if AUC (Hippo-mutant vs wild-type TCGA mesothelioma) has a bootstrap 95% interval above 0.5, and TEAD inhibitors lower it in cell lines.
+          It is usable on this assay only if known capture/FFPE tumours reach p <= 0.05 at <= 10%, or, if TEAD output is truly shifted there, no more than their polyA pairs do.
+SEED 41
+
+ADDED AFTER THE FIRST FULL RUN (the within-sample score had come out high in the patient, z about 5; these checks were written to try to break it, before any was run)
+  W1  deviation test: is the patient's z above the average mesothelioma by more than matched random sets are? (weakest of three cohorts; each reference tumour tested the same way)
+  W2  tumour types: how often do other cancers, and wild-type mesotheliomas, score as high?
+  W3  assay error of z: same tumour on two libraries, and same-vendor tumours against their type
+  W4  a second, independently built TEAD target list (genes lowered by TEAD inhibitors in cell lines), same construction, same power test
+  W5  leave out the most extreme tenth of target genes at each end
+  W6  histology: where the patient sits among epithelioid, biphasic and sarcomatoid tumours
+  The finding is called supported only if W1 gives p <= 0.05, W4 agrees in direction with z above the 90th percentile of its own type-matched assay error, and W5 keeps z above 3.
+
+ADDENDUM 2, written 2026-12-29 before any of it was run: same-vendor correction tested on the three known Caris tumours first (idea from the project owner)
+ALREADY SEEN  An exploratory version was run on 2026-12-28 (patient_and_same_vendor_quality.tsv): correcting each control with the other two, on rank normal scores,
+          left extreme rates of 0.41 / 0.28-0.30 / 0.33-0.38 (pancreatic / rectal / lung), all above the limits below. The patient's extreme rate with that
+          three-tumour offset was also seen (0.26-0.40). So failure of B on P1 is expected. The limits are the ones used for V2 and are not relaxed.
+GENES     assay-robust genes present in all three controls. Values y = log2(TPM + 1). Own type: pancreatic PAAD, rectal READ+COAD, lung LUAD.
+ANCHORS   H1 the 100 robust genes with the lowest within-type SD (pooled over 33 TCGA types) plus between-type SD, among genes whose mean y is in the 60th-90th
+          percentile. TCGA only; no Caris sample used.  H2 the 11 genes recommended by Eisenberg & Levanon 2013 (C1orf43 CHMP2A EMC7 GPI PSMB2 PSMB4 RAB7A REEP5 SNRPD3 VCP VPS29),
+          typed from memory of the paper because no list is held locally; a cross-check only.
+A         y minus the sample's median over H1, controls and TCGA alike. One constant per sample, so within-sample ranks, and any positive-minus-negative score, CANNOT change.
+          A is therefore judged where it can act, in log space: extreme rate of one-direction random sets (160 genes), 15 nearest neighbours, distance to the own-type median.
+          A PASSES only if in all three controls: extreme rate <= 95th percentile of ordinary tumours of the type; own-family neighbours do not fall; distance falls.
+          Also reported: share of each control's squared deviation explained by the anchor constant, by the best possible constant, by a line on expression level,
+          by that line plus GC, length and expression bins, and what is left as gene-specific.
+B         residual = anchored y minus own-type TCGA median. Bias from two controls, applied to the third, all three rotations.
+          B2 (PRIMARY) mean residual times 2r/(1+r), r = Pearson correlation of the two residuals (floor 0).
+          B1 plain mean and B3 mean only where both have the same sign and the smaller is at least half the larger: reported, cannot rescue a failure of B2.
+          P1 extreme rate on within-sample ranks after correction (positive-minus-negative sets, 5,000) <= 95th percentile of ordinary tumours of the type.
+          P2 own-family neighbours among 15, on ranks, not fewer than without the correction.
+          P3 distance to the own-type median falls, and the share of squared deviation removed exceeds the 95th percentile of the no-vendor baseline N0.
+          B PASSES only if P1, P2 and P3 hold in all three rotations. Only then is the patient scored; otherwise only the patient's extreme rate is reported.
+N0        300 random triples of ordinary TCGA tumours (one PAAD, one READ/COAD, one LUAD), identical procedure.
+N1        200 random triples of different tumour types from Exceptional Responders and from TCGA FFPE (one kit each): how often a real shared-kit bias lets two controls fix a third. Context only.
+SEED 41
+
+ADDED AFTER ADDENDUM 2 HAD BEEN RUN AND HAD FAILED (neither can rescue it)
+  X1  pancreatic corrected with rectal alone and the reverse: the only two controls quantified with the same Salmon run as the patient
+  X2  N1 repeated with 2, 5, 10, 20 and 30 training tumours of other types from the same kit: how many would be needed for P1 to pass
+
+ADDENDUM 3, written 2026-12-29 before any of it was run: SENSITIVITY ANALYSIS UNDER UNVALIDATED CORRECTIONS (requested by the project owner)
+PURPOSE   Does the patient's mesothelioma neighbour result survive when imperfect corrections are applied? A perturbation test of the map. The stop rule on
+          corrected scores stands: nothing here is a corrected measurement, and no correction is chosen as best.
+ALREADY SEEN  The uncorrected neighbours of the patient and the three Caris controls; the extreme rates and control neighbours after correction (section 1b). The patient's
+          neighbours after any correction have not been seen. The neighbouring meningioma/CUP analysis has its own stress test, which I have not read.
+MAPS      15 nearest by Euclidean distance on within-sample ranks. M1 PRIMARY: TCGA 33 types, assay-robust genes. M2: TCGA, all shared genes (panel included).
+          M3, M4: the same two gene sets plus three meningioma cohorts and CUP, on genes measured in all of them. var2000 and 50-component maps reported for M1 only.
+CORRECTIONS subtracted from the query in log2(TPM+1), housekeeping-anchored, then re-ranked; learned per gene set. r = mean pairwise correlation of the control residuals.
+          none | a anchor only | b three Caris controls, mean times 3r/(1+2r) | c the two Salmon controls, mean times 2r/(1+r) | d1 pancreatic alone, d2 rectal alone, d3 lung alone (unshrunken)
+          e generic capture/FFPE correction (C4 on assay-robust genes; on all genes the mean shift over vendor groups, because C4 exists only for robust genes); own vendor left out
+          f the sample's own deviation from the pan-cancer mean profile, fitted on expression level, GC and length bins only (no type assumed, no control used), subtracted from the query
+          f-both the same fit removed from query and every reference tumour | f2 the level/GC/length curve learned on the Caris controls
+          b x1.5, b x2, f x1.5, f x2 | s1-s3 b with its values shuffled among genes of the same expression decile (same size, no information)
+          Biology-free: a, e, f, f-both, f2 (e and f2 only approximately). Tumour-derived: b, c, d1-d3. Over-correction and s1-s3 are descriptive and do not decide.
+CONTROLS  same corrections on: the three Caris tumours (each left out of its own correction); all held-out capture/FFPE tumours (none is mesothelioma);
+          320 ordinary TCGA tumours, 10 from each of the 32 other types, and all 87 TCGA mesotheliomas (each left out of the map); 188 external mesotheliomas.
+          "Moved onto MESO" = at least 8 of 15 MESO after and not before. "Moved onto a training type" = commonest neighbour becomes PAAD, COAD/READ or LUAD, was not before, and is not the tumour's own type.
+READING RULE (M1, both patient tables, corrections at x1)
+  HOLDS     patient keeps >= 8 of 15 MESO under every one of a, b, c, d1, d2, d3, e, f, f-both, f2; AND no correction moves more than 5% of held-out capture/FFPE tumours
+            or of ordinary non-mesothelioma TCGA tumours onto MESO; AND no Caris control is moved onto MESO.
+  DOES NOT HOLD  patient falls below 8 under any of a, b, c, e, f, f-both, f2 while at least 80% of external mesotheliomas that start with a MESO majority keep it under the
+            same correction; OR any of these corrections moves more than 20% of either non-mesothelioma set onto MESO.
+  AMBIGUOUS anything else, e.g. lost only under a single-tumour correction, or only where known mesotheliomas lose it too.
+  M2-M4 are reported beside it. If the verdict differs there, that is stated in the same sentence as the verdict.
+  HOLDS would mean: biases like the ones tried do not explain the neighbours. It would not mean the tumour is proven mesothelioma, nor that the map covers every possible type.
+EXPLORATORY  TEAD score, halves, TIS18 and epithelioid-sarcomatoid percentiles in the three mesothelioma cohorts under each x1 correction, shown only as lowest-to-highest,
+          beside the Caris controls and 30 ordinary mesotheliomas (10 per cohort, seeded) given the same perturbations. Axis genes: 100 + 100 chosen on TCGA and MESOMICS as before.
+SEED 41
+
+ADDED AFTER ADDENDUM 3 HAD BEEN RUN (verdict AMBIGUOUS on all four maps, lost only under the pancreatic control alone); cannot change that verdict
+  Y1  reverse test: ADD the estimated Caris bias (b, each single control, and b x2) to every ordinary non-mesothelioma TCGA tumour, unshifted reference, M1.
+      How many acquire a MESO majority? This asks directly whether a bias like the one estimated could manufacture the patient's result.
+
+ADDENDUM 4, written 2026-12-29 before any of it was run: the lung sample is not a same-assay control; older-assay Caris controls and a mesothelioma cohort labelled hybrid selection added
+CORRECTION  Panel genes carry 7.6% of protein-coding TPM in the lung sample (GSM8146597) against 35.4 / 38.7% (pancreatic / rectal) and 37.8 / 38.9% (patient, two tables), verified here.
+            It is Caris's older RNA-only assay. It leaves every estimate of the hybrid-assay bias and every pass rule that says "same vendor known tumour". Two hybrid controls remain.
+1b REVISED  A judged on two controls. B: each control corrected by the other one alone, plain residual (with one training tumour no shrinkage can be estimated without the held-out one).
+            P1-P3 as in addendum 2 in both rotations. ALREADY SEEN: this is X1, which missed P1 (31.5 vs 31.0; 26.6 vs 19.6). So B is expected to fail again.
+1c REVISED  b = the two hybrid controls, mean times 2r/(1+r) (formerly c). d1 pancreatic alone, d2 rectal alone. d3 removed. f2 learned on the two. Reading rule of addendum 3 otherwise unchanged.
+            ALREADY SEEN: the patient's neighbours under these, including the loss under d1. So AMBIGUOUS is expected again and is not re-argued.
+            New descriptive correction, does not decide: o = mean residual of the older-assay Caris tumours (one value per patient-type group: lung, thyroid, prostate), shrunken.
+OLDER CARIS lung (1), thyroid (8 tumours, 5 patients inferred; two lanes of one library averaged), prostate (1 patient: primary, brain neuroendocrine metastasis, dural metastasis).
+            Held-out known tumours only: neighbours, and whether any correction moves them onto MESO.
+NCI COHORT  PMC9975319 Table S3 counts, 100 mesotheliomas, divided by exon length. The paper does not state the RNA library type or whether the RNA was FFPE; SRA labels it Hybrid Selection.
+  N1 chemistry  "capture-like" only if its per-gene shift from TCGA MESO correlates with the known capture shift (median over paired capture sets and Exceptional Responders) more than
+     the shifts of MESOMICS and GSE327166 do. Panel share, protein-coding, mitochondrial, histone and non-coding shares reported beside polyA, ribo-depleted FFPE and capture sets.
+     Whatever the outcome it is not the Caris assay and has no panel boost.
+  N2 true positives  share with a MESO majority on M1 and M2, by histology and disease site. "Adequate" if >= 80%.
+  N3 patient against it  (i) distance to the 15th TCGA neighbour, against the same distance in NCI tumours; (ii) distance to the 15th nearest NCI tumour, against NCI tumours left out in turn;
+     (iii) extreme rate against NCI, against NCI tumours left out in turn; (iv) neighbours when NCI is added to the TCGA map as its own class. "Inside the range" = at or below their 95th percentile.
+  N4 EXPLORATORY  TEAD score and halves, TIS18, epithelioid-sarcomatoid percentile in NCI, uncorrected, with random sets: A size, B1 plus expression decile, B2 plus capture-shift decile; 5,000 draws;
+     p on the standardised deviation (no ceiling) and on the percentile; high side for TEAD, low side for its negative half, TIS18 and the axis. One cohort, so no joint p. Not a corrected score, not a verdict.
+  Added after a first look at the NCI results, descriptive only: correlation of every cohort's shift with the NCI shift; share of other cancers with an NCI majority when NCI is added
+  (tests whether the NCI cohort attracts samples by chemistry); share of other laboratories' mesotheliomas at least as extreme against NCI as the patient.

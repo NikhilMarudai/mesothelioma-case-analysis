@@ -1,0 +1,11 @@
+correction	tumours	extreme_platform_only	extreme_with_lab_term	truth_error	hallmark_r	tead_error	tead_r	own_type
+M0 none	60	0.2848	0.2613	20.762	0.77652	14.063	0.71125	0.81667
+M2 mean paired shift	60	0.1834	0.1597	14.11	0.77666	14.312	0.70586	0.83333
+M1 covariate model	60	0.2332	0.2153	16.61	0.7848	13.961	0.71992	0.81667
+M3 shift + RUV-III, k=1	60	0.182	0.1577	14.117	0.78205	14.162	0.70003	0.81667
+M3 shift + RUV-III, k=3	60	0.1841	0.1645	14.757	0.77458	13.027	0.74754	0.81667
+M3 shift + RUV-III, k=5	60	0.1833	0.168	15.99	0.7708	13.023	0.75371	0.8
+M3 shift + RUV-III, k=10	60	0.1873	0.1726	16.457	0.74735	13.606	0.74393	0.83333
+M4 per-gene ridge, 0.1	60	0.1425	0.122	14.23	0.77872	13.718	0.7132	0.85
+M4 per-gene ridge, 0.5	60	0.1651	0.1397	14.02	0.78588	14.171	0.70731	0.85
+(polyA partner, uncorrected)	60	0.1831						0.78333

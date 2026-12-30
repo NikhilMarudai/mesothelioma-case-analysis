@@ -1,0 +1,1197 @@
+group	gene	on_panel	assay_robust	flags	cohort	histology	n	patient_TPM_salmon	patient_TPM_vendor	same_assay_reference_TPM	normalised_log2	group_median_log2	percentile	percentile_vendor_table	reference_percentile_in_PAAD	ref_adjusted_percentile	ref_adjusted_lo	ref_adjusted_hi	vendor_report_percentile_in_cancer_type
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	TCGA	all	87	378.16	619.79	277.2	5.5274	2.6994	100	100	100	94.253	70.115	95.402	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	MESOMICS	all	109	378.16	619.79	277.2	5.5274	3.1483	99.083	99.083	100	81.651	46.56	94.495	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	GSE327166	all	79	378.16	619.79	277.2	5.5274	2.375	100	100	100	100	96.203	100	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	TCGA	Epithelioid	57	378.16	619.79	277.2	5.5274	2.7189	100	100	100	96.491	71.93	98.246	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	TCGA	Biphasic	23	378.16	619.79	277.2	5.5274	2.2959	100	100	100	86.957	73.913	86.957	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	TCGA	Sarcomatoid	2	378.16	619.79	277.2	5.5274	2.2599	100	100	100	100	50	100	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	MESOMICS	Epithelioid	71	378.16	619.79	277.2	5.5274	3.1725	100	100	100	81.69	46.197	95.775	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	MESOMICS	Biphasic	25	378.16	619.79	277.2	5.5274	3.0335	100	100	100	84	52	96	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	MESOMICS	Sarcomatoid	13	378.16	619.79	277.2	5.5274	3.1483	92.308	92.308	100	76.923	38.077	84.615	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	GSE327166	Epithelioid	40	378.16	619.79	277.2	5.5274	2.0738	100	100	100	100	97.5	100	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	GSE327166	Biphasic	23	378.16	619.79	277.2	5.5274	2.375	100	100	100	100	95.652	100	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	GSE327166	Sarcomatoid	16	378.16	619.79	277.2	5.5274	2.598	100	100	100	100	93.75	100	
+Hippo upstream / core	NF2	True	False	on panel; capture-shifted	TCGA pan-cancer	all	3041	378.16	619.79	277.2	5.5274	3.3816	99.211	99.868	100	70.635	30.72	91.093	
+Hippo upstream / core	LATS1	False	False	capture-shifted	TCGA	all	87	9.8256	7.6399	26.159	3.3125	2.0853	100	98.851	100	10.345	1.092	47.356	
+Hippo upstream / core	LATS1	False	False	capture-shifted	MESOMICS	all	109	9.8256	7.6399	26.159	3.3125	3.0534	68.807	49.541	100	3.6697	0	10.092	
+Hippo upstream / core	LATS1	False	False	capture-shifted	GSE327166	all	79	9.8256	7.6399	26.159	3.3125	3.0378	68.354	51.899	100	0	0	0	
+Hippo upstream / core	LATS1	False	False	capture-shifted	TCGA	Epithelioid	57	9.8256	7.6399	26.159	3.3125	2.1392	100	98.246	100	7.0175	1.6667	42.368	
+Hippo upstream / core	LATS1	False	False	capture-shifted	TCGA	Biphasic	23	9.8256	7.6399	26.159	3.3125	2.0195	100	100	100	17.391	0	61.087	
+Hippo upstream / core	LATS1	False	False	capture-shifted	TCGA	Sarcomatoid	2	9.8256	7.6399	26.159	3.3125	2.3122	100	100	100	0	0	50	
+Hippo upstream / core	LATS1	False	False	capture-shifted	MESOMICS	Epithelioid	71	9.8256	7.6399	26.159	3.3125	3.0251	70.423	50.704	100	4.2254	0	12.676	
+Hippo upstream / core	LATS1	False	False	capture-shifted	MESOMICS	Biphasic	25	9.8256	7.6399	26.159	3.3125	3.1312	64	48	100	4	0	8	
+Hippo upstream / core	LATS1	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	9.8256	7.6399	26.159	3.3125	3.0534	69.231	46.154	100	0	0	0	
+Hippo upstream / core	LATS1	False	False	capture-shifted	GSE327166	Epithelioid	40	9.8256	7.6399	26.159	3.3125	3.0099	72.5	55	100	0	0	0	
+Hippo upstream / core	LATS1	False	False	capture-shifted	GSE327166	Biphasic	23	9.8256	7.6399	26.159	3.3125	3.0595	69.565	47.826	100	0	0	0	
+Hippo upstream / core	LATS1	False	False	capture-shifted	GSE327166	Sarcomatoid	16	9.8256	7.6399	26.159	3.3125	3.0588	56.25	50	100	0	0	0	
+Hippo upstream / core	LATS1	False	False	capture-shifted	TCGA pan-cancer	all	3041	9.8256	7.6399	26.159	3.3125	2.4488	89.674	82.506	100	5.7547	0.1266	25.214	
+Hippo upstream / core	LATS2	False	False	capture-shifted	TCGA	all	87	15.358	18.694	10.412	3.9315	3.4234	83.908	93.103	41	86.207	14.598	100	
+Hippo upstream / core	LATS2	False	False	capture-shifted	MESOMICS	all	109	15.358	18.694	10.412	3.9315	4.3429	28.44	44.954	41	37.615	1.8349	76.239	
+Hippo upstream / core	LATS2	False	False	capture-shifted	GSE327166	all	79	15.358	18.694	10.412	3.9315	3.9056	50.633	78.481	41	64.557	2.4684	97.468	
+Hippo upstream / core	LATS2	False	False	capture-shifted	TCGA	Epithelioid	57	15.358	18.694	10.412	3.9315	3.411	84.211	92.982	41	87.719	15.439	100	
+Hippo upstream / core	LATS2	False	False	capture-shifted	TCGA	Biphasic	23	15.358	18.694	10.412	3.9315	3.4502	82.609	91.304	41	82.609	16.957	100	
+Hippo upstream / core	LATS2	False	False	capture-shifted	TCGA	Sarcomatoid	2	15.358	18.694	10.412	3.9315	3.5668	100	100	41	100	0	100	
+Hippo upstream / core	LATS2	False	False	capture-shifted	MESOMICS	Epithelioid	71	15.358	18.694	10.412	3.9315	4.3358	29.577	47.887	41	36.62	0	76.127	
+Hippo upstream / core	LATS2	False	False	capture-shifted	MESOMICS	Biphasic	25	15.358	18.694	10.412	3.9315	4.6099	24	28	41	28	4	76.2	
+Hippo upstream / core	LATS2	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	15.358	18.694	10.412	3.9315	4.0424	30.769	61.538	41	61.538	7.6923	76.923	
+Hippo upstream / core	LATS2	False	False	capture-shifted	GSE327166	Epithelioid	40	15.358	18.694	10.412	3.9315	4.0808	40	70	41	52.5	2.375	95	
+Hippo upstream / core	LATS2	False	False	capture-shifted	GSE327166	Biphasic	23	15.358	18.694	10.412	3.9315	3.6796	69.565	91.304	41	86.957	0	100	
+Hippo upstream / core	LATS2	False	False	capture-shifted	GSE327166	Sarcomatoid	16	15.358	18.694	10.412	3.9315	3.8917	50	81.25	41	62.5	6.25	100	
+Hippo upstream / core	LATS2	False	False	capture-shifted	TCGA pan-cancer	all	3041	15.358	18.694	10.412	3.9315	2.4038	95.922	98.849	41	97.336	59.656	99.836	
+Hippo upstream / core	STK3	False	False	capture-shifted	TCGA	all	87	105.87	73.262	96.866	6.6773	3.2909	100	100	100	97.701	64.195	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	MESOMICS	all	109	105.87	73.262	96.866	6.6773	2.0402	100	100	100	100	99.083	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	GSE327166	all	79	105.87	73.262	96.866	6.6773	3.9214	100	100	100	77.215	12.405	96.203	
+Hippo upstream / core	STK3	False	False	capture-shifted	TCGA	Epithelioid	57	105.87	73.262	96.866	6.6773	3.279	100	100	100	96.491	64.737	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	TCGA	Biphasic	23	105.87	73.262	96.866	6.6773	3.3265	100	100	100	100	60.652	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	TCGA	Sarcomatoid	2	105.87	73.262	96.866	6.6773	3.2303	100	100	100	100	100	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	MESOMICS	Epithelioid	71	105.87	73.262	96.866	6.6773	2.0081	100	100	100	100	100	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	MESOMICS	Biphasic	25	105.87	73.262	96.866	6.6773	2.182	100	100	100	100	96	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	105.87	73.262	96.866	6.6773	1.9463	100	100	100	100	100	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	GSE327166	Epithelioid	40	105.87	73.262	96.866	6.6773	3.8777	100	100	100	85	17.125	100	
+Hippo upstream / core	STK3	False	False	capture-shifted	GSE327166	Biphasic	23	105.87	73.262	96.866	6.6773	3.9696	100	100	100	78.261	4.3478	95.652	
+Hippo upstream / core	STK3	False	False	capture-shifted	GSE327166	Sarcomatoid	16	105.87	73.262	96.866	6.6773	4.061	100	100	100	56.25	12.188	87.5	
+Hippo upstream / core	STK3	False	False	capture-shifted	TCGA pan-cancer	all	3041	105.87	73.262	96.866	6.6773	3.5099	100	99.967	100	85.531	46.876	97.84	
+Hippo upstream / core	STK4	False	False	capture-shifted	TCGA	all	87	42.841	26.38	84.801	5.382	2.9149	100	100	100	35.632	2.2989	85.057	
+Hippo upstream / core	STK4	False	False	capture-shifted	MESOMICS	all	109	42.841	26.38	84.801	5.382	3.916	100	92.661	100	2.7523	0.91743	23.899	
+Hippo upstream / core	STK4	False	False	capture-shifted	GSE327166	all	79	42.841	26.38	84.801	5.382	4.2694	94.937	84.81	100	0	0	1.2658	
+Hippo upstream / core	STK4	False	False	capture-shifted	TCGA	Epithelioid	57	42.841	26.38	84.801	5.382	2.8953	100	100	100	36.842	3.5088	91.228	
+Hippo upstream / core	STK4	False	False	capture-shifted	TCGA	Biphasic	23	42.841	26.38	84.801	5.382	3.1668	100	100	100	26.087	0	73.913	
+Hippo upstream / core	STK4	False	False	capture-shifted	TCGA	Sarcomatoid	2	42.841	26.38	84.801	5.382	3.4279	100	100	100	0	0	50	
+Hippo upstream / core	STK4	False	False	capture-shifted	MESOMICS	Epithelioid	71	42.841	26.38	84.801	5.382	3.8578	100	94.366	100	4.2254	1.4085	31.056	
+Hippo upstream / core	STK4	False	False	capture-shifted	MESOMICS	Biphasic	25	42.841	26.38	84.801	5.382	3.9846	100	100	100	0	0	12	
+Hippo upstream / core	STK4	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	42.841	26.38	84.801	5.382	4.427	100	69.231	100	0	0	7.6923	
+Hippo upstream / core	STK4	False	False	capture-shifted	GSE327166	Epithelioid	40	42.841	26.38	84.801	5.382	4.2282	95	92.5	100	0	0	2.5	
+Hippo upstream / core	STK4	False	False	capture-shifted	GSE327166	Biphasic	23	42.841	26.38	84.801	5.382	4.4044	91.304	82.609	100	0	0	0	
+Hippo upstream / core	STK4	False	False	capture-shifted	GSE327166	Sarcomatoid	16	42.841	26.38	84.801	5.382	4.5763	100	68.75	100	0	0	0	
+Hippo upstream / core	STK4	False	False	capture-shifted	TCGA pan-cancer	all	3041	42.841	26.38	84.801	5.382	3.2078	97.797	95.594	100	26.176	1.7642	66.978	
+Hippo upstream / core	SAV1	False	True		TCGA	all	87	29.518	12.029	14.727	4.8522	3.9819	94.253	27.586	6	100	92.989	100	
+Hippo upstream / core	SAV1	False	True		MESOMICS	all	109	29.518	12.029	14.727	4.8522	3.5262	97.248	61.468	6	100	97.202	100	
+Hippo upstream / core	SAV1	False	True		GSE327166	all	79	29.518	12.029	14.727	4.8522	4.2717	88.608	11.392	6	97.468	88.354	100	
+Hippo upstream / core	SAV1	False	True		TCGA	Epithelioid	57	29.518	12.029	14.727	4.8522	3.9819	94.737	28.07	6	100	94.561	100	
+Hippo upstream / core	SAV1	False	True		TCGA	Biphasic	23	29.518	12.029	14.727	4.8522	3.976	91.304	34.783	6	100	86.957	100	
+Hippo upstream / core	SAV1	False	True		TCGA	Sarcomatoid	2	29.518	12.029	14.727	4.8522	3.7549	100	0	6	100	100	100	
+Hippo upstream / core	SAV1	False	True		MESOMICS	Epithelioid	71	29.518	12.029	14.727	4.8522	3.5447	95.775	57.746	6	100	95.775	100	
+Hippo upstream / core	SAV1	False	True		MESOMICS	Biphasic	25	29.518	12.029	14.727	4.8522	3.5573	100	64	6	100	100	100	
+Hippo upstream / core	SAV1	False	True		MESOMICS	Sarcomatoid	13	29.518	12.029	14.727	4.8522	3.1225	100	76.923	6	100	99.615	100	
+Hippo upstream / core	SAV1	False	True		GSE327166	Epithelioid	40	29.518	12.029	14.727	4.8522	4.3923	87.5	5	6	95	87	100	
+Hippo upstream / core	SAV1	False	True		GSE327166	Biphasic	23	29.518	12.029	14.727	4.8522	4.152	82.609	13.043	6	100	82.609	100	
+Hippo upstream / core	SAV1	False	True		GSE327166	Sarcomatoid	16	29.518	12.029	14.727	4.8522	3.9391	100	25	6	100	100	100	
+Hippo upstream / core	SAV1	False	True		TCGA pan-cancer	all	3041	29.518	12.029	14.727	4.8522	3.8874	91.187	36.6	6	98.882	90.191	100	
+Hippo upstream / core	MOB1A	False	True		TCGA	all	87	53.623	29.789	46.181	5.7026	5.1358	97.701	32.184	50	97.701	6.8966	100	
+Hippo upstream / core	MOB1A	False	True		MESOMICS	all	109	53.623	29.789	46.181	5.7026	5.5909	59.633	8.2569	50	59.633	2.7523	92.752	
+Hippo upstream / core	MOB1A	False	True		GSE327166	all	79	53.623	29.789	46.181	5.7026	6.0048	29.114	0	50	29.114	0	60.886	
+Hippo upstream / core	MOB1A	False	True		TCGA	Epithelioid	57	53.623	29.789	46.181	5.7026	5.1418	98.246	31.579	50	98.246	7.0175	100	
+Hippo upstream / core	MOB1A	False	True		TCGA	Biphasic	23	53.623	29.789	46.181	5.7026	5.1082	100	34.783	50	100	8.6957	100	
+Hippo upstream / core	MOB1A	False	True		TCGA	Sarcomatoid	2	53.623	29.789	46.181	5.7026	5.7113	50	0	50	50	0	100	
+Hippo upstream / core	MOB1A	False	True		MESOMICS	Epithelioid	71	53.623	29.789	46.181	5.7026	5.5275	66.197	9.8592	50	66.197	2.8169	95.775	
+Hippo upstream / core	MOB1A	False	True		MESOMICS	Biphasic	25	53.623	29.789	46.181	5.7026	5.6961	52	4	50	52	4	92.4	
+Hippo upstream / core	MOB1A	False	True		MESOMICS	Sarcomatoid	13	53.623	29.789	46.181	5.7026	5.7476	38.462	7.6923	50	38.462	0	76.923	
+Hippo upstream / core	MOB1A	False	True		GSE327166	Epithelioid	40	53.623	29.789	46.181	5.7026	5.9783	27.5	0	50	27.5	0	60.125	
+Hippo upstream / core	MOB1A	False	True		GSE327166	Biphasic	23	53.623	29.789	46.181	5.7026	6.0798	30.435	0	50	30.435	0	61.087	
+Hippo upstream / core	MOB1A	False	True		GSE327166	Sarcomatoid	16	53.623	29.789	46.181	5.7026	5.9526	31.25	0	50	31.25	0	62.5	
+Hippo upstream / core	MOB1A	False	True		TCGA pan-cancer	all	3041	53.623	29.789	46.181	5.7026	5.1435	79.974	36.994	50	79.974	18.75	93.583	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	TCGA	all	87	9.0857	5.9092	8.6867	3.2053	2.2505	97.701	79.31	62	96.552	65.517	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	MESOMICS	all	109	9.0857	5.9092	8.6867	3.2053	2.8321	68.807	38.532	62	60.55	19.266	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	GSE327166	all	79	9.0857	5.9092	8.6867	3.2053	3.6763	20.253	5.0633	62	15.19	0	96.329	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	TCGA	Epithelioid	57	9.0857	5.9092	8.6867	3.2053	2.2524	100	82.456	62	98.246	68.421	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	TCGA	Biphasic	23	9.0857	5.9092	8.6867	3.2053	2.2501	95.652	78.261	62	95.652	65.217	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	TCGA	Sarcomatoid	2	9.0857	5.9092	8.6867	3.2053	2.5306	100	50	62	100	50	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	MESOMICS	Epithelioid	71	9.0857	5.9092	8.6867	3.2053	2.7633	73.239	42.254	62	63.38	19.718	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	MESOMICS	Biphasic	25	9.0857	5.9092	8.6867	3.2053	2.9152	60	32	62	56	24	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	9.0857	5.9092	8.6867	3.2053	2.9373	61.538	30.769	62	53.846	7.6923	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	GSE327166	Epithelioid	40	9.0857	5.9092	8.6867	3.2053	3.6691	22.5	7.5	62	20	0	95.25	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	GSE327166	Biphasic	23	9.0857	5.9092	8.6867	3.2053	3.6763	13.043	4.3478	62	13.043	0	100	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	GSE327166	Sarcomatoid	16	9.0857	5.9092	8.6867	3.2053	3.6478	25	0	62	6.25	0	93.75	
+Hippo upstream / core	MOB1B	False	False	capture-shifted	TCGA pan-cancer	all	3041	9.0857	5.9092	8.6867	3.2053	2.5223	82.933	61.098	62	75.337	44.158	97.779	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	TCGA	all	87	85.986	101.07	79.501	6.3788	2.9665	100	100	100	87.356	43.448	100	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	MESOMICS	all	109	85.986	101.07	79.501	6.3788	3.7681	100	100	100	32.11	9.1284	75.505	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	GSE327166	all	79	85.986	101.07	79.501	6.3788	4.5095	100	100	100	5.0633	0	33.228	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	TCGA	Epithelioid	57	85.986	101.07	79.501	6.3788	2.9787	100	100	100	87.719	45.526	100	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	TCGA	Biphasic	23	85.986	101.07	79.501	6.3788	2.9179	100	100	100	86.957	43.043	100	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	TCGA	Sarcomatoid	2	85.986	101.07	79.501	6.3788	3.1869	100	100	100	100	0	100	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	MESOMICS	Epithelioid	71	85.986	101.07	79.501	6.3788	3.73	100	100	100	32.394	8.4507	78.944	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	MESOMICS	Biphasic	25	85.986	101.07	79.501	6.3788	4.098	100	100	100	28	4	60.6	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	85.986	101.07	79.501	6.3788	3.6261	100	100	100	38.462	22.692	85.385	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	GSE327166	Epithelioid	40	85.986	101.07	79.501	6.3788	4.5423	100	100	100	2.5	0	25.375	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	GSE327166	Biphasic	23	85.986	101.07	79.501	6.3788	4.425	100	100	100	8.6957	0	39.348	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	GSE327166	Sarcomatoid	16	85.986	101.07	79.501	6.3788	4.3146	100	100	100	6.25	0	44.062	
+Hippo upstream / core	TAOK1	False	False	capture-shifted	TCGA pan-cancer	all	3041	85.986	101.07	79.501	6.3788	2.9347	100	100	100	79.579	46.085	94.38	
+Hippo upstream / core	WWC1	False	True		TCGA	all	87	55.418	87.74	23.541	5.7496	5.898	47.126	67.816	13	64.368	36.782	89.655	
+Hippo upstream / core	WWC1	False	True		MESOMICS	all	109	55.418	87.74	23.541	5.7496	4.5164	86.239	97.248	13	96.33	71.56	99.083	
+Hippo upstream / core	WWC1	False	True		GSE327166	all	79	55.418	87.74	23.541	5.7496	5.5332	59.494	87.342	13	82.278	40.506	100	
+Hippo upstream / core	WWC1	False	True		TCGA	Epithelioid	57	55.418	87.74	23.541	5.7496	6.1698	36.842	57.895	13	52.632	26.316	85.965	
+Hippo upstream / core	WWC1	False	True		TCGA	Biphasic	23	55.418	87.74	23.541	5.7496	4.6107	78.261	95.652	13	95.652	65.217	100	
+Hippo upstream / core	WWC1	False	True		TCGA	Sarcomatoid	2	55.418	87.74	23.541	5.7496	4.9477	50	100	13	100	50	100	
+Hippo upstream / core	WWC1	False	True		MESOMICS	Epithelioid	71	55.418	87.74	23.541	5.7496	4.9032	80.282	95.775	13	94.366	60.563	98.592	
+Hippo upstream / core	WWC1	False	True		MESOMICS	Biphasic	25	55.418	87.74	23.541	5.7496	3.7826	96	100	13	100	88	100	
+Hippo upstream / core	WWC1	False	True		MESOMICS	Sarcomatoid	13	55.418	87.74	23.541	5.7496	2.4074	100	100	13	100	100	100	
+Hippo upstream / core	WWC1	False	True		GSE327166	Epithelioid	40	55.418	87.74	23.541	5.7496	5.8651	37.5	80	13	70	17.5	100	
+Hippo upstream / core	WWC1	False	True		GSE327166	Biphasic	23	55.418	87.74	23.541	5.7496	5.0468	73.913	91.304	13	91.304	56.522	100	
+Hippo upstream / core	WWC1	False	True		GSE327166	Sarcomatoid	16	55.418	87.74	23.541	5.7496	3.4657	93.75	100	13	100	75	100	
+Hippo upstream / core	WWC1	False	True		TCGA pan-cancer	all	3041	55.418	87.74	23.541	5.7496	4.051	89.839	96.613	13	95.988	79.375	99.311	
+Hippo upstream / core	FAT1	True	False	on panel	TCGA	all	87	2821.8	3503.6	1884.9	8.4252	5.7801	100	100	99	98.851	68.506	100	
+Hippo upstream / core	FAT1	True	False	on panel	MESOMICS	all	109	2821.8	3503.6	1884.9	8.4252	4.6502	100	100	99	100	97.11	100	
+Hippo upstream / core	FAT1	True	False	on panel	GSE327166	all	79	2821.8	3503.6	1884.9	8.4252	5.408	100	100	99	98.734	78.291	100	
+Hippo upstream / core	FAT1	True	False	on panel	TCGA	Epithelioid	57	2821.8	3503.6	1884.9	8.4252	5.7644	100	100	99	100	71.491	100	
+Hippo upstream / core	FAT1	True	False	on panel	TCGA	Biphasic	23	2821.8	3503.6	1884.9	8.4252	5.8791	100	100	99	100	68.913	100	
+Hippo upstream / core	FAT1	True	False	on panel	TCGA	Sarcomatoid	2	2821.8	3503.6	1884.9	8.4252	5.9121	100	100	99	100	100	100	
+Hippo upstream / core	FAT1	True	False	on panel	MESOMICS	Epithelioid	71	2821.8	3503.6	1884.9	8.4252	4.5405	100	100	99	100	99.859	100	
+Hippo upstream / core	FAT1	True	False	on panel	MESOMICS	Biphasic	25	2821.8	3503.6	1884.9	8.4252	5.0363	100	100	99	100	91.8	100	
+Hippo upstream / core	FAT1	True	False	on panel	MESOMICS	Sarcomatoid	13	2821.8	3503.6	1884.9	8.4252	4.6284	100	100	99	100	92.308	100	
+Hippo upstream / core	FAT1	True	False	on panel	GSE327166	Epithelioid	40	2821.8	3503.6	1884.9	8.4252	5.5176	100	100	99	97.5	75	100	
+Hippo upstream / core	FAT1	True	False	on panel	GSE327166	Biphasic	23	2821.8	3503.6	1884.9	8.4252	5.2294	100	100	99	100	90.87	100	
+Hippo upstream / core	FAT1	True	False	on panel	GSE327166	Sarcomatoid	16	2821.8	3503.6	1884.9	8.4252	5.8431	100	100	99	100	68.438	100	
+Hippo upstream / core	FAT1	True	False	on panel	TCGA pan-cancer	all	3041	2821.8	3503.6	1884.9	8.4252	5.4978	99.803	99.868	99	93.588	67.923	99.737	
+Hippo upstream / core	FAT4	False	False	capture-shifted	TCGA	all	87	2.8093	2.0051	2.0581	1.6709	0.76098	86.207	73.563	66	71.264	30.805	98.851	
+Hippo upstream / core	FAT4	False	False	capture-shifted	MESOMICS	all	109	2.8093	2.0051	2.0581	1.6709	1.7377	46.789	29.358	66	27.523	8.2569	71.697	
+Hippo upstream / core	FAT4	False	False	capture-shifted	GSE327166	all	79	2.8093	2.0051	2.0581	1.6709	1.8453	41.772	29.114	66	27.848	1.2658	84.81	
+Hippo upstream / core	FAT4	False	False	capture-shifted	TCGA	Epithelioid	57	2.8093	2.0051	2.0581	1.6709	0.71245	87.719	73.684	66	71.93	33.07	98.246	
+Hippo upstream / core	FAT4	False	False	capture-shifted	TCGA	Biphasic	23	2.8093	2.0051	2.0581	1.6709	0.85106	86.957	73.913	66	73.913	30.217	100	
+Hippo upstream / core	FAT4	False	False	capture-shifted	TCGA	Sarcomatoid	2	2.8093	2.0051	2.0581	1.6709	1.3388	50	50	66	50	0	100	
+Hippo upstream / core	FAT4	False	False	capture-shifted	MESOMICS	Epithelioid	71	2.8093	2.0051	2.0581	1.6709	1.6351	53.521	35.211	66	32.394	9.8592	72.042	
+Hippo upstream / core	FAT4	False	False	capture-shifted	MESOMICS	Biphasic	25	2.8093	2.0051	2.0581	1.6709	2.4273	36	16	66	16	4	64	
+Hippo upstream / core	FAT4	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	2.8093	2.0051	2.0581	1.6709	2.3621	30.769	23.077	66	23.077	7.6923	84.615	
+Hippo upstream / core	FAT4	False	False	capture-shifted	GSE327166	Epithelioid	40	2.8093	2.0051	2.0581	1.6709	1.7732	42.5	30	66	27.5	2.5	82.5	
+Hippo upstream / core	FAT4	False	False	capture-shifted	GSE327166	Biphasic	23	2.8093	2.0051	2.0581	1.6709	1.9697	39.13	26.087	66	26.087	0	91.304	
+Hippo upstream / core	FAT4	False	False	capture-shifted	GSE327166	Sarcomatoid	16	2.8093	2.0051	2.0581	1.6709	1.843	43.75	31.25	66	31.25	0	81.25	
+Hippo upstream / core	FAT4	False	False	capture-shifted	TCGA pan-cancer	all	3041	2.8093	2.0051	2.0581	1.6709	0.10622	92.305	87.997	66	86.583	65.597	98.265	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	TCGA	all	87	69.546	98.636	8.6554	6.0746	3.3103	100	100	80	100	95.345	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	MESOMICS	all	109	69.546	98.636	8.6554	6.0746	3.7372	99.083	100	80	99.083	86.972	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	GSE327166	all	79	69.546	98.636	8.6554	6.0746	4.2116	100	100	80	98.734	83.291	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	TCGA	Epithelioid	57	69.546	98.636	8.6554	6.0746	3.4979	100	100	80	100	94.649	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	TCGA	Biphasic	23	69.546	98.636	8.6554	6.0746	3.2233	100	100	80	100	95.652	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	TCGA	Sarcomatoid	2	69.546	98.636	8.6554	6.0746	2.8287	100	100	80	100	100	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	MESOMICS	Epithelioid	71	69.546	98.636	8.6554	6.0746	3.708	98.592	100	80	98.592	87.113	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	MESOMICS	Biphasic	25	69.546	98.636	8.6554	6.0746	3.9996	100	100	80	100	87.8	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	69.546	98.636	8.6554	6.0746	3.9957	100	100	80	100	84.615	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	GSE327166	Epithelioid	40	69.546	98.636	8.6554	6.0746	4.4399	100	100	80	97.5	77.25	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	GSE327166	Biphasic	23	69.546	98.636	8.6554	6.0746	3.7262	100	100	80	100	95.435	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	GSE327166	Sarcomatoid	16	69.546	98.636	8.6554	6.0746	4.1884	100	100	80	100	80.938	100	
+Hippo upstream / core	PTPN14	False	False	capture-shifted	TCGA pan-cancer	all	3041	69.546	98.636	8.6554	6.0746	2.065	100	100	80	99.967	99.429	100	
+Hippo upstream / core	AMOT	False	True		TCGA	all	87	2.4891	3.782	11.322	1.5241	1.4931	50.575	70.115	92	14.943	1.1494	55.287	
+Hippo upstream / core	AMOT	False	True		MESOMICS	all	109	2.4891	3.782	11.322	1.5241	1.8762	32.11	62.385	92	3.6697	0	42.202	
+Hippo upstream / core	AMOT	False	True		GSE327166	all	79	2.4891	3.782	11.322	1.5241	1.4403	53.165	70.886	92	8.8608	2.5316	55.696	
+Hippo upstream / core	AMOT	False	True		TCGA	Epithelioid	57	2.4891	3.782	11.322	1.5241	1.7059	43.86	61.404	92	12.281	0	47.456	
+Hippo upstream / core	AMOT	False	True		TCGA	Biphasic	23	2.4891	3.782	11.322	1.5241	0.98648	60.87	82.609	92	21.739	4.3478	69.783	
+Hippo upstream / core	AMOT	False	True		TCGA	Sarcomatoid	2	2.4891	3.782	11.322	1.5241	0.47614	100	100	92	50	0	100	
+Hippo upstream / core	AMOT	False	True		MESOMICS	Epithelioid	71	2.4891	3.782	11.322	1.5241	1.9399	28.169	57.746	92	1.4085	0	38.028	
+Hippo upstream / core	AMOT	False	True		MESOMICS	Biphasic	25	2.4891	3.782	11.322	1.5241	1.8762	24	68	92	4	0	36	
+Hippo upstream / core	AMOT	False	True		MESOMICS	Sarcomatoid	13	2.4891	3.782	11.322	1.5241	1.397	69.231	76.923	92	15.385	0	76.923	
+Hippo upstream / core	AMOT	False	True		GSE327166	Epithelioid	40	2.4891	3.782	11.322	1.5241	1.7279	45	70	92	2.5	0	47.5	
+Hippo upstream / core	AMOT	False	True		GSE327166	Biphasic	23	2.4891	3.782	11.322	1.5241	1.3785	65.217	73.913	92	8.6957	0	65.217	
+Hippo upstream / core	AMOT	False	True		GSE327166	Sarcomatoid	16	2.4891	3.782	11.322	1.5241	1.2511	56.25	68.75	92	25	12.5	62.5	
+Hippo upstream / core	AMOT	False	True		TCGA pan-cancer	all	3041	2.4891	3.782	11.322	1.5241	2.208	32.292	47.583	92	13.482	2.1013	35.464	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	TCGA	all	87	7.2256	7.2413	8.775	2.8941	2.9214	49.425	57.471	39	63.218	9.1954	90.805	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	MESOMICS	all	109	7.2256	7.2413	8.775	2.8941	3.982	11.927	13.761	39	17.431	1.8349	58.807	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	GSE327166	all	79	7.2256	7.2413	8.775	2.8941	3.8977	7.5949	10.127	39	11.392	1.2658	62.152	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	TCGA	Epithelioid	57	7.2256	7.2413	8.775	2.8941	2.9354	43.86	56.14	39	63.158	8.7719	91.228	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	TCGA	Biphasic	23	7.2256	7.2413	8.775	2.8941	2.8367	56.522	56.522	39	56.522	13.043	91.304	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	TCGA	Sarcomatoid	2	7.2256	7.2413	8.775	2.8941	2.3324	100	100	39	100	0	100	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	MESOMICS	Epithelioid	71	7.2256	7.2413	8.775	2.8941	3.6748	16.901	16.901	39	22.535	2.8169	70.563	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	MESOMICS	Biphasic	25	7.2256	7.2413	8.775	2.8941	4.4038	4	8	39	8	0	28	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	7.2256	7.2413	8.775	2.8941	3.982	0	7.6923	39	7.6923	0	53.846	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	GSE327166	Epithelioid	40	7.2256	7.2413	8.775	2.8941	4.0664	10	12.5	39	12.5	2.5	57.5	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	GSE327166	Biphasic	23	7.2256	7.2413	8.775	2.8941	3.7115	0	0	39	4.3478	0	74.348	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	GSE327166	Sarcomatoid	16	7.2256	7.2413	8.775	2.8941	3.911	12.5	18.75	39	18.75	0	56.25	
+Hippo upstream / core	AMOTL1	False	False	capture-shifted	TCGA pan-cancer	all	3041	7.2256	7.2413	8.775	2.8941	2.851	51.2	53.765	39	57.777	22.093	85.806	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	TCGA	all	87	150.43	173.49	182.06	4.2003	5.0125	18.391	19.54	13	48.276	1.1494	89.655	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	MESOMICS	all	109	150.43	173.49	182.06	4.2003	5.4505	2.7523	4.5872	13	19.266	0	58.807	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	GSE327166	all	79	150.43	173.49	182.06	4.2003	5.0216	6.3291	8.8608	13	46.835	0	91.203	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	TCGA	Epithelioid	57	150.43	173.49	182.06	4.2003	5.1126	12.281	12.281	13	38.596	0	89.474	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	TCGA	Biphasic	23	150.43	173.49	182.06	4.2003	4.7128	26.087	30.435	13	60.87	4.3478	86.957	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	TCGA	Sarcomatoid	2	150.43	173.49	182.06	4.2003	4.0642	100	100	13	100	0	100	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	MESOMICS	Epithelioid	71	150.43	173.49	182.06	4.2003	5.4505	2.8169	5.6338	13	19.718	0	59.225	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	MESOMICS	Biphasic	25	150.43	173.49	182.06	4.2003	5.6197	4	4	13	16	0	44.2	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	MESOMICS	Sarcomatoid	13	150.43	173.49	182.06	4.2003	5.3028	0	0	13	23.077	0	84.615	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	GSE327166	Epithelioid	40	150.43	173.49	182.06	4.2003	5.091	0	5	13	37.5	0	95	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	GSE327166	Biphasic	23	150.43	173.49	182.06	4.2003	4.8939	8.6957	8.6957	13	56.522	0	82.826	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	GSE327166	Sarcomatoid	16	150.43	173.49	182.06	4.2003	4.922	18.75	18.75	13	56.25	0	93.75	
+YAP/TAZ-TEAD	YAP1	True	False	on panel; capture-shifted	TCGA pan-cancer	all	3041	150.43	173.49	182.06	4.2003	4.649	32.325	36.501	13	65.636	14.161	89.129	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	TCGA	all	87	193.03	255.09	148.1	4.559	4.5731	49.425	65.517	7	90.805	35.92	98.908	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	MESOMICS	all	109	193.03	255.09	148.1	4.559	4.7294	36.697	61.468	7	93.578	27.936	99.083	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	GSE327166	all	79	193.03	255.09	148.1	4.559	5.5791	8.8608	20.253	7	49.367	5	84.114	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	TCGA	Epithelioid	57	193.03	255.09	148.1	4.559	4.6038	45.614	64.912	7	91.228	34.298	100	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	TCGA	Biphasic	23	193.03	255.09	148.1	4.559	4.5316	52.174	65.217	7	91.304	38.261	95.87	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	TCGA	Sarcomatoid	2	193.03	255.09	148.1	4.559	4.3707	100	100	7	100	47.5	100	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	MESOMICS	Epithelioid	71	193.03	255.09	148.1	4.559	4.7211	39.437	61.972	7	95.775	30.563	100	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	MESOMICS	Biphasic	25	193.03	255.09	148.1	4.559	4.9009	20	48	7	88	15.6	100	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	MESOMICS	Sarcomatoid	13	193.03	255.09	148.1	4.559	4.472	53.846	84.615	7	92.308	37.308	92.308	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	GSE327166	Epithelioid	40	193.03	255.09	148.1	4.559	5.7442	7.5	15	7	35	2.375	78.375	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	GSE327166	Biphasic	23	193.03	255.09	148.1	4.559	5.423	4.3478	21.739	7	60.87	0	91.304	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	GSE327166	Sarcomatoid	16	193.03	255.09	148.1	4.559	5.2202	18.75	31.25	7	68.75	18.75	88.125	
+YAP/TAZ-TEAD	WWTR1	True	False	on panel; capture-shifted	TCGA pan-cancer	all	3041	193.03	255.09	148.1	4.559	4.3035	58.073	69.517	7	86.846	52.284	96.611	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	TCGA	all	87	62.256	44.96	35.936	5.9161	4.2739	100	98.851	97	73.563	18.218	98.908	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	MESOMICS	all	109	62.256	44.96	35.936	5.9161	5.14	89.908	67.89	97	37.615	8.1651	68.303	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	GSE327166	all	79	62.256	44.96	35.936	5.9161	5.7107	60.759	35.443	97	10.127	0	37.278	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	TCGA	Epithelioid	57	62.256	44.96	35.936	5.9161	4.3192	100	98.246	97	71.93	15.526	98.333	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	TCGA	Biphasic	23	62.256	44.96	35.936	5.9161	4.1777	100	100	97	73.913	21.739	100	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	TCGA	Sarcomatoid	2	62.256	44.96	35.936	5.9161	4.3541	100	100	97	50	50	100	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	MESOMICS	Epithelioid	71	62.256	44.96	35.936	5.9161	5.1317	87.324	67.606	97	40.845	6.9014	68.099	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	MESOMICS	Biphasic	25	62.256	44.96	35.936	5.9161	5.2398	96	64	97	24	8	64.2	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	62.256	44.96	35.936	5.9161	5.0106	92.308	76.923	97	46.154	15.385	77.308	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	GSE327166	Epithelioid	40	62.256	44.96	35.936	5.9161	5.8911	50	25	97	7.5	0	28	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	GSE327166	Biphasic	23	62.256	44.96	35.936	5.9161	5.5846	69.565	47.826	97	4.3478	0	48.478	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	GSE327166	Sarcomatoid	16	62.256	44.96	35.936	5.9161	5.6553	75	43.75	97	25	0	44.375	
+YAP/TAZ-TEAD	TEAD1	False	False	capture-shifted	TCGA pan-cancer	all	3041	62.256	44.96	35.936	5.9161	3.2967	99.836	99.375	97	94.311	65.197	99.383	
+YAP/TAZ-TEAD	TEAD2	False	True		TCGA	all	87	14.705	18.906	6.1112	3.8709	4.6087	24.138	33.333	4	93.103	29.713	98.851	
+YAP/TAZ-TEAD	TEAD2	False	True		MESOMICS	all	109	14.705	18.906	6.1112	3.8709	4.8412	16.514	31.193	4	93.578	25.321	99.083	
+YAP/TAZ-TEAD	TEAD2	False	True		GSE327166	all	79	14.705	18.906	6.1112	3.8709	4.712	21.519	31.646	4	88.608	30	100	
+YAP/TAZ-TEAD	TEAD2	False	True		TCGA	Epithelioid	57	14.705	18.906	6.1112	3.8709	4.5161	28.07	40.351	4	96.491	36.579	100	
+YAP/TAZ-TEAD	TEAD2	False	True		TCGA	Biphasic	23	14.705	18.906	6.1112	3.8709	5.023	13.043	17.391	4	82.609	13.043	95.652	
+YAP/TAZ-TEAD	TEAD2	False	True		TCGA	Sarcomatoid	2	14.705	18.906	6.1112	3.8709	4.5832	0	0	4	100	0	100	
+YAP/TAZ-TEAD	TEAD2	False	True		MESOMICS	Epithelioid	71	14.705	18.906	6.1112	3.8709	4.7351	16.901	36.62	4	91.549	27.676	98.592	
+YAP/TAZ-TEAD	TEAD2	False	True		MESOMICS	Biphasic	25	14.705	18.906	6.1112	3.8709	5.0332	12	16	4	96	15.8	100	
+YAP/TAZ-TEAD	TEAD2	False	True		MESOMICS	Sarcomatoid	13	14.705	18.906	6.1112	3.8709	4.5126	23.077	30.769	4	100	30.769	100	
+YAP/TAZ-TEAD	TEAD2	False	True		GSE327166	Epithelioid	40	14.705	18.906	6.1112	3.8709	4.4528	35	42.5	4	100	39.75	100	
+YAP/TAZ-TEAD	TEAD2	False	True		GSE327166	Biphasic	23	14.705	18.906	6.1112	3.8709	5.1147	4.3478	17.391	4	82.609	16.957	100	
+YAP/TAZ-TEAD	TEAD2	False	True		GSE327166	Sarcomatoid	16	14.705	18.906	6.1112	3.8709	5.1827	12.5	25	4	68.75	24.375	100	
+YAP/TAZ-TEAD	TEAD2	False	True		TCGA pan-cancer	all	3041	14.705	18.906	6.1112	3.8709	4.1752	41.565	54.226	4	90.431	49.681	98.724	
+YAP/TAZ-TEAD	TEAD3	False	True		TCGA	all	87	15.546	7.3845	9.7433	3.9486	3.7451	62.069	9.1954	6	100	62.069	100	
+YAP/TAZ-TEAD	TEAD3	False	True		MESOMICS	all	109	15.546	7.3845	9.7433	3.9486	4.8365	3.6697	0	6	88.991	2.7523	100	
+YAP/TAZ-TEAD	TEAD3	False	True		GSE327166	all	79	15.546	7.3845	9.7433	3.9486	4.1748	37.975	5.0633	6	96.203	36.709	100	
+YAP/TAZ-TEAD	TEAD3	False	True		TCGA	Epithelioid	57	15.546	7.3845	9.7433	3.9486	3.6818	68.421	8.7719	6	100	68.421	100	
+YAP/TAZ-TEAD	TEAD3	False	True		TCGA	Biphasic	23	15.546	7.3845	9.7433	3.9486	4.1618	43.478	8.6957	6	100	43.478	100	
+YAP/TAZ-TEAD	TEAD3	False	True		TCGA	Sarcomatoid	2	15.546	7.3845	9.7433	3.9486	3.5972	100	0	6	100	100	100	
+YAP/TAZ-TEAD	TEAD3	False	True		MESOMICS	Epithelioid	71	15.546	7.3845	9.7433	3.9486	4.8236	5.6338	0	6	92.958	4.2254	100	
+YAP/TAZ-TEAD	TEAD3	False	True		MESOMICS	Biphasic	25	15.546	7.3845	9.7433	3.9486	4.8846	0	0	6	84	0	100	
+YAP/TAZ-TEAD	TEAD3	False	True		MESOMICS	Sarcomatoid	13	15.546	7.3845	9.7433	3.9486	4.8841	0	0	6	76.923	0	100	
+YAP/TAZ-TEAD	TEAD3	False	True		GSE327166	Epithelioid	40	15.546	7.3845	9.7433	3.9486	4.1344	40	2.5	6	100	40	100	
+YAP/TAZ-TEAD	TEAD3	False	True		GSE327166	Biphasic	23	15.546	7.3845	9.7433	3.9486	4.3255	30.435	4.3478	6	91.304	30.435	100	
+YAP/TAZ-TEAD	TEAD3	False	True		GSE327166	Sarcomatoid	16	15.546	7.3845	9.7433	3.9486	4.0406	43.75	12.5	6	93.75	37.5	100	
+YAP/TAZ-TEAD	TEAD3	False	True		TCGA pan-cancer	all	3041	15.546	7.3845	9.7433	3.9486	3.8527	53.667	29.464	6	96.35	52.42	99.87	
+YAP/TAZ-TEAD	TEAD4	False	True		TCGA	all	87	16.255	14.495	10.45	4.0109	4.7351	9.1954	6.8966	9	56.322	5.7471	100	
+YAP/TAZ-TEAD	TEAD4	False	True		MESOMICS	all	109	16.255	14.495	10.45	4.0109	3.9421	54.128	47.706	9	88.991	44.037	99.083	
+YAP/TAZ-TEAD	TEAD4	False	True		GSE327166	all	79	16.255	14.495	10.45	4.0109	3.8422	65.823	58.228	9	97.468	55.696	100	
+YAP/TAZ-TEAD	TEAD4	False	True		TCGA	Epithelioid	57	16.255	14.495	10.45	4.0109	4.8281	10.526	8.7719	9	50.877	7.0175	100	
+YAP/TAZ-TEAD	TEAD4	False	True		TCGA	Biphasic	23	16.255	14.495	10.45	4.0109	4.6856	4.3478	0	9	65.217	0	100	
+YAP/TAZ-TEAD	TEAD4	False	True		TCGA	Sarcomatoid	2	16.255	14.495	10.45	4.0109	4.6792	0	0	9	100	0	100	
+YAP/TAZ-TEAD	TEAD4	False	True		MESOMICS	Epithelioid	71	16.255	14.495	10.45	4.0109	4.0092	50.704	43.662	9	88.732	39.437	98.592	
+YAP/TAZ-TEAD	TEAD4	False	True		MESOMICS	Biphasic	25	16.255	14.495	10.45	4.0109	3.9531	52	48	9	92	48	100	
+YAP/TAZ-TEAD	TEAD4	False	True		MESOMICS	Sarcomatoid	13	16.255	14.495	10.45	4.0109	3.6979	76.923	69.231	9	84.615	61.538	100	
+YAP/TAZ-TEAD	TEAD4	False	True		GSE327166	Epithelioid	40	16.255	14.495	10.45	4.0109	3.7793	77.5	70	9	95	65	100	
+YAP/TAZ-TEAD	TEAD4	False	True		GSE327166	Biphasic	23	16.255	14.495	10.45	4.0109	4.034	47.826	39.13	9	100	39.13	100	
+YAP/TAZ-TEAD	TEAD4	False	True		GSE327166	Sarcomatoid	16	16.255	14.495	10.45	4.0109	3.7025	62.5	56.25	9	100	56.25	100	
+YAP/TAZ-TEAD	TEAD4	False	True		TCGA pan-cancer	all	3041	16.255	14.495	10.45	4.0109	3.6753	60.934	58.336	9	85.169	55.769	97.075	
+YAP/TAZ-TEAD	VGLL4	False	True		TCGA	all	87	17.385	36.092	21.922	4.1051	5.6307	2.2989	22.989	4	40.23	3.3908	85.057	
+YAP/TAZ-TEAD	VGLL4	False	True		MESOMICS	all	109	17.385	36.092	21.922	4.1051	5.4824	5.5046	33.028	4	49.541	7.2936	91.835	
+YAP/TAZ-TEAD	VGLL4	False	True		GSE327166	all	79	17.385	36.092	21.922	4.1051	6.8471	0	1.2658	4	1.2658	0	11.456	
+YAP/TAZ-TEAD	VGLL4	False	True		TCGA	Epithelioid	57	17.385	36.092	21.922	4.1051	5.6307	1.7544	17.544	4	36.842	3.4211	87.719	
+YAP/TAZ-TEAD	VGLL4	False	True		TCGA	Biphasic	23	17.385	36.092	21.922	4.1051	5.633	4.3478	30.435	4	47.826	4.3478	78.261	
+YAP/TAZ-TEAD	VGLL4	False	True		TCGA	Sarcomatoid	2	17.385	36.092	21.922	4.1051	5.1068	0	100	4	100	0	100	
+YAP/TAZ-TEAD	VGLL4	False	True		MESOMICS	Epithelioid	71	17.385	36.092	21.922	4.1051	5.4285	7.0423	35.211	4	52.113	7.0423	91.69	
+YAP/TAZ-TEAD	VGLL4	False	True		MESOMICS	Biphasic	25	17.385	36.092	21.922	4.1051	5.7008	4	20	4	28	4	88	
+YAP/TAZ-TEAD	VGLL4	False	True		MESOMICS	Sarcomatoid	13	17.385	36.092	21.922	4.1051	5.3091	0	46.154	4	76.923	15	100	
+YAP/TAZ-TEAD	VGLL4	False	True		GSE327166	Epithelioid	40	17.385	36.092	21.922	4.1051	6.8933	0	0	4	0	0	5	
+YAP/TAZ-TEAD	VGLL4	False	True		GSE327166	Biphasic	23	17.385	36.092	21.922	4.1051	6.6795	0	0	4	0	0	8.6957	
+YAP/TAZ-TEAD	VGLL4	False	True		GSE327166	Sarcomatoid	16	17.385	36.092	21.922	4.1051	6.4731	0	6.25	4	6.25	0	31.562	
+YAP/TAZ-TEAD	VGLL4	False	True		TCGA pan-cancer	all	3041	17.385	36.092	21.922	4.1051	4.98	13.548	64.387	4	76.981	19.163	94.99	
+TEAD targets	CCN1	False	True		TCGA	all	87	54.584	51.391	9.6981	5.728	7.3291	21.839	21.839	2	96.552	40.172	100	
+TEAD targets	CCN1	False	True		MESOMICS	all	109	54.584	51.391	9.6981	5.728	7.93	3.6697	2.7523	2	83.486	18.211	99.128	
+TEAD targets	CCN1	False	True		GSE327166	all	79	54.584	51.391	9.6981	5.728	8.4517	2.5316	2.5316	2	81.013	8.8608	98.734	
+TEAD targets	CCN1	False	True		TCGA	Epithelioid	57	54.584	51.391	9.6981	5.728	7.0084	21.053	21.053	2	98.246	47.281	100	
+TEAD targets	CCN1	False	True		TCGA	Biphasic	23	54.584	51.391	9.6981	5.728	8.005	26.087	26.087	2	91.304	26.087	100	
+TEAD targets	CCN1	False	True		TCGA	Sarcomatoid	2	54.584	51.391	9.6981	5.728	8.7086	0	0	2	100	0	100	
+TEAD targets	CCN1	False	True		MESOMICS	Epithelioid	71	54.584	51.391	9.6981	5.728	7.6644	2.8169	1.4085	2	81.69	19.507	98.662	
+TEAD targets	CCN1	False	True		MESOMICS	Biphasic	25	54.584	51.391	9.6981	5.728	8.3592	8	8	2	100	20	100	
+TEAD targets	CCN1	False	True		MESOMICS	Sarcomatoid	13	54.584	51.391	9.6981	5.728	8.5203	0	0	2	61.538	7.6923	100	
+TEAD targets	CCN1	False	True		GSE327166	Epithelioid	40	54.584	51.391	9.6981	5.728	8.2724	0	0	2	80	7.5	100	
+TEAD targets	CCN1	False	True		GSE327166	Biphasic	23	54.584	51.391	9.6981	5.728	8.5507	8.6957	8.6957	2	82.609	13.043	100	
+TEAD targets	CCN1	False	True		GSE327166	Sarcomatoid	16	54.584	51.391	9.6981	5.728	8.3743	0	0	2	81.25	6.25	93.75	
+TEAD targets	CCN1	False	True		TCGA pan-cancer	all	3041	54.584	51.391	9.6981	5.728	5.1714	62.644	62.512	2	99.277	82.28	100	
+TEAD targets	CCN2	False	True		TCGA	all	87	90.478	63.948	41.618	6.4518	6.3271	51.724	42.529	4	90.805	58.621	100	
+TEAD targets	CCN2	False	True		MESOMICS	all	109	90.478	63.948	41.618	6.4518	7.8957	16.514	10.092	4	63.303	21.009	94.633	
+TEAD targets	CCN2	False	True		GSE327166	all	79	90.478	63.948	41.618	6.4518	7.0141	22.785	16.456	4	87.342	36.646	98.734	
+TEAD targets	CCN2	False	True		TCGA	Epithelioid	57	90.478	63.948	41.618	6.4518	6.1127	57.895	45.614	4	96.491	68.421	100	
+TEAD targets	CCN2	False	True		TCGA	Biphasic	23	90.478	63.948	41.618	6.4518	7.5028	34.783	30.435	4	78.261	34.783	100	
+TEAD targets	CCN2	False	True		TCGA	Sarcomatoid	2	90.478	63.948	41.618	6.4518	8.3229	0	0	4	50	0	100	
+TEAD targets	CCN2	False	True		MESOMICS	Epithelioid	71	90.478	63.948	41.618	6.4518	7.4971	19.718	11.268	4	73.239	25.211	95.845	
+TEAD targets	CCN2	False	True		MESOMICS	Biphasic	25	90.478	63.948	41.618	6.4518	8.6607	8	8	4	52	12	100	
+TEAD targets	CCN2	False	True		MESOMICS	Sarcomatoid	13	90.478	63.948	41.618	6.4518	9.3127	15.385	7.6923	4	30.769	15.385	77.692	
+TEAD targets	CCN2	False	True		GSE327166	Epithelioid	40	90.478	63.948	41.618	6.4518	6.6804	22.5	17.5	4	90	44.875	100	
+TEAD targets	CCN2	False	True		GSE327166	Biphasic	23	90.478	63.948	41.618	6.4518	7.0141	30.435	17.391	4	86.957	39.13	100	
+TEAD targets	CCN2	False	True		GSE327166	Sarcomatoid	16	90.478	63.948	41.618	6.4518	7.5493	12.5	12.5	4	81.25	12.5	93.75	
+TEAD targets	CCN2	False	True		TCGA pan-cancer	all	3041	90.478	63.948	41.618	6.4518	5.5665	70.503	61.131	4	97.139	73.846	99.934	
+TEAD targets	ANKRD1	False	True		TCGA	all	87	135.01	137.33	3.056	7.0266	-0.2886	96.552	96.552	68	96.552	93.103	100	
+TEAD targets	ANKRD1	False	True		MESOMICS	all	109	135.01	137.33	3.056	7.0266	0.9426	97.248	97.248	68	94.495	87.156	100	
+TEAD targets	ANKRD1	False	True		GSE327166	all	79	135.01	137.33	3.056	7.0266	-0.38096	98.734	100	68	98.734	96.203	100	
+TEAD targets	ANKRD1	False	True		TCGA	Epithelioid	57	135.01	137.33	3.056	7.0266	-0.61378	100	100	68	100	96.491	100	
+TEAD targets	ANKRD1	False	True		TCGA	Biphasic	23	135.01	137.33	3.056	7.0266	0.10974	91.304	91.304	68	91.304	86.957	100	
+TEAD targets	ANKRD1	False	True		TCGA	Sarcomatoid	2	135.01	137.33	3.056	7.0266	6.6122	50	50	68	50	50	100	
+TEAD targets	ANKRD1	False	True		MESOMICS	Epithelioid	71	135.01	137.33	3.056	7.0266	-0.14514	100	100	68	98.592	94.366	100	
+TEAD targets	ANKRD1	False	True		MESOMICS	Biphasic	25	135.01	137.33	3.056	7.0266	2.2636	100	100	68	92	84	100	
+TEAD targets	ANKRD1	False	True		MESOMICS	Sarcomatoid	13	135.01	137.33	3.056	7.0266	4.4502	76.923	76.923	68	76.923	53.846	100	
+TEAD targets	ANKRD1	False	True		GSE327166	Epithelioid	40	135.01	137.33	3.056	7.0266	-1.3388	100	100	68	100	97.5	100	
+TEAD targets	ANKRD1	False	True		GSE327166	Biphasic	23	135.01	137.33	3.056	7.0266	2.1984	100	100	68	100	100	100	
+TEAD targets	ANKRD1	False	True		GSE327166	Sarcomatoid	16	135.01	137.33	3.056	7.0266	2.704	93.75	100	68	93.75	87.5	100	
+TEAD targets	ANKRD1	False	True		TCGA pan-cancer	all	3041	135.01	137.33	3.056	7.0266	-0.55002	99.737	99.77	68	99.408	98.454	99.967	
+TEAD targets	AMOTL2	False	True		TCGA	all	87	59.473	69.149	10.314	5.8506	5.9601	43.678	57.471	9	85.057	26.264	100	
+TEAD targets	AMOTL2	False	True		MESOMICS	all	109	59.473	69.149	10.314	5.8506	6.2373	25.688	41.284	9	81.651	16.468	99.083	
+TEAD targets	AMOTL2	False	True		GSE327166	all	79	59.473	69.149	10.314	5.8506	5.8883	49.367	64.557	9	94.937	22.722	100	
+TEAD targets	AMOTL2	False	True		TCGA	Epithelioid	57	59.473	69.149	10.314	5.8506	6.0784	38.596	52.632	9	84.211	20.877	100	
+TEAD targets	AMOTL2	False	True		TCGA	Biphasic	23	59.473	69.149	10.314	5.8506	5.8823	47.826	65.217	9	82.609	30.435	100	
+TEAD targets	AMOTL2	False	True		TCGA	Sarcomatoid	2	59.473	69.149	10.314	5.8506	5.5606	50	50	9	100	50	100	
+TEAD targets	AMOTL2	False	True		MESOMICS	Epithelioid	71	59.473	69.149	10.314	5.8506	6.3609	22.535	38.028	9	83.099	12.606	98.592	
+TEAD targets	AMOTL2	False	True		MESOMICS	Biphasic	25	59.473	69.149	10.314	5.8506	6.1888	28	48	9	84	20	100	
+TEAD targets	AMOTL2	False	True		MESOMICS	Sarcomatoid	13	59.473	69.149	10.314	5.8506	6.1998	38.462	46.154	9	69.231	30.769	100	
+TEAD targets	AMOTL2	False	True		GSE327166	Epithelioid	40	59.473	69.149	10.314	5.8506	6.233	32.5	42.5	9	92.5	12.5	100	
+TEAD targets	AMOTL2	False	True		GSE327166	Biphasic	23	59.473	69.149	10.314	5.8506	5.7348	69.565	95.652	9	100	26.087	100	
+TEAD targets	AMOTL2	False	True		GSE327166	Sarcomatoid	16	59.473	69.149	10.314	5.8506	5.6719	62.5	75	9	93.75	43.438	100	
+TEAD targets	AMOTL2	False	True		TCGA pan-cancer	all	3041	59.473	69.149	10.314	5.8506	3.9644	94.969	97.139	9	99.375	89.883	99.969	
+TEAD targets	AXL	True	False	on panel; capture-shifted	TCGA	all	87	452.63	564.97	43.162	5.7864	4.2613	86.207	91.954	4	100	92.874	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	MESOMICS	all	109	452.63	564.97	43.162	5.7864	5.2324	70.642	73.394	4	99.083	76.835	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	GSE327166	all	79	452.63	564.97	43.162	5.7864	4.3894	88.608	91.139	4	100	91.076	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	TCGA	Epithelioid	57	452.63	564.97	43.162	5.7864	3.8996	92.982	96.491	4	100	98.07	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	TCGA	Biphasic	23	452.63	564.97	43.162	5.7864	4.8595	73.913	86.957	4	100	86.522	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	TCGA	Sarcomatoid	2	452.63	564.97	43.162	5.7864	6.3403	50	50	4	100	50	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	MESOMICS	Epithelioid	71	452.63	564.97	43.162	5.7864	4.8324	83.099	83.099	4	100	85.775	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	MESOMICS	Biphasic	25	452.63	564.97	43.162	5.7864	5.5779	64	72	4	100	75.8	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	MESOMICS	Sarcomatoid	13	452.63	564.97	43.162	5.7864	7.0255	15.385	23.077	4	92.308	30	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	GSE327166	Epithelioid	40	452.63	564.97	43.162	5.7864	4.0833	100	100	4	100	100	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	GSE327166	Biphasic	23	452.63	564.97	43.162	5.7864	4.5229	78.261	82.609	4	100	82.391	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	GSE327166	Sarcomatoid	16	452.63	564.97	43.162	5.7864	4.9758	75	81.25	4	100	81.25	100	
+TEAD targets	AXL	True	False	on panel; capture-shifted	TCGA pan-cancer	all	3041	452.63	564.97	43.162	5.7864	3.1513	97.336	98.093	4	100	98.451	100	
+TEAD targets	MYOF	False	False	capture-shifted	TCGA	all	87	259.94	313.99	86.681	7.9692	5.9288	100	100	66	100	29.655	100	
+TEAD targets	MYOF	False	False	capture-shifted	MESOMICS	all	109	259.94	313.99	86.681	7.9692	5.6716	100	100	66	100	27.339	100	
+TEAD targets	MYOF	False	False	capture-shifted	GSE327166	all	79	259.94	313.99	86.681	7.9692	6.4514	100	100	66	100	4.8734	100	
+TEAD targets	MYOF	False	False	capture-shifted	TCGA	Epithelioid	57	259.94	313.99	86.681	7.9692	5.9484	100	100	66	100	27.719	100	
+TEAD targets	MYOF	False	False	capture-shifted	TCGA	Biphasic	23	259.94	313.99	86.681	7.9692	5.7309	100	100	66	100	39.13	100	
+TEAD targets	MYOF	False	False	capture-shifted	TCGA	Sarcomatoid	2	259.94	313.99	86.681	7.9692	6.3647	100	100	66	100	0	100	
+TEAD targets	MYOF	False	False	capture-shifted	MESOMICS	Epithelioid	71	259.94	313.99	86.681	7.9692	5.6642	100	100	66	100	32.113	100	
+TEAD targets	MYOF	False	False	capture-shifted	MESOMICS	Biphasic	25	259.94	313.99	86.681	7.9692	5.6665	100	100	66	100	16	100	
+TEAD targets	MYOF	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	259.94	313.99	86.681	7.9692	6.04	100	100	66	100	23.077	100	
+TEAD targets	MYOF	False	False	capture-shifted	GSE327166	Epithelioid	40	259.94	313.99	86.681	7.9692	6.5161	100	100	66	100	4.75	100	
+TEAD targets	MYOF	False	False	capture-shifted	GSE327166	Biphasic	23	259.94	313.99	86.681	7.9692	6.4271	100	100	66	100	0	100	
+TEAD targets	MYOF	False	False	capture-shifted	GSE327166	Sarcomatoid	16	259.94	313.99	86.681	7.9692	6.2974	100	100	66	100	12.188	100	
+TEAD targets	MYOF	False	False	capture-shifted	TCGA pan-cancer	all	3041	259.94	313.99	86.681	7.9692	4.4854	99.934	100	66	99.934	70.148	100	
+MTAP / 9p21	MTAP	True	False	on panel	TCGA	all	87	5.5143	4.8775	67.033	-0.449	2.948	1.1494	0	26	3.4483	0	17.299	2
+MTAP / 9p21	MTAP	True	False	on panel	MESOMICS	all	109	5.5143	4.8775	67.033	-0.449	2.1339	0	0	26	8.2569	0	27.661	2
+MTAP / 9p21	MTAP	True	False	on panel	GSE327166	all	79	5.5143	4.8775	67.033	-0.449	3.0668	0	0	26	2.5316	0	10.127	2
+MTAP / 9p21	MTAP	True	False	on panel	TCGA	Epithelioid	57	5.5143	4.8775	67.033	-0.449	3.199	1.7544	0	26	1.7544	0	15.789	2
+MTAP / 9p21	MTAP	True	False	on panel	TCGA	Biphasic	23	5.5143	4.8775	67.033	-0.449	1.7646	0	0	26	8.6957	0	26.304	2
+MTAP / 9p21	MTAP	True	False	on panel	TCGA	Sarcomatoid	2	5.5143	4.8775	67.033	-0.449	2.0533	0	0	26	0	0	0	2
+MTAP / 9p21	MTAP	True	False	on panel	MESOMICS	Epithelioid	71	5.5143	4.8775	67.033	-0.449	2.2722	0	0	26	8.4507	0	25.423	2
+MTAP / 9p21	MTAP	True	False	on panel	MESOMICS	Biphasic	25	5.5143	4.8775	67.033	-0.449	1.4772	0	0	26	8	0	28.4	2
+MTAP / 9p21	MTAP	True	False	on panel	MESOMICS	Sarcomatoid	13	5.5143	4.8775	67.033	-0.449	1.4848	0	0	26	7.6923	0	38.462	2
+MTAP / 9p21	MTAP	True	False	on panel	GSE327166	Epithelioid	40	5.5143	4.8775	67.033	-0.449	3.271	0	0	26	0	0	0	2
+MTAP / 9p21	MTAP	True	False	on panel	GSE327166	Biphasic	23	5.5143	4.8775	67.033	-0.449	2.967	0	0	26	4.3478	0	13.043	2
+MTAP / 9p21	MTAP	True	False	on panel	GSE327166	Sarcomatoid	16	5.5143	4.8775	67.033	-0.449	2.3304	0	0	26	6.25	0	31.25	2
+MTAP / 9p21	MTAP	True	False	on panel	TCGA pan-cancer	all	3041	5.5143	4.8775	67.033	-0.449	3.5848	0.16442	0.032884	26	1.0852	0	3.8047	2
+MTAP / 9p21	CDKN2A	True	False	on panel	TCGA	all	87	22.574	29.052	386.98	1.4908	2.6836	32.184	37.931	75	0	0	56.322	5
+MTAP / 9p21	CDKN2A	True	False	on panel	MESOMICS	all	109	22.574	29.052	386.98	1.4908	1.8465	44.954	48.624	75	1.8349	0	64.266	5
+MTAP / 9p21	CDKN2A	True	False	on panel	GSE327166	all	79	22.574	29.052	386.98	1.4908	1.5437	49.367	54.43	75	3.7975	0	75.949	5
+MTAP / 9p21	CDKN2A	True	False	on panel	TCGA	Epithelioid	57	22.574	29.052	386.98	1.4908	2.7198	33.333	38.596	75	0	0	54.386	5
+MTAP / 9p21	CDKN2A	True	False	on panel	TCGA	Biphasic	23	22.574	29.052	386.98	1.4908	2.7404	30.435	34.783	75	0	0	52.174	5
+MTAP / 9p21	CDKN2A	True	False	on panel	TCGA	Sarcomatoid	2	22.574	29.052	386.98	1.4908	1.7183	50	50	75	0	0	100	5
+MTAP / 9p21	CDKN2A	True	False	on panel	MESOMICS	Epithelioid	71	22.574	29.052	386.98	1.4908	2.5623	36.62	39.437	75	0	0	57.817	5
+MTAP / 9p21	CDKN2A	True	False	on panel	MESOMICS	Biphasic	25	22.574	29.052	386.98	1.4908	1.2891	56	60	75	4	0	72	5
+MTAP / 9p21	CDKN2A	True	False	on panel	MESOMICS	Sarcomatoid	13	22.574	29.052	386.98	1.4908	0.81948	69.231	76.923	75	7.6923	0	84.615	5
+MTAP / 9p21	CDKN2A	True	False	on panel	GSE327166	Epithelioid	40	22.574	29.052	386.98	1.4908	1.9924	40	45	75	0	0	70	5
+MTAP / 9p21	CDKN2A	True	False	on panel	GSE327166	Biphasic	23	22.574	29.052	386.98	1.4908	1.1567	60.87	60.87	75	8.6957	0	86.957	5
+MTAP / 9p21	CDKN2A	True	False	on panel	GSE327166	Sarcomatoid	16	22.574	29.052	386.98	1.4908	1.3589	56.25	68.75	75	6.25	0	75	5
+MTAP / 9p21	CDKN2A	True	False	on panel	TCGA pan-cancer	all	3041	22.574	29.052	386.98	1.4908	3.4949	19.5	23.38	75	0.36172	0	41.623	5
+MTAP / 9p21	CDKN2B	True	False	on panel	TCGA	all	87	2.4203	2.3917	33.434	-1.4913	1.9088	0	0	10	14.943	0	47.126	
+MTAP / 9p21	CDKN2B	True	False	on panel	MESOMICS	all	109	2.4203	2.3917	33.434	-1.4913	3.2922	0	0	10	6.422	0	27.569	
+MTAP / 9p21	CDKN2B	True	False	on panel	GSE327166	all	79	2.4203	2.3917	33.434	-1.4913	1.7023	2.5316	2.5316	10	20.253	1.2025	51.962	
+MTAP / 9p21	CDKN2B	True	False	on panel	TCGA	Epithelioid	57	2.4203	2.3917	33.434	-1.4913	2.3211	0	0	10	12.281	0	43.86	
+MTAP / 9p21	CDKN2B	True	False	on panel	TCGA	Biphasic	23	2.4203	2.3917	33.434	-1.4913	1.2536	0	0	10	21.739	0	52.174	
+MTAP / 9p21	CDKN2B	True	False	on panel	TCGA	Sarcomatoid	2	2.4203	2.3917	33.434	-1.4913	1.1362	0	0	10	50	0	50	
+MTAP / 9p21	CDKN2B	True	False	on panel	MESOMICS	Epithelioid	71	2.4203	2.3917	33.434	-1.4913	3.2949	0	0	10	4.2254	0	21.197	
+MTAP / 9p21	CDKN2B	True	False	on panel	MESOMICS	Biphasic	25	2.4203	2.3917	33.434	-1.4913	3.5327	0	0	10	12	0	32	
+MTAP / 9p21	CDKN2B	True	False	on panel	MESOMICS	Sarcomatoid	13	2.4203	2.3917	33.434	-1.4913	1.3845	0	0	10	7.6923	0	53.846	
+MTAP / 9p21	CDKN2B	True	False	on panel	GSE327166	Epithelioid	40	2.4203	2.3917	33.434	-1.4913	2.1073	0	0	10	12.5	0	42.625	
+MTAP / 9p21	CDKN2B	True	False	on panel	GSE327166	Biphasic	23	2.4203	2.3917	33.434	-1.4913	1.3949	0	0	10	26.087	0	56.522	
+MTAP / 9p21	CDKN2B	True	False	on panel	GSE327166	Sarcomatoid	16	2.4203	2.3917	33.434	-1.4913	0.65975	12.5	12.5	10	31.25	5.9375	68.75	
+MTAP / 9p21	CDKN2B	True	False	on panel	TCGA pan-cancer	all	3041	2.4203	2.3917	33.434	-1.4913	2.211	0.32884	0.1973	10	9.9967	0.093719	38.81	
+PRMT5 axis	PRMT5	False	True		TCGA	all	87	116.32	91.504	34.759	6.8126	5.4277	97.701	91.954	3	100	98.851	100	
+PRMT5 axis	PRMT5	False	True		MESOMICS	all	109	116.32	91.504	34.759	6.8126	4.8422	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		GSE327166	all	79	116.32	91.504	34.759	6.8126	5.4171	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		TCGA	Epithelioid	57	116.32	91.504	34.759	6.8126	5.2827	96.491	94.737	3	100	98.246	100	
+PRMT5 axis	PRMT5	False	True		TCGA	Biphasic	23	116.32	91.504	34.759	6.8126	5.8142	100	82.609	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		TCGA	Sarcomatoid	2	116.32	91.504	34.759	6.8126	5.6155	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		MESOMICS	Epithelioid	71	116.32	91.504	34.759	6.8126	4.8825	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		MESOMICS	Biphasic	25	116.32	91.504	34.759	6.8126	4.6403	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		MESOMICS	Sarcomatoid	13	116.32	91.504	34.759	6.8126	5.0172	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		GSE327166	Epithelioid	40	116.32	91.504	34.759	6.8126	5.5085	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		GSE327166	Biphasic	23	116.32	91.504	34.759	6.8126	5.3118	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		GSE327166	Sarcomatoid	16	116.32	91.504	34.759	6.8126	5.4357	100	100	3	100	100	100	
+PRMT5 axis	PRMT5	False	True		TCGA pan-cancer	all	3041	116.32	91.504	34.759	6.8126	5.5344	97.501	94.147	3	99.441	98.15	99.806	
+PRMT5 axis	WDR77	False	True		TCGA	all	87	4.8592	3.8731	4.5228	2.3664	3.7039	0	0	0	90.805	59.713	98.851	
+PRMT5 axis	WDR77	False	True		MESOMICS	all	109	4.8592	3.8731	4.5228	2.3664	4.5135	2.7523	0.91743	0	48.624	8.211	87.294	
+PRMT5 axis	WDR77	False	True		GSE327166	all	79	4.8592	3.8731	4.5228	2.3664	3.2478	2.5316	0	0	100	96.139	100	
+PRMT5 axis	WDR77	False	True		TCGA	Epithelioid	57	4.8592	3.8731	4.5228	2.3664	3.6599	0	0	0	92.982	64.825	100	
+PRMT5 axis	WDR77	False	True		TCGA	Biphasic	23	4.8592	3.8731	4.5228	2.3664	3.7422	0	0	0	86.957	52.174	95.652	
+PRMT5 axis	WDR77	False	True		TCGA	Sarcomatoid	2	4.8592	3.8731	4.5228	2.3664	3.8585	0	0	0	100	50	100	
+PRMT5 axis	WDR77	False	True		MESOMICS	Epithelioid	71	4.8592	3.8731	4.5228	2.3664	4.5197	1.4085	1.4085	0	46.479	6.9718	88.873	
+PRMT5 axis	WDR77	False	True		MESOMICS	Biphasic	25	4.8592	3.8731	4.5228	2.3664	4.4092	4	0	0	52	8	88.2	
+PRMT5 axis	WDR77	False	True		MESOMICS	Sarcomatoid	13	4.8592	3.8731	4.5228	2.3664	4.4265	7.6923	0	0	53.846	15.385	76.923	
+PRMT5 axis	WDR77	False	True		GSE327166	Epithelioid	40	4.8592	3.8731	4.5228	2.3664	3.1529	0	0	0	100	95	100	
+PRMT5 axis	WDR77	False	True		GSE327166	Biphasic	23	4.8592	3.8731	4.5228	2.3664	3.297	4.3478	0	0	100	95.435	100	
+PRMT5 axis	WDR77	False	True		GSE327166	Sarcomatoid	16	4.8592	3.8731	4.5228	2.3664	3.3778	6.25	0	0	100	100	100	
+PRMT5 axis	WDR77	False	True		TCGA pan-cancer	all	3041	4.8592	3.8731	4.5228	2.3664	4.5186	0	0	0	46.399	18.446	79.803	
+PRMT5 axis	MAT2A	False	True		TCGA	all	87	109.8	70.361	175.27	6.7297	6.1671	93.103	51.724	68	80.46	11.264	97.701	
+PRMT5 axis	MAT2A	False	True		MESOMICS	all	109	109.8	70.361	175.27	6.7297	7.1065	21.101	4.5872	68	11.927	4.5872	87.294	
+PRMT5 axis	MAT2A	False	True		GSE327166	all	79	109.8	70.361	175.27	6.7297	7.7136	0	0	68	0	0	35.506	
+PRMT5 axis	MAT2A	False	True		TCGA	Epithelioid	57	109.8	70.361	175.27	6.7297	6.1752	91.228	49.123	68	80.702	10.351	96.491	
+PRMT5 axis	MAT2A	False	True		TCGA	Biphasic	23	109.8	70.361	175.27	6.7297	6.0675	95.652	65.217	68	78.261	12.826	100	
+PRMT5 axis	MAT2A	False	True		TCGA	Sarcomatoid	2	109.8	70.361	175.27	6.7297	6.4346	100	0	68	50	0	100	
+PRMT5 axis	MAT2A	False	True		MESOMICS	Epithelioid	71	109.8	70.361	175.27	6.7297	7.0634	25.352	5.6338	68	15.493	5.6338	90.282	
+PRMT5 axis	MAT2A	False	True		MESOMICS	Biphasic	25	109.8	70.361	175.27	6.7297	7.2008	12	4	68	4	4	88.2	
+PRMT5 axis	MAT2A	False	True		MESOMICS	Sarcomatoid	13	109.8	70.361	175.27	6.7297	7.1009	15.385	0	68	7.6923	0	69.231	
+PRMT5 axis	MAT2A	False	True		GSE327166	Epithelioid	40	109.8	70.361	175.27	6.7297	7.7916	0	0	68	0	0	28.75	
+PRMT5 axis	MAT2A	False	True		GSE327166	Biphasic	23	109.8	70.361	175.27	6.7297	7.7136	0	0	68	0	0	45	
+PRMT5 axis	MAT2A	False	True		GSE327166	Sarcomatoid	16	109.8	70.361	175.27	6.7297	7.6684	0	0	68	0	0	38.75	
+PRMT5 axis	MAT2A	False	True		TCGA pan-cancer	all	3041	109.8	70.361	175.27	6.7297	6.4404	68.201	32.029	68	52.844	12.095	92.34	
+PRMT5 axis	RIOK1	False	True		TCGA	all	87	44.531	36.114	39.942	5.4372	3.5581	100	100	100	80.46	14.943	95.402	
+PRMT5 axis	RIOK1	False	True		MESOMICS	all	109	44.531	36.114	39.942	5.4372	3.7905	99.083	99.083	100	52.294	0.91743	91.789	
+PRMT5 axis	RIOK1	False	True		GSE327166	all	79	44.531	36.114	39.942	5.4372	3.7637	100	100	100	54.43	2.5316	92.405	
+PRMT5 axis	RIOK1	False	True		TCGA	Epithelioid	57	44.531	36.114	39.942	5.4372	3.5697	100	100	100	82.456	10.526	94.737	
+PRMT5 axis	RIOK1	False	True		TCGA	Biphasic	23	44.531	36.114	39.942	5.4372	3.5627	100	100	100	69.565	17.391	95.652	
+PRMT5 axis	RIOK1	False	True		TCGA	Sarcomatoid	2	44.531	36.114	39.942	5.4372	3.2371	100	100	100	100	50	100	
+PRMT5 axis	RIOK1	False	True		MESOMICS	Epithelioid	71	44.531	36.114	39.942	5.4372	3.8364	100	100	100	47.887	1.4085	90.211	
+PRMT5 axis	RIOK1	False	True		MESOMICS	Biphasic	25	44.531	36.114	39.942	5.4372	3.7728	100	100	100	60	0	96	
+PRMT5 axis	RIOK1	False	True		MESOMICS	Sarcomatoid	13	44.531	36.114	39.942	5.4372	3.702	92.308	92.308	100	61.538	0	92.308	
+PRMT5 axis	RIOK1	False	True		GSE327166	Epithelioid	40	44.531	36.114	39.942	5.4372	3.7744	100	100	100	52.5	2.5	95	
+PRMT5 axis	RIOK1	False	True		GSE327166	Biphasic	23	44.531	36.114	39.942	5.4372	3.7649	100	100	100	52.174	0	86.957	
+PRMT5 axis	RIOK1	False	True		GSE327166	Sarcomatoid	16	44.531	36.114	39.942	5.4372	3.7261	100	100	100	62.5	6.25	93.75	
+PRMT5 axis	RIOK1	False	True		TCGA pan-cancer	all	3041	44.531	36.114	39.942	5.4372	3.5582	99.671	99.145	100	65.34	31.958	91.491	
+PRMT5 axis	CLNS1A	False	True		TCGA	all	87	54.866	54.385	53.605	5.7353	6.9361	1.1494	1.1494	0	34.483	10.345	90.805	
+PRMT5 axis	CLNS1A	False	True		MESOMICS	all	109	54.866	54.385	53.605	5.7353	5.3906	83.486	83.486	0	100	96.33	100	
+PRMT5 axis	CLNS1A	False	True		GSE327166	all	79	54.866	54.385	53.605	5.7353	6.0816	12.658	18.987	0	94.937	67.025	100	
+PRMT5 axis	CLNS1A	False	True		TCGA	Epithelioid	57	54.866	54.385	53.605	5.7353	7.0005	1.7544	1.7544	0	28.07	3.5088	87.719	
+PRMT5 axis	CLNS1A	False	True		TCGA	Biphasic	23	54.866	54.385	53.605	5.7353	6.7715	0	0	0	43.478	21.739	95.652	
+PRMT5 axis	CLNS1A	False	True		TCGA	Sarcomatoid	2	54.866	54.385	53.605	5.7353	6.1524	0	0	0	100	100	100	
+PRMT5 axis	CLNS1A	False	True		MESOMICS	Epithelioid	71	54.866	54.385	53.605	5.7353	5.4587	80.282	80.282	0	100	95.775	100	
+PRMT5 axis	CLNS1A	False	True		MESOMICS	Biphasic	25	54.866	54.385	53.605	5.7353	5.3281	92	92	0	100	100	100	
+PRMT5 axis	CLNS1A	False	True		MESOMICS	Sarcomatoid	13	54.866	54.385	53.605	5.7353	5.2135	84.615	84.615	0	100	92.308	100	
+PRMT5 axis	CLNS1A	False	True		GSE327166	Epithelioid	40	54.866	54.385	53.605	5.7353	6.2857	7.5	10	0	90	55	100	
+PRMT5 axis	CLNS1A	False	True		GSE327166	Biphasic	23	54.866	54.385	53.605	5.7353	6.0224	13.043	26.087	0	100	73.913	100	
+PRMT5 axis	CLNS1A	False	True		GSE327166	Sarcomatoid	16	54.866	54.385	53.605	5.7353	5.8628	25	31.25	0	100	87.188	100	
+PRMT5 axis	CLNS1A	False	True		TCGA pan-cancer	all	3041	54.866	54.385	53.605	5.7353	6.58	6.1493	7.4975	0	62.315	32.805	91.721	
+CDK4/6 axis	CDK4	True	False	on panel	TCGA	all	87	1350.5	1782.3	510.88	7.3624	7.1659	67.816	83.908	3	89.655	73.506	100	
+CDK4/6 axis	CDK4	True	False	on panel	MESOMICS	all	109	1350.5	1782.3	510.88	7.3624	6.4239	93.578	98.165	3	98.165	95.367	100	
+CDK4/6 axis	CDK4	True	False	on panel	GSE327166	all	79	1350.5	1782.3	510.88	7.3624	6.3592	98.734	100	3	100	99.937	100	
+CDK4/6 axis	CDK4	True	False	on panel	TCGA	Epithelioid	57	1350.5	1782.3	510.88	7.3624	7.0298	71.93	87.719	3	91.228	77.105	100	
+CDK4/6 axis	CDK4	True	False	on panel	TCGA	Biphasic	23	1350.5	1782.3	510.88	7.3624	7.2567	65.217	78.261	3	82.609	73.913	100	
+CDK4/6 axis	CDK4	True	False	on panel	TCGA	Sarcomatoid	2	1350.5	1782.3	510.88	7.3624	7.1919	50	100	3	100	50	100	
+CDK4/6 axis	CDK4	True	False	on panel	MESOMICS	Epithelioid	71	1350.5	1782.3	510.88	7.3624	6.4178	91.549	97.183	3	97.183	92.887	100	
+CDK4/6 axis	CDK4	True	False	on panel	MESOMICS	Biphasic	25	1350.5	1782.3	510.88	7.3624	6.3977	96	100	3	100	100	100	
+CDK4/6 axis	CDK4	True	False	on panel	MESOMICS	Sarcomatoid	13	1350.5	1782.3	510.88	7.3624	6.6166	100	100	3	100	100	100	
+CDK4/6 axis	CDK4	True	False	on panel	GSE327166	Epithelioid	40	1350.5	1782.3	510.88	7.3624	6.3538	97.5	100	3	100	99.875	100	
+CDK4/6 axis	CDK4	True	False	on panel	GSE327166	Biphasic	23	1350.5	1782.3	510.88	7.3624	6.4872	100	100	3	100	100	100	
+CDK4/6 axis	CDK4	True	False	on panel	GSE327166	Sarcomatoid	16	1350.5	1782.3	510.88	7.3624	6.2477	100	100	3	100	100	100	
+CDK4/6 axis	CDK4	True	False	on panel	TCGA pan-cancer	all	3041	1350.5	1782.3	510.88	7.3624	6.8535	74.087	84.545	3	90.135	78.283	97.208	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	TCGA	all	87	266.13	150.61	38.621	5.0213	3.2119	98.851	86.207	7	100	98.851	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	MESOMICS	all	109	266.13	150.61	38.621	5.0213	3.9682	89.908	59.633	7	100	87.018	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	GSE327166	all	79	266.13	150.61	38.621	5.0213	4.2236	92.405	45.57	7	98.734	89.81	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	TCGA	Epithelioid	57	266.13	150.61	38.621	5.0213	3.098	100	87.719	7	100	100	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	TCGA	Biphasic	23	266.13	150.61	38.621	5.0213	3.2373	95.652	78.261	7	100	95.652	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	TCGA	Sarcomatoid	2	266.13	150.61	38.621	5.0213	3.5379	100	100	7	100	100	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	MESOMICS	Epithelioid	71	266.13	150.61	38.621	5.0213	3.7198	92.958	71.831	7	100	90.07	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	MESOMICS	Biphasic	25	266.13	150.61	38.621	5.0213	4.2042	80	40	7	100	79.8	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	MESOMICS	Sarcomatoid	13	266.13	150.61	38.621	5.0213	4.5402	92.308	30.769	7	100	84.231	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	GSE327166	Epithelioid	40	266.13	150.61	38.621	5.0213	4.1621	95	50	7	100	92.5	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	GSE327166	Biphasic	23	266.13	150.61	38.621	5.0213	4.0904	100	52.174	7	100	95.652	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	GSE327166	Sarcomatoid	16	266.13	150.61	38.621	5.0213	4.4576	75	25	7	93.75	74.688	100	
+CDK4/6 axis	CDK6	True	False	on panel; capture-shifted	TCGA pan-cancer	all	3041	266.13	150.61	38.621	5.0213	2.4454	96.021	90.727	7	97.567	95.788	99.512	
+CDK4/6 axis	CCND1	True	False	on panel	TCGA	all	87	14181	18580	4218.6	10.754	5.8088	100	100	100	100	90.805	100	99
+CDK4/6 axis	CCND1	True	False	on panel	MESOMICS	all	109	14181	18580	4218.6	10.754	6.4359	100	100	100	93.578	64.954	98.211	99
+CDK4/6 axis	CCND1	True	False	on panel	GSE327166	all	79	14181	18580	4218.6	10.754	6.0281	100	100	100	98.734	82.152	100	99
+CDK4/6 axis	CCND1	True	False	on panel	TCGA	Epithelioid	57	14181	18580	4218.6	10.754	5.8088	100	100	100	100	85.965	100	99
+CDK4/6 axis	CCND1	True	False	on panel	TCGA	Biphasic	23	14181	18580	4218.6	10.754	5.821	100	100	100	100	100	100	99
+CDK4/6 axis	CCND1	True	False	on panel	TCGA	Sarcomatoid	2	14181	18580	4218.6	10.754	5.9614	100	100	100	100	100	100	99
+CDK4/6 axis	CCND1	True	False	on panel	MESOMICS	Epithelioid	71	14181	18580	4218.6	10.754	6.1773	100	100	100	94.366	77.254	98.662	99
+CDK4/6 axis	CCND1	True	False	on panel	MESOMICS	Biphasic	25	14181	18580	4218.6	10.754	7.1988	100	100	100	92	39.8	100	99
+CDK4/6 axis	CCND1	True	False	on panel	MESOMICS	Sarcomatoid	13	14181	18580	4218.6	10.754	7.0235	100	100	100	92.308	46.154	92.308	99
+CDK4/6 axis	CCND1	True	False	on panel	GSE327166	Epithelioid	40	14181	18580	4218.6	10.754	5.8086	100	100	100	100	85	100	99
+CDK4/6 axis	CCND1	True	False	on panel	GSE327166	Biphasic	23	14181	18580	4218.6	10.754	6.4335	100	100	100	100	86.522	100	99
+CDK4/6 axis	CCND1	True	False	on panel	GSE327166	Sarcomatoid	16	14181	18580	4218.6	10.754	6.1914	100	100	100	93.75	68.75	100	99
+CDK4/6 axis	CCND1	True	False	on panel	TCGA pan-cancer	all	3041	14181	18580	4218.6	10.754	5.7427	99.967	100	100	94.18	81.107	99.508	99
+CDK4/6 axis	CCND2	True	False	on panel	TCGA	all	87	188.32	321.93	174.82	4.5235	4.0837	56.322	81.609	84	47.126	12.644	81.724	
+CDK4/6 axis	CCND2	True	False	on panel	MESOMICS	all	109	188.32	321.93	174.82	4.5235	4.7571	40.367	65.138	84	26.606	3.6697	65.367	
+CDK4/6 axis	CCND2	True	False	on panel	GSE327166	all	79	188.32	321.93	174.82	4.5235	4.8896	35.443	60.759	84	21.519	2.5316	57.342	
+CDK4/6 axis	CCND2	True	False	on panel	TCGA	Epithelioid	57	188.32	321.93	174.82	4.5235	4.3108	52.632	80.702	84	42.105	8.7719	80.789	
+CDK4/6 axis	CCND2	True	False	on panel	TCGA	Biphasic	23	188.32	321.93	174.82	4.5235	3.4404	69.565	82.609	84	60.87	21.739	82.826	
+CDK4/6 axis	CCND2	True	False	on panel	TCGA	Sarcomatoid	2	188.32	321.93	174.82	4.5235	3.3697	50	100	84	50	50	100	
+CDK4/6 axis	CCND2	True	False	on panel	MESOMICS	Epithelioid	71	188.32	321.93	174.82	4.5235	4.962	32.394	57.746	84	22.535	1.4085	57.958	
+CDK4/6 axis	CCND2	True	False	on panel	MESOMICS	Biphasic	25	188.32	321.93	174.82	4.5235	4.6277	40	72	84	20	4	72.2	
+CDK4/6 axis	CCND2	True	False	on panel	MESOMICS	Sarcomatoid	13	188.32	321.93	174.82	4.5235	3.7095	84.615	92.308	84	61.538	15.385	92.692	
+CDK4/6 axis	CCND2	True	False	on panel	GSE327166	Epithelioid	40	188.32	321.93	174.82	4.5235	5.303	25	42.5	84	10	0	40.5	
+CDK4/6 axis	CCND2	True	False	on panel	GSE327166	Biphasic	23	188.32	321.93	174.82	4.5235	4.7186	43.478	82.609	84	30.435	8.6957	74.348	
+CDK4/6 axis	CCND2	True	False	on panel	GSE327166	Sarcomatoid	16	188.32	321.93	174.82	4.5235	4.3645	50	75	84	37.5	0	75	
+CDK4/6 axis	CCND2	True	False	on panel	TCGA pan-cancer	all	3041	188.32	321.93	174.82	4.5235	3.6063	64.617	75.666	84	54.817	27.879	74.706	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	TCGA	all	87	382.07	337.62	298.79	5.5422	5.8562	33.333	21.839	1	88.506	51.667	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	MESOMICS	all	109	382.07	337.62	298.79	5.5422	5.1628	70.642	54.128	1	96.33	83.349	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	GSE327166	all	79	382.07	337.62	298.79	5.5422	5.3321	63.291	49.367	1	97.468	84.62	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	TCGA	Epithelioid	57	382.07	337.62	298.79	5.5422	5.9657	29.825	21.053	1	85.965	45.526	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	TCGA	Biphasic	23	382.07	337.62	298.79	5.5422	5.7211	39.13	21.739	1	91.304	60.87	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	TCGA	Sarcomatoid	2	382.07	337.62	298.79	5.5422	5.6738	50	50	1	100	50	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	MESOMICS	Epithelioid	71	382.07	337.62	298.79	5.5422	5.2907	66.197	49.296	1	94.366	78.732	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	MESOMICS	Biphasic	25	382.07	337.62	298.79	5.5422	5.0651	84	76	1	100	95.8	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	MESOMICS	Sarcomatoid	13	382.07	337.62	298.79	5.5422	5.3604	69.231	38.462	1	100	84.615	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	GSE327166	Epithelioid	40	382.07	337.62	298.79	5.5422	5.3611	57.5	47.5	1	95	79.75	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	GSE327166	Biphasic	23	382.07	337.62	298.79	5.5422	5.4379	65.217	43.478	1	100	95.435	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	GSE327166	Sarcomatoid	16	382.07	337.62	298.79	5.5422	5.0193	75	62.5	1	100	81.25	100	
+CDK4/6 axis	CCND3	True	False	on panel; capture-shifted	TCGA pan-cancer	all	3041	382.07	337.62	298.79	5.5422	5.5451	49.852	38.408	1	85.827	63.971	95.288	
+CDK4/6 axis	CCNE1	True	False	on panel	TCGA	all	87	14.363	15.4	15.849	0.85629	1.7373	18.391	18.391	5	62.069	20.575	93.161	10
+CDK4/6 axis	CCNE1	True	False	on panel	MESOMICS	all	109	14.363	15.4	15.849	0.85629	1.6641	11.009	11.009	5	66.972	13.624	93.624	10
+CDK4/6 axis	CCNE1	True	False	on panel	GSE327166	all	79	14.363	15.4	15.849	0.85629	1.031	40.506	40.506	5	88.608	45.253	100	10
+CDK4/6 axis	CCNE1	True	False	on panel	TCGA	Epithelioid	57	14.363	15.4	15.849	0.85629	1.6558	24.561	24.561	5	70.175	27.895	94.825	10
+CDK4/6 axis	CCNE1	True	False	on panel	TCGA	Biphasic	23	14.363	15.4	15.849	0.85629	2.1791	4.3478	4.3478	5	43.478	4.3478	91.304	10
+CDK4/6 axis	CCNE1	True	False	on panel	TCGA	Sarcomatoid	2	14.363	15.4	15.849	0.85629	2.6408	0	0	5	0	0	100	10
+CDK4/6 axis	CCNE1	True	False	on panel	MESOMICS	Epithelioid	71	14.363	15.4	15.849	0.85629	1.6046	15.493	15.493	5	71.831	18.169	92.958	10
+CDK4/6 axis	CCNE1	True	False	on panel	MESOMICS	Biphasic	25	14.363	15.4	15.849	0.85629	1.8587	4	4	5	64	4	96.2	10
+CDK4/6 axis	CCNE1	True	False	on panel	MESOMICS	Sarcomatoid	13	14.363	15.4	15.849	0.85629	2.114	0	0	5	46.154	7.3077	92.308	10
+CDK4/6 axis	CCNE1	True	False	on panel	GSE327166	Epithelioid	40	14.363	15.4	15.849	0.85629	0.6532	62.5	62.5	5	100	67.125	100	10
+CDK4/6 axis	CCNE1	True	False	on panel	GSE327166	Biphasic	23	14.363	15.4	15.849	0.85629	1.4395	21.739	21.739	5	86.957	25.87	100	10
+CDK4/6 axis	CCNE1	True	False	on panel	GSE327166	Sarcomatoid	16	14.363	15.4	15.849	0.85629	1.5168	12.5	12.5	5	62.5	18.438	100	10
+CDK4/6 axis	CCNE1	True	False	on panel	TCGA pan-cancer	all	3041	14.363	15.4	15.849	0.85629	2.5739	8.9444	9.076	5	36.666	9.8471	67.325	10
+CDK4/6 axis	RB1	True	False	on panel	TCGA	all	87	459.74	196.05	988.4	5.8088	3.9674	100	85.057	100	12.644	1.1494	39.138	12
+CDK4/6 axis	RB1	True	False	on panel	MESOMICS	all	109	459.74	196.05	988.4	5.8088	4.0571	100	81.651	100	12.844	0.87156	30.321	12
+CDK4/6 axis	RB1	True	False	on panel	GSE327166	all	79	459.74	196.05	988.4	5.8088	4.8454	96.203	36.709	100	2.5316	0	12.658	12
+CDK4/6 axis	RB1	True	False	on panel	TCGA	Epithelioid	57	459.74	196.05	988.4	5.8088	3.945	100	89.474	100	12.281	0	40.439	12
+CDK4/6 axis	RB1	True	False	on panel	TCGA	Biphasic	23	459.74	196.05	988.4	5.8088	3.9792	100	78.261	100	17.391	4.3478	39.13	12
+CDK4/6 axis	RB1	True	False	on panel	TCGA	Sarcomatoid	2	459.74	196.05	988.4	5.8088	4.3733	100	50	100	0	0	0	12
+CDK4/6 axis	RB1	True	False	on panel	MESOMICS	Epithelioid	71	459.74	196.05	988.4	5.8088	4.0364	100	78.873	100	11.268	0	29.648	12
+CDK4/6 axis	RB1	True	False	on panel	MESOMICS	Biphasic	25	459.74	196.05	988.4	5.8088	4.0783	100	84	100	12	3.8	32	12
+CDK4/6 axis	RB1	True	False	on panel	MESOMICS	Sarcomatoid	13	459.74	196.05	988.4	5.8088	4.1911	100	92.308	100	23.077	0	30.769	12
+CDK4/6 axis	RB1	True	False	on panel	GSE327166	Epithelioid	40	459.74	196.05	988.4	5.8088	4.9287	95	35	100	2.5	0	12.5	12
+CDK4/6 axis	RB1	True	False	on panel	GSE327166	Biphasic	23	459.74	196.05	988.4	5.8088	4.9732	100	43.478	100	4.3478	0	17.391	12
+CDK4/6 axis	RB1	True	False	on panel	GSE327166	Sarcomatoid	16	459.74	196.05	988.4	5.8088	4.7804	93.75	31.25	100	0	0	6.25	12
+CDK4/6 axis	RB1	True	False	on panel	TCGA pan-cancer	all	3041	459.74	196.05	988.4	5.8088	4.0186	99.441	76.192	100	16.541	4.7994	36.353	12
+CDK4/6 axis	E2F1	False	True		TCGA	all	87	3.3296	3.4979	3.129	1.8816	3.0728	4.5977	6.8966	19	25.287	1.1494	92.069	
+CDK4/6 axis	E2F1	False	True		MESOMICS	all	109	3.3296	3.4979	3.129	1.8816	3.769	0	0	19	10.092	0	70.78	
+CDK4/6 axis	E2F1	False	True		GSE327166	all	79	3.3296	3.4979	3.129	1.8816	2.2993	29.114	36.709	19	69.62	10.127	98.734	
+CDK4/6 axis	E2F1	False	True		TCGA	Epithelioid	57	3.3296	3.4979	3.129	1.8816	2.9521	7.0175	8.7719	19	29.825	1.7544	94.825	
+CDK4/6 axis	E2F1	False	True		TCGA	Biphasic	23	3.3296	3.4979	3.129	1.8816	3.2928	0	0	19	17.391	0	82.826	
+CDK4/6 axis	E2F1	False	True		TCGA	Sarcomatoid	2	3.3296	3.4979	3.129	1.8816	3.2492	0	0	19	0	0	100	
+CDK4/6 axis	E2F1	False	True		MESOMICS	Epithelioid	71	3.3296	3.4979	3.129	1.8816	3.665	0	0	19	14.085	0	71.972	
+CDK4/6 axis	E2F1	False	True		MESOMICS	Biphasic	25	3.3296	3.4979	3.129	1.8816	3.8329	0	0	19	0	0	76	
+CDK4/6 axis	E2F1	False	True		MESOMICS	Sarcomatoid	13	3.3296	3.4979	3.129	1.8816	4.0726	0	0	19	7.6923	0	54.231	
+CDK4/6 axis	E2F1	False	True		GSE327166	Epithelioid	40	3.3296	3.4979	3.129	1.8816	2.1104	35	47.5	19	85	12.5	100	
+CDK4/6 axis	E2F1	False	True		GSE327166	Biphasic	23	3.3296	3.4979	3.129	1.8816	2.5012	30.435	30.435	19	65.217	13.043	95.652	
+CDK4/6 axis	E2F1	False	True		GSE327166	Sarcomatoid	16	3.3296	3.4979	3.129	1.8816	2.8121	12.5	18.75	19	37.5	0	100	
+CDK4/6 axis	E2F1	False	True		TCGA pan-cancer	all	3041	3.3296	3.4979	3.129	1.8816	3.3484	14.337	16.771	19	31.733	5.8846	78.163	
+Pemetrexed-related	TYMS	False	True		TCGA	all	87	66.296	76.337	9.866	6.0061	5.153	75.862	85.057	4	100	79.31	100	
+Pemetrexed-related	TYMS	False	True		MESOMICS	all	109	66.296	76.337	9.866	6.0061	3.4814	99.083	100	4	100	99.083	100	
+Pemetrexed-related	TYMS	False	True		GSE327166	all	79	66.296	76.337	9.866	6.0061	4.5562	98.734	100	4	100	98.734	100	
+Pemetrexed-related	TYMS	False	True		TCGA	Epithelioid	57	66.296	76.337	9.866	6.0061	4.8756	85.965	94.737	4	100	89.474	100	
+Pemetrexed-related	TYMS	False	True		TCGA	Biphasic	23	66.296	76.337	9.866	6.0061	5.6586	56.522	65.217	4	100	56.522	100	
+Pemetrexed-related	TYMS	False	True		TCGA	Sarcomatoid	2	66.296	76.337	9.866	6.0061	6.4543	0	50	4	100	50	100	
+Pemetrexed-related	TYMS	False	True		MESOMICS	Epithelioid	71	66.296	76.337	9.866	6.0061	3.269	100	100	4	100	100	100	
+Pemetrexed-related	TYMS	False	True		MESOMICS	Biphasic	25	66.296	76.337	9.866	6.0061	3.8602	100	100	4	100	100	100	
+Pemetrexed-related	TYMS	False	True		MESOMICS	Sarcomatoid	13	66.296	76.337	9.866	6.0061	4.797	92.308	100	4	100	92.308	100	
+Pemetrexed-related	TYMS	False	True		GSE327166	Epithelioid	40	66.296	76.337	9.866	6.0061	4.322	100	100	4	100	100	100	
+Pemetrexed-related	TYMS	False	True		GSE327166	Biphasic	23	66.296	76.337	9.866	6.0061	4.7009	100	100	4	100	100	100	
+Pemetrexed-related	TYMS	False	True		GSE327166	Sarcomatoid	16	66.296	76.337	9.866	6.0061	4.9884	93.75	100	4	100	93.75	100	
+Pemetrexed-related	TYMS	False	True		TCGA pan-cancer	all	3041	66.296	76.337	9.866	6.0061	5.1743	74.055	81.453	4	94.739	75.462	99.771	
+Pemetrexed-related	DHFR	False	True		TCGA	all	87	10.855	8.7957	32.155	3.4497	3.6925	39.08	25.287	100	0	0	13.908	
+Pemetrexed-related	DHFR	False	True		MESOMICS	all	109	10.855	8.7957	32.155	3.4497	4.2119	16.514	12.844	100	0	0	8.3028	
+Pemetrexed-related	DHFR	False	True		GSE327166	all	79	10.855	8.7957	32.155	3.4497	3.6719	40.506	31.646	100	1.2658	0	15.633	
+Pemetrexed-related	DHFR	False	True		TCGA	Epithelioid	57	10.855	8.7957	32.155	3.4497	3.5954	45.614	31.579	100	0	0	17.719	
+Pemetrexed-related	DHFR	False	True		TCGA	Biphasic	23	10.855	8.7957	32.155	3.4497	4.0795	21.739	8.6957	100	0	0	8.6957	
+Pemetrexed-related	DHFR	False	True		TCGA	Sarcomatoid	2	10.855	8.7957	32.155	3.4497	3.8458	50	0	100	0	0	0	
+Pemetrexed-related	DHFR	False	True		MESOMICS	Epithelioid	71	10.855	8.7957	32.155	3.4497	4.049	15.493	12.676	100	0	0	5.7042	
+Pemetrexed-related	DHFR	False	True		MESOMICS	Biphasic	25	10.855	8.7957	32.155	3.4497	4.4278	12	8	100	0	0	8	
+Pemetrexed-related	DHFR	False	True		MESOMICS	Sarcomatoid	13	10.855	8.7957	32.155	3.4497	4.1412	30.769	23.077	100	0	0	23.077	
+Pemetrexed-related	DHFR	False	True		GSE327166	Epithelioid	40	10.855	8.7957	32.155	3.4497	3.8174	37.5	35	100	2.5	0	20.375	
+Pemetrexed-related	DHFR	False	True		GSE327166	Biphasic	23	10.855	8.7957	32.155	3.4497	3.7289	30.435	17.391	100	0	0	0.65217	
+Pemetrexed-related	DHFR	False	True		GSE327166	Sarcomatoid	16	10.855	8.7957	32.155	3.4497	3.3531	62.5	43.75	100	0	0	25.312	
+Pemetrexed-related	DHFR	False	True		TCGA pan-cancer	all	3041	10.855	8.7957	32.155	3.4497	3.8946	31.042	23.578	100	0.55903	0.032884	15.776	
+Pemetrexed-related	GART	False	True		TCGA	all	87	62.838	63.705	28.548	5.9294	4.7162	98.851	98.851	36	98.851	93.103	100	
+Pemetrexed-related	GART	False	True		MESOMICS	all	109	62.838	63.705	28.548	5.9294	4.114	100	100	36	100	100	100	
+Pemetrexed-related	GART	False	True		GSE327166	all	79	62.838	63.705	28.548	5.9294	5.3523	92.405	93.671	36	94.937	73.354	100	
+Pemetrexed-related	GART	False	True		TCGA	Epithelioid	57	62.838	63.705	28.548	5.9294	4.7162	100	100	36	100	92.982	100	
+Pemetrexed-related	GART	False	True		TCGA	Biphasic	23	62.838	63.705	28.548	5.9294	4.7361	95.652	95.652	36	95.652	91.304	100	
+Pemetrexed-related	GART	False	True		TCGA	Sarcomatoid	2	62.838	63.705	28.548	5.9294	4.6171	100	100	36	100	100	100	
+Pemetrexed-related	GART	False	True		MESOMICS	Epithelioid	71	62.838	63.705	28.548	5.9294	4.0805	100	100	36	100	100	100	
+Pemetrexed-related	GART	False	True		MESOMICS	Biphasic	25	62.838	63.705	28.548	5.9294	4.202	100	100	36	100	100	100	
+Pemetrexed-related	GART	False	True		MESOMICS	Sarcomatoid	13	62.838	63.705	28.548	5.9294	3.9722	100	100	36	100	100	100	
+Pemetrexed-related	GART	False	True		GSE327166	Epithelioid	40	62.838	63.705	28.548	5.9294	5.4139	95	95	36	97.5	69.875	100	
+Pemetrexed-related	GART	False	True		GSE327166	Biphasic	23	62.838	63.705	28.548	5.9294	5.3617	100	100	36	100	82.609	100	
+Pemetrexed-related	GART	False	True		GSE327166	Sarcomatoid	16	62.838	63.705	28.548	5.9294	5.1229	75	81.25	36	81.25	68.75	100	
+Pemetrexed-related	GART	False	True		TCGA pan-cancer	all	3041	62.838	63.705	28.548	5.9294	4.8184	95.166	96.383	36	97.008	85.117	99.773	
+Pemetrexed-related	FOLR1	False	True		TCGA	all	87	1.4933	2.3993	4.8856	0.93958	-0.55346	87.356	90.805	11	93.103	75.747	97.701	30
+Pemetrexed-related	FOLR1	False	True		MESOMICS	all	109	1.4933	2.3993	4.8856	0.93958	-0.82531	79.817	83.486	11	88.073	75.092	94.541	30
+Pemetrexed-related	FOLR1	False	True		GSE327166	all	79	1.4933	2.3993	4.8856	0.93958	-1.4179	91.139	93.671	11	97.468	86.013	100	30
+Pemetrexed-related	FOLR1	False	True		TCGA	Epithelioid	57	1.4933	2.3993	4.8856	0.93958	-0.61959	87.719	89.474	11	92.982	78.86	98.246	30
+Pemetrexed-related	FOLR1	False	True		TCGA	Biphasic	23	1.4933	2.3993	4.8856	0.93958	-0.54917	86.957	95.652	11	95.652	69.348	95.652	30
+Pemetrexed-related	FOLR1	False	True		TCGA	Sarcomatoid	2	1.4933	2.3993	4.8856	0.93958	1.4875	50	50	11	50	50	100	30
+Pemetrexed-related	FOLR1	False	True		MESOMICS	Epithelioid	71	1.4933	2.3993	4.8856	0.93958	-0.76932	84.507	85.915	11	91.549	78.662	95.775	30
+Pemetrexed-related	FOLR1	False	True		MESOMICS	Biphasic	25	1.4933	2.3993	4.8856	0.93958	-0.93726	72	80	11	84	68	96.2	30
+Pemetrexed-related	FOLR1	False	True		MESOMICS	Sarcomatoid	13	1.4933	2.3993	4.8856	0.93958	-0.75246	69.231	76.923	11	76.923	69.231	84.615	30
+Pemetrexed-related	FOLR1	False	True		GSE327166	Epithelioid	40	1.4933	2.3993	4.8856	0.93958	-1.4949	92.5	95	11	97.5	90	100	30
+Pemetrexed-related	FOLR1	False	True		GSE327166	Biphasic	23	1.4933	2.3993	4.8856	0.93958	-1.0364	86.957	91.304	11	95.652	73.696	100	30
+Pemetrexed-related	FOLR1	False	True		GSE327166	Sarcomatoid	16	1.4933	2.3993	4.8856	0.93958	-1.3651	93.75	93.75	11	100	93.75	100	30
+Pemetrexed-related	FOLR1	False	True		TCGA pan-cancer	all	3041	1.4933	2.3993	4.8856	0.93958	1.2793	45.906	52.91	11	63.663	35.546	81.432	30
+Pemetrexed-related	SLC19A1	False	True		TCGA	all	87	14.456	8.887	16.82	3.847	3.1306	86.207	65.517	84	39.08	1.1494	97.701	
+Pemetrexed-related	SLC19A1	False	True		MESOMICS	all	109	14.456	8.887	16.82	3.847	2.8017	85.321	69.725	84	52.294	9.1743	100	
+Pemetrexed-related	SLC19A1	False	True		GSE327166	all	79	14.456	8.887	16.82	3.847	2.6	97.468	89.873	84	70.886	5.0633	100	
+Pemetrexed-related	SLC19A1	False	True		TCGA	Epithelioid	57	14.456	8.887	16.82	3.847	2.9849	92.982	73.684	84	47.368	1.7544	96.491	
+Pemetrexed-related	SLC19A1	False	True		TCGA	Biphasic	23	14.456	8.887	16.82	3.847	3.4641	78.261	47.826	84	21.739	0	100	
+Pemetrexed-related	SLC19A1	False	True		TCGA	Sarcomatoid	2	14.456	8.887	16.82	3.847	3.1748	50	50	84	50	0	100	
+Pemetrexed-related	SLC19A1	False	True		MESOMICS	Epithelioid	71	14.456	8.887	16.82	3.847	2.697	85.915	70.423	84	57.746	8.4507	100	
+Pemetrexed-related	SLC19A1	False	True		MESOMICS	Biphasic	25	14.456	8.887	16.82	3.847	3.0106	96	76	84	44	4	100	
+Pemetrexed-related	SLC19A1	False	True		MESOMICS	Sarcomatoid	13	14.456	8.887	16.82	3.847	2.9365	61.538	53.846	84	38.462	23.077	100	
+Pemetrexed-related	SLC19A1	False	True		GSE327166	Epithelioid	40	14.456	8.887	16.82	3.847	2.5839	100	100	84	82.5	5	100	
+Pemetrexed-related	SLC19A1	False	True		GSE327166	Biphasic	23	14.456	8.887	16.82	3.847	2.6	100	82.609	84	65.217	4.3478	100	
+Pemetrexed-related	SLC19A1	False	True		GSE327166	Sarcomatoid	16	14.456	8.887	16.82	3.847	2.9398	87.5	75	84	50	6.25	100	
+Pemetrexed-related	SLC19A1	False	True		TCGA pan-cancer	all	3041	14.456	8.887	16.82	3.847	3.2763	70.7	49.392	84	34.725	7.2608	96.074	
+Pemetrexed-related	SLC46A1	False	True		TCGA	all	87	2.4208	4.546	14.753	1.4908	4.2808	0	3.4483	73	0	0	5.8621	
+Pemetrexed-related	SLC46A1	False	True		MESOMICS	all	109	2.4208	4.546	14.753	1.4908	3.6525	1.8349	3.6697	73	0	0	7.6147	
+Pemetrexed-related	SLC46A1	False	True		GSE327166	all	79	2.4208	4.546	14.753	1.4908	3.0844	0	5.0633	73	0	0	25.19	
+Pemetrexed-related	SLC46A1	False	True		TCGA	Epithelioid	57	2.4208	4.546	14.753	1.4908	4.5263	0	1.7544	73	0	0	5.3509	
+Pemetrexed-related	SLC46A1	False	True		TCGA	Biphasic	23	2.4208	4.546	14.753	1.4908	4.026	0	8.6957	73	0	0	8.913	
+Pemetrexed-related	SLC46A1	False	True		TCGA	Sarcomatoid	2	2.4208	4.546	14.753	1.4908	3.7338	0	0	73	0	0	0	
+Pemetrexed-related	SLC46A1	False	True		MESOMICS	Epithelioid	71	2.4208	4.546	14.753	1.4908	3.591	2.8169	4.2254	73	0	0	8.7324	
+Pemetrexed-related	SLC46A1	False	True		MESOMICS	Biphasic	25	2.4208	4.546	14.753	1.4908	3.6525	0	0	73	0	0	4.2	
+Pemetrexed-related	SLC46A1	False	True		MESOMICS	Sarcomatoid	13	2.4208	4.546	14.753	1.4908	3.6634	0	7.6923	73	0	0	8.0769	
+Pemetrexed-related	SLC46A1	False	True		GSE327166	Epithelioid	40	2.4208	4.546	14.753	1.4908	2.9422	0	5	73	0	0	21.75	
+Pemetrexed-related	SLC46A1	False	True		GSE327166	Biphasic	23	2.4208	4.546	14.753	1.4908	3.2831	0	4.3478	73	0	0	26.522	
+Pemetrexed-related	SLC46A1	False	True		GSE327166	Sarcomatoid	16	2.4208	4.546	14.753	1.4908	3.2128	0	6.25	73	0	0	31.875	
+Pemetrexed-related	SLC46A1	False	True		TCGA pan-cancer	all	3041	2.4208	4.546	14.753	1.4908	3.3186	3.9461	17.133	73	1.9402	0.22854	28.108	
+Pemetrexed-related	FPGS	False	True		TCGA	all	87	13.865	16.242	68.283	3.7888	5.4241	0	0	65	0	0	0	
+Pemetrexed-related	FPGS	False	True		MESOMICS	all	109	13.865	16.242	68.283	3.7888	5.0669	4.5872	7.3394	65	0.91743	0	10.092	
+Pemetrexed-related	FPGS	False	True		GSE327166	all	79	13.865	16.242	68.283	3.7888	5.0568	1.2658	3.7975	65	1.2658	0	6.3291	
+Pemetrexed-related	FPGS	False	True		TCGA	Epithelioid	57	13.865	16.242	68.283	3.7888	5.4241	0	0	65	0	0	0	
+Pemetrexed-related	FPGS	False	True		TCGA	Biphasic	23	13.865	16.242	68.283	3.7888	5.4625	0	0	65	0	0	0	
+Pemetrexed-related	FPGS	False	True		TCGA	Sarcomatoid	2	13.865	16.242	68.283	3.7888	5.0249	0	0	65	0	0	0	
+Pemetrexed-related	FPGS	False	True		MESOMICS	Epithelioid	71	13.865	16.242	68.283	3.7888	5.1469	2.8169	4.2254	65	0	0	5.6338	
+Pemetrexed-related	FPGS	False	True		MESOMICS	Biphasic	25	13.865	16.242	68.283	3.7888	4.7278	8	12	65	0	0	20	
+Pemetrexed-related	FPGS	False	True		MESOMICS	Sarcomatoid	13	13.865	16.242	68.283	3.7888	5.0024	7.6923	15.385	65	7.6923	0	15.385	
+Pemetrexed-related	FPGS	False	True		GSE327166	Epithelioid	40	13.865	16.242	68.283	3.7888	5.1012	0	2.5	65	0	0	5	
+Pemetrexed-related	FPGS	False	True		GSE327166	Biphasic	23	13.865	16.242	68.283	3.7888	5.0019	0	4.3478	65	0	0	8.6957	
+Pemetrexed-related	FPGS	False	True		GSE327166	Sarcomatoid	16	13.865	16.242	68.283	3.7888	5.1231	6.25	6.25	65	6.25	0	6.25	
+Pemetrexed-related	FPGS	False	True		TCGA pan-cancer	all	3041	13.865	16.242	68.283	3.7888	5.1641	0.95363	3.124	65	0.52614	0.065768	5.3305	
+Pemetrexed-related	GGH	False	False	capture-shifted	TCGA	all	87	51.909	22.149	18.432	5.6561	4.4138	93.103	58.621	64	88.506	42.529	98.851	
+Pemetrexed-related	GGH	False	False	capture-shifted	MESOMICS	all	109	51.909	22.149	18.432	5.6561	3.1708	100	93.578	64	99.083	92.615	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	GSE327166	all	79	51.909	22.149	18.432	5.6561	4.0384	100	72.152	64	94.937	65.57	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	TCGA	Epithelioid	57	51.909	22.149	18.432	5.6561	4.246	100	66.667	64	94.737	52.632	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	TCGA	Biphasic	23	51.909	22.149	18.432	5.6561	4.7203	73.913	43.478	64	69.565	26.087	95.652	
+Pemetrexed-related	GGH	False	False	capture-shifted	TCGA	Sarcomatoid	2	51.909	22.149	18.432	5.6561	4.7971	100	50	64	100	0	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	MESOMICS	Epithelioid	71	51.909	22.149	18.432	5.6561	3.1528	100	95.775	64	100	94.296	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	MESOMICS	Biphasic	25	51.909	22.149	18.432	5.6561	3.2242	100	96	64	96	96	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	51.909	22.149	18.432	5.6561	3.5004	100	76.923	64	100	76.923	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	GSE327166	Epithelioid	40	51.909	22.149	18.432	5.6561	3.6946	100	85	64	97.5	84.875	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	GSE327166	Biphasic	23	51.909	22.149	18.432	5.6561	4.111	100	73.913	64	100	64.783	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	GSE327166	Sarcomatoid	16	51.909	22.149	18.432	5.6561	4.6502	100	37.5	64	81.25	18.438	100	
+Pemetrexed-related	GGH	False	False	capture-shifted	TCGA pan-cancer	all	3041	51.909	22.149	18.432	5.6561	4.6966	73.857	45.281	64	66.327	40.307	90.485	
+Platinum / DNA repair	ERCC1	True	False	on panel	TCGA	all	87	132.51	143.46	74.408	4.018	5.8078	0	0	0	93.103	85.057	98.851	
+Platinum / DNA repair	ERCC1	True	False	on panel	MESOMICS	all	109	132.51	143.46	74.408	4.018	4.7377	5.5046	8.2569	0	100	100	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	GSE327166	all	79	132.51	143.46	74.408	4.018	5.4266	0	0	0	97.468	91.139	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	TCGA	Epithelioid	57	132.51	143.46	74.408	4.018	5.7486	0	0	0	94.737	87.719	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	TCGA	Biphasic	23	132.51	143.46	74.408	4.018	6.0548	0	0	0	86.957	73.913	95.652	
+Platinum / DNA repair	ERCC1	True	False	on panel	TCGA	Sarcomatoid	2	132.51	143.46	74.408	4.018	5.9975	0	0	0	100	100	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	MESOMICS	Epithelioid	71	132.51	143.46	74.408	4.018	4.6892	7.0423	11.268	0	100	100	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	MESOMICS	Biphasic	25	132.51	143.46	74.408	4.018	4.7881	4	4	0	100	100	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	MESOMICS	Sarcomatoid	13	132.51	143.46	74.408	4.018	5.1719	0	0	0	100	100	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	GSE327166	Epithelioid	40	132.51	143.46	74.408	4.018	5.2455	0	0	0	100	100	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	GSE327166	Biphasic	23	132.51	143.46	74.408	4.018	5.2994	0	0	0	91.304	78.261	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	GSE327166	Sarcomatoid	16	132.51	143.46	74.408	4.018	5.7497	0	0	0	100	87.5	100	
+Platinum / DNA repair	ERCC1	True	False	on panel	TCGA pan-cancer	all	3041	132.51	143.46	74.408	4.018	5.8807	0.29596	0.39461	0	90.299	72.766	97.621	
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	TCGA	all	87	31.674	30.096	11.579	4.9522	4.7219	68.966	70.115	51	65.517	3.3333	96.609	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	MESOMICS	all	109	31.674	30.096	11.579	4.9522	5.6732	13.761	13.761	51	13.761	1.8349	75.688	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	GSE327166	all	79	31.674	30.096	11.579	4.9522	5.9657	10.127	10.127	51	10.127	0	68.671	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	TCGA	Epithelioid	57	31.674	30.096	11.579	4.9522	4.791	68.421	70.175	51	63.158	1.6667	98.246	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	TCGA	Biphasic	23	31.674	30.096	11.579	4.9522	4.4441	69.565	69.565	51	69.565	8.4783	95.652	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	TCGA	Sarcomatoid	2	31.674	30.096	11.579	4.9522	4.5315	100	100	51	100	0	100	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	MESOMICS	Epithelioid	71	31.674	30.096	11.579	4.9522	5.7812	9.8592	9.8592	51	9.8592	0	73.732	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	MESOMICS	Biphasic	25	31.674	30.096	11.579	4.9522	5.6634	12	12	51	12	4	72.6	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	31.674	30.096	11.579	4.9522	5.1013	38.462	38.462	51	38.462	7.6923	92.308	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	GSE327166	Epithelioid	40	31.674	30.096	11.579	4.9522	6.1132	17.5	17.5	51	17.5	0	65.375	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	GSE327166	Biphasic	23	31.674	30.096	11.579	4.9522	5.8598	4.3478	4.3478	51	4.3478	0	69.783	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	GSE327166	Sarcomatoid	16	31.674	30.096	11.579	4.9522	5.8993	0	0	51	0	0	75.312	83
+Platinum / DNA repair	SLFN11	False	False	capture-shifted	TCGA pan-cancer	all	3041	31.674	30.096	11.579	4.9522	2.6488	94.508	94.574	51	94.114	64.867	99.806	83
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	TCGA	all	87	309.74	283.69	287.04	5.2398	2.0516	100	100	100	58.621	30.92	87.529	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	MESOMICS	all	109	309.74	283.69	287.04	5.2398	1.8777	100	100	100	69.725	36.697	93.67	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	GSE327166	all	79	309.74	283.69	287.04	5.2398	2.0146	100	100	100	55.696	24.051	96.266	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	TCGA	Epithelioid	57	309.74	283.69	287.04	5.2398	1.953	100	100	100	68.421	35	93.158	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	TCGA	Biphasic	23	309.74	283.69	287.04	5.2398	2.6281	100	100	100	39.13	21.522	78.478	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	TCGA	Sarcomatoid	2	309.74	283.69	287.04	5.2398	2.5357	100	100	100	0	0	100	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	MESOMICS	Epithelioid	71	309.74	283.69	287.04	5.2398	1.5791	100	100	100	74.648	46.479	94.507	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	MESOMICS	Biphasic	25	309.74	283.69	287.04	5.2398	2.0796	100	100	100	60	12	96	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	MESOMICS	Sarcomatoid	13	309.74	283.69	287.04	5.2398	2.0195	100	100	100	61.538	30.769	84.615	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	GSE327166	Epithelioid	40	309.74	283.69	287.04	5.2398	1.801	100	100	100	67.5	30	95.125	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	GSE327166	Biphasic	23	309.74	283.69	287.04	5.2398	2.2032	100	100	100	43.478	21.739	100	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	GSE327166	Sarcomatoid	16	309.74	283.69	287.04	5.2398	2.3856	100	100	100	43.75	12.5	93.75	20
+Platinum / DNA repair	BRCA1	True	False	on panel; capture-shifted	TCGA pan-cancer	all	3041	309.74	283.69	287.04	5.2398	2.4138	99.967	99.901	100	42.486	20.238	70.63	20
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	TCGA	all	87	122.92	78.361	101.84	3.91	0.95008	100	100	100	64.368	16.092	97.701	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	MESOMICS	all	109	122.92	78.361	101.84	3.91	1.0156	100	100	100	58.716	8.211	96.376	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	GSE327166	all	79	122.92	78.361	101.84	3.91	0.44626	100	100	100	79.747	35.443	100	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	TCGA	Epithelioid	57	122.92	78.361	101.84	3.91	0.92347	100	100	100	71.93	15.789	100	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	TCGA	Biphasic	23	122.92	78.361	101.84	3.91	1.0198	100	100	100	52.174	13.043	91.304	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	TCGA	Sarcomatoid	2	122.92	78.361	101.84	3.91	1.3902	100	100	100	0	0	100	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	MESOMICS	Epithelioid	71	122.92	78.361	101.84	3.91	0.93602	100	100	100	61.972	6.9718	95.775	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	MESOMICS	Biphasic	25	122.92	78.361	101.84	3.91	1.0769	100	100	100	56	8	100	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	MESOMICS	Sarcomatoid	13	122.92	78.361	101.84	3.91	1.1917	100	100	100	46.154	15.385	92.692	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	GSE327166	Epithelioid	40	122.92	78.361	101.84	3.91	0.45861	100	100	100	77.5	32.5	100	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	GSE327166	Biphasic	23	122.92	78.361	101.84	3.91	0.32641	100	100	100	82.609	43.478	100	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	GSE327166	Sarcomatoid	16	122.92	78.361	101.84	3.91	0.84181	100	100	100	81.25	31.25	100	15
+Platinum / DNA repair	BRCA2	True	False	on panel; capture-shifted	TCGA pan-cancer	all	3041	122.92	78.361	101.84	3.91	0.99372	99.704	97.928	100	53.897	22.397	83.065	15
+Platinum / DNA repair	RAD51	True	False	on panel	TCGA	all	87	20.479	21.31	4.7122	1.3535	2.3564	11.494	11.494	0	100	72.069	100	
+Platinum / DNA repair	RAD51	True	False	on panel	MESOMICS	all	109	20.479	21.31	4.7122	1.3535	1.8494	26.606	26.606	0	100	88.899	100	
+Platinum / DNA repair	RAD51	True	False	on panel	GSE327166	all	79	20.479	21.31	4.7122	1.3535	-1.7289	100	100	0	100	100	100	
+Platinum / DNA repair	RAD51	True	False	on panel	TCGA	Epithelioid	57	20.479	21.31	4.7122	1.3535	2.1956	12.281	12.281	0	100	80.439	100	
+Platinum / DNA repair	RAD51	True	False	on panel	TCGA	Biphasic	23	20.479	21.31	4.7122	1.3535	2.7928	8.6957	8.6957	0	100	56.087	100	
+Platinum / DNA repair	RAD51	True	False	on panel	TCGA	Sarcomatoid	2	20.479	21.31	4.7122	1.3535	2.9814	0	0	0	100	50	100	
+Platinum / DNA repair	RAD51	True	False	on panel	MESOMICS	Epithelioid	71	20.479	21.31	4.7122	1.3535	1.7724	33.803	33.803	0	100	91.479	100	
+Platinum / DNA repair	RAD51	True	False	on panel	MESOMICS	Biphasic	25	20.479	21.31	4.7122	1.3535	1.8901	16	16	0	100	92	100	
+Platinum / DNA repair	RAD51	True	False	on panel	MESOMICS	Sarcomatoid	13	20.479	21.31	4.7122	1.3535	2.4659	7.6923	7.6923	0	100	68.846	100	
+Platinum / DNA repair	RAD51	True	False	on panel	GSE327166	Epithelioid	40	20.479	21.31	4.7122	1.3535	-1.7935	100	100	0	100	100	100	
+Platinum / DNA repair	RAD51	True	False	on panel	GSE327166	Biphasic	23	20.479	21.31	4.7122	1.3535	-1.6783	100	100	0	100	100	100	
+Platinum / DNA repair	RAD51	True	False	on panel	GSE327166	Sarcomatoid	16	20.479	21.31	4.7122	1.3535	-1.6222	100	100	0	100	100	100	
+Platinum / DNA repair	RAD51	True	False	on panel	TCGA pan-cancer	all	3041	20.479	21.31	4.7122	1.3535	2.7616	21.21	21.046	0	91.647	54.199	98.487	
+Platinum / DNA repair	XRCC1	True	False	on panel	TCGA	all	87	453.95	692.07	235.81	5.7906	4.9876	96.552	100	22	97.701	90.747	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	MESOMICS	all	109	453.95	692.07	235.81	5.7906	3.9582	100	100	22	100	100	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	GSE327166	all	79	453.95	692.07	235.81	5.7906	4.1124	100	100	22	100	99.873	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	TCGA	Epithelioid	57	453.95	692.07	235.81	5.7906	4.9302	98.246	100	22	98.246	92.895	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	TCGA	Biphasic	23	453.95	692.07	235.81	5.7906	5.0809	91.304	100	22	95.652	86.957	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	TCGA	Sarcomatoid	2	453.95	692.07	235.81	5.7906	4.8125	100	100	22	100	100	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	MESOMICS	Epithelioid	71	453.95	692.07	235.81	5.7906	3.9369	100	100	22	100	100	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	MESOMICS	Biphasic	25	453.95	692.07	235.81	5.7906	3.951	100	100	22	100	100	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	MESOMICS	Sarcomatoid	13	453.95	692.07	235.81	5.7906	4.2965	100	100	22	100	100	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	GSE327166	Epithelioid	40	453.95	692.07	235.81	5.7906	3.9689	100	100	22	100	100	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	GSE327166	Biphasic	23	453.95	692.07	235.81	5.7906	4.2128	100	100	22	100	99.565	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	GSE327166	Sarcomatoid	16	453.95	692.07	235.81	5.7906	4.3713	100	100	22	100	100	100	
+Platinum / DNA repair	XRCC1	True	False	on panel	TCGA pan-cancer	all	3041	453.95	692.07	235.81	5.7906	4.8525	93.555	98.422	22	96.679	87.039	99.74	
+Platinum / DNA repair	BAP1	True	False	on panel	TCGA	all	87	533.53	589.83	521.86	6.0234	4.8799	89.655	90.805	94	78.161	48.161	89.655	
+Platinum / DNA repair	BAP1	True	False	on panel	MESOMICS	all	109	533.53	589.83	521.86	6.0234	5.3136	87.156	90.826	94	59.633	28.349	90.826	
+Platinum / DNA repair	BAP1	True	False	on panel	GSE327166	all	79	533.53	589.83	521.86	6.0234	4.8559	98.734	98.734	94	83.544	45.506	98.734	
+Platinum / DNA repair	BAP1	True	False	on panel	TCGA	Epithelioid	57	533.53	589.83	521.86	6.0234	4.7373	91.228	91.228	94	78.947	50.789	91.228	
+Platinum / DNA repair	BAP1	True	False	on panel	TCGA	Biphasic	23	533.53	589.83	521.86	6.0234	4.8584	86.957	91.304	94	78.261	47.609	86.957	
+Platinum / DNA repair	BAP1	True	False	on panel	TCGA	Sarcomatoid	2	533.53	589.83	521.86	6.0234	5.2305	100	100	94	50	0	100	
+Platinum / DNA repair	BAP1	True	False	on panel	MESOMICS	Epithelioid	71	533.53	589.83	521.86	6.0234	5.2437	90.141	92.958	94	63.38	30.915	92.958	
+Platinum / DNA repair	BAP1	True	False	on panel	MESOMICS	Biphasic	25	533.53	589.83	521.86	6.0234	5.2946	96	96	94	68	31.8	96	
+Platinum / DNA repair	BAP1	True	False	on panel	MESOMICS	Sarcomatoid	13	533.53	589.83	521.86	6.0234	5.9783	53.846	69.231	94	23.077	7.6923	69.231	
+Platinum / DNA repair	BAP1	True	False	on panel	GSE327166	Epithelioid	40	533.53	589.83	521.86	6.0234	4.6724	97.5	97.5	94	82.5	52.375	97.5	
+Platinum / DNA repair	BAP1	True	False	on panel	GSE327166	Biphasic	23	533.53	589.83	521.86	6.0234	4.7868	100	100	94	82.609	47.826	100	
+Platinum / DNA repair	BAP1	True	False	on panel	GSE327166	Sarcomatoid	16	533.53	589.83	521.86	6.0234	5.2437	100	100	94	87.5	25	100	
+Platinum / DNA repair	BAP1	True	False	on panel	TCGA pan-cancer	all	3041	533.53	589.83	521.86	6.0234	5.3066	83.92	85.926	94	60.243	20.181	85.404	
+Immune context	CD274	True	False	on panel	TCGA	all	87	21.017	24.418	17.077	1.39	0.98639	58.621	60.92	28	68.966	39.023	81.609	59
+Immune context	CD274	True	False	on panel	MESOMICS	all	109	21.017	24.418	17.077	1.39	2.2231	23.853	31.193	28	34.862	8.2569	64.22	59
+Immune context	CD274	True	False	on panel	GSE327166	all	79	21.017	24.418	17.077	1.39	1.3198	51.899	53.165	28	62.025	30.38	78.481	59
+Immune context	CD274	True	False	on panel	TCGA	Epithelioid	57	21.017	24.418	17.077	1.39	0.94556	66.667	70.175	28	80.702	43.772	89.474	59
+Immune context	CD274	True	False	on panel	TCGA	Biphasic	23	21.017	24.418	17.077	1.39	1.2656	52.174	52.174	28	56.522	34.783	69.565	59
+Immune context	CD274	True	False	on panel	TCGA	Sarcomatoid	2	21.017	24.418	17.077	1.39	4.0441	0	0	28	0	0	0	59
+Immune context	CD274	True	False	on panel	MESOMICS	Epithelioid	71	21.017	24.418	17.077	1.39	1.8619	26.761	36.62	28	40.845	7.0423	74.648	59
+Immune context	CD274	True	False	on panel	MESOMICS	Biphasic	25	21.017	24.418	17.077	1.39	2.4122	24	28	28	32	12	60	59
+Immune context	CD274	True	False	on panel	MESOMICS	Sarcomatoid	13	21.017	24.418	17.077	1.39	4.7133	7.6923	7.6923	28	7.6923	7.6923	15.385	59
+Immune context	CD274	True	False	on panel	GSE327166	Epithelioid	40	21.017	24.418	17.077	1.39	0.95393	70	72.5	28	80	40	92.5	59
+Immune context	CD274	True	False	on panel	GSE327166	Biphasic	23	21.017	24.418	17.077	1.39	1.6409	39.13	39.13	28	56.522	26.087	73.913	59
+Immune context	CD274	True	False	on panel	GSE327166	Sarcomatoid	16	21.017	24.418	17.077	1.39	3.1314	25	25	28	25	12.5	50	59
+Immune context	CD274	True	False	on panel	TCGA pan-cancer	all	3041	21.017	24.418	17.077	1.39	1.135	58.172	62.249	28	67.116	34.837	84.522	59
+Immune context	PDCD1LG2	True	False	on panel	TCGA	all	87	10.722	7.4745	3.7051	0.4509	1.4118	13.793	3.4483	0	79.31	48.046	88.506	84
+Immune context	PDCD1LG2	True	False	on panel	MESOMICS	all	109	10.722	7.4745	3.7051	0.4509	2.7443	2.7523	0	0	33.945	10.046	69.725	84
+Immune context	PDCD1LG2	True	False	on panel	GSE327166	all	79	10.722	7.4745	3.7051	0.4509	1.0226	25.316	8.8608	0	88.608	69.494	93.671	84
+Immune context	PDCD1LG2	True	False	on panel	TCGA	Epithelioid	57	10.722	7.4745	3.7051	0.4509	1.3865	12.281	3.5088	0	87.719	50.614	96.491	84
+Immune context	PDCD1LG2	True	False	on panel	TCGA	Biphasic	23	10.722	7.4745	3.7051	0.4509	1.4155	21.739	4.3478	0	65.217	47.609	78.261	84
+Immune context	PDCD1LG2	True	False	on panel	TCGA	Sarcomatoid	2	10.722	7.4745	3.7051	0.4509	4.4314	0	0	0	0	0	0	84
+Immune context	PDCD1LG2	True	False	on panel	MESOMICS	Epithelioid	71	10.722	7.4745	3.7051	0.4509	2.6093	0	0	0	40.845	9.7887	81.69	84
+Immune context	PDCD1LG2	True	False	on panel	MESOMICS	Biphasic	25	10.722	7.4745	3.7051	0.4509	2.7174	8	0	0	28	12	64	84
+Immune context	PDCD1LG2	True	False	on panel	MESOMICS	Sarcomatoid	13	10.722	7.4745	3.7051	0.4509	4.3795	7.6923	0	0	7.6923	7.6923	15.385	84
+Immune context	PDCD1LG2	True	False	on panel	GSE327166	Epithelioid	40	10.722	7.4745	3.7051	0.4509	0.76648	30	10	0	97.5	84.875	97.5	84
+Immune context	PDCD1LG2	True	False	on panel	GSE327166	Biphasic	23	10.722	7.4745	3.7051	0.4509	1.2446	26.087	13.043	0	91.304	65	100	84
+Immune context	PDCD1LG2	True	False	on panel	GSE327166	Sarcomatoid	16	10.722	7.4745	3.7051	0.4509	1.688	12.5	0	0	62.5	37.5	75	84
+Immune context	PDCD1LG2	True	False	on panel	TCGA pan-cancer	all	3041	10.722	7.4745	3.7051	0.4509	0.57391	45.38	23.413	0	90.562	74.742	97.734	84
+Immune context	CD276	False	True		TCGA	all	87	46.438	52.387	21.673	5.4971	6.5833	5.7471	6.8966	0	95.402	57.471	100	97
+Immune context	CD276	False	True		MESOMICS	all	109	46.438	52.387	21.673	5.4971	5.371	59.633	71.56	0	99.083	94.495	100	97
+Immune context	CD276	False	True		GSE327166	all	79	46.438	52.387	21.673	5.4971	6.1857	13.924	26.582	0	100	86.013	100	97
+Immune context	CD276	False	True		TCGA	Epithelioid	57	46.438	52.387	21.673	5.4971	6.558	7.0175	8.7719	0	94.737	61.404	100	97
+Immune context	CD276	False	True		TCGA	Biphasic	23	46.438	52.387	21.673	5.4971	6.6184	4.3478	4.3478	0	95.652	52.174	100	97
+Immune context	CD276	False	True		TCGA	Sarcomatoid	2	46.438	52.387	21.673	5.4971	6.8556	0	0	0	100	50	100	97
+Immune context	CD276	False	True		MESOMICS	Epithelioid	71	46.438	52.387	21.673	5.4971	5.1477	67.606	80.282	0	98.592	95.775	100	97
+Immune context	CD276	False	True		MESOMICS	Biphasic	25	46.438	52.387	21.673	5.4971	5.8246	36	48	0	100	88	100	97
+Immune context	CD276	False	True		MESOMICS	Sarcomatoid	13	46.438	52.387	21.673	5.4971	5.3941	61.538	69.231	0	100	100	100	97
+Immune context	CD276	False	True		GSE327166	Epithelioid	40	46.438	52.387	21.673	5.4971	6.0769	20	35	0	100	87.5	100	97
+Immune context	CD276	False	True		GSE327166	Biphasic	23	46.438	52.387	21.673	5.4971	6.1857	8.6957	21.739	0	100	91.087	100	97
+Immune context	CD276	False	True		GSE327166	Sarcomatoid	16	46.438	52.387	21.673	5.4971	6.3879	6.25	12.5	0	100	75	100	97
+Immune context	CD276	False	True		TCGA pan-cancer	all	3041	46.438	52.387	21.673	5.4971	5.964	28.379	39.724	0	97.665	80.136	99.582	97
+Immune context	CD8A	False	True		TCGA	all	87	0.3573	0.47731	1.5478	-0.27773	2.5719	0	1.1494	5	25.287	0	74.713	20
+Immune context	CD8A	False	True		MESOMICS	all	109	0.3573	0.47731	1.5478	-0.27773	3.5108	0	0.91743	5	8.2569	0.87156	48.624	20
+Immune context	CD8A	False	True		GSE327166	all	79	0.3573	0.47731	1.5478	-0.27773	2.5494	0	2.5316	5	26.582	0	65.823	20
+Immune context	CD8A	False	True		TCGA	Epithelioid	57	0.3573	0.47731	1.5478	-0.27773	2.6112	0	0	5	22.807	0	77.193	20
+Immune context	CD8A	False	True		TCGA	Biphasic	23	0.3573	0.47731	1.5478	-0.27773	2.5367	0	4.3478	5	21.739	0	69.565	20
+Immune context	CD8A	False	True		TCGA	Sarcomatoid	2	0.3573	0.47731	1.5478	-0.27773	5.0509	0	0	5	0	0	50	20
+Immune context	CD8A	False	True		MESOMICS	Epithelioid	71	0.3573	0.47731	1.5478	-0.27773	3.3495	0	0	5	7.0423	0	50.704	20
+Immune context	CD8A	False	True		MESOMICS	Biphasic	25	0.3573	0.47731	1.5478	-0.27773	3.5356	0	4	5	12	3.8	44	20
+Immune context	CD8A	False	True		MESOMICS	Sarcomatoid	13	0.3573	0.47731	1.5478	-0.27773	3.5108	0	0	5	7.6923	0	46.154	20
+Immune context	CD8A	False	True		GSE327166	Epithelioid	40	0.3573	0.47731	1.5478	-0.27773	2.1708	0	0	5	32.5	0	80	20
+Immune context	CD8A	False	True		GSE327166	Biphasic	23	0.3573	0.47731	1.5478	-0.27773	2.8116	0	4.3478	5	17.391	0	60.87	20
+Immune context	CD8A	False	True		GSE327166	Sarcomatoid	16	0.3573	0.47731	1.5478	-0.27773	3.6891	0	6.25	5	25	0	37.5	20
+Immune context	CD8A	False	True		TCGA pan-cancer	all	3041	0.3573	0.47731	1.5478	-0.27773	1.7983	5.5903	9.8323	5	45.478	6.5472	79.262	20
+Immune context	CD3D	False	False	short	TCGA	all	87	1.6895	1.3854	7.7378	1.075	3.3533	5.7471	4.5977	30	12.644	0	65.92	
+Immune context	CD3D	False	False	short	MESOMICS	all	109	1.6895	1.3854	7.7378	1.075	3.6832	0.91743	0.91743	30	7.3394	0.91743	52.477	
+Immune context	CD3D	False	False	short	GSE327166	all	79	1.6895	1.3854	7.7378	1.075	3.1267	10.127	7.5949	30	17.722	1.2658	68.671	
+Immune context	CD3D	False	False	short	TCGA	Epithelioid	57	1.6895	1.3854	7.7378	1.075	3.285	3.5088	1.7544	30	10.526	0	74.035	
+Immune context	CD3D	False	False	short	TCGA	Biphasic	23	1.6895	1.3854	7.7378	1.075	3.8848	8.6957	8.6957	30	17.391	0	44.13	
+Immune context	CD3D	False	False	short	TCGA	Sarcomatoid	2	1.6895	1.3854	7.7378	1.075	5.1438	0	0	30	0	0	50	
+Immune context	CD3D	False	False	short	MESOMICS	Epithelioid	71	1.6895	1.3854	7.7378	1.075	3.7835	0	0	30	7.0423	0	49.507	
+Immune context	CD3D	False	False	short	MESOMICS	Biphasic	25	1.6895	1.3854	7.7378	1.075	3.6536	4	4	30	12	4	56.2	
+Immune context	CD3D	False	False	short	MESOMICS	Sarcomatoid	13	1.6895	1.3854	7.7378	1.075	3.4679	0	0	30	0	0	61.538	
+Immune context	CD3D	False	False	short	GSE327166	Epithelioid	40	1.6895	1.3854	7.7378	1.075	2.9911	10	7.5	30	20	0	85.125	
+Immune context	CD3D	False	False	short	GSE327166	Biphasic	23	1.6895	1.3854	7.7378	1.075	3.3965	13.043	8.6957	30	17.391	0	56.739	
+Immune context	CD3D	False	False	short	GSE327166	Sarcomatoid	16	1.6895	1.3854	7.7378	1.075	3.8001	6.25	6.25	30	12.5	6.25	44.687	
+Immune context	CD3D	False	False	short	TCGA pan-cancer	all	3041	1.6895	1.3854	7.7378	1.075	2.6848	21.671	19.961	30	32.983	6.6294	71.088	
+Immune context	CD3E	False	True		TCGA	all	87	2.8255	2.4471	20.323	1.678	3.549	11.494	8.046	59	6.8966	0	47.241	
+Immune context	CD3E	False	True		MESOMICS	all	109	2.8255	2.4471	20.323	1.678	3.6609	6.422	5.5046	59	5.5046	0	41.56	
+Immune context	CD3E	False	True		GSE327166	all	79	2.8255	2.4471	20.323	1.678	3.1555	12.658	10.127	59	10.127	0	59.62	
+Immune context	CD3E	False	True		TCGA	Epithelioid	57	2.8255	2.4471	20.323	1.678	3.5028	8.7719	3.5088	59	3.5088	0	47.544	
+Immune context	CD3E	False	True		TCGA	Biphasic	23	2.8255	2.4471	20.323	1.678	3.8303	17.391	17.391	59	13.043	0	43.478	
+Immune context	CD3E	False	True		TCGA	Sarcomatoid	2	2.8255	2.4471	20.323	1.678	5.3504	0	0	59	0	0	0	
+Immune context	CD3E	False	True		MESOMICS	Epithelioid	71	2.8255	2.4471	20.323	1.678	3.6609	5.6338	4.2254	59	4.2254	0	39.859	
+Immune context	CD3E	False	True		MESOMICS	Biphasic	25	2.8255	2.4471	20.323	1.678	3.6381	12	12	59	12	0	48	
+Immune context	CD3E	False	True		MESOMICS	Sarcomatoid	13	2.8255	2.4471	20.323	1.678	3.7988	0	0	59	0	0	38.462	
+Immune context	CD3E	False	True		GSE327166	Epithelioid	40	2.8255	2.4471	20.323	1.678	2.8362	15	10	59	10	0	72.625	
+Immune context	CD3E	False	True		GSE327166	Biphasic	23	2.8255	2.4471	20.323	1.678	3.3863	13.043	13.043	59	13.043	0	52.174	
+Immune context	CD3E	False	True		GSE327166	Sarcomatoid	16	2.8255	2.4471	20.323	1.678	3.645	6.25	6.25	59	6.25	0	37.812	
+Immune context	CD3E	False	True		TCGA pan-cancer	all	3041	2.8255	2.4471	20.323	1.678	2.9309	25.978	24.696	59	22.493	2.412	59.429	
+Immune context	GZMB	False	True		TCGA	all	87	2.6194	2.6228	4.7177	1.5857	2.5719	31.034	32.184	53	27.586	4.5402	71.264	
+Immune context	GZMB	False	True		MESOMICS	all	109	2.6194	2.6228	4.7177	1.5857	3.0884	16.514	18.349	53	14.679	5.4587	63.303	
+Immune context	GZMB	False	True		GSE327166	all	79	2.6194	2.6228	4.7177	1.5857	2.345	20.253	24.051	53	16.456	2.5316	78.481	
+Immune context	GZMB	False	True		TCGA	Epithelioid	57	2.6194	2.6228	4.7177	1.5857	2.7115	26.316	28.07	53	22.807	1.7544	71.93	
+Immune context	GZMB	False	True		TCGA	Biphasic	23	2.6194	2.6228	4.7177	1.5857	1.7625	47.826	47.826	53	43.478	8.4783	73.913	
+Immune context	GZMB	False	True		TCGA	Sarcomatoid	2	2.6194	2.6228	4.7177	1.5857	4.1771	0	0	53	0	0	50	
+Immune context	GZMB	False	True		MESOMICS	Epithelioid	71	2.6194	2.6228	4.7177	1.5857	3.1588	8.4507	9.8592	53	5.6338	2.8169	57.746	
+Immune context	GZMB	False	True		MESOMICS	Biphasic	25	2.6194	2.6228	4.7177	1.5857	2.7772	36	40	53	36	15.8	76	
+Immune context	GZMB	False	True		MESOMICS	Sarcomatoid	13	2.6194	2.6228	4.7177	1.5857	2.974	23.077	23.077	53	23.077	0	69.231	
+Immune context	GZMB	False	True		GSE327166	Epithelioid	40	2.6194	2.6228	4.7177	1.5857	2.3081	22.5	22.5	53	17.5	2.5	80	
+Immune context	GZMB	False	True		GSE327166	Biphasic	23	2.6194	2.6228	4.7177	1.5857	2.562	17.391	26.087	53	17.391	4.3478	86.957	
+Immune context	GZMB	False	True		GSE327166	Sarcomatoid	16	2.6194	2.6228	4.7177	1.5857	2.7271	18.75	25	53	12.5	0	62.5	
+Immune context	GZMB	False	True		TCGA pan-cancer	all	3041	2.6194	2.6228	4.7177	1.5857	2.0094	41.828	43.275	53	38.408	13.566	76.161	
+Immune context	PRF1	True	False	on panel	TCGA	all	87	2.0991	3.1491	10.811	-1.6594	2.322	0	0	0	2.2989	0	24.138	
+Immune context	PRF1	True	False	on panel	MESOMICS	all	109	2.0991	3.1491	10.811	-1.6594	3.4216	0	0	0	0	0	4.5872	
+Immune context	PRF1	True	False	on panel	GSE327166	all	79	2.0991	3.1491	10.811	-1.6594	1.8569	0	0	0	5.0633	0	21.519	
+Immune context	PRF1	True	False	on panel	TCGA	Epithelioid	57	2.0991	3.1491	10.811	-1.6594	2.3942	0	0	0	0	0	21.053	
+Immune context	PRF1	True	False	on panel	TCGA	Biphasic	23	2.0991	3.1491	10.811	-1.6594	1.9622	0	0	0	4.3478	0	30.435	
+Immune context	PRF1	True	False	on panel	TCGA	Sarcomatoid	2	2.0991	3.1491	10.811	-1.6594	3.5054	0	0	0	0	0	0	
+Immune context	PRF1	True	False	on panel	MESOMICS	Epithelioid	71	2.0991	3.1491	10.811	-1.6594	3.4806	0	0	0	0	0	4.2254	
+Immune context	PRF1	True	False	on panel	MESOMICS	Biphasic	25	2.0991	3.1491	10.811	-1.6594	3.0448	0	0	0	0	0	8	
+Immune context	PRF1	True	False	on panel	MESOMICS	Sarcomatoid	13	2.0991	3.1491	10.811	-1.6594	3.2546	0	0	0	0	0	0	
+Immune context	PRF1	True	False	on panel	GSE327166	Epithelioid	40	2.0991	3.1491	10.811	-1.6594	1.7349	0	0	0	2.5	0	25	
+Immune context	PRF1	True	False	on panel	GSE327166	Biphasic	23	2.0991	3.1491	10.811	-1.6594	1.8456	0	0	0	8.6957	0	21.739	
+Immune context	PRF1	True	False	on panel	GSE327166	Sarcomatoid	16	2.0991	3.1491	10.811	-1.6594	2.1425	0	0	0	6.25	0	12.5	
+Immune context	PRF1	True	False	on panel	TCGA pan-cancer	all	3041	2.0991	3.1491	10.811	-1.6594	1.6573	0	0.065768	0	8.6814	0.065768	36.111	
+Immune context	CXCL9	False	True		TCGA	all	87	1.5696	0.71649	19.949	0.99376	2.6841	13.793	3.4483	83	1.1494	0	54.195	27
+Immune context	CXCL9	False	True		MESOMICS	all	109	1.5696	0.71649	19.949	0.99376	4.3565	0.91743	0.91743	83	0	0	23.165	27
+Immune context	CXCL9	False	True		GSE327166	all	79	1.5696	0.71649	19.949	0.99376	2.7942	13.924	8.8608	83	6.3291	0	51.962	27
+Immune context	CXCL9	False	True		TCGA	Epithelioid	57	1.5696	0.71649	19.949	0.99376	2.6298	12.281	1.7544	83	0	0	54.649	27
+Immune context	CXCL9	False	True		TCGA	Biphasic	23	1.5696	0.71649	19.949	0.99376	2.7407	13.043	4.3478	83	4.3478	0	56.522	27
+Immune context	CXCL9	False	True		TCGA	Sarcomatoid	2	1.5696	0.71649	19.949	0.99376	6.0594	0	0	83	0	0	0	27
+Immune context	CXCL9	False	True		MESOMICS	Epithelioid	71	1.5696	0.71649	19.949	0.99376	4.0637	0	0	83	0	0	27.042	27
+Immune context	CXCL9	False	True		MESOMICS	Biphasic	25	1.5696	0.71649	19.949	0.99376	4.3145	4	4	83	0	0	16.2	27
+Immune context	CXCL9	False	True		MESOMICS	Sarcomatoid	13	1.5696	0.71649	19.949	0.99376	5.6257	0	0	83	0	0	15.385	27
+Immune context	CXCL9	False	True		GSE327166	Epithelioid	40	1.5696	0.71649	19.949	0.99376	2.6183	15	12.5	83	7.5	0	57.5	27
+Immune context	CXCL9	False	True		GSE327166	Biphasic	23	1.5696	0.71649	19.949	0.99376	2.7942	17.391	8.6957	83	8.6957	0	56.522	27
+Immune context	CXCL9	False	True		GSE327166	Sarcomatoid	16	1.5696	0.71649	19.949	0.99376	4.0328	6.25	0	83	0	0	31.562	27
+Immune context	CXCL9	False	True		TCGA pan-cancer	all	3041	1.5696	0.71649	19.949	0.99376	2.4626	29.267	18.415	83	9.5363	0	54.742	27
+Immune context	CXCL10	False	True		TCGA	all	87	4.0467	1.5832	18.491	2.1292	4.1673	17.241	4.5977	79	4.5977	0	37.069	
+Immune context	CXCL10	False	True		MESOMICS	all	109	4.0467	1.5832	18.491	2.1292	5.0029	4.5872	0.91743	79	0.91743	0	18.349	
+Immune context	CXCL10	False	True		GSE327166	all	79	4.0467	1.5832	18.491	2.1292	3.5836	18.987	7.5949	79	7.5949	1.2025	54.557	
+Immune context	CXCL10	False	True		TCGA	Epithelioid	57	4.0467	1.5832	18.491	2.1292	4.1715	15.789	1.7544	79	1.7544	0	37.018	
+Immune context	CXCL10	False	True		TCGA	Biphasic	23	4.0467	1.5832	18.491	2.1292	3.8381	21.739	8.6957	79	8.6957	0	39.783	
+Immune context	CXCL10	False	True		TCGA	Sarcomatoid	2	4.0467	1.5832	18.491	2.1292	6.3475	0	0	79	0	0	0	
+Immune context	CXCL10	False	True		MESOMICS	Epithelioid	71	4.0467	1.5832	18.491	2.1292	4.9773	2.8169	0	79	0	0	18.31	
+Immune context	CXCL10	False	True		MESOMICS	Biphasic	25	4.0467	1.5832	18.491	2.1292	4.8373	12	4	79	4	0	20	
+Immune context	CXCL10	False	True		MESOMICS	Sarcomatoid	13	4.0467	1.5832	18.491	2.1292	6.4583	0	0	79	0	0	15.385	
+Immune context	CXCL10	False	True		GSE327166	Epithelioid	40	4.0467	1.5832	18.491	2.1292	3.9543	22.5	10	79	10	0	47.5	
+Immune context	CXCL10	False	True		GSE327166	Biphasic	23	4.0467	1.5832	18.491	2.1292	3.2818	17.391	4.3478	79	4.3478	4.1304	74.13	
+Immune context	CXCL10	False	True		GSE327166	Sarcomatoid	16	4.0467	1.5832	18.491	2.1292	4.2186	12.5	6.25	79	6.25	0	44.062	
+Immune context	CXCL10	False	True		TCGA pan-cancer	all	3041	4.0467	1.5832	18.491	2.1292	3.325	33.18	19.993	79	19.171	1.0506	55.531	
+Immune context	IFNG	False	True		TCGA	all	87	0.46115	0.72867	0.25455	-0.11277	-0.35437	58.621	73.563	33	63.218	51.667	87.414	75
+Immune context	IFNG	False	True		MESOMICS	all	109	0.46115	0.72867	0.25455	-0.11277	0.64954	22.936	37.615	33	28.44	17.385	68.899	75
+Immune context	IFNG	False	True		GSE327166	all	79	0.46115	0.72867	0.25455	-0.11277	-0.19557	55.696	69.62	33	62.025	48.101	84.873	75
+Immune context	IFNG	False	True		TCGA	Epithelioid	57	0.46115	0.72867	0.25455	-0.11277	-0.3839	63.158	80.702	33	70.175	54.386	92.982	75
+Immune context	IFNG	False	True		TCGA	Biphasic	23	0.46115	0.72867	0.25455	-0.11277	0.055694	47.826	56.522	33	47.826	43.478	78.478	75
+Immune context	IFNG	False	True		TCGA	Sarcomatoid	2	0.46115	0.72867	0.25455	-0.11277	2.4274	0	50	33	0	0	50	75
+Immune context	IFNG	False	True		MESOMICS	Epithelioid	71	0.46115	0.72867	0.25455	-0.11277	0.60047	22.535	38.028	33	28.169	16.831	70.423	75
+Immune context	IFNG	False	True		MESOMICS	Biphasic	25	0.46115	0.72867	0.25455	-0.11277	0.63668	24	40	33	32	24	68.2	75
+Immune context	IFNG	False	True		MESOMICS	Sarcomatoid	13	0.46115	0.72867	0.25455	-0.11277	0.93225	23.077	30.769	33	23.077	7.6923	61.923	75
+Immune context	IFNG	False	True		GSE327166	Epithelioid	40	0.46115	0.72867	0.25455	-0.11277	-0.75995	70	82.5	33	77.5	60	97.5	75
+Immune context	IFNG	False	True		GSE327166	Biphasic	23	0.46115	0.72867	0.25455	-0.11277	-0.030224	43.478	65.217	33	52.174	43.478	82.609	75
+Immune context	IFNG	False	True		GSE327166	Sarcomatoid	16	0.46115	0.72867	0.25455	-0.11277	0.71294	37.5	43.75	33	37.5	25	56.562	75
+Immune context	IFNG	False	True		TCGA pan-cancer	all	3041	0.46115	0.72867	0.25455	-0.11277	-0.5169	67.774	80.5	33	71.753	59.086	91.452	75
+Immune context	STAT1	False	True		TCGA	all	87	84.719	69.993	145.41	6.3575	6.058	59.77	51.724	90	21.839	0	64.368	
+Immune context	STAT1	False	True		MESOMICS	all	109	84.719	69.993	145.41	6.3575	5.3914	84.404	81.651	90	48.624	8.945	86.284	
+Immune context	STAT1	False	True		GSE327166	all	79	84.719	69.993	145.41	6.3575	7.0018	26.582	18.987	90	5.0633	0	31.709	
+Immune context	STAT1	False	True		TCGA	Epithelioid	57	84.719	69.993	145.41	6.3575	6.242	56.14	45.614	90	14.035	0	61.404	
+Immune context	STAT1	False	True		TCGA	Biphasic	23	84.719	69.993	145.41	6.3575	5.5517	65.217	65.217	90	34.783	0	69.565	
+Immune context	STAT1	False	True		TCGA	Sarcomatoid	2	84.719	69.993	145.41	6.3575	6.9996	50	0	90	0	0	50	
+Immune context	STAT1	False	True		MESOMICS	Epithelioid	71	84.719	69.993	145.41	6.3575	5.4114	84.507	81.69	90	47.887	8.3099	87.324	
+Immune context	STAT1	False	True		MESOMICS	Biphasic	25	84.719	69.993	145.41	6.3575	5.2852	92	88	90	56	11.4	92	
+Immune context	STAT1	False	True		MESOMICS	Sarcomatoid	13	84.719	69.993	145.41	6.3575	5.687	69.231	69.231	90	38.462	7.6923	69.615	
+Immune context	STAT1	False	True		GSE327166	Epithelioid	40	84.719	69.993	145.41	6.3575	6.9728	25	22.5	90	7.5	0	30.125	
+Immune context	STAT1	False	True		GSE327166	Biphasic	23	84.719	69.993	145.41	6.3575	6.7212	34.783	17.391	90	4.3478	0	43.478	
+Immune context	STAT1	False	True		GSE327166	Sarcomatoid	16	84.719	69.993	145.41	6.3575	7.5326	18.75	12.5	90	0	0	18.75	
+Immune context	STAT1	False	True		TCGA pan-cancer	all	3041	84.719	69.993	145.41	6.3575	5.8013	67.149	61.756	90	35.284	6.3992	70.83	
+Immune context	IDO1	False	True		TCGA	all	87	1.1824	0.64752	5.53	0.69489	1.9813	25.287	12.644	42	28.736	1.1494	81.667	
+Immune context	IDO1	False	True		MESOMICS	all	109	1.1824	0.64752	5.53	0.69489	1.5537	24.771	11.009	42	27.523	0.87156	93.578	
+Immune context	IDO1	False	True		GSE327166	all	79	1.1824	0.64752	5.53	0.69489	1.7749	21.519	11.392	42	24.051	1.2658	87.342	
+Immune context	IDO1	False	True		TCGA	Epithelioid	57	1.1824	0.64752	5.53	0.69489	1.9487	26.316	10.526	42	28.07	0	86.053	
+Immune context	IDO1	False	True		TCGA	Biphasic	23	1.1824	0.64752	5.53	0.69489	2.0726	21.739	13.043	42	26.087	0	73.913	
+Immune context	IDO1	False	True		TCGA	Sarcomatoid	2	1.1824	0.64752	5.53	0.69489	3.8898	0	0	42	50	0	50	
+Immune context	IDO1	False	True		MESOMICS	Epithelioid	71	1.1824	0.64752	5.53	0.69489	1.5241	22.535	9.8592	42	26.761	0	97.183	
+Immune context	IDO1	False	True		MESOMICS	Biphasic	25	1.1824	0.64752	5.53	0.69489	1.255	40	16	42	40	3.8	92	
+Immune context	IDO1	False	True		MESOMICS	Sarcomatoid	13	1.1824	0.64752	5.53	0.69489	3.0999	7.6923	7.6923	42	7.6923	0	76.923	
+Immune context	IDO1	False	True		GSE327166	Epithelioid	40	1.1824	0.64752	5.53	0.69489	1.2371	32.5	12.5	42	32.5	2.5	97.5	
+Immune context	IDO1	False	True		GSE327166	Biphasic	23	1.1824	0.64752	5.53	0.69489	2.0944	17.391	17.391	42	21.739	0	86.957	
+Immune context	IDO1	False	True		GSE327166	Sarcomatoid	16	1.1824	0.64752	5.53	0.69489	3.0139	0	0	42	6.25	0	62.5	
+Immune context	IDO1	False	True		TCGA pan-cancer	all	3041	1.1824	0.64752	5.53	0.69489	2.5414	21.506	15.817	42	23.019	4.4969	76.143	
+Immune context	PSMB10	False	False	capture-shifted	TCGA	all	87	5.7045	4.494	17.198	2.5777	6.6043	0	0	0	13.793	0	74.713	
+Immune context	PSMB10	False	False	capture-shifted	MESOMICS	all	109	5.7045	4.494	17.198	2.5777	5.8113	0	0	0	48.624	6.3303	91.743	
+Immune context	PSMB10	False	False	capture-shifted	GSE327166	all	79	5.7045	4.494	17.198	2.5777	3.2813	16.456	12.658	0	98.734	93.608	100	
+Immune context	PSMB10	False	False	capture-shifted	TCGA	Epithelioid	57	5.7045	4.494	17.198	2.5777	6.5998	0	0	0	12.281	0	73.684	
+Immune context	PSMB10	False	False	capture-shifted	TCGA	Biphasic	23	5.7045	4.494	17.198	2.5777	6.6724	0	0	0	17.391	0	78.261	
+Immune context	PSMB10	False	False	capture-shifted	TCGA	Sarcomatoid	2	5.7045	4.494	17.198	2.5777	7.2106	0	0	0	0	0	50	
+Immune context	PSMB10	False	False	capture-shifted	MESOMICS	Epithelioid	71	5.7045	4.494	17.198	2.5777	5.9006	0	0	0	40.845	4.1549	92.958	
+Immune context	PSMB10	False	False	capture-shifted	MESOMICS	Biphasic	25	5.7045	4.494	17.198	2.5777	5.3476	0	0	0	72	11.8	88	
+Immune context	PSMB10	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	5.7045	4.494	17.198	2.5777	6.0114	0	0	0	46.154	7.6923	92.308	
+Immune context	PSMB10	False	False	capture-shifted	GSE327166	Epithelioid	40	5.7045	4.494	17.198	2.5777	3.2484	12.5	7.5	0	100	97.5	100	
+Immune context	PSMB10	False	False	capture-shifted	GSE327166	Biphasic	23	5.7045	4.494	17.198	2.5777	3.2609	21.739	21.739	0	100	99.783	100	
+Immune context	PSMB10	False	False	capture-shifted	GSE327166	Sarcomatoid	16	5.7045	4.494	17.198	2.5777	3.3994	18.75	12.5	0	93.75	75	100	
+Immune context	PSMB10	False	False	capture-shifted	TCGA pan-cancer	all	3041	5.7045	4.494	17.198	2.5777	6.3931	0	0	0	26.768	3.267	73.749	
+Immune context	CCL5	False	True		TCGA	all	87	6.1072	10.964	11.354	2.6684	5.1008	4.5977	13.793	14	21.839	1.1494	72.529	
+Immune context	CCL5	False	True		MESOMICS	all	109	6.1072	10.964	11.354	2.6684	6.1776	1.8349	3.6697	14	7.3394	0	34.862	
+Immune context	CCL5	False	True		GSE327166	all	79	6.1072	10.964	11.354	2.6684	5.0298	3.7975	11.392	14	26.582	3.7975	63.354	
+Immune context	CCL5	False	True		TCGA	Epithelioid	57	6.1072	10.964	11.354	2.6684	5.1008	1.7544	8.7719	14	19.298	0	77.368	
+Immune context	CCL5	False	True		TCGA	Biphasic	23	6.1072	10.964	11.354	2.6684	4.9479	8.6957	26.087	14	30.435	4.3478	60.87	
+Immune context	CCL5	False	True		TCGA	Sarcomatoid	2	6.1072	10.964	11.354	2.6684	7.1535	0	0	14	0	0	50	
+Immune context	CCL5	False	True		MESOMICS	Epithelioid	71	6.1072	10.964	11.354	2.6684	6.264	0	2.8169	14	4.2254	0	33.803	
+Immune context	CCL5	False	True		MESOMICS	Biphasic	25	6.1072	10.964	11.354	2.6684	6.0092	8	8	14	16	0	44	
+Immune context	CCL5	False	True		MESOMICS	Sarcomatoid	13	6.1072	10.964	11.354	2.6684	6.1621	0	0	14	7.6923	0	23.077	
+Immune context	CCL5	False	True		GSE327166	Epithelioid	40	6.1072	10.964	11.354	2.6684	4.7326	2.5	12.5	14	32.5	2.5	72.5	
+Immune context	CCL5	False	True		GSE327166	Biphasic	23	6.1072	10.964	11.354	2.6684	5.1982	8.6957	13.043	14	26.087	8.6957	56.739	
+Immune context	CCL5	False	True		GSE327166	Sarcomatoid	16	6.1072	10.964	11.354	2.6684	5.7545	0	6.25	14	12.5	0	50	
+Immune context	CCL5	False	True		TCGA pan-cancer	all	3041	6.1072	10.964	11.354	2.6684	4.1635	22.986	38.343	14	51.759	12.751	80.557	
+Immune context	NKG7	False	False	capture-shifted; short	TCGA	all	87	5.0394	5.5123	12.907	2.4141	4.5005	10.345	12.644	53	10.345	0	36.782	
+Immune context	NKG7	False	False	capture-shifted; short	MESOMICS	all	109	5.0394	5.5123	12.907	2.4141	4.8766	4.5872	6.422	53	4.5872	0	21.101	
+Immune context	NKG7	False	False	capture-shifted; short	GSE327166	all	79	5.0394	5.5123	12.907	2.4141	4.0167	13.924	18.987	53	12.658	2.5316	48.101	
+Immune context	NKG7	False	False	capture-shifted; short	TCGA	Epithelioid	57	5.0394	5.5123	12.907	2.4141	4.6222	7.0175	8.7719	53	7.0175	0	31.579	
+Immune context	NKG7	False	False	capture-shifted; short	TCGA	Biphasic	23	5.0394	5.5123	12.907	2.4141	4.0897	17.391	21.739	53	17.391	0	47.826	
+Immune context	NKG7	False	False	capture-shifted; short	TCGA	Sarcomatoid	2	5.0394	5.5123	12.907	2.4141	6.1012	0	0	53	0	0	0	
+Immune context	NKG7	False	False	capture-shifted; short	MESOMICS	Epithelioid	71	5.0394	5.5123	12.907	2.4141	4.9923	2.8169	4.2254	53	2.8169	0	16.901	
+Immune context	NKG7	False	False	capture-shifted; short	MESOMICS	Biphasic	25	5.0394	5.5123	12.907	2.4141	4.6119	12	16	53	12	0	36	
+Immune context	NKG7	False	False	capture-shifted; short	MESOMICS	Sarcomatoid	13	5.0394	5.5123	12.907	2.4141	4.5828	0	0	53	0	0	15.385	
+Immune context	NKG7	False	False	capture-shifted; short	GSE327166	Epithelioid	40	5.0394	5.5123	12.907	2.4141	3.5055	15	20	53	12.5	2.5	62.5	
+Immune context	NKG7	False	False	capture-shifted; short	GSE327166	Biphasic	23	5.0394	5.5123	12.907	2.4141	4.3765	13.043	21.739	53	13.043	4.3478	39.13	
+Immune context	NKG7	False	False	capture-shifted; short	GSE327166	Sarcomatoid	16	5.0394	5.5123	12.907	2.4141	4.7537	12.5	12.5	53	12.5	0	25	
+Immune context	NKG7	False	False	capture-shifted; short	TCGA pan-cancer	all	3041	5.0394	5.5123	12.907	2.4141	3.1617	34.693	38.507	53	34.199	8.2128	64.258	
+Immune context	CXCR6	False	True		TCGA	all	87	0.17285	0.83217	1.4749	-0.62725	1.3801	2.2989	19.54	24	11.494	0	75.92	
+Immune context	CXCR6	False	True		MESOMICS	all	109	0.17285	0.83217	1.4749	-0.62725	1.6391	0	10.092	24	7.3394	0	68.807	
+Immune context	CXCR6	False	True		GSE327166	all	79	0.17285	0.83217	1.4749	-0.62725	0.96521	5.0633	29.114	24	16.456	0	84.81	
+Immune context	CXCR6	False	True		TCGA	Epithelioid	57	0.17285	0.83217	1.4749	-0.62725	1.5722	0	15.789	24	7.0175	0	77.281	
+Immune context	CXCR6	False	True		TCGA	Biphasic	23	0.17285	0.83217	1.4749	-0.62725	1.2222	4.3478	26.087	24	21.739	0	73.913	
+Immune context	CXCR6	False	True		TCGA	Sarcomatoid	2	0.17285	0.83217	1.4749	-0.62725	3.3031	0	0	24	0	0	50	
+Immune context	CXCR6	False	True		MESOMICS	Epithelioid	71	0.17285	0.83217	1.4749	-0.62725	1.5421	0	8.4507	24	5.6338	0	67.606	
+Immune context	CXCR6	False	True		MESOMICS	Biphasic	25	0.17285	0.83217	1.4749	-0.62725	1.7193	0	12	24	8	0	72	
+Immune context	CXCR6	False	True		MESOMICS	Sarcomatoid	13	0.17285	0.83217	1.4749	-0.62725	1.6611	0	15.385	24	15.385	0	69.231	
+Immune context	CXCR6	False	True		GSE327166	Epithelioid	40	0.17285	0.83217	1.4749	-0.62725	0.71938	2.5	35	24	15	0	92.5	
+Immune context	CXCR6	False	True		GSE327166	Biphasic	23	0.17285	0.83217	1.4749	-0.62725	1.1521	8.6957	26.087	24	17.391	0	82.609	
+Immune context	CXCR6	False	True		GSE327166	Sarcomatoid	16	0.17285	0.83217	1.4749	-0.62725	1.3237	6.25	18.75	24	18.75	0	68.75	
+Immune context	CXCR6	False	True		TCGA pan-cancer	all	3041	0.17285	0.83217	1.4749	-0.62725	1.0144	7.4975	33.542	24	25.847	0.65768	76.462	
+Immune context	TIGIT	False	True		TCGA	all	87	0.84479	1.6365	4.8637	0.37178	0.80709	32.184	59.77	81	2.2989	0	64.598	
+Immune context	TIGIT	False	True		MESOMICS	all	109	0.84479	1.6365	4.8637	0.37178	0.38565	49.541	77.064	81	11.009	0	80.872	
+Immune context	TIGIT	False	True		GSE327166	all	79	0.84479	1.6365	4.8637	0.37178	1.8573	11.392	29.114	81	6.3291	0	30.57	
+Immune context	TIGIT	False	True		TCGA	Epithelioid	57	0.84479	1.6365	4.8637	0.37178	0.8265	29.825	57.895	81	1.7544	0	65.263	
+Immune context	TIGIT	False	True		TCGA	Biphasic	23	0.84479	1.6365	4.8637	0.37178	0.76969	30.435	65.217	81	0	0	65.217	
+Immune context	TIGIT	False	True		TCGA	Sarcomatoid	2	0.84479	1.6365	4.8637	0.37178	3.0823	0	0	81	0	0	0	
+Immune context	TIGIT	False	True		MESOMICS	Epithelioid	71	0.84479	1.6365	4.8637	0.37178	0.45317	47.887	76.056	81	9.8592	0	79.085	
+Immune context	TIGIT	False	True		MESOMICS	Biphasic	25	0.84479	1.6365	4.8637	0.37178	0.27941	56	76	81	20	0	80	
+Immune context	TIGIT	False	True		MESOMICS	Sarcomatoid	13	0.84479	1.6365	4.8637	0.37178	0.43366	46.154	84.615	81	0	0	92.308	
+Immune context	TIGIT	False	True		GSE327166	Epithelioid	40	0.84479	1.6365	4.8637	0.37178	1.5601	12.5	37.5	81	7.5	0	37.625	
+Immune context	TIGIT	False	True		GSE327166	Biphasic	23	0.84479	1.6365	4.8637	0.37178	1.9743	13.043	26.087	81	4.3478	0	30.652	
+Immune context	TIGIT	False	True		GSE327166	Sarcomatoid	16	0.84479	1.6365	4.8637	0.37178	2.3936	6.25	12.5	81	6.25	0	12.812	
+Immune context	TIGIT	False	True		TCGA pan-cancer	all	3041	0.84479	1.6365	4.8637	0.37178	0.54529	44.328	65.439	81	10.786	0	68.912	
+Immune context	LAG3	False	True		TCGA	all	87	4.3543	4.0507	10.593	2.2237	2.251	49.425	49.425	98	2.2989	0	21.954	44
+Immune context	LAG3	False	True		MESOMICS	all	109	4.3543	4.0507	10.593	2.2237	2.8242	32.11	32.11	98	0	0	10.229	44
+Immune context	LAG3	False	True		GSE327166	all	79	4.3543	4.0507	10.593	2.2237	2.2764	48.101	48.101	98	6.3291	0	25.633	44
+Immune context	LAG3	False	True		TCGA	Epithelioid	57	4.3543	4.0507	10.593	2.2237	2.1853	50.877	50.877	98	3.5088	0	21.14	44
+Immune context	LAG3	False	True		TCGA	Biphasic	23	4.3543	4.0507	10.593	2.2237	2.3008	43.478	43.478	98	0	0	26.304	44
+Immune context	LAG3	False	True		TCGA	Sarcomatoid	2	4.3543	4.0507	10.593	2.2237	4.0762	0	0	98	0	0	0	44
+Immune context	LAG3	False	True		MESOMICS	Epithelioid	71	4.3543	4.0507	10.593	2.2237	2.9385	30.986	30.986	98	0	0	8.5211	44
+Immune context	LAG3	False	True		MESOMICS	Biphasic	25	4.3543	4.0507	10.593	2.2237	2.4936	36	36	98	0	0	16.2	44
+Immune context	LAG3	False	True		MESOMICS	Sarcomatoid	13	4.3543	4.0507	10.593	2.2237	2.9474	30.769	30.769	98	0	0	8.0769	44
+Immune context	LAG3	False	True		GSE327166	Epithelioid	40	4.3543	4.0507	10.593	2.2237	1.9925	62.5	62.5	98	2.5	0	35.375	44
+Immune context	LAG3	False	True		GSE327166	Biphasic	23	4.3543	4.0507	10.593	2.2237	2.3752	39.13	39.13	98	13.043	0	17.609	44
+Immune context	LAG3	False	True		GSE327166	Sarcomatoid	16	4.3543	4.0507	10.593	2.2237	3.252	25	25	98	6.25	0	12.812	44
+Immune context	LAG3	False	True		TCGA pan-cancer	all	3041	4.3543	4.0507	10.593	2.2237	1.2799	71.292	71.095	98	21.934	0.72345	56.116	44
+Immune context	CD27	False	True		TCGA	all	87	1.0943	2.2238	4.0601	0.61731	2.4005	4.5977	24.138	33	16.092	0	74.77	
+Immune context	CD27	False	True		MESOMICS	all	109	1.0943	2.2238	4.0601	0.61731	3.212	0	2.7523	33	1.8349	0	55.963	
+Immune context	CD27	False	True		GSE327166	all	79	1.0943	2.2238	4.0601	0.61731	1.8794	22.785	36.709	33	31.646	5	82.278	
+Immune context	CD27	False	True		TCGA	Epithelioid	57	1.0943	2.2238	4.0601	0.61731	2.3013	3.5088	22.807	33	15.789	0	77.281	
+Immune context	CD27	False	True		TCGA	Biphasic	23	1.0943	2.2238	4.0601	0.61731	2.787	8.6957	26.087	33	13.043	0	69.565	
+Immune context	CD27	False	True		TCGA	Sarcomatoid	2	1.0943	2.2238	4.0601	0.61731	4.6228	0	0	33	0	0	50	
+Immune context	CD27	False	True		MESOMICS	Epithelioid	71	1.0943	2.2238	4.0601	0.61731	3.3387	0	1.4085	33	0	0	53.521	
+Immune context	CD27	False	True		MESOMICS	Biphasic	25	1.0943	2.2238	4.0601	0.61731	3.1667	0	8	33	8	0	60	
+Immune context	CD27	False	True		MESOMICS	Sarcomatoid	13	1.0943	2.2238	4.0601	0.61731	3.0513	0	0	33	0	0	61.538	
+Immune context	CD27	False	True		GSE327166	Epithelioid	40	1.0943	2.2238	4.0601	0.61731	1.3342	27.5	52.5	33	45	5	97.5	
+Immune context	CD27	False	True		GSE327166	Biphasic	23	1.0943	2.2238	4.0601	0.61731	2.4002	21.739	26.087	33	21.739	4.3478	73.913	
+Immune context	CD27	False	True		GSE327166	Sarcomatoid	16	1.0943	2.2238	4.0601	0.61731	2.9887	12.5	12.5	33	12.5	5.9375	56.25	
+Immune context	CD27	False	True		TCGA pan-cancer	all	3041	1.0943	2.2238	4.0601	0.61731	1.8858	23.315	40.94	33	36.205	2.7211	77.754	
+Immune context	CMKLR1	False	True		TCGA	all	87	2.9362	3.5347	4.5168	1.7252	2.2983	25.287	39.08	51	25.287	0	87.586	
+Immune context	CMKLR1	False	True		MESOMICS	all	109	2.9362	3.5347	4.5168	1.7252	3.9017	0	4.5872	51	0	0	34.266	
+Immune context	CMKLR1	False	True		GSE327166	all	79	2.9362	3.5347	4.5168	1.7252	2.9891	16.456	24.051	51	16.456	0	69.684	
+Immune context	CMKLR1	False	True		TCGA	Epithelioid	57	2.9362	3.5347	4.5168	1.7252	2.0468	28.07	47.368	51	28.07	0	94.912	
+Immune context	CMKLR1	False	True		TCGA	Biphasic	23	2.9362	3.5347	4.5168	1.7252	2.4893	17.391	21.739	51	17.391	0	74.348	
+Immune context	CMKLR1	False	True		TCGA	Sarcomatoid	2	2.9362	3.5347	4.5168	1.7252	3.3431	0	0	51	0	0	50	
+Immune context	CMKLR1	False	True		MESOMICS	Epithelioid	71	2.9362	3.5347	4.5168	1.7252	3.85	0	5.6338	51	0	0	35.563	
+Immune context	CMKLR1	False	True		MESOMICS	Biphasic	25	2.9362	3.5347	4.5168	1.7252	3.9017	0	4	51	0	0	44.2	
+Immune context	CMKLR1	False	True		MESOMICS	Sarcomatoid	13	2.9362	3.5347	4.5168	1.7252	4.477	0	0	51	0	0	8.0769	
+Immune context	CMKLR1	False	True		GSE327166	Epithelioid	40	2.9362	3.5347	4.5168	1.7252	3.0087	12.5	17.5	51	12.5	0	77.625	
+Immune context	CMKLR1	False	True		GSE327166	Biphasic	23	2.9362	3.5347	4.5168	1.7252	2.8436	26.087	30.435	51	26.087	0	69.565	
+Immune context	CMKLR1	False	True		GSE327166	Sarcomatoid	16	2.9362	3.5347	4.5168	1.7252	3.4979	12.5	31.25	51	12.5	0	50	
+Immune context	CMKLR1	False	True		TCGA pan-cancer	all	3041	2.9362	3.5347	4.5168	1.7252	1.5383	56.034	65.801	51	54.785	7.389	92.05	
+Antigen presentation	B2M	True	False	on panel	TCGA	all	87	4049	5188.1	6462.2	8.9461	12.951	0	0	0	39.08	6.7816	67.989	
+Antigen presentation	B2M	True	False	on panel	MESOMICS	all	109	4049	5188.1	6462.2	8.9461	10.241	4.5872	8.2569	0	100	92.294	100	
+Antigen presentation	B2M	True	False	on panel	GSE327166	all	79	4049	5188.1	6462.2	8.9461	10.796	2.5316	2.5316	0	100	88.101	100	
+Antigen presentation	B2M	True	False	on panel	TCGA	Epithelioid	57	4049	5188.1	6462.2	8.9461	13.124	0	0	0	31.579	5.1754	68.596	
+Antigen presentation	B2M	True	False	on panel	TCGA	Biphasic	23	4049	5188.1	6462.2	8.9461	12.289	0	0	0	52.174	12.826	65.435	
+Antigen presentation	B2M	True	False	on panel	TCGA	Sarcomatoid	2	4049	5188.1	6462.2	8.9461	13.201	0	0	0	50	0	50	
+Antigen presentation	B2M	True	False	on panel	MESOMICS	Epithelioid	71	4049	5188.1	6462.2	8.9461	10.291	2.8169	7.0423	0	100	89.789	100	
+Antigen presentation	B2M	True	False	on panel	MESOMICS	Biphasic	25	4049	5188.1	6462.2	8.9461	9.9009	8	12	0	100	99.8	100	
+Antigen presentation	B2M	True	False	on panel	MESOMICS	Sarcomatoid	13	4049	5188.1	6462.2	8.9461	10.437	7.6923	7.6923	0	100	91.538	100	
+Antigen presentation	B2M	True	False	on panel	GSE327166	Epithelioid	40	4049	5188.1	6462.2	8.9461	10.836	0	0	0	100	91.875	100	
+Antigen presentation	B2M	True	False	on panel	GSE327166	Biphasic	23	4049	5188.1	6462.2	8.9461	10.759	8.6957	8.6957	0	100	90.87	100	
+Antigen presentation	B2M	True	False	on panel	GSE327166	Sarcomatoid	16	4049	5188.1	6462.2	8.9461	10.657	0	0	0	100	74.688	100	
+Antigen presentation	B2M	True	False	on panel	TCGA pan-cancer	all	3041	4049	5188.1	6462.2	8.9461	12.415	0.23019	0.42749	0	54.85	17.44	82.599	
+Antigen presentation	HLA-A	False	True		TCGA	all	87	378.73	689.12	439.58	8.5113	10.231	4.5977	21.839	0	55.172	19.368	88.506	
+Antigen presentation	HLA-A	False	True		MESOMICS	all	109	378.73	689.12	439.58	8.5113	10.431	0.91743	12.844	0	49.541	11.789	83.486	
+Antigen presentation	HLA-A	False	True		GSE327166	all	79	378.73	689.12	439.58	8.5113	9.2037	21.519	64.557	0	94.937	62.848	100	
+Antigen presentation	HLA-A	False	True		TCGA	Epithelioid	57	378.73	689.12	439.58	8.5113	10.38	3.5088	12.281	0	52.632	12.193	89.474	
+Antigen presentation	HLA-A	False	True		TCGA	Biphasic	23	378.73	689.12	439.58	8.5113	10.154	8.6957	34.783	0	56.522	34.565	86.957	
+Antigen presentation	HLA-A	False	True		TCGA	Sarcomatoid	2	378.73	689.12	439.58	8.5113	10.501	0	50	0	50	0	50	
+Antigen presentation	HLA-A	False	True		MESOMICS	Epithelioid	71	378.73	689.12	439.58	8.5113	10.549	0	11.268	0	45.07	9.7183	83.099	
+Antigen presentation	HLA-A	False	True		MESOMICS	Biphasic	25	378.73	689.12	439.58	8.5113	9.9349	0	20	0	68	19.8	88	
+Antigen presentation	HLA-A	False	True		MESOMICS	Sarcomatoid	13	378.73	689.12	439.58	8.5113	10.642	7.6923	7.6923	0	38.462	7.6923	76.923	
+Antigen presentation	HLA-A	False	True		GSE327166	Epithelioid	40	378.73	689.12	439.58	8.5113	9.016	20	67.5	0	97.5	67.125	100	
+Antigen presentation	HLA-A	False	True		GSE327166	Biphasic	23	378.73	689.12	439.58	8.5113	9.2705	26.087	60.87	0	100	60.217	100	
+Antigen presentation	HLA-A	False	True		GSE327166	Sarcomatoid	16	378.73	689.12	439.58	8.5113	9.1283	18.75	62.5	0	81.25	55.938	100	
+Antigen presentation	HLA-A	False	True		TCGA pan-cancer	all	3041	378.73	689.12	439.58	8.5113	9.8115	14.995	37.948	0	70.569	36.583	91.697	
+Antigen presentation	HLA-B	False	True		TCGA	all	87	307.32	457.66	555.66	8.2103	10.646	3.4483	6.8966	4	33.333	6.7241	64.483	
+Antigen presentation	HLA-B	False	True		MESOMICS	all	109	307.32	457.66	555.66	8.2103	10.161	4.5872	12.844	4	44.037	8.1651	80.78	
+Antigen presentation	HLA-B	False	True		GSE327166	all	79	307.32	457.66	555.66	8.2103	10.414	2.5316	3.7975	4	32.911	2.5316	78.481	
+Antigen presentation	HLA-B	False	True		TCGA	Epithelioid	57	307.32	457.66	555.66	8.2103	10.722	1.7544	5.2632	4	28.07	5.0877	63.246	
+Antigen presentation	HLA-B	False	True		TCGA	Biphasic	23	307.32	457.66	555.66	8.2103	10.602	8.6957	13.043	4	43.478	12.826	65.435	
+Antigen presentation	HLA-B	False	True		TCGA	Sarcomatoid	2	307.32	457.66	555.66	8.2103	11.153	0	0	4	0	0	50	
+Antigen presentation	HLA-B	False	True		MESOMICS	Epithelioid	71	307.32	457.66	555.66	8.2103	10.455	2.8169	11.268	4	39.437	5.5634	80.352	
+Antigen presentation	HLA-B	False	True		MESOMICS	Biphasic	25	307.32	457.66	555.66	8.2103	9.5891	8	20	4	60	15.8	88	
+Antigen presentation	HLA-B	False	True		MESOMICS	Sarcomatoid	13	307.32	457.66	555.66	8.2103	10.644	7.6923	7.6923	4	38.462	7.6923	69.231	
+Antigen presentation	HLA-B	False	True		GSE327166	Epithelioid	40	307.32	457.66	555.66	8.2103	10.329	0	2.5	4	37.5	0	85	
+Antigen presentation	HLA-B	False	True		GSE327166	Biphasic	23	307.32	457.66	555.66	8.2103	10.543	8.6957	8.6957	4	30.435	8.6957	78.261	
+Antigen presentation	HLA-B	False	True		GSE327166	Sarcomatoid	16	307.32	457.66	555.66	8.2103	10.365	0	0	4	25	0	62.5	
+Antigen presentation	HLA-B	False	True		TCGA pan-cancer	all	3041	307.32	457.66	555.66	8.2103	10.044	9.6679	19.5	4	48.175	14.352	79.864	
+Antigen presentation	HLA-C	False	True		TCGA	all	87	898.68	1106.6	751.41	9.7569	9.597	52.874	67.816	27	66.667	32.701	90.92	
+Antigen presentation	HLA-C	False	True		MESOMICS	all	109	898.68	1106.6	751.41	9.7569	10.074	35.78	51.376	27	50.459	11.651	89.954	
+Antigen presentation	HLA-C	False	True		GSE327166	all	79	898.68	1106.6	751.41	9.7569	8.5649	87.342	93.671	27	93.671	61.519	100	
+Antigen presentation	HLA-C	False	True		TCGA	Epithelioid	57	898.68	1106.6	751.41	9.7569	9.8325	49.123	66.667	27	64.912	25.789	93.07	
+Antigen presentation	HLA-C	False	True		TCGA	Biphasic	23	898.68	1106.6	751.41	9.7569	9.5216	56.522	65.217	27	65.217	38.696	82.826	
+Antigen presentation	HLA-C	False	True		TCGA	Sarcomatoid	2	898.68	1106.6	751.41	9.7569	10.004	50	50	27	50	50	100	
+Antigen presentation	HLA-C	False	True		MESOMICS	Epithelioid	71	898.68	1106.6	751.41	9.7569	10.28	32.394	45.07	27	45.07	9.5775	90.211	
+Antigen presentation	HLA-C	False	True		MESOMICS	Biphasic	25	898.68	1106.6	751.41	9.7569	9.629	56	72	27	68	19.6	92	
+Antigen presentation	HLA-C	False	True		MESOMICS	Sarcomatoid	13	898.68	1106.6	751.41	9.7569	10.619	15.385	46.154	27	46.154	7.6923	84.615	
+Antigen presentation	HLA-C	False	True		GSE327166	Epithelioid	40	898.68	1106.6	751.41	9.7569	8.3868	90	97.5	27	97.5	60	100	
+Antigen presentation	HLA-C	False	True		GSE327166	Biphasic	23	898.68	1106.6	751.41	9.7569	8.8774	91.304	100	27	100	55.652	100	
+Antigen presentation	HLA-C	False	True		GSE327166	Sarcomatoid	16	898.68	1106.6	751.41	9.7569	8.6507	75	75	27	75	73.75	100	
+Antigen presentation	HLA-C	False	True		TCGA pan-cancer	all	3041	898.68	1106.6	751.41	9.7569	9.2686	66.524	78.034	27	76.718	39.791	97.415	
+Antigen presentation	HLA-E	False	True		TCGA	all	87	186.55	286.59	102.1	7.4917	8.7086	8.046	29.885	0	93.103	58.621	100	
+Antigen presentation	HLA-E	False	True		MESOMICS	all	109	186.55	286.59	102.1	7.4917	9.7611	0	3.6697	0	55.046	14.679	93.624	
+Antigen presentation	HLA-E	False	True		GSE327166	all	79	186.55	286.59	102.1	7.4917	8.6789	2.5316	16.456	0	94.937	66.962	100	
+Antigen presentation	HLA-E	False	True		TCGA	Epithelioid	57	186.55	286.59	102.1	7.4917	8.8519	3.5088	21.053	0	89.474	52.632	100	
+Antigen presentation	HLA-E	False	True		TCGA	Biphasic	23	186.55	286.59	102.1	7.4917	8.7065	21.739	43.478	0	100	69.565	100	
+Antigen presentation	HLA-E	False	True		TCGA	Sarcomatoid	2	186.55	286.59	102.1	7.4917	8.8015	0	50	0	100	50	100	
+Antigen presentation	HLA-E	False	True		MESOMICS	Epithelioid	71	186.55	286.59	102.1	7.4917	9.9198	0	2.8169	0	47.887	9.8592	91.62	
+Antigen presentation	HLA-E	False	True		MESOMICS	Biphasic	25	186.55	286.59	102.1	7.4917	9.3032	0	4	0	72	24	100	
+Antigen presentation	HLA-E	False	True		MESOMICS	Sarcomatoid	13	186.55	286.59	102.1	7.4917	9.833	0	7.6923	0	61.538	23.077	92.308	
+Antigen presentation	HLA-E	False	True		GSE327166	Epithelioid	40	186.55	286.59	102.1	7.4917	8.6796	0	15	0	97.5	62.375	100	
+Antigen presentation	HLA-E	False	True		GSE327166	Biphasic	23	186.55	286.59	102.1	7.4917	8.6704	8.6957	17.391	0	100	78.043	100	
+Antigen presentation	HLA-E	False	True		GSE327166	Sarcomatoid	16	186.55	286.59	102.1	7.4917	8.6311	0	18.75	0	81.25	62.5	100	
+Antigen presentation	HLA-E	False	True		TCGA pan-cancer	all	3041	186.55	286.59	102.1	7.4917	8.1789	22.854	50.477	0	96.909	80.355	99.64	
+Antigen presentation	HLA-DRA	False	True		TCGA	all	87	246.64	223.58	225.85	7.8936	9.4108	6.8966	6.8966	7	75.862	6.7816	97.701	
+Antigen presentation	HLA-DRA	False	True		MESOMICS	all	109	246.64	223.58	225.85	7.8936	10.837	0	0	7	17.431	0	66.514	
+Antigen presentation	HLA-DRA	False	True		GSE327166	all	79	246.64	223.58	225.85	7.8936	9.1793	8.8608	7.5949	7	86.076	7.4051	96.329	
+Antigen presentation	HLA-DRA	False	True		TCGA	Epithelioid	57	246.64	223.58	225.85	7.8936	9.2684	8.7719	8.7719	7	80.702	8.5965	96.491	
+Antigen presentation	HLA-DRA	False	True		TCGA	Biphasic	23	246.64	223.58	225.85	7.8936	9.4602	4.3478	4.3478	7	65.217	4.3478	100	
+Antigen presentation	HLA-DRA	False	True		TCGA	Sarcomatoid	2	246.64	223.58	225.85	7.8936	10.653	0	0	7	50	0	100	
+Antigen presentation	HLA-DRA	False	True		MESOMICS	Epithelioid	71	246.64	223.58	225.85	7.8936	10.775	0	0	7	19.718	0	69.577	
+Antigen presentation	HLA-DRA	False	True		MESOMICS	Biphasic	25	246.64	223.58	225.85	7.8936	10.729	0	0	7	16	0	64.2	
+Antigen presentation	HLA-DRA	False	True		MESOMICS	Sarcomatoid	13	246.64	223.58	225.85	7.8936	11.295	0	0	7	7.6923	0	54.231	
+Antigen presentation	HLA-DRA	False	True		GSE327166	Epithelioid	40	246.64	223.58	225.85	7.8936	9.0888	10	10	7	97.5	9.625	100	
+Antigen presentation	HLA-DRA	False	True		GSE327166	Biphasic	23	246.64	223.58	225.85	7.8936	9.273	8.6957	4.3478	7	78.261	4.3478	100	
+Antigen presentation	HLA-DRA	False	True		GSE327166	Sarcomatoid	16	246.64	223.58	225.85	7.8936	9.3036	6.25	6.25	7	68.75	6.25	81.875	
+Antigen presentation	HLA-DRA	False	True		TCGA pan-cancer	all	3041	246.64	223.58	225.85	7.8936	8.7259	32.555	31.503	7	81.026	31.194	96.518	
+Antigen presentation	HLA-DRB1	False	True		TCGA	all	87	201.21	200.91	106.07	7.6005	8.2873	29.885	31.034	11	88.506	18.218	100	
+Antigen presentation	HLA-DRB1	False	True		MESOMICS	all	109	201.21	200.91	106.07	7.6005	9.971	2.7523	2.7523	11	38.532	0	89.312	
+Antigen presentation	HLA-DRB1	False	True		GSE327166	all	79	201.21	200.91	106.07	7.6005	7.8562	32.911	34.177	11	94.937	10.063	100	
+Antigen presentation	HLA-DRB1	False	True		TCGA	Epithelioid	57	201.21	200.91	106.07	7.6005	8.2559	29.825	29.825	11	91.228	19.211	100	
+Antigen presentation	HLA-DRB1	False	True		TCGA	Biphasic	23	201.21	200.91	106.07	7.6005	8.5795	26.087	30.435	11	82.609	8.6957	100	
+Antigen presentation	HLA-DRB1	False	True		TCGA	Sarcomatoid	2	201.21	200.91	106.07	7.6005	9.1473	0	0	11	50	0	100	
+Antigen presentation	HLA-DRB1	False	True		MESOMICS	Epithelioid	71	201.21	200.91	106.07	7.6005	10.107	1.4085	1.4085	11	40.845	0	94.507	
+Antigen presentation	HLA-DRB1	False	True		MESOMICS	Biphasic	25	201.21	200.91	106.07	7.6005	9.7195	8	8	11	40	0	84.4	
+Antigen presentation	HLA-DRB1	False	True		MESOMICS	Sarcomatoid	13	201.21	200.91	106.07	7.6005	10.107	0	0	11	23.077	0	70.385	
+Antigen presentation	HLA-DRB1	False	True		GSE327166	Epithelioid	40	201.21	200.91	106.07	7.6005	7.7463	40	40	11	100	9.875	100	
+Antigen presentation	HLA-DRB1	False	True		GSE327166	Biphasic	23	201.21	200.91	106.07	7.6005	8.0514	21.739	21.739	11	100	8.6957	100	
+Antigen presentation	HLA-DRB1	False	True		GSE327166	Sarcomatoid	16	201.21	200.91	106.07	7.6005	7.9445	31.25	37.5	11	75	12.5	100	
+Antigen presentation	HLA-DRB1	False	True		TCGA pan-cancer	all	3041	201.21	200.91	106.07	7.6005	7.3196	56.1	57.876	11	90.924	42.331	99.38	
+Antigen presentation	HLA-DQA1	False	True		TCGA	all	87	71.077	64.75	69.715	6.1058	6.0932	51.724	49.425	46	54.023	4.5977	97.701	
+Antigen presentation	HLA-DQA1	False	True		MESOMICS	all	109	71.077	64.75	69.715	6.1058	5.5429	67.89	66.055	46	69.725	0.87156	100	
+Antigen presentation	HLA-DQA1	False	True		GSE327166	all	79	71.077	64.75	69.715	6.1058	6.0321	53.165	53.165	46	58.228	0	98.734	
+Antigen presentation	HLA-DQA1	False	True		TCGA	Epithelioid	57	71.077	64.75	69.715	6.1058	6.0932	52.632	49.123	46	54.386	3.5088	98.246	
+Antigen presentation	HLA-DQA1	False	True		TCGA	Biphasic	23	71.077	64.75	69.715	6.1058	6.1637	47.826	47.826	46	52.174	0	100	
+Antigen presentation	HLA-DQA1	False	True		TCGA	Sarcomatoid	2	71.077	64.75	69.715	6.1058	8.1155	0	0	46	0	0	50	
+Antigen presentation	HLA-DQA1	False	True		MESOMICS	Epithelioid	71	71.077	64.75	69.715	6.1058	5.5429	71.831	69.014	46	74.648	1.338	100	
+Antigen presentation	HLA-DQA1	False	True		MESOMICS	Biphasic	25	71.077	64.75	69.715	6.1058	5.4953	64	64	46	64	0	100	
+Antigen presentation	HLA-DQA1	False	True		MESOMICS	Sarcomatoid	13	71.077	64.75	69.715	6.1058	5.8892	53.846	53.846	46	53.846	0	100	
+Antigen presentation	HLA-DQA1	False	True		GSE327166	Epithelioid	40	71.077	64.75	69.715	6.1058	5.9933	55	55	46	62.5	0	100	
+Antigen presentation	HLA-DQA1	False	True		GSE327166	Biphasic	23	71.077	64.75	69.715	6.1058	6.0452	56.522	56.522	46	60.87	0	100	
+Antigen presentation	HLA-DQA1	False	True		GSE327166	Sarcomatoid	16	71.077	64.75	69.715	6.1058	6.5457	43.75	43.75	46	43.75	0	93.75	
+Antigen presentation	HLA-DQA1	False	True		TCGA pan-cancer	all	3041	71.077	64.75	69.715	6.1058	5.089	67.379	66.59	46	70.7	19.41	96.883	
+Antigen presentation	TAP1	False	True		TCGA	all	87	16.475	19.113	22.595	4.0297	6.2413	0	0	4	26.437	0	68.046	
+Antigen presentation	TAP1	False	True		MESOMICS	all	109	16.475	19.113	22.595	4.0297	6.314	0	0	4	18.349	0	71.651	
+Antigen presentation	TAP1	False	True		GSE327166	all	79	16.475	19.113	22.595	4.0297	6.0779	1.2658	2.5316	4	37.975	1.2658	83.608	
+Antigen presentation	TAP1	False	True		TCGA	Epithelioid	57	16.475	19.113	22.595	4.0297	6.3168	0	0	4	19.298	0	65.263	
+Antigen presentation	TAP1	False	True		TCGA	Biphasic	23	16.475	19.113	22.595	4.0297	5.9943	0	0	4	43.478	0	73.913	
+Antigen presentation	TAP1	False	True		TCGA	Sarcomatoid	2	16.475	19.113	22.595	4.0297	6.7052	0	0	4	0	0	50	
+Antigen presentation	TAP1	False	True		MESOMICS	Epithelioid	71	16.475	19.113	22.595	4.0297	6.3396	0	0	4	14.085	0	66.268	
+Antigen presentation	TAP1	False	True		MESOMICS	Biphasic	25	16.475	19.113	22.595	4.0297	6.2997	0	0	4	32	0	92	
+Antigen presentation	TAP1	False	True		MESOMICS	Sarcomatoid	13	16.475	19.113	22.595	4.0297	6.2853	0	0	4	15.385	0	61.923	
+Antigen presentation	TAP1	False	True		GSE327166	Epithelioid	40	16.475	19.113	22.595	4.0297	5.9134	0	0	4	45	0	82.5	
+Antigen presentation	TAP1	False	True		GSE327166	Biphasic	23	16.475	19.113	22.595	4.0297	6.1051	4.3478	8.6957	4	26.087	4.3478	95.652	
+Antigen presentation	TAP1	False	True		GSE327166	Sarcomatoid	16	16.475	19.113	22.595	4.0297	6.2637	0	0	4	37.5	0	69.062	
+Antigen presentation	TAP1	False	True		TCGA pan-cancer	all	3041	16.475	19.113	22.595	4.0297	5.6226	7.5304	11.772	4	55.311	10.924	83.967	
+Antigen presentation	TAP2	False	True		TCGA	all	87	10.354	11.075	27.796	3.3846	5.2355	1.1494	1.1494	11	6.8966	0	48.391	
+Antigen presentation	TAP2	False	True		MESOMICS	all	109	10.354	11.075	27.796	3.3846	5.0482	0	0	11	6.422	0	60.688	
+Antigen presentation	TAP2	False	True		GSE327166	all	79	10.354	11.075	27.796	3.3846	3.5472	39.241	51.899	11	78.481	13.671	97.532	
+Antigen presentation	TAP2	False	True		TCGA	Epithelioid	57	10.354	11.075	27.796	3.3846	5.2857	1.7544	1.7544	11	5.2632	0	40.439	
+Antigen presentation	TAP2	False	True		TCGA	Biphasic	23	10.354	11.075	27.796	3.3846	4.9479	0	0	11	13.043	0	61.087	
+Antigen presentation	TAP2	False	True		TCGA	Sarcomatoid	2	10.354	11.075	27.796	3.3846	5.8435	0	0	11	0	0	50	
+Antigen presentation	TAP2	False	True		MESOMICS	Epithelioid	71	10.354	11.075	27.796	3.3846	5.0312	0	0	11	7.0423	0	62.113	
+Antigen presentation	TAP2	False	True		MESOMICS	Biphasic	25	10.354	11.075	27.796	3.3846	5.0404	0	0	11	8	0	64.2	
+Antigen presentation	TAP2	False	True		MESOMICS	Sarcomatoid	13	10.354	11.075	27.796	3.3846	5.2541	0	0	11	0	0	46.154	
+Antigen presentation	TAP2	False	True		GSE327166	Epithelioid	40	10.354	11.075	27.796	3.3846	3.7936	27.5	37.5	11	80	7.25	100	
+Antigen presentation	TAP2	False	True		GSE327166	Biphasic	23	10.354	11.075	27.796	3.3846	3.3423	56.522	73.913	11	82.609	25.87	100	
+Antigen presentation	TAP2	False	True		GSE327166	Sarcomatoid	16	10.354	11.075	27.796	3.3846	3.498	43.75	56.25	11	68.75	12.188	87.812	
+Antigen presentation	TAP2	False	True		TCGA pan-cancer	all	3041	10.354	11.075	27.796	3.3846	4.6456	9.7994	12.759	11	30.122	3.9724	71.467	
+Antigen presentation	TAPBP	False	True		TCGA	all	87	91.609	82.781	37.883	6.4697	7.0567	19.54	16.092	0	97.701	74.54	100	
+Antigen presentation	TAPBP	False	True		MESOMICS	all	109	91.609	82.781	37.883	6.4697	7.2375	9.1743	6.422	0	95.413	66.743	100	
+Antigen presentation	TAPBP	False	True		GSE327166	all	79	91.609	82.781	37.883	6.4697	7.0398	15.19	13.924	0	97.468	79.62	100	
+Antigen presentation	TAPBP	False	True		TCGA	Epithelioid	57	91.609	82.781	37.883	6.4697	7.1678	12.281	8.7719	0	96.491	70	100	
+Antigen presentation	TAPBP	False	True		TCGA	Biphasic	23	91.609	82.781	37.883	6.4697	6.7219	34.783	30.435	0	100	86.739	100	
+Antigen presentation	TAPBP	False	True		TCGA	Sarcomatoid	2	91.609	82.781	37.883	6.4697	6.8763	50	50	0	100	50	100	
+Antigen presentation	TAPBP	False	True		MESOMICS	Epithelioid	71	91.609	82.781	37.883	6.4697	7.2924	8.4507	5.6338	0	97.183	63.169	100	
+Antigen presentation	TAPBP	False	True		MESOMICS	Biphasic	25	91.609	82.781	37.883	6.4697	7.1027	16	12	0	92	75.8	100	
+Antigen presentation	TAPBP	False	True		MESOMICS	Sarcomatoid	13	91.609	82.781	37.883	6.4697	7.2574	0	0	0	92.308	68.846	100	
+Antigen presentation	TAPBP	False	True		GSE327166	Epithelioid	40	91.609	82.781	37.883	6.4697	7.0711	5	2.5	0	97.5	72.25	100	
+Antigen presentation	TAPBP	False	True		GSE327166	Biphasic	23	91.609	82.781	37.883	6.4697	7.0134	13.043	13.043	0	100	91.304	100	
+Antigen presentation	TAPBP	False	True		GSE327166	Sarcomatoid	16	91.609	82.781	37.883	6.4697	6.6718	43.75	43.75	0	93.75	81.25	100	
+Antigen presentation	TAPBP	False	True		TCGA pan-cancer	all	3041	91.609	82.781	37.883	6.4697	6.4259	51.989	49.26	0	99.244	88.987	99.969	
+Antigen presentation	NLRC5	False	False	capture-shifted	TCGA	all	87	11.92	10.794	27.813	3.579	4.1821	26.437	26.437	70	16.092	0	65.575	
+Antigen presentation	NLRC5	False	False	capture-shifted	MESOMICS	all	109	11.92	10.794	27.813	3.579	3.5209	54.128	50.459	70	39.45	2.6606	88.073	
+Antigen presentation	NLRC5	False	False	capture-shifted	GSE327166	all	79	11.92	10.794	27.813	3.579	5.1472	2.5316	2.5316	70	2.5316	0	16.519	
+Antigen presentation	NLRC5	False	False	capture-shifted	TCGA	Epithelioid	57	11.92	10.794	27.813	3.579	4.1821	21.053	21.053	70	10.526	0	66.667	
+Antigen presentation	NLRC5	False	False	capture-shifted	TCGA	Biphasic	23	11.92	10.794	27.813	3.579	4.2566	39.13	39.13	70	26.087	0	61.087	
+Antigen presentation	NLRC5	False	False	capture-shifted	TCGA	Sarcomatoid	2	11.92	10.794	27.813	3.579	5.0285	0	0	70	0	0	50	
+Antigen presentation	NLRC5	False	False	capture-shifted	MESOMICS	Epithelioid	71	11.92	10.794	27.813	3.579	3.558	52.113	46.479	70	35.211	1.338	88.732	
+Antigen presentation	NLRC5	False	False	capture-shifted	MESOMICS	Biphasic	25	11.92	10.794	27.813	3.579	3.0424	72	72	70	56	7.8	92	
+Antigen presentation	NLRC5	False	False	capture-shifted	MESOMICS	Sarcomatoid	13	11.92	10.794	27.813	3.579	3.8385	30.769	30.769	70	30.769	0	76.923	
+Antigen presentation	NLRC5	False	False	capture-shifted	GSE327166	Epithelioid	40	11.92	10.794	27.813	3.579	4.9033	0	0	70	0	0	20.125	
+Antigen presentation	NLRC5	False	False	capture-shifted	GSE327166	Biphasic	23	11.92	10.794	27.813	3.579	5.2292	8.6957	8.6957	70	8.6957	0	17.391	
+Antigen presentation	NLRC5	False	False	capture-shifted	GSE327166	Sarcomatoid	16	11.92	10.794	27.813	3.579	5.4514	0	0	70	0	0	6.25	
+Antigen presentation	NLRC5	False	False	capture-shifted	TCGA pan-cancer	all	3041	11.92	10.794	27.813	3.579	3.8364	41.73	40.217	70	33.476	5.3584	70.886	

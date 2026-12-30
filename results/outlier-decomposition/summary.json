@@ -1,0 +1,74 @@
+{
+  "external_absent_genes_set_to_TCGA_median": {
+    "MESOMICS (MESO)": 14,
+    "GSE327166 (MESO)": 11,
+    "GSE183653 (meningioma)": 0,
+    "GSE252291 (meningioma)": 0
+  },
+  "toil_treehouse_bridge": {
+    "n_donors": 87,
+    "genes": 17733,
+    "max_abs_log2_difference": 0.00989393252706705
+  },
+  "normal_brain_samples": {
+    "cerebellum": {
+      "A": 102,
+      "B": 106
+    },
+    "cortex": {
+      "A": 51,
+      "B": 51
+    },
+    "spinal_cord": {
+      "A": 36,
+      "B": 21
+    }
+  },
+  "simulated_tumours": {
+    "total": 520,
+    "MESO": 40,
+    "other_projects": 32,
+    "per_other_project": 15
+  },
+  "patient_base": {
+    "all": {
+      "d15": 25.341389922323714,
+      "percentile": 100.0,
+      "neighbours": "13 MESO, 1 ESCA, 1 UCEC",
+      "reference_max": 20.798383340198132,
+      "reference_median": 13.371212008705399
+    },
+    "var2000": {
+      "d15": 10.89573754578366,
+      "percentile": 99.60539296284117,
+      "neighbours": "15 MESO",
+      "reference_max": 12.198262100566726,
+      "reference_median": 7.266690124248586
+    },
+    "pca50": {
+      "d15": 5.761610253998522,
+      "percentile": 96.54718842486024,
+      "neighbours": "13 MESO, 1 KICH, 1 ESCA",
+      "reference_max": 8.280617275036601,
+      "reference_median": 3.6135698123612636
+    }
+  },
+  "excess": {
+    "patient_mean_sq_distance_to_15_nearest_MESO": 630.8199377173348,
+    "typical_MESO_value": 167.56672062630662,
+    "excess": 463.2532170910282,
+    "share_from_top_100_genes": 0.08935256646663456,
+    "share_from_top_1000_genes": 0.42236722415403677,
+    "n_genes_for_half": 1343
+  },
+  "silent_genes": 894,
+  "patient_NNLS_by_region": {
+    "cerebellum": 0.01817723025112283,
+    "cortex": 0.0,
+    "spinal_cord": 0.0
+  },
+  "control_fractions": {
+    "central": 0.05,
+    "upper": 0.1
+  }
+}

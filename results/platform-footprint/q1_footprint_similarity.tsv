@@ -1,0 +1,12 @@
+	Agilent V7+UTR, FFPE (BostonGene)	Agilent V7, FFPE (BostonGene)	IDT exome, FFPE (Tempus)	Agilent V4 capture, frozen (SU2C)	Ribo-depleted FFPE (TCGA)	Capture alone (same frozen tissue)	Fixation alone (same capture kit)	Ribo-depleted, fresh cells (Treehouse)	Caris older assay (Agilent V7), FFPE	Caris hybrid assay, FFPE	Outside-lab polyA (BostonGene), frozen
+Agilent V7+UTR, FFPE (BostonGene)	1	0.7321	-0.060946	0.29175	0.69439	0.84354	0.36316	0.52604	0.85671	0.6671	0.33553
+Agilent V7, FFPE (BostonGene)	0.7321	1	0.014749	0.20442	0.53266	0.84372	0.15312	0.38812	0.72393	0.59915	0.21172
+IDT exome, FFPE (Tempus)	-0.060946	0.014749	1	-0.2734	0.035033	-0.048814	0.11837	-0.0081089	0.0080482	0.14427	-0.063895
+Agilent V4 capture, frozen (SU2C)	0.29175	0.20442	-0.2734	1	0.20216	0.34744	-0.090538	0.048237	0.26753	0.14022	-0.027295
+Ribo-depleted FFPE (TCGA)	0.69439	0.53266	0.035033	0.20216	1	0.60165	0.51485	0.47839	0.70473	0.61203	0.49062
+Capture alone (same frozen tissue)	0.84354	0.84372	-0.048814	0.34744	0.60165	1	0.10829	0.43613	0.74279	0.56354	0.22715
+Fixation alone (same capture kit)	0.36316	0.15312	0.11837	-0.090538	0.51485	0.10829	1	0.35798	0.35165	0.34041	0.37611
+Ribo-depleted, fresh cells (Treehouse)	0.52604	0.38812	-0.0081089	0.048237	0.47839	0.43613	0.35798	1	0.46385	0.38083	0.31326
+Caris older assay (Agilent V7), FFPE	0.85671	0.72393	0.0080482	0.26753	0.70473	0.74279	0.35165	0.46385	1	0.75782	0.45343
+Caris hybrid assay, FFPE	0.6671	0.59915	0.14427	0.14022	0.61203	0.56354	0.34041	0.38083	0.75782	1	0.39317
+Outside-lab polyA (BostonGene), frozen	0.33553	0.21172	-0.063895	-0.027295	0.49062	0.22715	0.37611	0.31326	0.45343	0.39317	1

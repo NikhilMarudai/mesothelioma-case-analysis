@@ -1,0 +1,147 @@
+map	space	sample	correction	neighbours	n_MESO	d15	percentile_among_reference
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	none	15 MESO	15	9.6861	98.619
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	none	14 MESO, 1 KICH	14	5.0817	93.851
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	a anchor	15 MESO	15	9.6861	98.619
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	a anchor	14 MESO, 1 KICH	14	5.0817	93.851
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	b Caris hybrid	15 MESO	15	8.9745	95.561
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	b Caris hybrid	12 MESO, 1 KICH, 1 LUAD, 1 PAAD	12	5.2283	95.265
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	d1 pancreatic alone	8 MESO, 6 PAAD, 1 STAD	8	9.5728	98.159
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	d1 pancreatic alone	7 MESO, 6 PAAD, 2 STAD	7	5.8476	98.191
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	d2 rectal alone	15 MESO	15	9.5323	98.027
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	d2 rectal alone	12 MESO, 1 KICH, 1 LUAD, 1 UCEC	12	5.1058	94.245
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	f level/GC/length	15 MESO	15	9.1215	96.646
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	f level/GC/length	13 MESO, 1 KICH, 1 ESCA	13	4.6078	87.241
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	f2 control curve	15 MESO	15	8.562	90.529
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	f2 control curve	13 MESO, 1 KICH, 1 ESCA	13	4.5139	85.334
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	b x1.5	8 MESO, 4 PAAD, 2 STAD, 1 BLCA	8	9.4382	97.731
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	b x1.5	6 PAAD, 5 MESO, 3 STAD, 1 LUAD	5	5.5545	97.04
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	b x2	12 PAAD, 3 STAD	0	9.6345	98.454
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	b x2	11 PAAD, 3 STAD, 1 COAD	0	5.5091	96.843
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	f x1.5	15 MESO	15	9.1851	96.909
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	f x1.5	13 MESO, 1 ESCA, 1 KICH	13	4.7699	90.168
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	f x2	15 MESO	15	9.3089	97.435
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	f x2	13 MESO, 1 UCEC, 1 ESCA	13	5.0375	93.357
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	s1 shuffled b	15 MESO	15	9.8964	99.046
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	s1 shuffled b	11 MESO, 1 KICH, 1 LUAD, 1 ESCA, 1 KIRC	11	5.0332	93.259
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	s2 shuffled b	15 MESO	15	9.8445	98.948
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	s2 shuffled b	12 MESO, 1 KICH, 1 ESCA, 1 LUAD	12	4.8642	91.45
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	s3 shuffled b	14 MESO, 1 KICH	14	9.9009	99.046
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	s3 shuffled b	12 MESO, 1 KICH, 1 LUAD, 1 ESCA	12	4.9514	92.174
+M1 TCGA, assay-robust genes	var2000	patient, Salmon	o older Caris	15 MESO	15	9.8153	98.948
+M1 TCGA, assay-robust genes	pca50	patient, Salmon	o older Caris	13 MESO, 1 KICH, 1 UCEC	13	5.2206	95.1
+M1 TCGA, assay-robust genes	var2000	patient, vendor	none	15 MESO	15	10.021	99.178
+M1 TCGA, assay-robust genes	pca50	patient, vendor	none	14 MESO, 1 KICH	14	5.082	93.851
+M1 TCGA, assay-robust genes	var2000	patient, vendor	a anchor	15 MESO	15	10.021	99.178
+M1 TCGA, assay-robust genes	pca50	patient, vendor	a anchor	14 MESO, 1 KICH	14	5.082	93.851
+M1 TCGA, assay-robust genes	var2000	patient, vendor	b Caris hybrid	14 MESO, 1 PAAD	14	9.3237	97.501
+M1 TCGA, assay-robust genes	pca50	patient, vendor	b Caris hybrid	12 MESO, 2 PAAD, 1 KICH	12	5.4887	96.712
+M1 TCGA, assay-robust genes	var2000	patient, vendor	d1 pancreatic alone	13 PAAD, 2 MESO	2	9.6477	98.487
+M1 TCGA, assay-robust genes	pca50	patient, vendor	d1 pancreatic alone	11 PAAD, 2 MESO, 2 STAD	2	5.8269	98.159
+M1 TCGA, assay-robust genes	var2000	patient, vendor	d2 rectal alone	12 MESO, 1 READ, 1 COAD, 1 LUAD	12	9.8017	98.915
+M1 TCGA, assay-robust genes	pca50	patient, vendor	d2 rectal alone	9 MESO, 2 UCEC, 1 LUSC, 1 LUAD, 1 UCS, 1 KICH	9	5.4088	96.251
+M1 TCGA, assay-robust genes	var2000	patient, vendor	f level/GC/length	15 MESO	15	9.0943	96.547
+M1 TCGA, assay-robust genes	pca50	patient, vendor	f level/GC/length	14 MESO, 1 KICH	14	4.7357	89.642
+M1 TCGA, assay-robust genes	var2000	patient, vendor	f2 control curve	15 MESO	15	8.8063	93.719
+M1 TCGA, assay-robust genes	pca50	patient, vendor	f2 control curve	14 MESO, 1 KICH	14	4.8089	90.628
+M1 TCGA, assay-robust genes	var2000	patient, vendor	b x1.5	9 PAAD, 4 MESO, 2 STAD	4	9.5334	98.027
+M1 TCGA, assay-robust genes	pca50	patient, vendor	b x1.5	8 PAAD, 3 MESO, 2 STAD, 1 BRCA, 1 LUAD	3	5.7268	97.83
+M1 TCGA, assay-robust genes	var2000	patient, vendor	b x2	14 PAAD, 1 STAD	0	9.694	98.652
+M1 TCGA, assay-robust genes	pca50	patient, vendor	b x2	13 PAAD, 2 STAD	0	5.3527	95.988
+M1 TCGA, assay-robust genes	var2000	patient, vendor	f x1.5	15 MESO	15	8.9835	95.659
+M1 TCGA, assay-robust genes	pca50	patient, vendor	f x1.5	13 MESO, 1 KICH, 1 ESCA	13	4.7931	90.398
+M1 TCGA, assay-robust genes	var2000	patient, vendor	f x2	15 MESO	15	9.0085	95.89
+M1 TCGA, assay-robust genes	pca50	patient, vendor	f x2	12 MESO, 1 KICH, 1 ESCA, 1 UCS	12	4.9335	92.108
+M1 TCGA, assay-robust genes	var2000	patient, vendor	s1 shuffled b	15 MESO	15	10.08	99.309
+M1 TCGA, assay-robust genes	pca50	patient, vendor	s1 shuffled b	13 MESO, 1 KICH, 1 ESCA	13	5.0654	93.588
+M1 TCGA, assay-robust genes	var2000	patient, vendor	s2 shuffled b	15 MESO	15	10.049	99.244
+M1 TCGA, assay-robust genes	pca50	patient, vendor	s2 shuffled b	13 MESO, 1 KICH, 1 ESCA	13	4.9365	92.141
+M1 TCGA, assay-robust genes	var2000	patient, vendor	s3 shuffled b	15 MESO	15	10.105	99.375
+M1 TCGA, assay-robust genes	pca50	patient, vendor	s3 shuffled b	13 MESO, 1 KICH, 1 ESCA	13	5.0635	93.555
+M1 TCGA, assay-robust genes	var2000	patient, vendor	o older Caris	15 MESO	15	10.294	99.474
+M1 TCGA, assay-robust genes	pca50	patient, vendor	o older Caris	13 MESO, 1 UCEC, 1 KICH	13	5.6641	97.599
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	none	10 CHOL, 4 PAAD, 1 LIHC	0	11.287	99.868
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	none	12 CHOL, 2 LIHC, 1 STAD	0	5.5995	97.402
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	a anchor	10 CHOL, 4 PAAD, 1 LIHC	0	11.287	99.868
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	a anchor	12 CHOL, 2 LIHC, 1 STAD	0	5.5995	97.402
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	b Caris hybrid	8 PAAD, 3 COAD, 2 READ, 2 STAD	0	9.2939	97.336
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	b Caris hybrid	8 STAD, 2 CHOL, 2 COAD, 2 PAAD, 1 READ	0	5.0318	93.226
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	d2 rectal alone	8 PAAD, 3 COAD, 2 READ, 2 STAD	0	9.2939	97.336
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	d2 rectal alone	8 STAD, 2 CHOL, 2 COAD, 2 PAAD, 1 READ	0	5.0318	93.226
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	f level/GC/length	9 CHOL, 6 PAAD	0	9.9152	99.046
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	f level/GC/length	9 CHOL, 3 STAD, 3 LIHC	0	5.2891	95.561
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	f2 control curve	8 PAAD, 7 CHOL	0	10.136	99.441
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	f2 control curve	8 CHOL, 3 STAD, 3 LIHC, 1 PAAD	0	5.4091	96.251
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	b x1.5	7 COAD, 3 PAAD, 3 READ, 2 STAD	0	9.3595	97.534
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	b x1.5	10 STAD, 2 COAD, 2 READ, 1 CHOL	0	4.9995	92.798
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	b x2	9 COAD, 3 READ, 2 STAD, 1 PAAD	0	9.6918	98.619
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	b x2	11 STAD, 2 COAD, 1 READ, 1 CHOL	0	4.9679	92.502
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	f x1.5	8 PAAD, 7 CHOL	0	9.4923	97.895
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	f x1.5	9 CHOL, 3 STAD, 3 LIHC	0	5.3372	95.857
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	f x2	9 PAAD, 6 CHOL	0	9.2124	97.008
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	f x2	7 CHOL, 5 STAD, 2 PAAD, 1 LIHC	0	5.3146	95.725
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	s1 shuffled b	7 CHOL, 6 PAAD, 1 STAD, 1 READ	0	11.186	99.868
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	s1 shuffled b	8 CHOL, 4 STAD, 2 LIHC, 1 PAAD	0	5.5565	97.04
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	s2 shuffled b	10 CHOL, 3 PAAD, 2 LIHC	0	11.239	99.868
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	s2 shuffled b	10 CHOL, 3 LIHC, 2 STAD	0	5.4575	96.514
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	s3 shuffled b	10 CHOL, 4 PAAD, 1 STAD	0	11.345	99.868
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	s3 shuffled b	10 CHOL, 3 STAD, 2 LIHC	0	5.4024	96.218
+M1 TCGA, assay-robust genes	var2000	Caris pancreatic	o older Caris	7 CHOL, 7 PAAD, 1 LIHC	0	11.138	99.868
+M1 TCGA, assay-robust genes	pca50	Caris pancreatic	o older Caris	11 CHOL, 2 LIHC, 1 STAD, 1 PAAD	0	5.9542	98.586
+M1 TCGA, assay-robust genes	var2000	Caris rectal	none	8 READ, 7 COAD	0	8.2492	85.169
+M1 TCGA, assay-robust genes	pca50	Caris rectal	none	8 READ, 7 COAD	0	3.6185	57.974
+M1 TCGA, assay-robust genes	var2000	Caris rectal	a anchor	8 READ, 7 COAD	0	8.2492	85.169
+M1 TCGA, assay-robust genes	pca50	Caris rectal	a anchor	8 READ, 7 COAD	0	3.6185	57.974
+M1 TCGA, assay-robust genes	var2000	Caris rectal	b Caris hybrid	9 COAD, 6 READ	0	7.8008	74.877
+M1 TCGA, assay-robust genes	pca50	Caris rectal	b Caris hybrid	11 COAD, 4 READ	0	4.3276	81.125
+M1 TCGA, assay-robust genes	var2000	Caris rectal	d1 pancreatic alone	9 COAD, 6 READ	0	7.8008	74.877
+M1 TCGA, assay-robust genes	pca50	Caris rectal	d1 pancreatic alone	11 COAD, 4 READ	0	4.3276	81.125
+M1 TCGA, assay-robust genes	var2000	Caris rectal	f level/GC/length	8 READ, 7 COAD	0	7.4609	65.406
+M1 TCGA, assay-robust genes	pca50	Caris rectal	f level/GC/length	8 COAD, 7 READ	0	3.2823	44.525
+M1 TCGA, assay-robust genes	var2000	Caris rectal	f2 control curve	8 READ, 7 COAD	0	6.9035	49.227
+M1 TCGA, assay-robust genes	pca50	Caris rectal	f2 control curve	8 READ, 7 COAD	0	3.3407	46.399
+M1 TCGA, assay-robust genes	var2000	Caris rectal	b x1.5	10 PAAD, 5 COAD	0	8.7711	93.292
+M1 TCGA, assay-robust genes	pca50	Caris rectal	b x1.5	7 PAAD, 5 COAD, 2 READ, 1 ESCA	0	4.8741	91.549
+M1 TCGA, assay-robust genes	var2000	Caris rectal	b x2	15 PAAD	0	9.2865	97.336
+M1 TCGA, assay-robust genes	pca50	Caris rectal	b x2	13 PAAD, 1 READ, 1 ESCA	0	4.9366	92.141
+M1 TCGA, assay-robust genes	var2000	Caris rectal	f x1.5	8 COAD, 7 READ	0	7.422	64.387
+M1 TCGA, assay-robust genes	pca50	Caris rectal	f x1.5	9 READ, 6 COAD	0	3.4165	49.819
+M1 TCGA, assay-robust genes	var2000	Caris rectal	f x2	8 COAD, 7 READ	0	7.5399	67.774
+M1 TCGA, assay-robust genes	pca50	Caris rectal	f x2	8 READ, 7 COAD	0	3.6673	59.98
+M1 TCGA, assay-robust genes	var2000	Caris rectal	s1 shuffled b	10 READ, 5 COAD	0	9.1502	96.81
+M1 TCGA, assay-robust genes	pca50	Caris rectal	s1 shuffled b	9 READ, 6 COAD	0	3.947	69.484
+M1 TCGA, assay-robust genes	var2000	Caris rectal	s2 shuffled b	8 READ, 7 COAD	0	9.2367	97.073
+M1 TCGA, assay-robust genes	pca50	Caris rectal	s2 shuffled b	11 READ, 4 COAD	0	4.1474	76.225
+M1 TCGA, assay-robust genes	var2000	Caris rectal	s3 shuffled b	10 READ, 5 COAD	0	9.0749	96.383
+M1 TCGA, assay-robust genes	pca50	Caris rectal	s3 shuffled b	9 READ, 6 COAD	0	3.871	66.721
+M1 TCGA, assay-robust genes	var2000	Caris rectal	o older Caris	8 READ, 7 COAD	0	8.0698	81.947
+M1 TCGA, assay-robust genes	pca50	Caris rectal	o older Caris	9 COAD, 6 READ	0	3.7617	63.203
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	none	7 LUAD, 5 PAAD, 2 ESCA, 1 LUSC	0	9.5682	98.126
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	none	9 LUAD, 2 PAAD, 2 ESCA, 1 LUSC, 1 STAD	0	5.378	96.087
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	a anchor	7 LUAD, 5 PAAD, 2 ESCA, 1 LUSC	0	9.5682	98.126
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	a anchor	9 LUAD, 2 PAAD, 2 ESCA, 1 LUSC, 1 STAD	0	5.378	96.087
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	b Caris hybrid	13 PAAD, 1 LUAD, 1 ESCA	0	8.6697	91.943
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	b Caris hybrid	13 PAAD, 1 ESCA, 1 LUAD	0	4.8183	90.76
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	d1 pancreatic alone	15 PAAD	0	8.9405	94.969
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	d1 pancreatic alone	14 PAAD, 1 ESCA	0	5.0105	92.996
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	d2 rectal alone	8 PAAD, 2 ESCA, 2 COAD, 1 LUAD, 1 STAD, 1 LUSC	0	8.9811	95.626
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	d2 rectal alone	7 PAAD, 3 ESCA, 3 LUAD, 1 COAD, 1 STAD	0	4.7933	90.398
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	f level/GC/length	7 LUAD, 5 PAAD, 2 LUSC, 1 ESCA	0	9.143	96.777
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	f level/GC/length	9 LUAD, 3 PAAD, 2 LUSC, 1 CESC	0	4.8366	91.023
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	f2 control curve	7 PAAD, 5 LUAD, 2 ESCA, 1 LUSC	0	8.4451	88.754
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	f2 control curve	8 LUAD, 3 PAAD, 2 LUSC, 1 ESCA, 1 CHOL	0	4.7118	89.115
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	b x1.5	15 PAAD	0	8.7008	92.272
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	b x1.5	14 PAAD, 1 ESCA	0	4.6533	87.997
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	b x2	15 PAAD	0	8.8617	94.015
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	b x2	14 PAAD, 1 ESCA	0	4.5673	86.32
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	f x1.5	6 PAAD, 5 LUAD, 2 LUSC, 1 ESCA, 1 CHOL	0	9.1509	96.81
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	f x1.5	7 LUAD, 4 PAAD, 2 CESC, 1 LUSC, 1 CHOL	0	4.8131	90.727
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	f x2	7 PAAD, 4 LUAD, 2 LUSC, 1 CHOL, 1 ESCA	0	9.3064	97.402
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	f x2	7 LUAD, 3 PAAD, 2 CESC, 1 LUSC, 1 CHOL, 1 STAD	0	4.9294	92.042
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	s1 shuffled b	8 LUAD, 4 PAAD, 2 ESCA, 1 LUSC	0	9.5309	97.994
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	s1 shuffled b	8 LUAD, 3 PAAD, 2 ESCA, 1 LUSC, 1 STAD	0	5.1406	94.41
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	s2 shuffled b	10 LUAD, 2 ESCA, 2 PAAD, 1 LUSC	0	9.5054	97.994
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	s2 shuffled b	10 LUAD, 2 PAAD, 1 LUSC, 1 STAD, 1 ESCA	0	5.0822	93.851
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	s3 shuffled b	6 LUAD, 4 PAAD, 3 ESCA, 1 LUSC, 1 STAD	0	9.6689	98.586
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	s3 shuffled b	8 LUAD, 3 PAAD, 2 ESCA, 1 LUSC, 1 STAD	0	5.135	94.41
+M1 TCGA, assay-robust genes	var2000	Caris older lung (GSM8146597)	o older Caris	6 PAAD, 6 LUAD, 1 CHOL, 1 ESCA, 1 LUSC	0	9.0449	96.218
+M1 TCGA, assay-robust genes	pca50	Caris older lung (GSM8146597)	o older Caris	9 LUAD, 4 PAAD, 1 CHOL, 1 ESCA	0	5.088	93.884

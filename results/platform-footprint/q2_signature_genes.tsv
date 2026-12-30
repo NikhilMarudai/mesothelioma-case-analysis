@@ -1,0 +1,301 @@
+gene	direction	weight	tx_len	utr3_share	gc	exons	non_polyA	histone	caris_cov
+SERF1B	marks standard polyA	-0.0094373	1889	0.71837	43.64	3	False	False	0.22181
+FAM156B	marks standard polyA	-0.008218	2032	0.34252	49.28	3	False	False	0.35433
+PLGLB1	marks standard polyA	-0.0072773	960	0.62813	39.52	4	False	False	0.37292
+HIGD1A	marks standard polyA	-0.006441	585	0.037607	42.35	4	False	False	0.72308
+GRAPL	marks standard polyA	-0.0058177	1308	0.61391	54.51	4	False	False	0.66514
+FTCDNL1	marks standard polyA	-0.0056987	1997	0.58488	39.98	4	False	False	0.28593
+GNG10	marks standard polyA	-0.0054231	1491	0.66197	37.01	3	False	False	0.17572
+PLGLB2	marks standard polyA	-0.0053823	1173	0.67008	38.69	4	False	False	0.45865
+MXRA7	marks standard polyA	-0.0053752	3510	0.37009	52.46	3	False	False	0.20655
+TSPO	marks standard polyA	-0.0053597	881	0.28831	58.14	4	False	False	0.65494
+HSFX1	marks standard polyA	-0.0052998	1963	0.040754	56.93	2	False	False	0.68823
+MAGED4B	marks standard polyA	-0.0052959	2618	0.078304	60.02	14	False	False	0.91597
+ANAPC11	marks standard polyA	-0.0052813	881	0.17821	55.3	4	False	False	0.78434
+MESP1	marks standard polyA	-0.0051999	2369	0.62727	70.78	2	False	False	0.3778
+MAGED4	marks standard polyA	-0.0051385	2669	0.076058	60.06	14	False	False	0.89846
+LRRC24	marks standard polyA	-0.0051244	1758	0.057452	64.97	5	False	False	0.9215
+PNMA6A	marks standard polyA	-0.0051149	2209	0.34359	66.45	2	False	False	0.61476
+RPS28	marks standard polyA	-0.0050974	1326	0.75943	53.25	4	False	False	0.35897
+DES	marks standard polyA	-0.0050765	2248	0.33452	55.85	9	False	False	0.67215
+RPL41	marks standard polyA	-0.0050689	407	0.74939	49.14	1	False	False	0
+GNG5	marks standard polyA	-0.0050673	790	0.31139	39.25	4	False	False	0.3481
+HYI	marks standard polyA	-0.0049981	1025	0.084878	59.39	9	False	False	0.9561
+GSTT2B	marks standard polyA	-0.0049108	1099	0.28389	57.79	5	False	False	0.73612
+RSL24D1	marks standard polyA	-0.0048581	2015	0.66948	36.25	6	False	False	0.18015
+DMRTC1B	marks standard polyA	-0.0048344	1197	0.35589	44.19	7	False	False	0.56057
+MT1M	marks standard polyA	-0.0047538	232	0	57.19	2	False	False	1
+NREP	marks standard polyA	-0.0047122	1468	0.64033	38.83	4	False	False	0.29973
+AREG	marks standard polyA	-0.004708	956	0.094142	37.35	5	False	False	0.94665
+SERF1A	marks standard polyA	-0.0046801	1889	0.71837	43.61	3	False	False	0.22181
+SLX1B	marks standard polyA	-0.0046549	1165	0.08412	60.01	6	False	False	0.83004
+ALG1L2	marks standard polyA	-0.0046163	969	0.14241	51.78	8	False	False	0.40557
+UBD	marks standard polyA	-0.004583	1087	0.33855	46.35	2	False	False	0.56486
+PAGE4	marks standard polyA	-0.0045671	487	0.23409	40.05	5	False	False	0.78234
+BOLA2B	marks standard polyA	-0.0045421	1012	0.04249	63.09	3	False	False	0.8498
+LRRC9	marks standard polyA	-0.0045281	4717	0.032648	36.43	32	False	False	0.94128
+NUDT3	marks standard polyA	-0.0045104	9905	0.91641	42.87	5	False	False	0.060475
+CXCL14	marks standard polyA	-0.0045026	1971	0.59513	52.35	4	False	False	0.23186
+FAM156A	marks standard polyA	-0.0044903	2635	0.67894	46.58	4	False	False	0.27324
+ACTG2	marks standard polyA	-0.0044746	1530	0.1915	45.18	9	False	False	0.81242
+MRPL34	marks standard polyA	-0.0044707	863	0.32329	54.36	3	False	False	0.72422
+NBL1	marks standard polyA	-0.0044659	731	0.004104	47.7	4	False	False	0.95622
+PCP4	marks standard polyA	-0.0044341	660	0.43788	43.59	3	False	False	0.45606
+HRK	marks standard polyA	-0.0044221	5789	0.92969	49	2	False	False	0.06115
+MARVELD1	marks standard polyA	-0.0044202	3221	0.79137	57.63	2	False	False	0.18628
+CD302	marks standard polyA	-0.0044142	3741	0.80219	38.21	6	False	False	0.20904
+PLEKHJ1	marks standard polyA	-0.004405	937	0.087513	61.08	6	False	False	0.95838
+CLDN4	marks standard polyA	-0.0043342	4163	0.20562	49.38	2	False	False	0.18929
+PECAM1	marks standard polyA	-0.0043311	6831	0.64471	46.84	16	False	False	0.34138
+NUDT4	marks standard polyA	-0.0043258	9753	0.89921	41.48	5	False	False	0.070235
+HMGN2	marks standard polyA	-0.0043216	1148	0.71864	47.62	7	False	False	0.082753
+MTPN	marks standard polyA	-0.004291	3738	0.80096	38.82	4	False	False	0.19048
+CCL4L2	marks standard polyA	-0.0042842	836	0.43421	49.05	3	False	False	0.68182
+RPL31	marks standard polyA	-0.004284	817	0.49449	42.71	5	False	False	0.13586
+FAM153A	marks standard polyA	-0.0042671	1912	0.39278	44.31	21	False	False	0.62971
+SIVA1	marks standard polyA	-0.0042554	802	0.2182	52.29	4	False	False	0.77431
+TRIM61	marks standard polyA	-0.0042463	1582	0.21618	40.76	5	False	False	0.35588
+RPL7L1	marks standard polyA	-0.0042284	4476	0.76743	46.49	6	False	False	0.042225
+MBD3	marks standard polyA	-0.0041951	2439	0.6105	58.22	7	False	False	0.37515
+MYO15B	marks standard polyA	-0.0041838	9195	0.00032626	58.76	63	False	False	0.99184
+CITED4	marks standard polyA	-0.0041764	1316	0.39894	73.51	1	False	False	0.48176
+SNRPB	marks standard polyA	-0.0041496	1109	0.1046	46.3	9	False	False	0.9459
+TMEM236	marks standard polyA	-0.0041428	5464	0.79923	40.78	4	False	False	0.20772
+LGALS7B	marks standard polyA	-0.0041369	483	0.12215	59.01	4	False	False	0.95238
+WFDC2	marks standard polyA	-0.0041271	614	0.27036	47.36	4	False	False	0.69381
+HSPB6	marks standard polyA	-0.0041089	1458	0.65638	62.52	3	False	False	0.37243
+SOCS3	marks standard polyA	-0.0041041	2734	0.60095	64.15	2	False	False	0.27652
+ISCA1	marks standard polyA	-0.0041038	1958	0.76609	41.96	4	False	False	0.24413
+ALKBH7	marks standard polyA	-0.0040988	1332	0.21096	63.54	4	False	False	0.55931
+ABHD14B	marks standard polyA	-0.0040895	2056	0.44698	55.05	5	False	False	0.4071
+CDK2AP2	marks standard polyA	-0.0040877	1378	0.32729	62.52	4	False	False	0.34906
+CFC1	marks standard polyA	-0.004087	1046	0.090822	53	6	False	False	0.77342
+DPM2	marks standard polyA	-0.004086	738	0.44038	55.73	3	False	False	0.61247
+PNRC2	marks standard polyA	-0.0040591	2416	0.65728	43.37	3	False	False	0.28642
+HINT1	marks standard polyA	-0.0040574	1081	0.3913	39.5	3	False	False	0.49214
+CHRFAM7A	marks standard polyA	-0.0040552	6220	0.7283	44.41	10	False	False	0.21045
+TP53TG3D	marks standard polyA	-0.004051	1880	0.73085	49.19	4	False	False	0.32606
+TMED3	marks standard polyA	-0.0040399	1475	0.43119	42.03	3	False	False	0.52407
+FAM219B	marks standard polyA	-0.0040253	3550	0.74225	51.84	5	False	False	0.19014
+TOMM7	marks standard polyA	-0.00401	514	0.24708	41.71	4	False	False	0.65953
+VWA1	marks standard polyA	-0.0040055	4511	0.68677	63.3	3	False	False	0.31678
+RNF5	marks standard polyA	-0.0040036	1168	0.4024	53.91	6	False	False	0.51712
+SCAND1	marks standard polyA	-0.0040023	902	0.14523	47.71	2	False	False	0.90244
+PABPC1L2B	marks standard polyA	-0.0039916	2197	0.66955	52.27	1	False	False	0.31133
+MGAT1	marks standard polyA	-0.0039894	3104	0.35309	50.9	3	False	False	0.45619
+TMEM230	marks standard polyA	-0.0039703	1562	0.61076	45.14	5	False	False	0.3662
+WDR74	marks standard polyA	-0.003942	1289	0.033359	51.58	11	False	False	0.95966
+SCGB3A1	marks standard polyA	-0.0038937	521	0.25144	73.41	3	False	False	0.87716
+SUMO1	marks standard polyA	-0.0038904	1187	0.51053	41.66	6	False	False	0.52485
+GSTM2	marks standard polyA	-0.003876	1730	0.56416	46.75	8	False	False	0.34798
+HSPB8	marks standard polyA	-0.0038728	2152	0.41496	45.79	3	False	False	0.39126
+CKS1B	marks standard polyA	-0.0038664	759	0.62582	44.5	3	False	False	0.43083
+GOLGA8B	marks standard polyA	-0.0038497	4252	0.55339	47.06	15	False	False	0.3342
+CNN1	marks standard polyA	-0.0038422	1633	0.1586	54.88	7	False	False	0.85119
+CDIPT	marks standard polyA	-0.0038325	1726	0.48088	55.16	4	False	False	0.45829
+BOK	marks standard polyA	-0.0038113	2657	0.64697	55.33	5	False	False	0.2612
+C1orf122	marks standard polyA	-0.0037988	973	0.39466	58.91	3	False	False	0.50154
+PNMA1	marks standard polyA	-0.0037976	2590	0.30811	53.73	1	False	False	0.47104
+NDUFB2	marks standard polyA	-0.0037949	1666	0.65246	43.37	4	False	False	0.37335
+RPS27	marks standard polyA	-0.0037642	350	0.17143	45.05	4	False	False	0.3
+CBX3	marks standard polyA	-0.0037548	2128	0.54088	42.24	6	False	False	0.28524
+MMP7	marks standard polyA	-0.0037455	1125	0.24089	37.52	6	False	False	0.81333
+COQ4	marks standard polyA	-0.003738	1548	0.27778	51.75	7	False	False	0.56589
+MALL	marks standard polyA	-0.0037239	3061	0.59719	47.14	4	False	False	0.18556
+IMP3	marks standard polyA	-0.0037066	2028	0.26233	52.2	2	False	False	0.31164
+CD151	marks standard polyA	-0.0037039	1648	0.38835	63.63	9	False	False	0.50303
+BANF1	marks standard polyA	-0.0036993	1155	0.329	57.89	3	False	False	0.91255
+GGTLC1	marks standard polyA	-0.0036985	1028	0.1644	58.02	5	False	False	0.7393
+ASCL2	marks standard polyA	-0.0036686	1852	0.35259	69.72	2	False	False	0.34449
+TMEM59	marks standard polyA	-0.0036682	6691	0.81781	38.88	8	False	False	0.15678
+TMA7	marks standard polyA	-0.0036624	561	0.58645	48	4	False	False	0.47772
+FXYD3	marks standard polyA	-0.0036089	780	0.25769	55.29	10	False	False	0.72436
+POLR1D	marks standard polyA	-0.0036021	1166	0.17581	40.03	2	False	False	0.69383
+GDF15	marks standard polyA	-0.0035894	1200	0.20333	51.93	2	False	False	0.83083
+WDR83OS	marks standard polyA	-0.0035879	2562	0.11358	57.66	4	False	False	0.51991
+GNG4	marks standard polyA	-0.0035537	5104	0.86697	48.06	4	False	False	0.051528
+SZRD1	marks standard polyA	-0.0035503	3636	0.82646	48.1	4	False	False	0.15484
+DNLZ	marks standard polyA	-0.0035441	724	0.15884	64.51	3	False	False	0.85083
+IGFBP2	marks standard polyA	-0.0035396	1439	0.2328	50.33	4	False	False	0.77554
+IL17D	marks standard polyA	-0.0035383	1861	0.61634	52.71	3	False	False	0.38313
+CX3CL1	marks standard polyA	-0.0035378	3313	0.6073	53.71	3	False	False	0.3939
+FEV	marks standard polyA	-0.0035306	1879	0.31027	62.99	3	False	False	0.46833
+SOD3	marks standard polyA	-0.0035273	1526	0.39384	49.19	2	False	False	0.50917
+ZNF677	marks standard polyA	-0.0035256	3497	0.45582	38.79	5	False	False	0.46154
+RNF185	marks standard polyA	-0.0035138	3171	0.76821	45	7	False	False	0.20782
+CAPS	marks standard polyA	-0.0034967	3515	0.091892	59.9	5	False	False	0.27795
+PABPC1L2A	marks standard polyA	-0.0034967	2237	0.67546	49.62	1	False	False	0.30577
+ZNF444	marks standard polyA	-0.0034867	2042	0.33986	54.02	5	False	False	0.51665
+SMIM7	marks standard polyA	-0.0034776	2190	0.8379	47.85	6	False	False	0.21735
+RNH1	marks standard polyA	-0.0034609	2973	0.061218	60.52	9	False	False	0.49613
+SNRPG	marks standard polyA	-0.0034584	527	0.24668	40.98	5	False	False	0.52372
+PNKD	marks standard polyA	-0.003458	3021	0.60079	51.45	10	False	False	0.66236
+LRRC59	marks standard polyA	-0.003457	2910	0.60241	47.98	7	False	False	0.34192
+CCDC177	marks standard polyA	-0.0034566	4131	0.40813	60.89	2	False	False	0.5449
+DPT	marks standard polyA	-0.0034432	1786	0.61198	42.17	4	False	False	0.39194
+LAMTOR4	marks standard polyA	-0.003436	730	0.23562	53.29	3	False	False	0.90959
+NUTF2	marks standard polyA	-0.0034351	2321	0.71392	51.23	5	False	False	0.19216
+FFAR3	marks standard polyA	-0.0034288	1796	0.31013	59.85	2	False	False	0.6069
+EIF5AL1	marks standard polyA	-0.0034245	3840	0.86693	46.26	1	False	False	0.14922
+NSA2	marks standard polyA	-0.0034225	4594	0.74989	37.76	6	False	False	0.1946
+HMGN1	marks standard polyA	-0.0033981	709	0.33286	42.22	6	False	False	0.32863
+CDC42EP5	marks standard polyA	-0.0033977	864	0.090278	54.31	3	False	False	0.5625
+CHCHD5	marks standard polyA	-0.003395	3272	0.83252	53.69	3	False	False	0.228
+RASD1	marks standard polyA	-0.0033864	1746	0.39576	61.36	2	False	False	0.56529
+LSM12	marks standard polyA	-0.0033838	942	0.095541	46.74	6	False	False	0.69639
+PHLDA3	marks standard polyA	-0.0033761	2640	0.70492	57.87	2	False	False	0.175
+FXYD6	marks standard polyA	-0.003371	1184	0.25929	48.38	11	False	False	0.52872
+COMMD6	marks standard polyA	-0.003367	594	0.26263	39.99	3	False	False	0.68687
+MFAP4	marks standard polyA	-0.0033545	1876	0.54531	56.93	5	False	False	0.51493
+SCOC	marks standard polyA	-0.0033428	1959	0.74273	40.93	4	False	False	0.28382
+CHPF	marks standard polyA	-0.0033412	3013	0.1457	61.21	4	False	False	0.79854
+NPIPA1	marks capture or FFPE	0.0074714	1084	0.031365	53.53	8	False	False	0.57657
+NPIPB3	marks capture or FFPE	0.0073255	1342	0.037258	45.45	2	False	False	0.44039
+BDP1	marks capture or FFPE	0.0071676	11073	0.26533	39.84	39	False	False	0.71688
+TAS2R30	marks capture or FFPE	0.0068798	1687	0.19561	35.98	1	True	False	0.59632
+SPDYE6	marks capture or FFPE	0.0066292	1691	0.037847	49.55	8	True	False	0.52691
+GPR52	marks capture or FFPE	0.0064145	1088	0.0036765	42.73	1	False	False	1
+PRSS48	marks capture or FFPE	0.0064002	989	0.0030334	39.74	5	False	False	1
+PRB4	marks capture or FFPE	0.0060175	916	0.15066	44.77	4	False	False	0.59279
+CD68	marks capture or FFPE	0.0059911	1878	0.32215	55.99	6	False	False	0.60011
+ZNF460	marks capture or FFPE	0.0059672	3350	0.4006	44.44	3	False	False	0.54836
+TAS2R46	marks capture or FFPE	0.0059441	930	0.0032258	38.71	1	True	False	1
+TAS2R43	marks capture or FFPE	0.005937	1027	0.015579	38.95	1	True	False	0.93866
+TAS2R31	marks capture or FFPE	0.0058413	1021	0.021548	40.45	1	True	False	0.97649
+OR1L4	marks capture or FFPE	0.0058268	936	0.0032051	48.72	1	False	False	1
+SPDYE2	marks capture or FFPE	0.0057358	1742	0.035591	49.09	9	True	False	0.54535
+TAS2R50	marks capture or FFPE	0.0057042	1000	0.051	38.5	1	True	False	0.978
+PTPRCAP	marks capture or FFPE	0.0056809	1292	0.17492	64.47	2	False	False	0.57895
+EEF1G	marks capture or FFPE	0.0056194	1523	0.053185	47.79	10	False	False	0.9258
+MUC4	marks capture or FFPE	0.0056151	17110	0.024196	53.71	25	False	False	0.39229
+PRB1	marks capture or FFPE	0.0055411	1170	0.12222	45.95	5	False	False	0.42051
+SPDYE1	marks capture or FFPE	0.0054684	2649	0.56776	49.01	7	True	False	0.26387
+UTP14C	marks capture or FFPE	0.0054578	5529	0.4518	41.48	2	False	False	0.54314
+TAS2R3	marks capture or FFPE	0.0053879	1101	0.082652	45.69	1	True	False	0.9337
+SPDYE3	marks capture or FFPE	0.005353	3185	0.42512	50.63	11	True	False	0.31711
+OR52H1	marks capture or FFPE	0.0053275	963	0.0031153	41.09	1	False	False	1
+IFNK	marks capture or FFPE	0.0051794	1140	0.43509	38.66	2	False	False	0.56842
+ANKRD36	marks capture or FFPE	0.0051699	6102	0.0057358	36.01	75	False	False	0.95329
+BLID	marks capture or FFPE	0.0051652	862	0.28422	39.84	1	False	False	0.471
+TAS2R39	marks capture or FFPE	0.0051651	1017	0.0029499	43.85	1	True	False	1
+OR1L6	marks capture or FFPE	0.0051586	1044	0.0028736	39.24	1	False	False	1
+TAS2R13	marks capture or FFPE	0.005088	1637	0.28345	35.92	1	True	False	0.60476
+AGAP5	marks capture or FFPE	0.0050755	2779	0.11407	42.18	8	False	False	0.76934
+NBPF10	marks capture or FFPE	0.0049627	13042	0.12437	41.59	90	False	False	0.16907
+AMELX	marks capture or FFPE	0.0049477	835	0.18204	38.37	7	False	False	0.85868
+TNRC6B	marks capture or FFPE	0.0049442	18279	0.68762	42.16	23	False	False	0.30784
+RNASE8	marks capture or FFPE	0.0048509	634	0.15931	54.26	1	False	False	0.85174
+PRH2	marks capture or FFPE	0.0047489	641	0.16381	38.68	3	False	False	0.961
+ABHD16B	marks capture or FFPE	0.0047274	2094	0.17144	69.89	1	False	False	0.7106
+CLDN24	marks capture or FFPE	0.0046875	663	0.0045249	51.13	1	False	False	1
+OR9A2	marks capture or FFPE	0.0046662	1038	0.043353	44.8	1	False	False	1
+OR52B6	marks capture or FFPE	0.0046295	1008	0.0029762	49.31	1	False	False	1
+HRNR	marks capture or FFPE	0.0046254	9623	0.10361	50.89	3	False	False	0.89442
+OR10A5	marks capture or FFPE	0.0045967	1054	0.068311	47.8	1	False	False	1
+PPP2R3B	marks capture or FFPE	0.0045681	2151	0.18921	58.33	13	False	False	0.83078
+OR52D1	marks capture or FFPE	0.0045293	1065	0.083568	48.45	1	False	False	0.95493
+FLG	marks capture or FFPE	0.0044862	12747	0.041422	44	3	False	False	0.95419
+TANC2	marks capture or FFPE	0.0044393	6404	0.063086	37.7	26	False	False	0.94347
+TREX1	marks capture or FFPE	0.0044391	1783	0.026921	62.72	1	False	False	0.68648
+TAS2R41	marks capture or FFPE	0.0044291	924	0.0032468	50.11	1	True	False	1
+OR6V1	marks capture or FFPE	0.0043851	1028	0.066148	53.08	1	False	False	0.97471
+OR51I2	marks capture or FFPE	0.0043624	939	0.0031949	40.18	1	False	False	1
+SRCAP	marks capture or FFPE	0.0043595	11754	0.11502	49.66	34	False	False	0.85205
+OR13D1	marks capture or FFPE	0.0043304	1041	0.0028818	42.43	1	False	False	1
+APOA2	marks capture or FFPE	0.0043253	530	0.17358	51.66	4	False	False	0.89245
+ZNF587B	marks capture or FFPE	0.0043052	2118	0.0014164	47.04	3	False	False	0.94806
+VPS13C	marks capture or FFPE	0.004276	13400	0.15425	34.88	85	False	False	0.84634
+TRPS1	marks capture or FFPE	0.0042742	9990	0.55355	35.81	7	False	False	0.70561
+ATXN7	marks capture or FFPE	0.0042478	6842	0.56957	41.11	13	False	False	0.41669
+UBQLN3	marks capture or FFPE	0.0042364	2407	0.12214	53.25	2	False	False	0.85334
+TAS2R60	marks capture or FFPE	0.0042271	957	0.0031348	47.54	1	True	False	1
+AHNAK2	marks capture or FFPE	0.0042188	18254	0.041032	57.29	7	False	False	0.94993
+OPN1SW	marks capture or FFPE	0.0042128	1096	0.047445	46.09	5	False	False	0.98358
+PRB2	marks capture or FFPE	0.0041799	1429	0.10147	41.24	4	False	False	0.3471
+PRC1	marks capture or FFPE	0.004178	3034	0.33751	45.15	15	False	False	0.89057
+AGAP6	marks capture or FFPE	0.0041617	2372	0.10202	41.41	8	False	False	0.93929
+S100G	marks capture or FFPE	0.0041415	455	0.36044	42.32	3	False	False	0.62637
+OR10A4	marks capture or FFPE	0.0041402	995	0.027136	49.95	1	False	False	1
+CRYBA1	marks capture or FFPE	0.0041198	783	0.17497	45.09	6	False	False	0.87739
+GPATCH4	marks capture or FFPE	0.0041111	1159	0.0025884	48.5	8	False	False	1
+OR2D2	marks capture or FFPE	0.0041015	1110	0.078378	46.17	1	False	False	0.99009
+MKI67	marks capture or FFPE	0.0040909	12678	0.19987	43.57	15	False	False	0.76968
+NFAT5	marks capture or FFPE	0.0040894	5875	0.19302	38.64	15	False	False	0.80187
+SEBOX	marks capture or FFPE	0.0040834	665	0.0045113	56.73	4	False	False	0.97143
+RC3H1	marks capture or FFPE	0.0040809	10988	0.68347	38.61	19	False	False	0.31671
+AGAP4	marks capture or FFPE	0.0040723	2784	0.11351	41.11	8	False	False	0.76832
+RNF113B	marks capture or FFPE	0.0040641	1376	0.27689	54.88	2	False	False	0.78561
+ZNF552	marks capture or FFPE	0.0040634	2352	0.40859	45.89	3	False	False	0.59396
+IFI27	marks capture or FFPE	0.0040593	716	0.24302	48.7	6	False	False	0.64106
+SLC25A6	marks capture or FFPE	0.0040592	2062	0.21969	56.93	4	False	False	0.46314
+CA1	marks capture or FFPE	0.004055	2785	0.34291	37.14	9	False	False	0.30233
+OR51B6	marks capture or FFPE	0.0040465	939	0.0031949	45.26	1	False	False	1
+OR5C1	marks capture or FFPE	0.0040451	963	0.0031153	58.67	1	False	False	1
+CD99	marks capture or FFPE	0.0040329	604	0	47.48	8	False	False	0.6755
+TAS2R40	marks capture or FFPE	0.0040194	1043	0.030681	47.56	1	True	False	0.99808
+ZNF721	marks capture or FFPE	0.0040105	2966	0.0010115	41.59	3	False	False	0.31591
+OR2D3	marks capture or FFPE	0.0040021	1070	0.048598	44.51	1	False	False	0.99065
+SPINT4	marks capture or FFPE	0.0039424	512	0.38672	42.22	3	False	False	0.78711
+OR51Q1	marks capture or FFPE	0.0039118	1096	0.050182	48.45	1	False	False	0.95985
+HBA2	marks capture or FFPE	0.0039109	605	0.18678	67.83	3	False	False	1
+ATXN2	marks capture or FFPE	0.0038764	4702	0.11102	42.52	25	False	False	0.88643
+OR52K2	marks capture or FFPE	0.0038705	1067	0.074977	52.11	1	False	False	0.97563
+DSPP	marks capture or FFPE	0.0038652	4331	0.071115	41.07	5	False	False	0.91295
+DROSHA	marks capture or FFPE	0.003849	5305	0.17681	39.86	35	False	False	0.79095
+CHD9	marks capture or FFPE	0.0038471	11509	0.22669	38.93	39	False	False	0.76227
+RBM15	marks capture or FFPE	0.0038379	4244	0.086946	44.01	3	False	False	0.73704
+OR1L1	marks capture or FFPE	0.0038313	1083	0.0027701	41.92	1	False	False	1
+HIPK2	marks capture or FFPE	0.0038173	15049	0.75487	45.67	15	False	False	0.24693
+OR2A2	marks capture or FFPE	0.0038046	1051	0.026641	50.05	1	False	False	0.97241
+OR1N2	marks capture or FFPE	0.0037971	1103	0.049864	48.14	1	False	False	1
+ZMYND8	marks capture or FFPE	0.0037705	5273	0.27442	46.22	23	False	False	0.73317
+EPPK1	marks capture or FFPE	0.0037689	16002	0.04162	67.42	2	False	False	0.95813
+ARPC1B	marks capture or FFPE	0.0037654	1551	0.20309	55.83	10	False	False	0.77563
+OR5B21	marks capture or FFPE	0.0037638	931	0.0042965	43.88	1	False	False	1
+SMIM18	marks capture or FFPE	0.003751	905	0.4663	36.47	3	False	False	0.55691
+GYPB	marks capture or FFPE	0.0037411	521	0.3762	37.78	5	False	False	0.78695
+EFCAB9	marks capture or FFPE	0.0037225	702	0.1567	45.87	4	False	False	0.88034
+ARR3	marks capture or FFPE	0.0037202	1309	0.058824	43.71	16	False	False	0.945
+TAS2R42	marks capture or FFPE	0.0036904	945	0.0031746	39.26	1	True	False	1
+ASAP1	marks capture or FFPE	0.0036868	5507	0.34356	42.18	30	False	False	0.62993
+PRRC2C	marks capture or FFPE	0.003679	10366	0.16081	38.3	34	False	False	0.82308
+STH	marks capture or FFPE	0.0036686	445	0.069663	56.18	1	False	False	1
+OR1L3	marks capture or FFPE	0.0036585	975	0.0030769	42.67	1	False	False	1
+OR2L5	marks capture or FFPE	0.0036502	939	0.0031949	35.51	1	False	False	1
+AGAP9	marks capture or FFPE	0.0036425	2410	0.1249	40.68	8	False	False	0.71328
+OR1K1	marks capture or FFPE	0.0036388	951	0.0031546	59.1	1	False	False	1
+TTLL5	marks capture or FFPE	0.0035926	4168	0.026392	40.03	32	False	False	0.95945
+TOMM6	marks capture or FFPE	0.0035913	637	0.59498	42.04	3	False	False	0.40659
+BAZ2B	marks capture or FFPE	0.0035664	8289	0.15551	36.19	37	False	False	0.79008
+TCF20	marks capture or FFPE	0.0035399	7410	0.18596	49.75	5	False	False	0.8031
+CHD7	marks capture or FFPE	0.003538	11568	0.18136	40	38	False	False	0.78423
+DEFB135	marks capture or FFPE	0.0035072	234	0.012821	44.58	2	False	False	1
+HELZ	marks capture or FFPE	0.0035051	6279	0.045071	38.17	33	False	False	0.93789
+TAP2	marks capture or FFPE	0.0034967	5676	0.60747	43.9	13	False	False	0.37932
+KCNJ13	marks capture or FFPE	0.003496	2950	0.55424	35.62	3	False	False	0.87017
+HBB	marks capture or FFPE	0.0034943	628	0.21815	37.64	3	False	False	1
+VPS13B	marks capture or FFPE	0.0034862	14094	0.13602	36.65	62	False	False	0.92628
+RGPD8	marks capture or FFPE	0.0034747	5576	0.015961	39.76	23	False	False	0.96377
+RBMXL3	marks capture or FFPE	0.0034742	3442	0.06566	62.76	1	False	False	0.96107
+NBPF9	marks capture or FFPE	0.0034684	5835	0.27969	43.44	29	False	False	0.37841
+PRG4	marks capture or FFPE	0.0034558	5044	0.14552	38.07	13	False	False	0.88501
+OR51I1	marks capture or FFPE	0.003449	945	0.0031746	47.62	1	False	False	1
+ALX3	marks capture or FFPE	0.0034471	1859	0.39914	58.59	4	False	False	0.5971
+GAPDHS	marks capture or FFPE	0.0034459	1489	0.10007	54.45	11	False	False	0.88717
+AWAT1	marks capture or FFPE	0.0034457	1365	0.24908	48.54	7	False	False	0.78168
+PLET1	marks capture or FFPE	0.0034457	1215	0.26584	44.78	4	False	False	0.57778
+XRN1	marks capture or FFPE	0.0034388	10143	0.48378	36.98	42	False	False	0.51395
+TTN	marks capture or FFPE	0.0034327	1.0922e+05	0.0093935	37.71	363	False	False	0.98896
+OR10A2	marks capture or FFPE	0.0034309	1053	0.077873	37.83	1	False	False	0.95916
+MAP4K4	marks capture or FFPE	0.0034305	7458	0.46165	41.04	31	False	False	0.54519
+BAZ2A	marks capture or FFPE	0.0034168	8600	0.31291	48.67	29	False	False	0.68558
+FLG2	marks capture or FFPE	0.0034127	9124	0.20583	45.81	3	False	False	0.78409
+EVI2B	marks capture or FFPE	0.0034096	1999	0.25013	36.73	2	False	False	0.77089
+GON4L	marks capture or FFPE	0.0033986	7823	0.11824	44.03	32	False	False	0.86399
+TAS2R19	marks capture or FFPE	0.0033956	1002	0.055888	40.52	1	True	False	0.95609
+IL3RA	marks capture or FFPE	0.0033755	1706	0.13072	54.44	12	False	False	0.71923
+OR9A4	marks capture or FFPE	0.0033681	1093	0.084172	42.8	1	False	False	1
+OR51M1	marks capture or FFPE	0.0033648	981	0.0030581	38.94	1	False	False	1
+PVRIG	marks capture or FFPE	0.0033646	1583	0.15287	56.74	6	False	False	0.69488
+TAC4	marks capture or FFPE	0.0033622	675	0.49778	50.91	5	False	False	0.6163
+ANKHD1	marks capture or FFPE	0.0033557	8221	0.053643	38.46	34	False	False	0.94003

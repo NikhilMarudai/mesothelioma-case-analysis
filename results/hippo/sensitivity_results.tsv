@@ -1,0 +1,53 @@
+analysis	n	case	percentile
+Biphasic mesothelioma TEAD482	23	0.1398124687591567	86.95652173913044
+Biphasic mesothelioma Wang22_z	23	1.2871375916050647	100.0
+Diffuse malignant mesothelioma - NOS TEAD482	5	0.1398124687591567	100.0
+Diffuse malignant mesothelioma - NOS Wang22_z	5	1.2871375916050647	100.0
+Epithelioid mesothelioma TEAD482	57	0.1398124687591567	98.24561403508773
+Epithelioid mesothelioma Wang22_z	57	1.2871375916050647	100.0
+Sarcomatoid mesothelioma TEAD482	2	0.1398124687591567	50.0
+Sarcomatoid mesothelioma Wang22_z	2	1.2871375916050647	100.0
+disease: acute myeloid leukemia	173	0.1398124687591567	100.0
+disease: adrenocortical carcinoma	77	0.1398124687591567	100.0
+disease: bladder urothelial carcinoma	407	0.1398124687591567	100.0
+disease: breast invasive carcinoma	1099	0.1398124687591567	100.0
+disease: cervical & endocervical cancer	306	0.1398124687591567	99.34640522875817
+disease: cholangiocarcinoma	36	0.1398124687591567	100.0
+disease: colon adenocarcinoma	290	0.1398124687591567	100.0
+disease: diffuse large B-cell lymphoma	47	0.1398124687591567	100.0
+disease: esophageal carcinoma	182	0.1398124687591567	100.0
+disease: fibrolamellar hepatocellular carcinoma	3	0.1398124687591567	100.0
+disease: fibromatosis	2	0.1398124687591567	100.0
+disease: fibromyxosarcoma	10	0.1398124687591567	100.0
+disease: glioma	689	0.1398124687591567	100.0
+disease: head & neck squamous cell carcinoma	520	0.1398124687591567	100.0
+disease: hepatocellular carcinoma	368	0.1398124687591567	100.0
+disease: kidney chromophobe	66	0.1398124687591567	100.0
+disease: kidney clear cell carcinoma	531	0.1398124687591567	100.0
+disease: kidney papillary cell carcinoma	289	0.1398124687591567	100.0
+disease: leiomyosarcoma	100	0.1398124687591567	99.0
+disease: liposarcoma	60	0.1398124687591567	100.0
+disease: lung adenocarcinoma	515	0.1398124687591567	100.0
+disease: lung squamous cell carcinoma	498	0.1398124687591567	99.79919678714859
+disease: malignant fibrous histiocytoma	3	0.1398124687591567	100.0
+disease: malignant peripheral nerve sheath tumor	8	0.1398124687591567	100.0
+disease: mesothelioma	87	0.1398124687591567	94.25287356321839
+disease: myxofibrosarcoma	17	0.1398124687591567	100.0
+disease: ovarian serous cystadenocarcinoma	426	0.1398124687591567	100.0
+disease: pancreatic adenocarcinoma	179	0.1398124687591567	100.0
+disease: pheochromocytoma & paraganglioma	182	0.1398124687591567	100.0
+disease: prostate adenocarcinoma	496	0.1398124687591567	100.0
+disease: rectum adenocarcinoma	93	0.1398124687591567	100.0
+disease: skin cutaneous melanoma	469	0.1398124687591567	100.0
+disease: stomach adenocarcinoma	414	0.1398124687591567	100.0
+disease: synovial sarcoma	10	0.1398124687591567	100.0
+disease: testicular germ cell tumor	154	0.1398124687591567	100.0
+disease: thymoma	119	0.1398124687591567	100.0
+disease: thyroid carcinoma	512	0.1398124687591567	100.0
+disease: undifferentiated pleomorphic sarcoma	45	0.1398124687591567	100.0
+disease: undifferentiated sarcoma NOS	7	0.1398124687591567	100.0
+disease: uterine carcinosarcoma	57	0.1398124687591567	100.0
+disease: uterine corpus endometrioid carcinoma	181	0.1398124687591567	100.0
+disease: uveal melanoma	79	0.1398124687591567	100.0
+Wang22 median z	87	1.2374904024495255	100.0
+Wang22 winsorized +/-3	87	0.9358153793200178	97.70114942528735

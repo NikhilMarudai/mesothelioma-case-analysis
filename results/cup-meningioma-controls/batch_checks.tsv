@@ -1,0 +1,24 @@
+test	group	n	value	meaning
+cohort identity within meningioma	MEN GSE183653	185	1	share whose 15 neighbours point to their own cohort
+cohort identity within meningioma	MEN GSE252291	279	1	share whose 15 neighbours point to their own cohort
+cohort identity within meningioma	GSE287322	29	1	share whose 15 neighbours point to their own cohort
+distance between meningioma cohort averages	MEN GSE183653 vs MEN GSE252291	464	11.2402	rank distance
+distance between meningioma cohort averages	MEN GSE183653 vs GSE287322	214	11.9815	rank distance
+distance between meningioma cohort averages	MEN GSE252291 vs GSE287322	308	14.2115	rank distance
+cohort identity within mesothelioma	TCGA MESO	87	1	share whose 15 neighbours point to their own cohort
+cohort identity within mesothelioma	MESOMICS	109	1	share whose 15 neighbours point to their own cohort
+cohort identity within mesothelioma	GSE327166	79	1	share whose 15 neighbours point to their own cohort
+distance between mesothelioma cohort averages	TCGA MESO vs MESOMICS	196	8.12606	rank distance
+distance between mesothelioma cohort averages	TCGA MESO vs GSE327166	166	8.71514	rank distance
+distance between mesothelioma cohort averages	MESOMICS vs GSE327166	188	10.6276	rank distance
+distance between mesothelioma and meningioma averages	TCGA MESO vs MEN GSE183653	272	13.7905	rank distance
+distance between mesothelioma and meningioma averages	TCGA MESO vs MEN GSE252291	366	15.3807	rank distance
+distance between mesothelioma and meningioma averages	TCGA MESO vs GSE287322	116	16.0182	rank distance
+distance between mesothelioma and meningioma averages	MESOMICS vs MEN GSE183653	294	13.085	rank distance
+distance between mesothelioma and meningioma averages	MESOMICS vs MEN GSE252291	388	14.3075	rank distance
+distance between mesothelioma and meningioma averages	MESOMICS vs GSE287322	138	16.0335	rank distance
+distance between mesothelioma and meningioma averages	GSE327166 vs MEN GSE183653	264	13.15	rank distance
+distance between mesothelioma and meningioma averages	GSE327166 vs MEN GSE252291	358	15.3067	rank distance
+distance between mesothelioma and meningioma averages	GSE327166 vs GSE287322	108	14.452	rank distance
+CUP neighbours of a CUP, by preservation	FFPE	24	13.75	mean of 15 (leave-one-out, full reference)
+CUP neighbours of a CUP, by preservation	Frozen	5	8.6	mean of 15 (leave-one-out, full reference)

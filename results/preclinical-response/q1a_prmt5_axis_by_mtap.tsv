@@ -1,0 +1,37 @@
+gene	comparison	stratum	n_alt	n_wt	mean_alt	mean_wt	diff	diff_lo	diff_hi	cohen_d	d_lo	d_hi	mwu_p	note
+PRMT5	MTAP deep deletion vs intact	pan-cancer	193	985	-1.1762	-0.9696	-0.2066	-0.2582	-0.154	-0.666	-0.844	-0.491	6.71e-16	
+PRMT5	MTAP deep deletion vs intact	mesothelioma	10	11	-1.0128	-0.8825	-0.1303	-0.3582	0.1037	-0.455	-1.361	0.437	0.418	
+PRMT5	MTAP deep deletion vs intact	non-mesothelioma	183	974	-1.1851	-0.9706	-0.2145	-0.2701	-0.1606	-0.692	-0.882	-0.511	1.71e-16	
+PRMT5	BAP1 loss vs intact, within MTAP-deleted	pan-cancer	5	188	-1.1001	-1.1782	0.0781	-0.0438	0.2024	0.223	-0.123	0.591	0.509	
+PRMT5	mesothelioma vs other lineage, within MTAP-deleted	pan-cancer	10	183	-1.0128	-1.1851	0.1724	0.0237	0.3148	0.496	0.067	0.934	0.0518	
+PRMT5	CDKN2A co-deletion vs not, within MTAP-deleted	pan-cancer	189	4	-1.1741	-1.2748	0.1007	-0.0721	0.2359	0.288	-0.208	0.685	0.47	
+MAT2A	MTAP deep deletion vs intact	pan-cancer	193	985	-1.8125	-1.7183	-0.0943	-0.1661	-0.022	-0.21	-0.376	-0.048	0.000835	
+MAT2A	MTAP deep deletion vs intact	mesothelioma	10	11	-1.6807	-1.6375	-0.0433	-0.3567	0.2722	-0.11	-1.035	0.778	0.972	
+MAT2A	MTAP deep deletion vs intact	non-mesothelioma	183	974	-1.8197	-1.7192	-0.1006	-0.1748	-0.0249	-0.223	-0.392	-0.055	0.000509	
+MAT2A	BAP1 loss vs intact, within MTAP-deleted	pan-cancer	5	188	-1.4179	-1.823	0.4052	0.123	0.6717	0.857	0.256	1.478	0.0369	
+MAT2A	mesothelioma vs other lineage, within MTAP-deleted	pan-cancer	10	183	-1.6807	-1.8197	0.139	-0.0663	0.3559	0.292	-0.135	0.784	0.256	
+MAT2A	CDKN2A co-deletion vs not, within MTAP-deleted	pan-cancer	189	4	-1.8069	-2.0781	0.2712	0.0047	0.5318	0.57	0.01	1.147	0.213	
+WDR77	MTAP deep deletion vs intact	pan-cancer	193	985	-1.6575	-1.2989	-0.3586	-0.4245	-0.2941	-0.924	-1.108	-0.749	2.51e-26	
+WDR77	MTAP deep deletion vs intact	mesothelioma	10	11	-1.2457	-1.2667	0.021	-0.2341	0.2677	0.065	-0.782	1.068	0.647	
+WDR77	MTAP deep deletion vs intact	non-mesothelioma	183	974	-1.68	-1.2992	-0.3807	-0.4471	-0.3115	-0.983	-1.174	-0.795	2.79e-28	
+WDR77	BAP1 loss vs intact, within MTAP-deleted	pan-cancer	5	188	-1.3292	-1.6662	0.337	0.0317	0.5807	0.785	0.072	1.399	0.0521	
+WDR77	mesothelioma vs other lineage, within MTAP-deleted	pan-cancer	10	183	-1.2457	-1.68	0.4342	0.2967	0.5823	1.03	0.698	1.429	0.000664	
+WDR77	CDKN2A co-deletion vs not, within MTAP-deleted	pan-cancer	189	4	-1.656	-1.7287	0.0727	-0.3531	0.429	0.168	-0.828	1.028	0.659	
+RIOK1	MTAP deep deletion vs intact	pan-cancer	193	985	-1.2126	-1.1715	-0.0411	-0.0798	-0.0035	-0.171	-0.333	-0.015	0.0382	
+RIOK1	MTAP deep deletion vs intact	mesothelioma	10	11	-1.192	-1.2727	0.0807	-0.1334	0.2824	0.326	-0.547	1.38	0.504	
+RIOK1	MTAP deep deletion vs intact	non-mesothelioma	183	974	-1.2137	-1.1704	-0.0434	-0.0808	-0.0033	-0.18	-0.338	-0.014	0.0313	
+RIOK1	BAP1 loss vs intact, within MTAP-deleted	pan-cancer	5	188	-1.0187	-1.2178	0.1991	-0.0242	0.4186	0.804	-0.096	1.733	0.145	
+RIOK1	mesothelioma vs other lineage, within MTAP-deleted	pan-cancer	10	183	-1.192	-1.2137	0.0218	-0.1773	0.1962	0.087	-0.718	0.801	0.76	
+RIOK1	CDKN2A co-deletion vs not, within MTAP-deleted	pan-cancer	189	4	-1.2088	-1.391	0.1822	-0.1327	0.4974	0.734	-0.547	2.041	0.387	
+CLNS1A	MTAP deep deletion vs intact	pan-cancer	193	985	-1.4823	-1.3953	-0.0871	-0.1402	-0.0343	-0.247	-0.399	-0.097	0.000698	
+CLNS1A	MTAP deep deletion vs intact	mesothelioma	10	11	-1.2684	-1.2312	-0.0372	-0.3921	0.3122	-0.088	-1.216	0.766	0.597	
+CLNS1A	MTAP deep deletion vs intact	non-mesothelioma	183	974	-1.494	-1.3971	-0.0969	-0.1487	-0.0414	-0.277	-0.427	-0.119	0.000417	
+CLNS1A	BAP1 loss vs intact, within MTAP-deleted	pan-cancer	5	188	-1.1494	-1.4912	0.3418	-0.1243	0.8329	1.016	-0.389	2.565	0.285	
+CLNS1A	mesothelioma vs other lineage, within MTAP-deleted	pan-cancer	10	183	-1.2684	-1.494	0.2257	-0.0255	0.5151	0.669	-0.08	1.546	0.232	
+CLNS1A	CDKN2A co-deletion vs not, within MTAP-deleted	pan-cancer	189	4	-1.4764	-1.7618	0.2854	-0.1807	0.7403	0.843	-0.554	2.275	0.335	
+MTAP	MTAP deep deletion vs intact	pan-cancer	193	985	0.0647	-0.0949	0.1596	0.1404	0.1799	1.441	1.262	1.635	9.59e-51	
+MTAP	MTAP deep deletion vs intact	mesothelioma	10	11	0.0449	-0.0995	0.1444	0.0472	0.2499	1.143	0.413	2.253	0.0378	
+MTAP	MTAP deep deletion vs intact	non-mesothelioma	183	974	0.0658	-0.0948	0.1606	0.1409	0.1809	1.453	1.269	1.642	4.62e-49	
+MTAP	BAP1 loss vs intact, within MTAP-deleted	pan-cancer	5	188	-0.0015	0.0665	-0.0679	-0.1538	0.0193	-0.518	-1.203	0.148	0.22	
+MTAP	mesothelioma vs other lineage, within MTAP-deleted	pan-cancer	10	183	0.0449	0.0658	-0.0209	-0.0944	0.0538	-0.159	-0.739	0.407	0.599	
+MTAP	CDKN2A co-deletion vs not, within MTAP-deleted	pan-cancer	189	4	0.0638	0.106	-0.0421	-0.1074	0.0111	-0.321	-0.842	0.083	0.382	

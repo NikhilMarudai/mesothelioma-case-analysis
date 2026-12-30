@@ -1,0 +1,45 @@
+{
+  "status": "Usable for exploratory reference comparisons; NOT batch-harmonized patient vs normal",
+  "reference": "UCSC Toil RSEM, expression release 2016-09-03, GENCODE v23 probemap",
+  "case": "Existing vendor symbol-level TPM, July 13 left-cerebellar resection; exact aliquot/region unresolved",
+  "case_matrix_unchanged": true,
+  "reference_transformation": "log2(TPM+0.001) inverted before symbol sums and log2(TPM+1)",
+  "duplicate_symbols": [
+    "PIK3R3",
+    "TUBB3",
+    "PIK3R2"
+  ],
+  "symbol_policy": "Sum multiple reference Ensembl features on linear TPM; alternate dominant-feature sensitivity retained",
+  "source_precision": "Logged public values have limited precision; -9.966 is treated as the encoded zero floor. Patient log rounding to 3 decimals is tested separately.",
+  "coverage": {
+    "TEAD_positive": 249,
+    "TEAD_negative": 233,
+    "Wang22": 22,
+    "panel": 570
+  },
+  "samples_before_selection": {
+    "Brain - Cerebellar Hemisphere": 97,
+    "Brain - Cerebellum": 119,
+    "Mesothelioma": 87
+  },
+  "samples_after_selection": {
+    "Brain - Cerebellar Hemisphere": 96,
+    "Brain - Cerebellum": 112,
+    "Mesothelioma": 87
+  },
+  "unique_normal_donors_across_categories": 143,
+  "normal_donors_shared_between_categories": 65,
+  "missing_covariates": [
+    "Patient library selection/capture and quantifier/annotation",
+    "Matched preservation/FFPE and RNA quality",
+    "Reference age/RIN/postmortem interval in downloaded phenotype",
+    "Exact patient aliquot brain layer/gray-white composition"
+  ],
+  "limits": [
+    "Normal categories are from one GTEx project, with overlapping donors; not independent replications",
+    "Normal-reference score is not a calibrated TEAD activation assay in brain",
+    "No single-cell localization, deconvolution, cell fractions, diagnostic inference or drug-response estimate",
+    "No patient-batch correction attempted: single-case assay and biology are confounded",
+    "No FASTQs or Yuga Bio/Modal used; only public processed reference slice downloaded"
+  ]
+}

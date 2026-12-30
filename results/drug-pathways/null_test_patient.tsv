@@ -1,0 +1,673 @@
+universe	set	direction	null	table	cohort	n	genes	draws	observed_percentile	null_median	null_q05	null_q95	draws_as_extreme	empirical_p	lowest_attainable_p	observed_z	empirical_p_z	null_share_beyond_95_5
+all genes	TEAD_score	high	A size	salmon	TCGA	87	246/228	5000	94.253	51.724	0	100	1235	0.24715	0.13357	1.9103	0.19336	0.4674
+all genes	TEAD_score	high	A size	salmon	MESOMICS	109	246/228	5000	96.33	50.459	0	100	1049	0.20996	0.11638	2.1795	0.15217	0.4516
+all genes	TEAD_score	high	A size	salmon	GSE327166	79	246/228	5000	100	50.633	0	100	701	0.14037	0.14037	2.6108	0.11838	0.442
+all genes	TEAD_score	high	A size	salmon	joint (weakest of three)	275	246/228	5000	94.253	22.989	0	100	694	0.13897	0.056189	1.9103	0.10538	0.2584
+all genes	TEAD_score	high	A size	vendor	TCGA	87	246/228	5000	94.253	51.724	0	100	1237	0.24755	0.13477	1.8767	0.20196	0.4692
+all genes	TEAD_score	high	A size	vendor	MESOMICS	109	246/228	5000	96.33	50.459	0	100	1064	0.21296	0.11538	2.1469	0.15917	0.4564
+all genes	TEAD_score	high	A size	vendor	GSE327166	79	246/228	5000	100	51.899	0	100	741	0.14837	0.14837	2.5695	0.12997	0.4512
+all genes	TEAD_score	high	A size	vendor	joint (weakest of three)	275	246/228	5000	94.253	24.051	0	100	712	0.14257	0.061188	1.8767	0.11178	0.265
+all genes	TEAD_positive_half	high	A size	salmon	TCGA	87	246	5000	90.805	50.575	0	100	1431	0.28634	0.13337	1.3564	0.27514	0.4798
+all genes	TEAD_positive_half	high	A size	salmon	MESOMICS	109	246	5000	90.826	51.376	0	100	1381	0.27634	0.12058	1.4505	0.25295	0.4552
+all genes	TEAD_positive_half	high	A size	salmon	GSE327166	79	246	5000	89.873	49.367	0	100	1429	0.28594	0.14577	1.4058	0.26475	0.4464
+all genes	TEAD_positive_half	high	A size	salmon	joint (weakest of three)	275	246	5000	89.873	23.853	0	100	910	0.18216	0.064387	1.3564	0.17377	0.2654
+all genes	TEAD_positive_half	high	A size	vendor	TCGA	87	246	5000	91.954	50.575	0	100	1371	0.27435	0.13177	1.3772	0.26895	0.4804
+all genes	TEAD_positive_half	high	A size	vendor	MESOMICS	109	246	5000	90.826	50.459	0	100	1397	0.27954	0.11478	1.4722	0.25435	0.4542
+all genes	TEAD_positive_half	high	A size	vendor	GSE327166	79	246	5000	89.873	49.367	0	100	1475	0.29514	0.14937	1.4322	0.26915	0.4582
+all genes	TEAD_positive_half	high	A size	vendor	joint (weakest of three)	275	246	5000	89.873	24.051	0	100	930	0.18616	0.061188	1.3772	0.17257	0.2716
+all genes	TEAD_negative_half	low	A size	salmon	TCGA	87	228	5000	2.2989	49.425	0	100	996	0.19936	0.13357	-2.3549	0.14497	0.472
+all genes	TEAD_negative_half	low	A size	salmon	MESOMICS	109	228	5000	2.7523	52.294	0	100	940	0.18816	0.11958	-2.423	0.12657	0.4418
+all genes	TEAD_negative_half	low	A size	salmon	GSE327166	79	228	5000	0	50.633	0	100	674	0.13497	0.13497	-4.0296	0.036993	0.441
+all genes	TEAD_negative_half	low	A size	salmon	joint (weakest of three)	275	228	5000	2.7523	78.161	0	100	516	0.10338	0.059788	-2.3549	0.068186	0.2544
+all genes	TEAD_negative_half	low	A size	vendor	TCGA	87	228	5000	2.2989	49.425	0	100	1057	0.21156	0.14217	-2.2014	0.16977	0.4848
+all genes	TEAD_negative_half	low	A size	vendor	MESOMICS	109	228	5000	2.7523	51.376	0	100	970	0.19416	0.12038	-2.3092	0.14097	0.4516
+all genes	TEAD_negative_half	low	A size	vendor	GSE327166	79	228	5000	0	49.367	0	100	722	0.14457	0.14457	-3.8592	0.041592	0.4472
+all genes	TEAD_negative_half	low	A size	vendor	joint (weakest of three)	275	228	5000	2.7523	77.215	0	100	567	0.11358	0.060988	-2.2014	0.084583	0.2652
+all genes	TEAD_score	high	B1 expression	salmon	TCGA	87	246/228	5000	94.253	36.782	0	100	998	0.19976	0.09938	1.9103	0.14857	0.4494
+all genes	TEAD_score	high	B1 expression	salmon	MESOMICS	109	246/228	5000	96.33	41.284	0	100	929	0.18596	0.10658	2.1795	0.13137	0.4358
+all genes	TEAD_score	high	B1 expression	salmon	GSE327166	79	246/228	5000	100	37.975	0	100	468	0.093781	0.093781	2.6108	0.072386	0.3982
+all genes	TEAD_score	high	B1 expression	salmon	joint (weakest of three)	275	246/228	5000	94.253	14.943	0	98.734	463	0.092781	0.032793	1.9103	0.062388	0.2104
+all genes	TEAD_score	high	B1 expression	vendor	TCGA	87	246/228	5000	94.253	34.483	0	100	966	0.19336	0.095981	1.8767	0.14377	0.4578
+all genes	TEAD_score	high	B1 expression	vendor	MESOMICS	109	246/228	5000	96.33	39.45	0	100	884	0.17696	0.10058	2.1469	0.12977	0.4408
+all genes	TEAD_score	high	B1 expression	vendor	GSE327166	79	246/228	5000	100	36.709	0	100	478	0.095781	0.095781	2.5695	0.074185	0.4196
+all genes	TEAD_score	high	B1 expression	vendor	joint (weakest of three)	275	246/228	5000	94.253	13.793	0	98.734	480	0.096181	0.037592	1.8767	0.070986	0.2316
+all genes	TEAD_positive_half	high	B1 expression	salmon	TCGA	87	246	5000	90.805	1.1494	0	52.874	63	0.012797	0.0021996	1.3564	0.010398	0.758
+all genes	TEAD_positive_half	high	B1 expression	salmon	MESOMICS	109	246	5000	90.826	2.7523	0	84.404	187	0.037592	0.010398	1.4505	0.027195	0.6056
+all genes	TEAD_positive_half	high	B1 expression	salmon	GSE327166	79	246	5000	89.873	0	0	53.165	67	0.013597	0.0041992	1.4058	0.011998	0.739
+all genes	TEAD_positive_half	high	B1 expression	salmon	joint (weakest of three)	275	246	5000	89.873	0	0	26.582	21	0.0043991	0.00079984	1.3564	0.0037992	0.5216
+all genes	TEAD_positive_half	high	B1 expression	vendor	TCGA	87	246	5000	91.954	1.1494	0	40.23	32	0.0065987	0.0013997	1.3772	0.004999	0.8046
+all genes	TEAD_positive_half	high	B1 expression	vendor	MESOMICS	109	246	5000	90.826	1.8349	0	75.229	122	0.024595	0.0063987	1.4722	0.017996	0.6556
+all genes	TEAD_positive_half	high	B1 expression	vendor	GSE327166	79	246	5000	89.873	0	0	39.241	37	0.0075985	0.0015997	1.4322	0.0055989	0.7804
+all genes	TEAD_positive_half	high	B1 expression	vendor	joint (weakest of three)	275	246	5000	89.873	0	0	17.241	7	0.0015997	0.00039992	1.3772	0.0011998	0.579
+all genes	TEAD_negative_half	low	B1 expression	salmon	TCGA	87	228	5000	2.2989	1.1494	0	77.011	3124	0.62488	0.42452	-2.3549	0.53969	0.701
+all genes	TEAD_negative_half	low	B1 expression	salmon	MESOMICS	109	228	5000	2.7523	3.6697	0	91.743	2381	0.4763	0.32074	-2.423	0.38752	0.5694
+all genes	TEAD_negative_half	low	B1 expression	salmon	GSE327166	79	228	5000	0	1.2658	0	74.684	2477	0.4955	0.4955	-4.0296	0.21816	0.669
+all genes	TEAD_negative_half	low	B1 expression	salmon	joint (weakest of three)	275	228	5000	2.7523	7.3394	0	95.413	1982	0.39652	0.22835	-2.3549	0.32274	0.4528
+all genes	TEAD_negative_half	low	B1 expression	vendor	TCGA	87	228	5000	2.2989	1.1494	0	70.115	3308	0.66167	0.46691	-2.2014	0.61428	0.7366
+all genes	TEAD_negative_half	low	B1 expression	vendor	MESOMICS	109	228	5000	2.7523	2.7523	0	88.073	2635	0.52709	0.35153	-2.3092	0.44851	0.6076
+all genes	TEAD_negative_half	low	B1 expression	vendor	GSE327166	79	228	5000	0	0	0	67.089	2693	0.53869	0.53869	-3.8592	0.29294	0.701
+all genes	TEAD_negative_half	low	B1 expression	vendor	joint (weakest of three)	275	228	5000	2.7523	5.0633	0	92.661	2231	0.44631	0.26495	-2.2014	0.39752	0.4992
+all genes	TEAD_score	high	B2 expression+shift	salmon	TCGA	87	246/228	5000	94.253	9.1954	0	95.402	276	0.055389	0.021196	1.9103	0.037592	0.4806
+all genes	TEAD_score	high	B2 expression+shift	salmon	MESOMICS	109	246/228	5000	96.33	22.018	0	99.083	494	0.09898	0.04799	2.1795	0.065187	0.4286
+all genes	TEAD_score	high	B2 expression+shift	salmon	GSE327166	79	246/228	5000	100	34.177	0	100	415	0.083183	0.083183	2.6108	0.062388	0.375
+all genes	TEAD_score	high	B2 expression+shift	salmon	joint (weakest of three)	275	246/228	5000	94.253	5.6259	0	91.954	213	0.042791	0.010998	1.9103	0.026795	0.2006
+all genes	TEAD_score	high	B2 expression+shift	vendor	TCGA	87	246/228	5000	94.253	8.046	0	94.253	252	0.05059	0.016597	1.8767	0.033993	0.4918
+all genes	TEAD_score	high	B2 expression+shift	vendor	MESOMICS	109	246/228	5000	96.33	20.183	0	99.083	459	0.091982	0.041992	2.1469	0.063187	0.4324
+all genes	TEAD_score	high	B2 expression+shift	vendor	GSE327166	79	246/228	5000	100	31.646	0	100	380	0.076185	0.076185	2.5695	0.058788	0.3846
+all genes	TEAD_score	high	B2 expression+shift	vendor	joint (weakest of three)	275	246/228	5000	94.253	4.5977	0	89.873	175	0.035193	0.009998	1.8767	0.023595	0.2056
+all genes	TEAD_positive_half	high	B2 expression+shift	salmon	TCGA	87	246	5000	90.805	1.1494	0	14.943	10	0.0021996	0.00039992	1.3564	0.0013997	0.8876
+all genes	TEAD_positive_half	high	B2 expression+shift	salmon	MESOMICS	109	246	5000	90.826	0.91743	0	55.963	56	0.011398	0.0025995	1.4505	0.0071986	0.695
+all genes	TEAD_positive_half	high	B2 expression+shift	salmon	GSE327166	79	246	5000	89.873	0	0	27.911	31	0.0063987	0.00059988	1.4058	0.0041992	0.8004
+all genes	TEAD_positive_half	high	B2 expression+shift	salmon	joint (weakest of three)	275	246	5000	89.873	0	0	8.8608	3	0.00079984	0.00019996	1.3564	0.00059988	0.6322
+all genes	TEAD_positive_half	high	B2 expression+shift	vendor	TCGA	87	246	5000	91.954	0	0	12.644	5	0.0011998	0.00019996	1.3772	0.00079984	0.9034
+all genes	TEAD_positive_half	high	B2 expression+shift	vendor	MESOMICS	109	246	5000	90.826	0.91743	0	49.541	50	0.010198	0.0021996	1.4722	0.0067986	0.7154
+all genes	TEAD_positive_half	high	B2 expression+shift	vendor	GSE327166	79	246	5000	89.873	0	0	26.582	17	0.0035993	0.0009998	1.4322	0.0025995	0.8104
+all genes	TEAD_positive_half	high	B2 expression+shift	vendor	joint (weakest of three)	275	246	5000	89.873	0	0	6.8966	3	0.00079984	0.00019996	1.3772	0.00059988	0.6544
+all genes	TEAD_negative_half	low	B2 expression+shift	salmon	TCGA	87	228	5000	2.2989	3.4483	0	83.908	2439	0.4879	0.27914	-2.3549	0.39472	0.5828
+all genes	TEAD_negative_half	low	B2 expression+shift	salmon	MESOMICS	109	228	5000	2.7523	5.5046	0	92.661	2193	0.43871	0.26135	-2.423	0.34193	0.5376
+all genes	TEAD_negative_half	low	B2 expression+shift	salmon	GSE327166	79	228	5000	0	0	0	54.494	2974	0.59488	0.59488	-4.0296	0.30374	0.7492
+all genes	TEAD_negative_half	low	B2 expression+shift	salmon	joint (weakest of three)	275	228	5000	2.7523	8.2569	0	94.495	1823	0.36473	0.17257	-2.3549	0.28274	0.4346
+all genes	TEAD_negative_half	low	B2 expression+shift	vendor	TCGA	87	228	5000	2.2989	3.4483	0	80.46	2427	0.4855	0.27694	-2.2014	0.42751	0.5774
+all genes	TEAD_negative_half	low	B2 expression+shift	vendor	MESOMICS	109	228	5000	2.7523	5.5046	0	90.826	2228	0.44571	0.26355	-2.3092	0.37053	0.5336
+all genes	TEAD_negative_half	low	B2 expression+shift	vendor	GSE327166	79	228	5000	0	0	0	55.696	2998	0.59968	0.59968	-3.8592	0.33093	0.7536
+all genes	TEAD_negative_half	low	B2 expression+shift	vendor	joint (weakest of three)	275	228	5000	2.7523	8.2569	0	93.578	1849	0.36993	0.17516	-2.2014	0.31914	0.4336
+all genes	TEAD_score	high	C sign	salmon	TCGA	87	246/228	5000	94.253	47.126	0	100	997	0.19956	0.087982	1.9103	0.15197	0.3852
+all genes	TEAD_score	high	C sign	salmon	MESOMICS	109	246/228	5000	96.33	48.624	0	100	845	0.16917	0.078384	2.1795	0.11338	0.3704
+all genes	TEAD_score	high	C sign	salmon	GSE327166	79	246/228	5000	100	48.101	0	100	488	0.09778	0.09778	2.6108	0.081384	0.358
+all genes	TEAD_score	high	C sign	salmon	joint (weakest of three)	275	246/228	5000	94.253	25.287	0	98.734	536	0.10738	0.036193	1.9103	0.077784	0.193
+all genes	TEAD_score	high	C sign	vendor	TCGA	87	246/228	5000	94.253	47.126	0	100	1018	0.20376	0.089382	1.8767	0.15757	0.397
+all genes	TEAD_score	high	C sign	vendor	MESOMICS	109	246/228	5000	96.33	47.706	0	100	834	0.16697	0.078584	2.1469	0.12078	0.37
+all genes	TEAD_score	high	C sign	vendor	GSE327166	79	246/228	5000	100	48.101	0	100	505	0.10118	0.10118	2.5695	0.083983	0.3614
+all genes	TEAD_score	high	C sign	vendor	joint (weakest of three)	275	246/228	5000	94.253	24.771	0	98.734	548	0.10978	0.035993	1.8767	0.078184	0.2
+all genes	TEAD_positive_half	high	C sign	salmon	TCGA	87	246	5000	90.805	66.667	34.483	91.954	348	0.069786	0.0041992	1.3564	0.064987	0.0262
+all genes	TEAD_positive_half	high	C sign	salmon	MESOMICS	109	246	5000	90.826	55.046	20.183	88.991	195	0.039192	0.0009998	1.4505	0.024795	0.0182
+all genes	TEAD_positive_half	high	C sign	salmon	GSE327166	79	246	5000	89.873	34.177	8.8608	79.747	71	0.014397	0.00039992	1.4058	0.0053989	0.0198
+all genes	TEAD_positive_half	high	C sign	salmon	joint (weakest of three)	275	246	5000	89.873	34.177	8.8608	77.215	46	0.0093981	0.00019996	1.3564	0.005199	0.0012
+all genes	TEAD_positive_half	high	C sign	vendor	TCGA	87	246	5000	91.954	68.966	36.782	93.103	351	0.070386	0.0069986	1.3772	0.076585	0.0368
+all genes	TEAD_positive_half	high	C sign	vendor	MESOMICS	109	246	5000	90.826	57.798	22.936	89.908	246	0.04939	0.0021996	1.4722	0.029794	0.0226
+all genes	TEAD_positive_half	high	C sign	vendor	GSE327166	79	246	5000	89.873	37.975	10.127	83.544	102	0.020596	0.00039992	1.4322	0.0075985	0.0138
+all genes	TEAD_positive_half	high	C sign	vendor	joint (weakest of three)	275	246	5000	89.873	37.975	10.127	80.734	65	0.013197	0.00019996	1.3772	0.0063987	0.0018
+all genes	TEAD_negative_half	low	C sign	salmon	TCGA	87	228	5000	2.2989	67.816	29.885	93.103	2	0.00059988	0.00039992	-2.3549	0.00019996	0.0302
+all genes	TEAD_negative_half	low	C sign	salmon	MESOMICS	109	228	5000	2.7523	55.963	15.596	89.908	10	0.0021996	0.00019996	-2.423	0.00039992	0.0252
+all genes	TEAD_negative_half	low	C sign	salmon	GSE327166	79	228	5000	0	36.709	7.5949	81.013	14	0.0029994	0.0029994	-4.0296	0.00019996	0.0266
+all genes	TEAD_negative_half	low	C sign	salmon	joint (weakest of three)	275	228	5000	2.7523	68.966	31.034	93.103	1	0.00039992	0.00019996	-2.3549	0.00019996	0.0012
+all genes	TEAD_negative_half	low	C sign	vendor	TCGA	87	228	5000	2.2989	70.115	33.333	94.253	1	0.00039992	0.00019996	-2.2014	0.00019996	0.0428
+all genes	TEAD_negative_half	low	C sign	vendor	MESOMICS	109	228	5000	2.7523	58.716	19.266	91.743	11	0.0023995	0.00019996	-2.3092	0.00039992	0.0304
+all genes	TEAD_negative_half	low	C sign	vendor	GSE327166	79	228	5000	0	39.241	8.8608	84.81	12	0.0025995	0.0025995	-3.8592	0.00019996	0.02
+all genes	TEAD_negative_half	low	C sign	vendor	joint (weakest of three)	275	228	5000	2.7523	71.264	34.483	95.402	0	0.00019996	0.00019996	-2.2014	0.00019996	0.002
+all genes	Wang22	high	A size	salmon	TCGA	87	22	5000	100	49.425	0	100	649	0.12997	0.12997	2.2856	0.16457	0.484
+all genes	Wang22	high	A size	salmon	MESOMICS	109	22	5000	83.486	50.459	0	100	1679	0.33593	0.11838	1.2126	0.29294	0.4562
+all genes	Wang22	high	A size	salmon	GSE327166	79	22	5000	97.468	49.367	0	100	1001	0.20036	0.13877	1.7222	0.22276	0.4488
+all genes	Wang22	high	A size	salmon	joint (weakest of three)	275	22	5000	83.486	24.051	0	100	1119	0.22396	0.059188	1.2126	0.18696	0.2682
+all genes	Wang22	high	A size	vendor	TCGA	87	22	5000	100	49.425	0	100	630	0.12617	0.12617	2.3618	0.15497	0.4876
+all genes	Wang22	high	A size	vendor	MESOMICS	109	22	5000	86.239	48.624	0	100	1581	0.31634	0.11418	1.2912	0.27954	0.457
+all genes	Wang22	high	A size	vendor	GSE327166	79	22	5000	98.734	48.101	0	100	880	0.17616	0.13957	1.8368	0.21396	0.4584
+all genes	Wang22	high	A size	vendor	joint (weakest of three)	275	22	5000	86.239	22.018	0	100	1032	0.20656	0.056989	1.2912	0.18376	0.274
+all genes	Wang22	high	B1 expression	salmon	TCGA	87	22	5000	100	2.2989	0	93.103	111	0.022396	0.022396	2.2856	0.021596	0.6134
+all genes	Wang22	high	B1 expression	salmon	MESOMICS	109	22	5000	83.486	7.3394	0	97.248	585	0.11718	0.029794	1.2126	0.093381	0.5284
+all genes	Wang22	high	B1 expression	salmon	GSE327166	79	22	5000	97.468	3.7975	0	94.937	207	0.041592	0.026795	1.7222	0.043191	0.5728
+all genes	Wang22	high	B1 expression	salmon	joint (weakest of three)	275	22	5000	83.486	0	0	70.886	166	0.033393	0.004999	1.2126	0.024195	0.359
+all genes	Wang22	high	B1 expression	vendor	TCGA	87	22	5000	100	2.2989	0	91.954	92	0.018596	0.018596	2.3618	0.015997	0.621
+all genes	Wang22	high	B1 expression	vendor	MESOMICS	109	22	5000	86.239	6.422	0	97.248	508	0.10178	0.025795	1.2912	0.080184	0.5328
+all genes	Wang22	high	B1 expression	vendor	GSE327166	79	22	5000	98.734	2.5316	0	93.671	153	0.030794	0.023595	1.8368	0.034793	0.5798
+all genes	Wang22	high	B1 expression	vendor	joint (weakest of three)	275	22	5000	86.239	0	0	68.966	122	0.024595	0.0043991	1.2912	0.019596	0.3698
+all genes	Wang22	high	B2 expression+shift	salmon	TCGA	87	22	5000	100	94.253	10.345	100	1566	0.31334	0.31334	2.2856	0.29354	0.5172
+all genes	Wang22	high	B2 expression+shift	salmon	MESOMICS	109	22	5000	83.486	67.89	3.6697	100	2009	0.40192	0.13937	1.2126	0.31974	0.3386
+all genes	Wang22	high	B2 expression+shift	salmon	GSE327166	79	22	5000	97.468	22.785	0	100	426	0.085383	0.056589	1.7222	0.089582	0.3742
+all genes	Wang22	high	B2 expression+shift	salmon	joint (weakest of three)	275	22	5000	83.486	20.183	0	98.734	768	0.15377	0.034993	1.2126	0.11198	0.0996
+all genes	Wang22	high	B2 expression+shift	vendor	TCGA	87	22	5000	100	91.954	10.345	100	1441	0.28834	0.28834	2.3618	0.25695	0.4812
+all genes	Wang22	high	B2 expression+shift	vendor	MESOMICS	109	22	5000	86.239	65.596	3.6697	100	1756	0.35133	0.12797	1.2912	0.28194	0.3166
+all genes	Wang22	high	B2 expression+shift	vendor	GSE327166	79	22	5000	98.734	20.253	0	100	350	0.070186	0.052789	1.8368	0.073985	0.3898
+all genes	Wang22	high	B2 expression+shift	vendor	joint (weakest of three)	275	22	5000	86.239	17.722	0	97.468	621	0.12438	0.030794	1.2912	0.09938	0.094
+all genes	Core4_targets	high	A size	salmon	TCGA	87	4	5000	95.402	54.023	0	100	1283	0.25675	0.14337	1.8645	0.23395	0.5018
+all genes	Core4_targets	high	A size	salmon	MESOMICS	109	4	5000	82.569	55.046	0	100	1819	0.36393	0.12358	1.1143	0.32853	0.4698
+all genes	Core4_targets	high	A size	salmon	GSE327166	79	4	5000	96.203	50.633	0	100	1155	0.23115	0.15217	1.7954	0.22935	0.4606
+all genes	Core4_targets	high	A size	salmon	joint (weakest of three)	275	4	5000	82.569	25.316	0	100	1196	0.23935	0.066387	1.1143	0.21376	0.2844
+all genes	Core4_targets	high	A size	vendor	TCGA	87	4	5000	95.402	54.023	0	100	1292	0.25855	0.14117	1.845	0.23875	0.5026
+all genes	Core4_targets	high	A size	vendor	MESOMICS	109	4	5000	82.569	55.963	0	100	1838	0.36773	0.12677	1.0948	0.33173	0.4724
+all genes	Core4_targets	high	A size	vendor	GSE327166	79	4	5000	96.203	50.633	0	100	1185	0.23715	0.15757	1.7698	0.23875	0.4688
+all genes	Core4_targets	high	A size	vendor	joint (weakest of three)	275	4	5000	82.569	25.688	0	100	1230	0.24615	0.066387	1.0948	0.21816	0.285
+all genes	Core4_targets	high	B1 expression	salmon	TCGA	87	4	5000	95.402	1.1494	0	96.552	274	0.054989	0.028194	1.8645	0.041792	0.6556
+all genes	Core4_targets	high	B1 expression	salmon	MESOMICS	109	4	5000	82.569	4.5872	0	98.165	616	0.12338	0.039992	1.1143	0.10238	0.5898
+all genes	Core4_targets	high	B1 expression	salmon	GSE327166	79	4	5000	96.203	2.5316	0	98.734	331	0.066387	0.045591	1.7954	0.059588	0.6048
+all genes	Core4_targets	high	B1 expression	salmon	joint (weakest of three)	275	4	5000	82.569	0	0	82.795	255	0.05119	0.011598	1.1143	0.041192	0.419
+all genes	Core4_targets	high	B1 expression	vendor	TCGA	87	4	5000	95.402	2.2989	0	96.552	295	0.059188	0.027195	1.845	0.045191	0.6342
+all genes	Core4_targets	high	B1 expression	vendor	MESOMICS	109	4	5000	82.569	5.5046	0	99.083	649	0.12997	0.039392	1.0948	0.10798	0.5676
+all genes	Core4_targets	high	B1 expression	vendor	GSE327166	79	4	5000	96.203	3.7975	0	98.734	353	0.070786	0.04899	1.7698	0.063787	0.582
+all genes	Core4_targets	high	B1 expression	vendor	joint (weakest of three)	275	4	5000	82.569	0	0	83.908	267	0.053589	0.011998	1.0948	0.041592	0.395
+all genes	Core4_targets	high	B2 expression+shift	salmon	TCGA	87	4	5000	95.402	33.333	0	100	801	0.16037	0.073785	1.8645	0.11258	0.4094
+all genes	Core4_targets	high	B2 expression+shift	salmon	MESOMICS	109	4	5000	82.569	27.523	0	100	1227	0.24555	0.070586	1.1143	0.20176	0.4294
+all genes	Core4_targets	high	B2 expression+shift	salmon	GSE327166	79	4	5000	96.203	8.8608	0	97.468	328	0.065787	0.035393	1.7954	0.060388	0.5034
+all genes	Core4_targets	high	B2 expression+shift	salmon	joint (weakest of three)	275	4	5000	82.569	5.0633	0	94.937	542	0.10858	0.017996	1.1143	0.082783	0.2226
+all genes	Core4_targets	high	B2 expression+shift	vendor	TCGA	87	4	5000	95.402	33.333	0	100	788	0.15777	0.069186	1.845	0.11618	0.3962
+all genes	Core4_targets	high	B2 expression+shift	vendor	MESOMICS	109	4	5000	82.569	29.358	0	100	1283	0.25675	0.064187	1.0948	0.21416	0.4172
+all genes	Core4_targets	high	B2 expression+shift	vendor	GSE327166	79	4	5000	96.203	8.8608	0	98.734	363	0.072785	0.038992	1.7698	0.067986	0.4908
+all genes	Core4_targets	high	B2 expression+shift	vendor	joint (weakest of three)	275	4	5000	82.569	6.3291	0	95.402	581	0.11638	0.019196	1.0948	0.092182	0.2196
+all genes	TIS18_unweighted	low	A size	salmon	TCGA	87	18	5000	5.7471	49.425	0	100	1283	0.25675	0.15017	-1.4615	0.25955	0.4846
+all genes	TIS18_unweighted	low	A size	salmon	MESOMICS	109	18	5000	1.8349	52.294	0	100	950	0.19016	0.13137	-1.9628	0.18716	0.4622
+all genes	TIS18_unweighted	low	A size	salmon	GSE327166	79	18	5000	5.0633	49.367	0	100	1249	0.24995	0.15417	-1.3561	0.27934	0.4566
+all genes	TIS18_unweighted	low	A size	salmon	joint (weakest of three)	275	18	5000	5.7471	77.215	0	100	743	0.14877	0.065187	-1.3561	0.16737	0.2718
+all genes	TIS18_unweighted	low	A size	vendor	TCGA	87	18	5000	5.7471	49.425	0	100	1280	0.25615	0.14417	-1.316	0.27774	0.4832
+all genes	TIS18_unweighted	low	A size	vendor	MESOMICS	109	18	5000	2.7523	53.211	0	100	1023	0.20476	0.13097	-1.8098	0.20396	0.464
+all genes	TIS18_unweighted	low	A size	vendor	GSE327166	79	18	5000	7.5949	50.633	0	100	1368	0.27375	0.15317	-1.2141	0.29254	0.4546
+all genes	TIS18_unweighted	low	A size	vendor	joint (weakest of three)	275	18	5000	7.5949	77.982	0	100	831	0.16637	0.066187	-1.2141	0.18396	0.277
+all genes	TIS18_unweighted	low	B1 expression	salmon	TCGA	87	18	5000	5.7471	45.977	0	100	1282	0.25655	0.13117	-1.4615	0.26315	0.4508
+all genes	TIS18_unweighted	low	B1 expression	salmon	MESOMICS	109	18	5000	1.8349	51.376	0	100	783	0.15677	0.096581	-1.9628	0.16097	0.432
+all genes	TIS18_unweighted	low	B1 expression	salmon	GSE327166	79	18	5000	5.0633	40.506	0	100	1263	0.25275	0.14437	-1.3561	0.28714	0.4146
+all genes	TIS18_unweighted	low	B1 expression	salmon	joint (weakest of three)	275	18	5000	5.7471	73.394	0	100	704	0.14097	0.05079	-1.3561	0.16317	0.2318
+all genes	TIS18_unweighted	low	B1 expression	vendor	TCGA	87	18	5000	5.7471	47.126	0	100	1262	0.25255	0.13257	-1.316	0.28374	0.4526
+all genes	TIS18_unweighted	low	B1 expression	vendor	MESOMICS	109	18	5000	2.7523	52.294	0	100	879	0.17596	0.096781	-1.8098	0.17696	0.4244
+all genes	TIS18_unweighted	low	B1 expression	vendor	GSE327166	79	18	5000	7.5949	40.506	0	100	1408	0.28174	0.15317	-1.2141	0.30674	0.4134
+all genes	TIS18_unweighted	low	B1 expression	vendor	joint (weakest of three)	275	18	5000	7.5949	74.684	0	100	772	0.15457	0.053389	-1.2141	0.17676	0.2262
+all genes	TIS18_unweighted	low	B2 expression+shift	salmon	TCGA	87	18	5000	5.7471	11.494	0	96.552	2098	0.41972	0.21156	-1.4615	0.42931	0.4588
+all genes	TIS18_unweighted	low	B2 expression+shift	salmon	MESOMICS	109	18	5000	1.8349	21.101	0	99.083	1237	0.24755	0.15837	-1.9628	0.25555	0.428
+all genes	TIS18_unweighted	low	B2 expression+shift	salmon	GSE327166	79	18	5000	5.0633	21.519	0	100	1713	0.34273	0.20676	-1.3561	0.37892	0.4228
+all genes	TIS18_unweighted	low	B2 expression+shift	salmon	joint (weakest of three)	275	18	5000	5.7471	41.284	0	100	1127	0.22555	0.089382	-1.3561	0.26075	0.2438
+all genes	TIS18_unweighted	low	B2 expression+shift	vendor	TCGA	87	18	5000	5.7471	12.644	0	95.402	2095	0.41912	0.21856	-1.316	0.46271	0.4518
+all genes	TIS18_unweighted	low	B2 expression+shift	vendor	MESOMICS	109	18	5000	2.7523	21.101	0	99.083	1355	0.27115	0.16137	-1.8098	0.27594	0.4176
+all genes	TIS18_unweighted	low	B2 expression+shift	vendor	GSE327166	79	18	5000	7.5949	21.519	0	100	1894	0.37892	0.22236	-1.2141	0.41172	0.4202
+all genes	TIS18_unweighted	low	B2 expression+shift	vendor	joint (weakest of three)	275	18	5000	7.5949	40.506	0	100	1263	0.25275	0.095781	-1.2141	0.28734	0.242
+panel removed	TEAD_score	high	A size	salmon	TCGA	87	230/216	5000	94.253	51.724	0	100	1308	0.26175	0.15217	1.9529	0.20616	0.487
+panel removed	TEAD_score	high	A size	salmon	MESOMICS	109	230/216	5000	96.33	50.459	0	100	1111	0.22236	0.13037	2.1147	0.17257	0.4702
+panel removed	TEAD_score	high	A size	salmon	GSE327166	79	230/216	5000	100	51.899	0	100	762	0.15257	0.15257	2.8041	0.12118	0.4558
+panel removed	TEAD_score	high	A size	salmon	joint (weakest of three)	275	230/216	5000	94.253	22.86	0	100	774	0.15497	0.067586	1.9529	0.11378	0.274
+panel removed	TEAD_score	high	A size	vendor	TCGA	87	230/216	5000	94.253	50.575	0	100	1298	0.25975	0.14497	1.9259	0.20936	0.488
+panel removed	TEAD_score	high	A size	vendor	MESOMICS	109	230/216	5000	96.33	49.541	0	100	1097	0.21956	0.12218	2.0892	0.17197	0.4668
+panel removed	TEAD_score	high	A size	vendor	GSE327166	79	230/216	5000	100	50.633	0	100	736	0.14737	0.14737	2.7713	0.11638	0.4638
+panel removed	TEAD_score	high	A size	vendor	joint (weakest of three)	275	230/216	5000	94.253	22.936	0	100	748	0.14977	0.061788	1.9259	0.11578	0.277
+panel removed	TEAD_positive_half	high	A size	salmon	TCGA	87	230	5000	90.805	51.724	0	100	1499	0.29994	0.13937	1.3404	0.28934	0.4786
+panel removed	TEAD_positive_half	high	A size	salmon	MESOMICS	109	230	5000	90.826	50.459	0	100	1472	0.29454	0.11938	1.4281	0.26935	0.4614
+panel removed	TEAD_positive_half	high	A size	salmon	GSE327166	79	230	5000	92.405	53.165	0	100	1424	0.28494	0.14997	1.5093	0.26775	0.4622
+panel removed	TEAD_positive_half	high	A size	salmon	joint (weakest of three)	275	230	5000	90.805	24.771	0	100	929	0.18596	0.061188	1.3404	0.18056	0.27
+panel removed	TEAD_positive_half	high	A size	vendor	TCGA	87	230	5000	93.103	51.724	0	100	1341	0.26835	0.13237	1.3845	0.27534	0.481
+panel removed	TEAD_positive_half	high	A size	vendor	MESOMICS	109	230	5000	90.826	51.376	0	100	1425	0.28514	0.11438	1.4732	0.25875	0.4628
+panel removed	TEAD_positive_half	high	A size	vendor	GSE327166	79	230	5000	92.405	51.899	0	100	1373	0.27475	0.15037	1.5648	0.25095	0.4576
+panel removed	TEAD_positive_half	high	A size	vendor	joint (weakest of three)	275	230	5000	90.826	23.853	0	100	891	0.17836	0.058788	1.3845	0.17257	0.2676
+panel removed	TEAD_negative_half	low	A size	salmon	TCGA	87	216	5000	0	49.425	0	100	728	0.14577	0.14577	-2.4989	0.13997	0.4982
+panel removed	TEAD_negative_half	low	A size	salmon	MESOMICS	109	216	5000	2.7523	49.541	0	100	1013	0.20276	0.12617	-2.295	0.15057	0.4652
+panel removed	TEAD_negative_half	low	A size	salmon	GSE327166	79	216	5000	0	50.633	0	100	725	0.14517	0.14517	-4.0944	0.036993	0.452
+panel removed	TEAD_negative_half	low	A size	salmon	joint (weakest of three)	275	216	5000	2.7523	77.215	0	100	581	0.11638	0.067187	-2.295	0.082583	0.2748
+panel removed	TEAD_negative_half	low	A size	vendor	TCGA	87	216	5000	2.2989	49.425	0	100	1055	0.21116	0.14637	-2.3088	0.16357	0.4934
+panel removed	TEAD_negative_half	low	A size	vendor	MESOMICS	109	216	5000	2.7523	51.376	0	100	1022	0.20456	0.12737	-2.1587	0.16637	0.4654
+panel removed	TEAD_negative_half	low	A size	vendor	GSE327166	79	216	5000	0	51.899	0	100	728	0.14577	0.14577	-3.8949	0.04759	0.46
+panel removed	TEAD_negative_half	low	A size	vendor	joint (weakest of three)	275	216	5000	2.7523	77.215	0	100	576	0.11538	0.066987	-2.1587	0.093981	0.2706
+panel removed	TEAD_score	high	B1 expression	salmon	TCGA	87	230/216	5000	94.253	41.954	0	100	1114	0.22296	0.12398	1.9529	0.17017	0.4764
+panel removed	TEAD_score	high	B1 expression	salmon	MESOMICS	109	230/216	5000	96.33	44.954	0	100	1005	0.20116	0.12258	2.1147	0.15637	0.4572
+panel removed	TEAD_score	high	B1 expression	salmon	GSE327166	79	230/216	5000	100	41.772	0	100	617	0.12358	0.12358	2.8041	0.088782	0.4226
+panel removed	TEAD_score	high	B1 expression	salmon	joint (weakest of three)	275	230/216	5000	94.253	17.722	0	100	588	0.11778	0.05139	1.9529	0.082583	0.2374
+panel removed	TEAD_score	high	B1 expression	vendor	TCGA	87	230/216	5000	94.253	37.931	0	100	1071	0.21436	0.11018	1.9259	0.15817	0.479
+panel removed	TEAD_score	high	B1 expression	vendor	MESOMICS	109	230/216	5000	96.33	43.119	0	100	955	0.19116	0.11278	2.0892	0.14477	0.454
+panel removed	TEAD_score	high	B1 expression	vendor	GSE327166	79	230/216	5000	100	37.975	0	100	574	0.11498	0.11498	2.7713	0.083183	0.4244
+panel removed	TEAD_score	high	B1 expression	vendor	joint (weakest of three)	275	230/216	5000	94.253	14.679	0	99.083	539	0.10798	0.046991	1.9259	0.079984	0.2382
+panel removed	TEAD_positive_half	high	B1 expression	salmon	TCGA	87	230	5000	90.805	1.1494	0	50.575	58	0.011798	0.0025995	1.3404	0.0083983	0.8004
+panel removed	TEAD_positive_half	high	B1 expression	salmon	MESOMICS	109	230	5000	90.826	1.8349	0	80.734	172	0.034593	0.010398	1.4281	0.027794	0.6644
+panel removed	TEAD_positive_half	high	B1 expression	salmon	GSE327166	79	230	5000	92.405	0	0	51.899	68	0.013797	0.0041992	1.5093	0.010398	0.7632
+panel removed	TEAD_positive_half	high	B1 expression	salmon	joint (weakest of three)	275	230	5000	90.805	0	0	24.138	21	0.0043991	0.00059988	1.3404	0.0031994	0.5752
+panel removed	TEAD_positive_half	high	B1 expression	vendor	TCGA	87	230	5000	93.103	0	0	33.333	27	0.0055989	0.0013997	1.3845	0.0045991	0.8508
+panel removed	TEAD_positive_half	high	B1 expression	vendor	MESOMICS	109	230	5000	90.826	0.91743	0	68.807	117	0.023595	0.0061988	1.4732	0.017996	0.7158
+panel removed	TEAD_positive_half	high	B1 expression	vendor	GSE327166	79	230	5000	92.405	0	0	36.709	31	0.0063987	0.0029994	1.5648	0.0045991	0.8158
+panel removed	TEAD_positive_half	high	B1 expression	vendor	joint (weakest of three)	275	230	5000	90.826	0	0	13.793	8	0.0017996	0.00059988	1.3845	0.0013997	0.647
+panel removed	TEAD_negative_half	low	B1 expression	salmon	TCGA	87	216	5000	0	0	0	63.276	2566	0.5133	0.5133	-2.4989	0.60308	0.7582
+panel removed	TEAD_negative_half	low	B1 expression	salmon	MESOMICS	109	216	5000	2.7523	1.8349	0	85.321	2843	0.56869	0.40312	-2.295	0.4993	0.6432
+panel removed	TEAD_negative_half	low	B1 expression	salmon	GSE327166	79	216	5000	0	0	0	62.089	2921	0.58428	0.58428	-4.0944	0.28714	0.7408
+panel removed	TEAD_negative_half	low	B1 expression	salmon	joint (weakest of three)	275	216	5000	2.7523	3.6697	0	90.826	2448	0.4897	0.30254	-2.295	0.42152	0.5442
+panel removed	TEAD_negative_half	low	B1 expression	vendor	TCGA	87	216	5000	2.2989	0	0	54.023	3677	0.73545	0.55669	-2.3088	0.67906	0.797
+panel removed	TEAD_negative_half	low	B1 expression	vendor	MESOMICS	109	216	5000	2.7523	0.91743	0	80.734	3044	0.60888	0.44571	-2.1587	0.57149	0.6786
+panel removed	TEAD_negative_half	low	B1 expression	vendor	GSE327166	79	216	5000	0	0	0	55.696	3157	0.63147	0.63147	-3.8949	0.37512	0.7736
+panel removed	TEAD_negative_half	low	B1 expression	vendor	joint (weakest of three)	275	216	5000	2.7523	2.2989	0	86.239	2689	0.53789	0.34873	-2.1587	0.5021	0.5864
+panel removed	TEAD_score	high	B2 expression+shift	salmon	TCGA	87	230/216	5000	94.253	9.1954	0	96.552	321	0.064387	0.026995	1.9529	0.039392	0.496
+panel removed	TEAD_score	high	B2 expression+shift	salmon	MESOMICS	109	230/216	5000	96.33	23.853	0	100	555	0.11118	0.058788	2.1147	0.076585	0.4388
+panel removed	TEAD_score	high	B2 expression+shift	salmon	GSE327166	79	230/216	5000	100	35.443	0	100	454	0.090982	0.090982	2.8041	0.060788	0.3948
+panel removed	TEAD_score	high	B2 expression+shift	salmon	joint (weakest of three)	275	230/216	5000	94.253	5.7471	0	93.103	236	0.047391	0.015997	1.9529	0.027594	0.21
+panel removed	TEAD_score	high	B2 expression+shift	vendor	TCGA	87	230/216	5000	94.253	8.046	0	96.552	303	0.060788	0.024195	1.9259	0.040592	0.4912
+panel removed	TEAD_score	high	B2 expression+shift	vendor	MESOMICS	109	230/216	5000	96.33	23.853	0	100	536	0.10738	0.053789	2.0892	0.077584	0.4336
+panel removed	TEAD_score	high	B2 expression+shift	vendor	GSE327166	79	230/216	5000	100	36.709	0	100	440	0.088182	0.088182	2.7713	0.061988	0.3908
+panel removed	TEAD_score	high	B2 expression+shift	vendor	joint (weakest of three)	275	230/216	5000	94.253	5.7471	0	92.661	227	0.045591	0.013797	1.9259	0.028394	0.2068
+panel removed	TEAD_positive_half	high	B2 expression+shift	salmon	TCGA	87	230	5000	90.805	0	0	9.1954	4	0.0009998	0.00019996	1.3404	0.0009998	0.9198
+panel removed	TEAD_positive_half	high	B2 expression+shift	salmon	MESOMICS	109	230	5000	90.826	0.91743	0	49.541	66	0.013397	0.0021996	1.4281	0.0095981	0.747
+panel removed	TEAD_positive_half	high	B2 expression+shift	salmon	GSE327166	79	230	5000	92.405	0	0	27.911	18	0.0037992	0.0013997	1.5093	0.0031994	0.8194
+panel removed	TEAD_positive_half	high	B2 expression+shift	salmon	joint (weakest of three)	275	230	5000	90.805	0	0	5.7471	4	0.0009998	0.00019996	1.3404	0.0009998	0.6798
+panel removed	TEAD_positive_half	high	B2 expression+shift	vendor	TCGA	87	230	5000	93.103	0	0	6.8966	1	0.00039992	0.00019996	1.3845	0.00039992	0.9334
+panel removed	TEAD_positive_half	high	B2 expression+shift	vendor	MESOMICS	109	230	5000	90.826	0.91743	0	43.119	39	0.0079984	0.0019996	1.4732	0.0065987	0.7688
+panel removed	TEAD_positive_half	high	B2 expression+shift	vendor	GSE327166	79	230	5000	92.405	0	0	25.316	16	0.0033993	0.0009998	1.5648	0.0017996	0.826
+panel removed	TEAD_positive_half	high	B2 expression+shift	vendor	joint (weakest of three)	275	230	5000	90.826	0	0	4.5977	1	0.00039992	0.00019996	1.3845	0.00039992	0.7032
+panel removed	TEAD_negative_half	low	B2 expression+shift	salmon	TCGA	87	216	5000	0	2.2989	0	72.414	1706	0.34133	0.34133	-2.4989	0.43971	0.6446
+panel removed	TEAD_negative_half	low	B2 expression+shift	salmon	MESOMICS	109	216	5000	2.7523	3.6697	0	85.321	2450	0.4901	0.30694	-2.295	0.42392	0.574
+panel removed	TEAD_negative_half	low	B2 expression+shift	salmon	GSE327166	79	216	5000	0	0	0	46.835	3123	0.62468	0.62468	-4.0944	0.32114	0.7724
+panel removed	TEAD_negative_half	low	B2 expression+shift	salmon	joint (weakest of three)	275	216	5000	2.7523	5.5046	0	89.875	2099	0.41992	0.21536	-2.295	0.35453	0.4848
+panel removed	TEAD_negative_half	low	B2 expression+shift	vendor	TCGA	87	216	5000	2.2989	1.1494	0	67.816	2950	0.59008	0.36273	-2.3088	0.5067	0.6804
+panel removed	TEAD_negative_half	low	B2 expression+shift	vendor	MESOMICS	109	216	5000	2.7523	2.7523	0	83.486	2533	0.5067	0.31594	-2.1587	0.47231	0.5934
+panel removed	TEAD_negative_half	low	B2 expression+shift	vendor	GSE327166	79	216	5000	0	0	0	44.304	3249	0.64987	0.64987	-3.8949	0.39052	0.7972
+panel removed	TEAD_negative_half	low	B2 expression+shift	vendor	joint (weakest of three)	275	216	5000	2.7523	4.5977	0	88.506	2178	0.43571	0.22655	-2.1587	0.40112	0.508
+panel removed	TEAD_score	high	C sign	salmon	TCGA	87	230/216	5000	94.253	49.425	0	100	982	0.19656	0.086783	1.9529	0.14057	0.3728
+panel removed	TEAD_score	high	C sign	salmon	MESOMICS	109	230/216	5000	96.33	49.541	0	100	810	0.16217	0.075985	2.1147	0.11818	0.3536
+panel removed	TEAD_score	high	C sign	salmon	GSE327166	79	230/216	5000	100	49.367	0	100	497	0.09958	0.09958	2.8041	0.065787	0.348
+panel removed	TEAD_score	high	C sign	salmon	joint (weakest of three)	275	230/216	5000	94.253	26.062	0	98.734	519	0.10398	0.033993	1.9529	0.069986	0.1828
+panel removed	TEAD_score	high	C sign	vendor	TCGA	87	230/216	5000	94.253	48.276	0	100	987	0.19756	0.086183	1.9259	0.14137	0.37
+panel removed	TEAD_score	high	C sign	vendor	MESOMICS	109	230/216	5000	96.33	49.541	0	100	832	0.16657	0.073985	2.0892	0.12458	0.364
+panel removed	TEAD_score	high	C sign	vendor	GSE327166	79	230/216	5000	100	49.367	0	100	515	0.10318	0.10318	2.7713	0.068586	0.3548
+panel removed	TEAD_score	high	C sign	vendor	joint (weakest of three)	275	230/216	5000	94.253	26.437	0	98.734	515	0.10318	0.035593	1.9259	0.073785	0.186
+panel removed	TEAD_positive_half	high	C sign	salmon	TCGA	87	230	5000	90.805	64.368	29.885	89.655	233	0.046791	0.0019996	1.3404	0.045991	0.017
+panel removed	TEAD_positive_half	high	C sign	salmon	MESOMICS	109	230	5000	90.826	55.046	18.349	88.991	187	0.037592	0.0011998	1.4281	0.022795	0.0136
+panel removed	TEAD_positive_half	high	C sign	salmon	GSE327166	79	230	5000	92.405	34.177	8.8608	78.481	36	0.0073985	0.00039992	1.5093	0.0035993	0.0188
+panel removed	TEAD_positive_half	high	C sign	salmon	joint (weakest of three)	275	230	5000	90.805	34.177	7.5949	75.866	29	0.0059988	0.00039992	1.3404	0.004999	0.0018
+panel removed	TEAD_positive_half	high	C sign	vendor	TCGA	87	230	5000	93.103	67.816	34.483	91.954	242	0.04859	0.0035993	1.3845	0.062388	0.028
+panel removed	TEAD_positive_half	high	C sign	vendor	MESOMICS	109	230	5000	90.826	58.716	22.936	90.826	288	0.057788	0.0019996	1.4732	0.028794	0.0228
+panel removed	TEAD_positive_half	high	C sign	vendor	GSE327166	79	230	5000	92.405	37.975	11.392	83.544	69	0.013997	0.00059988	1.5648	0.0041992	0.0146
+panel removed	TEAD_positive_half	high	C sign	vendor	joint (weakest of three)	275	230	5000	90.826	37.975	10.127	79.747	59	0.011998	0.00039992	1.3845	0.0059988	0.0034
+panel removed	TEAD_negative_half	low	C sign	salmon	TCGA	87	216	5000	0	64.368	27.586	90.805	0	0.00019996	0.00019996	-2.4989	0.00019996	0.0238
+panel removed	TEAD_negative_half	low	C sign	salmon	MESOMICS	109	216	5000	2.7523	55.046	16.514	89.908	2	0.00059988	0.00019996	-2.295	0.00019996	0.0226
+panel removed	TEAD_negative_half	low	C sign	salmon	GSE327166	79	216	5000	0	34.177	7.5949	79.747	11	0.0023995	0.0023995	-4.0944	0.00019996	0.0252
+panel removed	TEAD_negative_half	low	C sign	salmon	joint (weakest of three)	275	216	5000	2.7523	66.667	29.327	92.661	0	0.00019996	0.00019996	-2.295	0.00019996	0.0026
+panel removed	TEAD_negative_half	low	C sign	vendor	TCGA	87	216	5000	2.2989	67.816	32.184	93.103	2	0.00059988	0.00019996	-2.3088	0.00019996	0.034
+panel removed	TEAD_negative_half	low	C sign	vendor	MESOMICS	109	216	5000	2.7523	59.633	20.183	91.743	2	0.00059988	0.00019996	-2.1587	0.00039992	0.03
+panel removed	TEAD_negative_half	low	C sign	vendor	GSE327166	79	216	5000	0	39.241	10.063	84.81	6	0.0013997	0.0013997	-3.8949	0.00019996	0.0194
+panel removed	TEAD_negative_half	low	C sign	vendor	joint (weakest of three)	275	216	5000	2.7523	69.725	33.333	94.253	2	0.00059988	0.00019996	-2.1587	0.00039992	0.0032
+panel removed	Wang22	high	A size	salmon	TCGA	87	21	5000	100	51.724	0	100	674	0.13497	0.13497	2.4592	0.15097	0.4762
+panel removed	Wang22	high	A size	salmon	MESOMICS	109	21	5000	89.908	52.294	0	100	1456	0.29134	0.12118	1.4003	0.26975	0.46
+panel removed	Wang22	high	A size	salmon	GSE327166	79	21	5000	98.734	52.532	0	100	918	0.18376	0.14397	1.9831	0.20076	0.453
+panel removed	Wang22	high	A size	salmon	joint (weakest of three)	275	21	5000	89.908	24.771	0	100	911	0.18236	0.061188	1.4003	0.17057	0.2694
+panel removed	Wang22	high	A size	vendor	TCGA	87	21	5000	100	54.023	0	100	687	0.13757	0.13757	2.5439	0.14537	0.482
+panel removed	Wang22	high	A size	vendor	MESOMICS	109	21	5000	89.908	53.67	0	100	1501	0.30034	0.12058	1.4866	0.26195	0.4648
+panel removed	Wang22	high	A size	vendor	GSE327166	79	21	5000	100	51.899	0	100	738	0.14777	0.14777	2.1159	0.19196	0.4534
+panel removed	Wang22	high	A size	vendor	joint (weakest of three)	275	21	5000	89.908	26.437	0	100	937	0.18756	0.058388	1.4866	0.16277	0.2734
+panel removed	Wang22	high	B1 expression	salmon	TCGA	87	21	5000	100	4.5977	0	97.701	160	0.032194	0.032194	2.4592	0.029194	0.5866
+panel removed	Wang22	high	B1 expression	salmon	MESOMICS	109	21	5000	89.908	10.092	0	99.083	653	0.13077	0.046791	1.4003	0.11238	0.519
+panel removed	Wang22	high	B1 expression	salmon	GSE327166	79	21	5000	98.734	6.3291	0	97.532	250	0.05019	0.039792	1.9831	0.05039	0.5282
+panel removed	Wang22	high	B1 expression	salmon	joint (weakest of three)	275	21	5000	89.908	1.1494	0	85.359	206	0.041392	0.0091982	1.4003	0.033993	0.3372
+panel removed	Wang22	high	B1 expression	vendor	TCGA	87	21	5000	100	3.4483	0	97.701	154	0.030994	0.030994	2.5439	0.027195	0.5882
+panel removed	Wang22	high	B1 expression	vendor	MESOMICS	109	21	5000	89.908	9.1743	0	99.083	599	0.11998	0.042591	1.4866	0.10118	0.5208
+panel removed	Wang22	high	B1 expression	vendor	GSE327166	79	21	5000	100	5.0633	0	97.468	195	0.039192	0.039192	2.1159	0.043591	0.5448
+panel removed	Wang22	high	B1 expression	vendor	joint (weakest of three)	275	21	5000	89.908	1.1494	0	82.759	168	0.033793	0.0091982	1.4866	0.027195	0.3422
+panel removed	Wang22	high	B2 expression+shift	salmon	TCGA	87	21	5000	100	96.552	12.644	100	1810	0.36213	0.36213	2.4592	0.31754	0.5576
+panel removed	Wang22	high	B2 expression+shift	salmon	MESOMICS	109	21	5000	89.908	77.064	2.7523	100	1969	0.39392	0.18496	1.4003	0.34033	0.3868
+panel removed	Wang22	high	B2 expression+shift	salmon	GSE327166	79	21	5000	98.734	35.443	0	100	567	0.11358	0.088782	1.9831	0.11318	0.3712
+panel removed	Wang22	high	B2 expression+shift	salmon	joint (weakest of three)	275	21	5000	89.908	31.646	0	100	812	0.16257	0.056389	1.4003	0.14097	0.1338
+panel removed	Wang22	high	B2 expression+shift	vendor	TCGA	87	21	5000	100	95.402	14.885	100	1724	0.34493	0.34493	2.5439	0.28454	0.5486
+panel removed	Wang22	high	B2 expression+shift	vendor	MESOMICS	109	21	5000	89.908	76.147	3.6697	100	1929	0.38592	0.17357	1.4866	0.31214	0.3726
+panel removed	Wang22	high	B2 expression+shift	vendor	GSE327166	79	21	5000	100	34.177	0	100	428	0.085783	0.085783	2.1159	0.094781	0.3698
+panel removed	Wang22	high	B2 expression+shift	vendor	joint (weakest of three)	275	21	5000	89.908	30.327	0	100	754	0.15097	0.052589	1.4866	0.12158	0.1276
+panel removed	Core4_targets	high	A size	salmon	TCGA	87	4	5000	95.402	49.425	0	100	1241	0.24835	0.14137	2.0778	0.20176	0.5084
+panel removed	Core4_targets	high	A size	salmon	MESOMICS	109	4	5000	84.862	48.624	0	100	1673	0.33473	0.13057	1.3314	0.28374	0.4918
+panel removed	Core4_targets	high	A size	salmon	GSE327166	79	4	5000	96.203	45.57	0	100	1087	0.21756	0.14137	2.0596	0.19116	0.4666
+panel removed	Core4_targets	high	A size	salmon	joint (weakest of three)	275	4	5000	84.862	21.101	0	100	1082	0.21656	0.064987	1.3314	0.17816	0.297
+panel removed	Core4_targets	high	A size	vendor	TCGA	87	4	5000	95.402	48.276	0	100	1214	0.24295	0.13817	2.0699	0.19656	0.4992
+panel removed	Core4_targets	high	A size	vendor	MESOMICS	109	4	5000	84.404	49.541	0	100	1700	0.34013	0.12378	1.3235	0.28894	0.5002
+panel removed	Core4_targets	high	A size	vendor	GSE327166	79	4	5000	96.203	45.57	0	100	1081	0.21636	0.14237	2.0493	0.18596	0.4588
+panel removed	Core4_targets	high	A size	vendor	joint (weakest of three)	275	4	5000	84.404	22.018	0	100	1118	0.22376	0.062388	1.3235	0.17836	0.2908
+panel removed	Core4_targets	high	B1 expression	salmon	TCGA	87	4	5000	95.402	3.4483	0	98.851	432	0.086583	0.043191	2.0778	0.056189	0.6238
+panel removed	Core4_targets	high	B1 expression	salmon	MESOMICS	109	4	5000	84.862	7.3394	0	100	786	0.15737	0.05199	1.3314	0.11658	0.5562
+panel removed	Core4_targets	high	B1 expression	salmon	GSE327166	79	4	5000	96.203	6.3291	0	100	451	0.090382	0.058588	2.0596	0.070786	0.5616
+panel removed	Core4_targets	high	B1 expression	salmon	joint (weakest of three)	275	4	5000	84.862	1.1494	0	93.103	373	0.074785	0.017796	1.3314	0.055589	0.3784
+panel removed	Core4_targets	high	B1 expression	vendor	TCGA	87	4	5000	95.402	4.5977	0	98.851	456	0.091382	0.045591	2.0699	0.064987	0.6072
+panel removed	Core4_targets	high	B1 expression	vendor	MESOMICS	109	4	5000	84.404	10.092	0	100	883	0.17676	0.05159	1.3235	0.12797	0.5442
+panel removed	Core4_targets	high	B1 expression	vendor	GSE327166	79	4	5000	96.203	7.5949	0	100	481	0.096381	0.062587	2.0493	0.075785	0.545
+panel removed	Core4_targets	high	B1 expression	vendor	joint (weakest of three)	275	4	5000	84.404	1.1494	0	94.253	432	0.086583	0.019596	1.3235	0.061988	0.362
+panel removed	Core4_targets	high	B2 expression+shift	salmon	TCGA	87	4	5000	95.402	49.425	0	100	1128	0.22575	0.10638	2.0778	0.14417	0.4136
+panel removed	Core4_targets	high	B2 expression+shift	salmon	MESOMICS	109	4	5000	84.862	42.202	0	100	1471	0.29434	0.094981	1.3314	0.22396	0.4192
+panel removed	Core4_targets	high	B2 expression+shift	salmon	GSE327166	79	4	5000	96.203	15.19	0	98.734	449	0.089982	0.042591	2.0596	0.063587	0.4618
+panel removed	Core4_targets	high	B2 expression+shift	salmon	joint (weakest of three)	275	4	5000	84.862	10.127	0	97.468	708	0.14177	0.024395	1.3314	0.09818	0.2046
+panel removed	Core4_targets	high	B2 expression+shift	vendor	TCGA	87	4	5000	95.402	56.322	0	100	1137	0.22755	0.10998	2.0699	0.14537	0.4036
+panel removed	Core4_targets	high	B2 expression+shift	vendor	MESOMICS	109	4	5000	84.404	47.706	0	100	1616	0.32334	0.093781	1.3235	0.24595	0.424
+panel removed	Core4_targets	high	B2 expression+shift	vendor	GSE327166	79	4	5000	96.203	18.987	0	100	497	0.09958	0.05239	2.0493	0.072785	0.448
+panel removed	Core4_targets	high	B2 expression+shift	vendor	joint (weakest of three)	275	4	5000	84.404	13.924	0	97.468	810	0.16217	0.026195	1.3235	0.11018	0.2052
+panel removed	TIS18_unweighted	low	A size	salmon	TCGA	87	16	5000	0	49.425	0	100	725	0.14517	0.14517	-1.9224	0.19576	0.4846
+panel removed	TIS18_unweighted	low	A size	salmon	MESOMICS	109	16	5000	0.91743	51.376	0	100	803	0.16077	0.12937	-2.4094	0.13257	0.458
+panel removed	TIS18_unweighted	low	A size	salmon	GSE327166	79	16	5000	2.5316	50.633	0	100	1055	0.21116	0.15097	-1.7636	0.21936	0.456
+panel removed	TIS18_unweighted	low	A size	salmon	joint (weakest of three)	275	16	5000	2.5316	77.064	0	100	552	0.11058	0.067187	-1.7636	0.12218	0.2656
+panel removed	TIS18_unweighted	low	A size	vendor	TCGA	87	16	5000	2.2989	52.874	0	100	998	0.19976	0.14497	-1.7447	0.21016	0.4818
+panel removed	TIS18_unweighted	low	A size	vendor	MESOMICS	109	16	5000	1.8349	53.211	0	100	910	0.18216	0.12717	-2.2188	0.14997	0.4594
+panel removed	TIS18_unweighted	low	A size	vendor	GSE327166	79	16	5000	2.5316	49.367	0	100	1021	0.20436	0.14917	-1.5915	0.23175	0.4494
+panel removed	TIS18_unweighted	low	A size	vendor	joint (weakest of three)	275	16	5000	2.5316	78.321	0	100	533	0.10678	0.065387	-1.5915	0.13397	0.2738
+panel removed	TIS18_unweighted	low	B1 expression	salmon	TCGA	87	16	5000	0	10.345	0	98.851	1377	0.27554	0.27554	-1.9224	0.38152	0.5304
+panel removed	TIS18_unweighted	low	B1 expression	salmon	MESOMICS	109	16	5000	0.91743	15.596	0	100	1391	0.27834	0.21596	-2.4094	0.25135	0.477
+panel removed	TIS18_unweighted	low	B1 expression	salmon	GSE327166	79	16	5000	2.5316	12.658	0	100	1831	0.36633	0.27375	-1.7636	0.38132	0.4874
+panel removed	TIS18_unweighted	low	B1 expression	salmon	joint (weakest of three)	275	16	5000	2.5316	35.632	0	100	1045	0.20916	0.12657	-1.7636	0.24455	0.2906
+panel removed	TIS18_unweighted	low	B1 expression	vendor	TCGA	87	16	5000	2.2989	8.046	0	98.851	2045	0.40912	0.29174	-1.7447	0.43191	0.5446
+panel removed	TIS18_unweighted	low	B1 expression	vendor	MESOMICS	109	16	5000	1.8349	14.679	0	99.083	1644	0.32893	0.23155	-2.2188	0.29734	0.4928
+panel removed	TIS18_unweighted	low	B1 expression	vendor	GSE327166	79	16	5000	2.5316	10.127	0	100	1976	0.39532	0.29434	-1.5915	0.44591	0.5058
+panel removed	TIS18_unweighted	low	B1 expression	vendor	joint (weakest of three)	275	16	5000	2.5316	30.38	0	100	1159	0.23195	0.14497	-1.5915	0.28814	0.3054
+panel removed	TIS18_unweighted	low	B2 expression+shift	salmon	TCGA	87	16	5000	0	1.1494	0	82.759	2065	0.41312	0.41312	-1.9224	0.55529	0.646
+panel removed	TIS18_unweighted	low	B2 expression+shift	salmon	MESOMICS	109	16	5000	0.91743	5.5046	0	95.413	1919	0.38392	0.30994	-2.4094	0.35093	0.5512
+panel removed	TIS18_unweighted	low	B2 expression+shift	salmon	GSE327166	79	16	5000	2.5316	5.0633	0	96.203	2302	0.46051	0.35333	-1.7636	0.4803	0.5416
+panel removed	TIS18_unweighted	low	B2 expression+shift	salmon	joint (weakest of three)	275	16	5000	2.5316	13.859	0	98.851	1549	0.30994	0.19896	-1.7636	0.35013	0.3844
+panel removed	TIS18_unweighted	low	B2 expression+shift	vendor	TCGA	87	16	5000	2.2989	1.1494	0	75.862	2949	0.58988	0.44311	-1.7447	0.62627	0.6676
+panel removed	TIS18_unweighted	low	B2 expression+shift	vendor	MESOMICS	109	16	5000	1.8349	3.6697	0	93.578	2262	0.45251	0.33013	-2.2188	0.41552	0.5726
+panel removed	TIS18_unweighted	low	B2 expression+shift	vendor	GSE327166	79	16	5000	2.5316	3.7975	0	94.937	2454	0.4909	0.38672	-1.5915	0.54209	0.573
+panel removed	TIS18_unweighted	low	B2 expression+shift	vendor	joint (weakest of three)	275	16	5000	2.5316	11.009	0	98.734	1713	0.34273	0.22236	-1.5915	0.41612	0.4094
+assay-robust	TEAD_score	high	A size	salmon	TCGA	87	160/155	5000	93.103	51.724	0	100	1142	0.22855	0.096581	1.6854	0.18496	0.3834
+assay-robust	TEAD_score	high	A size	salmon	MESOMICS	109	160/155	5000	95.413	49.541	0	100	1026	0.20536	0.095981	1.826	0.18076	0.3974
+assay-robust	TEAD_score	high	A size	salmon	GSE327166	79	160/155	5000	98.734	51.899	0	100	772	0.15457	0.11478	2.3458	0.12697	0.3972
+assay-robust	TEAD_score	high	A size	salmon	joint (weakest of three)	275	160/155	5000	93.103	26.437	0	98.851	680	0.13617	0.039392	1.6854	0.11258	0.2188
+assay-robust	TEAD_score	high	A size	vendor	TCGA	87	160/155	5000	94.253	51.724	0	100	1113	0.22276	0.10398	1.8747	0.17297	0.3982
+assay-robust	TEAD_score	high	A size	vendor	MESOMICS	109	160/155	5000	95.413	50.459	0	100	1060	0.21216	0.09838	2.0042	0.16177	0.4152
+assay-robust	TEAD_score	high	A size	vendor	GSE327166	79	160/155	5000	100	53.165	0	100	645	0.12917	0.12917	2.5965	0.11058	0.4122
+assay-robust	TEAD_score	high	A size	vendor	joint (weakest of three)	275	160/155	5000	94.253	28.44	0	99.083	672	0.13457	0.046791	1.8747	0.10178	0.2356
+assay-robust	TEAD_positive_half	high	A size	salmon	TCGA	87	160	5000	94.253	47.126	0	100	1011	0.20236	0.091582	1.5548	0.20036	0.39
+assay-robust	TEAD_positive_half	high	A size	salmon	MESOMICS	109	160	5000	95.413	47.706	0	100	972	0.19456	0.092781	1.6539	0.19656	0.4088
+assay-robust	TEAD_positive_half	high	A size	salmon	GSE327166	79	160	5000	91.139	51.899	0	100	1285	0.25715	0.11918	1.5466	0.22396	0.3958
+assay-robust	TEAD_positive_half	high	A size	salmon	joint (weakest of three)	275	160	5000	91.139	25.287	0	99.083	735	0.14717	0.045391	1.5466	0.12577	0.2234
+assay-robust	TEAD_positive_half	high	A size	vendor	TCGA	87	160	5000	94.253	47.701	0	100	1037	0.20756	0.089582	1.6776	0.18836	0.4048
+assay-robust	TEAD_positive_half	high	A size	vendor	MESOMICS	109	160	5000	96.33	47.706	0	100	890	0.17816	0.088982	1.7748	0.17516	0.402
+assay-robust	TEAD_positive_half	high	A size	vendor	GSE327166	79	160	5000	93.671	51.899	0	100	1186	0.23735	0.12058	1.706	0.20996	0.4138
+assay-robust	TEAD_positive_half	high	A size	vendor	joint (weakest of three)	275	160	5000	93.671	25.316	0	98.851	643	0.12877	0.041592	1.6776	0.11558	0.2328
+assay-robust	TEAD_negative_half	low	A size	salmon	TCGA	87	155	5000	14.943	46.552	0	100	1554	0.31094	0.10438	-1.1462	0.27934	0.3774
+assay-robust	TEAD_negative_half	low	A size	salmon	MESOMICS	109	155	5000	11.009	46.789	0	100	1390	0.27814	0.09958	-1.1863	0.27754	0.3912
+assay-robust	TEAD_negative_half	low	A size	salmon	GSE327166	79	155	5000	1.2658	48.101	0	100	777	0.15557	0.11658	-2.4661	0.10758	0.3886
+assay-robust	TEAD_negative_half	low	A size	salmon	joint (weakest of three)	275	155	5000	14.943	72.152	0.91743	100	986	0.19736	0.044991	-1.1462	0.17816	0.2096
+assay-robust	TEAD_negative_half	low	A size	vendor	TCGA	87	155	5000	10.345	44.828	0	100	1438	0.28774	0.11018	-1.3997	0.25275	0.394
+assay-robust	TEAD_negative_half	low	A size	vendor	MESOMICS	109	155	5000	5.5046	45.872	0	100	1159	0.23195	0.11218	-1.3764	0.25835	0.4072
+assay-robust	TEAD_negative_half	low	A size	vendor	GSE327166	79	155	5000	1.2658	48.101	0	100	852	0.17057	0.13377	-2.7416	0.10038	0.4038
+assay-robust	TEAD_negative_half	low	A size	vendor	joint (weakest of three)	275	155	5000	10.345	71.264	0	100	916	0.18336	0.05239	-1.3764	0.16177	0.2288
+assay-robust	TEAD_score	high	B1 expression	salmon	TCGA	87	160/155	5000	93.103	37.931	0	100	923	0.18476	0.077784	1.6854	0.14997	0.3954
+assay-robust	TEAD_score	high	B1 expression	salmon	MESOMICS	109	160/155	5000	95.413	44.954	0	100	947	0.18956	0.097181	1.826	0.15937	0.4044
+assay-robust	TEAD_score	high	B1 expression	salmon	GSE327166	79	160/155	5000	98.734	39.241	0	100	693	0.13877	0.10878	2.3458	0.10678	0.3868
+assay-robust	TEAD_score	high	B1 expression	salmon	joint (weakest of three)	275	160/155	5000	93.103	18.349	0	98.734	527	0.10558	0.036993	1.6854	0.084183	0.1968
+assay-robust	TEAD_score	high	B1 expression	vendor	TCGA	87	160/155	5000	94.253	35.632	0	100	818	0.16377	0.072585	1.8747	0.11758	0.3984
+assay-robust	TEAD_score	high	B1 expression	vendor	MESOMICS	109	160/155	5000	95.413	43.119	0	100	912	0.18256	0.095581	2.0042	0.13377	0.4042
+assay-robust	TEAD_score	high	B1 expression	vendor	GSE327166	79	160/155	5000	100	37.975	0	100	490	0.09818	0.09818	2.5965	0.081784	0.404
+assay-robust	TEAD_score	high	B1 expression	vendor	joint (weakest of three)	275	160/155	5000	94.253	16.514	0	98.734	473	0.094781	0.033193	1.8747	0.069386	0.2134
+assay-robust	TEAD_positive_half	high	B1 expression	salmon	TCGA	87	160	5000	94.253	2.2989	0	64.368	59	0.011998	0.0033993	1.5548	0.0095981	0.6808
+assay-robust	TEAD_positive_half	high	B1 expression	salmon	MESOMICS	109	160	5000	95.413	5.5046	0	89.954	181	0.036393	0.014797	1.6539	0.031194	0.523
+assay-robust	TEAD_positive_half	high	B1 expression	salmon	GSE327166	79	160	5000	91.139	1.2658	0	75.949	127	0.025595	0.0085983	1.5466	0.019196	0.627
+assay-robust	TEAD_positive_half	high	B1 expression	salmon	joint (weakest of three)	275	160	5000	91.139	0	0	43.038	31	0.0063987	0.00079984	1.5466	0.0039992	0.4122
+assay-robust	TEAD_positive_half	high	B1 expression	vendor	TCGA	87	160	5000	94.253	1.1494	0	44.828	23	0.004799	0.0015997	1.6776	0.0031994	0.7702
+assay-robust	TEAD_positive_half	high	B1 expression	vendor	MESOMICS	109	160	5000	96.33	2.7523	0	80.734	99	0.019996	0.0083983	1.7748	0.015597	0.5988
+assay-robust	TEAD_positive_half	high	B1 expression	vendor	GSE327166	79	160	5000	93.671	0	0	55.696	48	0.009798	0.0029994	1.706	0.0059988	0.7118
+assay-robust	TEAD_positive_half	high	B1 expression	vendor	joint (weakest of three)	275	160	5000	93.671	0	0	26.444	9	0.0019996	0.00039992	1.6776	0.0011998	0.51
+assay-robust	TEAD_negative_half	low	B1 expression	salmon	TCGA	87	155	5000	14.943	2.2989	0	79.31	3673	0.73465	0.33613	-1.1462	0.69846	0.6116
+assay-robust	TEAD_negative_half	low	B1 expression	salmon	MESOMICS	109	155	5000	11.009	5.5046	0	93.578	2919	0.58388	0.26935	-1.1863	0.58548	0.5268
+assay-robust	TEAD_negative_half	low	B1 expression	salmon	GSE327166	79	155	5000	1.2658	2.5316	0	86.076	2379	0.4759	0.39812	-2.4661	0.42072	0.5936
+assay-robust	TEAD_negative_half	low	B1 expression	salmon	joint (weakest of three)	275	155	5000	14.943	11.201	0	96.33	2725	0.54509	0.17636	-1.1462	0.5191	0.4018
+assay-robust	TEAD_negative_half	low	B1 expression	vendor	TCGA	87	155	5000	10.345	1.1494	0	65.517	3794	0.75885	0.40712	-1.3997	0.72545	0.6872
+assay-robust	TEAD_negative_half	low	B1 expression	vendor	MESOMICS	109	155	5000	5.5046	3.6697	0	88.991	2860	0.57209	0.32174	-1.3764	0.62148	0.5846
+assay-robust	TEAD_negative_half	low	B1 expression	vendor	GSE327166	79	155	5000	1.2658	1.2658	0	72.152	2801	0.56029	0.4819	-2.7416	0.44231	0.6614
+assay-robust	TEAD_negative_half	low	B1 expression	vendor	joint (weakest of three)	275	155	5000	10.345	6.422	0	92.661	2869	0.57389	0.22995	-1.3764	0.54469	0.4698
+assay-robust	TEAD_score	high	B2 expression+shift	salmon	TCGA	87	160/155	5000	93.103	27.586	0	98.851	649	0.12997	0.04919	1.6854	0.09998	0.3858
+assay-robust	TEAD_score	high	B2 expression+shift	salmon	MESOMICS	109	160/155	5000	95.413	41.284	0	100	888	0.17776	0.087982	1.826	0.14957	0.3946
+assay-robust	TEAD_score	high	B2 expression+shift	salmon	GSE327166	79	160/155	5000	98.734	37.975	0	100	603	0.12078	0.090582	2.3458	0.086183	0.3706
+assay-robust	TEAD_score	high	B2 expression+shift	salmon	joint (weakest of three)	275	160/155	5000	93.103	15.19	0	97.259	409	0.081984	0.025795	1.6854	0.063187	0.1888
+assay-robust	TEAD_score	high	B2 expression+shift	vendor	TCGA	87	160/155	5000	94.253	25.287	0	98.851	559	0.11198	0.044991	1.8747	0.073585	0.3918
+assay-robust	TEAD_score	high	B2 expression+shift	vendor	MESOMICS	109	160/155	5000	95.413	38.532	0	100	838	0.16777	0.079184	2.0042	0.12118	0.4016
+assay-robust	TEAD_score	high	B2 expression+shift	vendor	GSE327166	79	160/155	5000	100	34.177	0	100	432	0.086583	0.086583	2.5965	0.064787	0.39
+assay-robust	TEAD_score	high	B2 expression+shift	vendor	joint (weakest of three)	275	160/155	5000	94.253	13.761	0	97.248	354	0.070986	0.023395	1.8747	0.046391	0.205
+assay-robust	TEAD_positive_half	high	B2 expression+shift	salmon	TCGA	87	160	5000	94.253	2.2989	0	52.874	40	0.0081984	0.0025995	1.5548	0.004999	0.6902
+assay-robust	TEAD_positive_half	high	B2 expression+shift	salmon	MESOMICS	109	160	5000	95.413	5.5046	0	88.073	159	0.031994	0.011798	1.6539	0.026595	0.5194
+assay-robust	TEAD_positive_half	high	B2 expression+shift	salmon	GSE327166	79	160	5000	91.139	1.2658	0	67.089	94	0.018996	0.0065987	1.5466	0.013397	0.6164
+assay-robust	TEAD_positive_half	high	B2 expression+shift	salmon	joint (weakest of three)	275	160	5000	91.139	0	0	35.443	27	0.0055989	0.0013997	1.5466	0.0027994	0.41
+assay-robust	TEAD_positive_half	high	B2 expression+shift	vendor	TCGA	87	160	5000	94.253	1.1494	0	34.483	12	0.0025995	0.00079984	1.6776	0.0019996	0.7896
+assay-robust	TEAD_positive_half	high	B2 expression+shift	vendor	MESOMICS	109	160	5000	96.33	2.7523	0	76.147	69	0.013997	0.0075985	1.7748	0.011798	0.5954
+assay-robust	TEAD_positive_half	high	B2 expression+shift	vendor	GSE327166	79	160	5000	93.671	0	0	46.835	40	0.0081984	0.0027994	1.706	0.004999	0.7112
+assay-robust	TEAD_positive_half	high	B2 expression+shift	vendor	joint (weakest of three)	275	160	5000	93.671	0	0	22.057	3	0.00079984	0.00059988	1.6776	0.00059988	0.511
+assay-robust	TEAD_negative_half	low	B2 expression+shift	salmon	TCGA	87	155	5000	14.943	4.5977	0	85.057	3372	0.67447	0.26615	-1.1462	0.63407	0.544
+assay-robust	TEAD_negative_half	low	B2 expression+shift	salmon	MESOMICS	109	155	5000	11.009	6.422	0	93.578	2869	0.57389	0.24815	-1.1863	0.57708	0.5124
+assay-robust	TEAD_negative_half	low	B2 expression+shift	salmon	GSE327166	79	155	5000	1.2658	2.5316	0	84.81	2367	0.47351	0.40272	-2.4661	0.41332	0.5836
+assay-robust	TEAD_negative_half	low	B2 expression+shift	salmon	joint (weakest of three)	275	155	5000	14.943	12.844	0	97.248	2632	0.52649	0.15177	-1.1462	0.4947	0.3688
+assay-robust	TEAD_negative_half	low	B2 expression+shift	vendor	TCGA	87	155	5000	10.345	2.2989	0	75.862	3475	0.69506	0.33553	-1.3997	0.65507	0.6186
+assay-robust	TEAD_negative_half	low	B2 expression+shift	vendor	MESOMICS	109	155	5000	5.5046	3.6697	0	88.119	2760	0.55209	0.29794	-1.3764	0.59908	0.561
+assay-robust	TEAD_negative_half	low	B2 expression+shift	vendor	GSE327166	79	155	5000	1.2658	1.2658	0	75.949	2716	0.54329	0.46711	-2.7416	0.43671	0.6466
+assay-robust	TEAD_negative_half	low	B2 expression+shift	vendor	joint (weakest of three)	275	155	5000	10.345	8.046	0	93.578	2725	0.54509	0.19616	-1.3764	0.5181	0.4396
+assay-robust	TEAD_score	high	C sign	salmon	TCGA	87	160/155	5000	93.103	49.425	0	100	953	0.19076	0.065787	1.6854	0.14897	0.3154
+assay-robust	TEAD_score	high	C sign	salmon	MESOMICS	109	160/155	5000	95.413	48.624	0	100	813	0.16277	0.064587	1.826	0.13177	0.3192
+assay-robust	TEAD_score	high	C sign	salmon	GSE327166	79	160/155	5000	98.734	50.633	0	100	643	0.12877	0.091582	2.3458	0.09778	0.335
+assay-robust	TEAD_score	high	C sign	salmon	joint (weakest of three)	275	160/155	5000	93.103	30.38	0	98.165	569	0.11398	0.030594	1.6854	0.090982	0.1758
+assay-robust	TEAD_score	high	C sign	vendor	TCGA	87	160/155	5000	94.253	49.425	0	100	895	0.17916	0.072585	1.8747	0.12917	0.333
+assay-robust	TEAD_score	high	C sign	vendor	MESOMICS	109	160/155	5000	95.413	49.541	0	100	848	0.16977	0.070386	2.0042	0.11778	0.3402
+assay-robust	TEAD_score	high	C sign	vendor	GSE327166	79	160/155	5000	100	50.633	0	100	494	0.09898	0.09898	2.5965	0.081784	0.356
+assay-robust	TEAD_score	high	C sign	vendor	joint (weakest of three)	275	160/155	5000	94.253	30.38	0	98.851	549	0.10998	0.035193	1.8747	0.080784	0.1996
+assay-robust	TEAD_positive_half	high	C sign	salmon	TCGA	87	160	5000	94.253	85.057	52.874	98.851	1128	0.22575	0.042591	1.5548	0.21096	0.1834
+assay-robust	TEAD_positive_half	high	C sign	salmon	MESOMICS	109	160	5000	95.413	82.569	43.119	99.083	997	0.19956	0.036393	1.6539	0.13697	0.1994
+assay-robust	TEAD_positive_half	high	C sign	salmon	GSE327166	79	160	5000	91.139	59.494	18.987	94.937	512	0.10258	0.005199	1.5466	0.039792	0.0428
+assay-robust	TEAD_positive_half	high	C sign	salmon	joint (weakest of three)	275	160	5000	91.139	59.494	18.987	93.671	453	0.090782	0.0029994	1.5466	0.034993	0.0348
+assay-robust	TEAD_positive_half	high	C sign	vendor	TCGA	87	160	5000	94.253	85.057	52.874	98.908	1193	0.23875	0.05019	1.6776	0.17417	0.1994
+assay-robust	TEAD_positive_half	high	C sign	vendor	MESOMICS	109	160	5000	96.33	83.486	42.202	99.083	918	0.18376	0.044191	1.7748	0.10938	0.2144
+assay-robust	TEAD_positive_half	high	C sign	vendor	GSE327166	79	160	5000	93.671	59.494	18.987	94.937	398	0.079784	0.0063987	1.706	0.031594	0.0498
+assay-robust	TEAD_positive_half	high	C sign	vendor	joint (weakest of three)	275	160	5000	93.671	59.494	18.987	94.937	342	0.068586	0.0035993	1.6776	0.030194	0.0442
+assay-robust	TEAD_negative_half	low	C sign	salmon	TCGA	87	155	5000	14.943	83.908	50.575	98.851	6	0.0013997	0.00019996	-1.1462	0.00079984	0.1874
+assay-robust	TEAD_negative_half	low	C sign	salmon	MESOMICS	109	155	5000	11.009	83.486	42.202	99.083	6	0.0013997	0.00019996	-1.1863	0.0009998	0.1952
+assay-robust	TEAD_negative_half	low	C sign	salmon	GSE327166	79	155	5000	1.2658	58.228	18.987	94.937	3	0.00079984	0.00019996	-2.4661	0.00039992	0.0396
+assay-robust	TEAD_negative_half	low	C sign	salmon	joint (weakest of three)	275	155	5000	14.943	87.156	52.265	100	2	0.00059988	0.00019996	-1.1462	0.00059988	0.033
+assay-robust	TEAD_negative_half	low	C sign	vendor	TCGA	87	155	5000	10.345	85.057	50.575	100	1	0.00039992	0.00019996	-1.3997	0.00019996	0.2048
+assay-robust	TEAD_negative_half	low	C sign	vendor	MESOMICS	109	155	5000	5.5046	84.404	41.284	99.083	0	0.00019996	0.00019996	-1.3764	0.00019996	0.216
+assay-robust	TEAD_negative_half	low	C sign	vendor	GSE327166	79	155	5000	1.2658	59.494	18.987	94.937	2	0.00059988	0.00019996	-2.7416	0.00019996	0.052
+assay-robust	TEAD_negative_half	low	C sign	vendor	joint (weakest of three)	275	155	5000	10.345	87.356	51.724	100	1	0.00039992	0.00019996	-1.3764	0.00019996	0.0448
+assay-robust	Wang22	high	A size	salmon	TCGA	87	14	5000	89.655	50.575	0	100	1287	0.25755	0.088382	1.2623	0.25195	0.3902
+assay-robust	Wang22	high	A size	salmon	MESOMICS	109	14	5000	61.468	51.376	0	100	2261	0.45231	0.091782	0.3454	0.43051	0.4046
+assay-robust	Wang22	high	A size	salmon	GSE327166	79	14	5000	93.671	49.367	0	100	1146	0.22935	0.11478	1.4821	0.23395	0.4072
+assay-robust	Wang22	high	A size	salmon	joint (weakest of three)	275	14	5000	61.468	26.594	0	98.851	1598	0.31974	0.040592	0.3454	0.30634	0.223
+assay-robust	Wang22	high	A size	vendor	TCGA	87	14	5000	89.655	49.425	0	100	1328	0.26575	0.095981	1.1925	0.26775	0.396
+assay-robust	Wang22	high	A size	vendor	MESOMICS	109	14	5000	60.55	53.211	0	100	2323	0.46471	0.092581	0.27139	0.45251	0.4134
+assay-robust	Wang22	high	A size	vendor	GSE327166	79	14	5000	93.671	49.367	0	100	1187	0.23755	0.12098	1.3797	0.25595	0.4146
+assay-robust	Wang22	high	A size	vendor	joint (weakest of three)	275	14	5000	60.55	25.688	0	98.851	1648	0.32973	0.040192	0.27139	0.32294	0.232
+assay-robust	Wang22	high	B1 expression	salmon	TCGA	87	14	5000	89.655	10.345	0	97.701	493	0.09878	0.028994	1.2623	0.094181	0.497
+assay-robust	Wang22	high	B1 expression	salmon	MESOMICS	109	14	5000	61.468	16.514	0	99.083	1293	0.25875	0.042591	0.3454	0.24875	0.456
+assay-robust	Wang22	high	B1 expression	salmon	GSE327166	79	14	5000	93.671	12.658	0	98.734	486	0.097381	0.046991	1.4821	0.096981	0.4704
+assay-robust	Wang22	high	B1 expression	salmon	joint (weakest of three)	275	14	5000	61.468	3.4483	0	89.655	642	0.12857	0.011398	0.3454	0.12258	0.2848
+assay-robust	Wang22	high	B1 expression	vendor	TCGA	87	14	5000	89.655	9.1954	0	96.552	441	0.088382	0.025995	1.1925	0.087982	0.508
+assay-robust	Wang22	high	B1 expression	vendor	MESOMICS	109	14	5000	60.55	15.596	0	99.083	1291	0.25835	0.036993	0.27139	0.25555	0.4564
+assay-robust	Wang22	high	B1 expression	vendor	GSE327166	79	14	5000	93.671	10.127	0	98.734	475	0.095181	0.042791	1.3797	0.10078	0.491
+assay-robust	Wang22	high	B1 expression	vendor	joint (weakest of three)	275	14	5000	60.55	2.7523	0	88.095	639	0.12797	0.0093981	0.27139	0.12897	0.2974
+assay-robust	Wang22	high	B2 expression+shift	salmon	TCGA	87	14	5000	89.655	33.908	0	100	868	0.17377	0.059188	1.2623	0.16497	0.3638
+assay-robust	Wang22	high	B2 expression+shift	salmon	MESOMICS	109	14	5000	61.468	29.358	0	100	1674	0.33493	0.061988	0.3454	0.32513	0.398
+assay-robust	Wang22	high	B2 expression+shift	salmon	GSE327166	79	14	5000	93.671	16.456	0	100	561	0.11238	0.053189	1.4821	0.11298	0.4496
+assay-robust	Wang22	high	B2 expression+shift	salmon	joint (weakest of three)	275	14	5000	61.468	8.8608	0	95.402	876	0.17536	0.017397	0.3454	0.16997	0.2072
+assay-robust	Wang22	high	B2 expression+shift	vendor	TCGA	87	14	5000	89.655	27.586	0	98.851	737	0.14757	0.044791	1.1925	0.14717	0.375
+assay-robust	Wang22	high	B2 expression+shift	vendor	MESOMICS	109	14	5000	60.55	23.853	0	100	1523	0.30474	0.052989	0.27139	0.30554	0.4068
+assay-robust	Wang22	high	B2 expression+shift	vendor	GSE327166	79	14	5000	93.671	12.658	0	98.734	459	0.091982	0.044391	1.3797	0.09898	0.4612
+assay-robust	Wang22	high	B2 expression+shift	vendor	joint (weakest of three)	275	14	5000	60.55	6.3291	0	92.405	778	0.15577	0.014997	0.27139	0.15397	0.2168
+assay-robust	Core4_targets	high	A size	salmon	TCGA	87	4	5000	95.402	53.448	0	100	1047	0.20956	0.09818	2.0321	0.16697	0.418
+assay-robust	Core4_targets	high	A size	salmon	MESOMICS	109	4	5000	83.486	54.128	0	100	1698	0.33973	0.10258	1.2622	0.27914	0.4358
+assay-robust	Core4_targets	high	A size	salmon	GSE327166	79	4	5000	96.203	50.633	0	100	1006	0.20136	0.12098	1.9906	0.17936	0.4118
+assay-robust	Core4_targets	high	A size	salmon	joint (weakest of three)	275	4	5000	83.486	28.588	0	99.083	1100	0.22016	0.044591	1.2622	0.17377	0.249
+assay-robust	Core4_targets	high	A size	vendor	TCGA	87	4	5000	95.402	52.874	0	100	1067	0.21356	0.09758	2.0078	0.17017	0.4316
+assay-robust	Core4_targets	high	A size	vendor	MESOMICS	109	4	5000	83.486	54.128	0	100	1758	0.35173	0.10118	1.238	0.29194	0.438
+assay-robust	Core4_targets	high	A size	vendor	GSE327166	79	4	5000	96.203	50.633	0	100	1038	0.20776	0.12158	1.9599	0.18876	0.427
+assay-robust	Core4_targets	high	A size	vendor	joint (weakest of three)	275	4	5000	83.486	27.523	0	98.851	1170	0.23415	0.040992	1.238	0.18536	0.259
+assay-robust	Core4_targets	high	B1 expression	salmon	TCGA	87	4	5000	95.402	8.046	0	98.851	417	0.083583	0.034593	2.0321	0.054189	0.5412
+assay-robust	Core4_targets	high	B1 expression	salmon	MESOMICS	109	4	5000	83.486	12.844	0	99.083	906	0.18136	0.046791	1.2622	0.13477	0.4956
+assay-robust	Core4_targets	high	B1 expression	salmon	GSE327166	79	4	5000	96.203	11.392	0	98.734	442	0.088582	0.04779	1.9906	0.067187	0.4876
+assay-robust	Core4_targets	high	B1 expression	salmon	joint (weakest of three)	275	4	5000	83.486	2.642	0	93.103	438	0.087782	0.009998	1.2622	0.062388	0.3164
+assay-robust	Core4_targets	high	B1 expression	vendor	TCGA	87	4	5000	95.402	9.1954	0	98.851	446	0.089382	0.033193	2.0078	0.058788	0.5272
+assay-robust	Core4_targets	high	B1 expression	vendor	MESOMICS	109	4	5000	83.486	15.596	0	99.083	974	0.19496	0.044791	1.238	0.14677	0.49
+assay-robust	Core4_targets	high	B1 expression	vendor	GSE327166	79	4	5000	96.203	13.924	0	100	471	0.094381	0.05079	1.9599	0.075185	0.4874
+assay-robust	Core4_targets	high	B1 expression	vendor	joint (weakest of three)	275	4	5000	83.486	3.6697	0	93.578	477	0.095581	0.0095981	1.238	0.068986	0.3168
+assay-robust	Core4_targets	high	B2 expression+shift	salmon	TCGA	87	4	5000	95.402	55.172	0	100	1182	0.23655	0.12078	2.0321	0.15157	0.402
+assay-robust	Core4_targets	high	B2 expression+shift	salmon	MESOMICS	109	4	5000	83.486	45.872	0	100	1597	0.31954	0.10798	1.2622	0.24275	0.404
+assay-robust	Core4_targets	high	B2 expression+shift	salmon	GSE327166	79	4	5000	96.203	18.987	0	100	559	0.11198	0.057588	1.9906	0.081984	0.4462
+assay-robust	Core4_targets	high	B2 expression+shift	salmon	joint (weakest of three)	275	4	5000	83.486	13.793	0	98.734	813	0.16277	0.033993	1.2622	0.11998	0.2018
+assay-robust	Core4_targets	high	B2 expression+shift	vendor	TCGA	87	4	5000	95.402	55.172	0	100	1182	0.23655	0.10798	2.0078	0.15297	0.4124
+assay-robust	Core4_targets	high	B2 expression+shift	vendor	MESOMICS	109	4	5000	83.486	46.789	0	100	1670	0.33413	0.09978	1.238	0.26255	0.4244
+assay-robust	Core4_targets	high	B2 expression+shift	vendor	GSE327166	79	4	5000	96.203	20.253	0	100	550	0.11018	0.057588	1.9599	0.086783	0.4556
+assay-robust	Core4_targets	high	B2 expression+shift	vendor	joint (weakest of three)	275	4	5000	83.486	13.924	0	98.734	840	0.16817	0.029794	1.238	0.12058	0.2118
+assay-robust	TIS18_unweighted	low	A size	salmon	TCGA	87	14	5000	2.2989	51.724	0	100	835	0.16717	0.10398	-1.6342	0.19036	0.3978
+assay-robust	TIS18_unweighted	low	A size	salmon	MESOMICS	109	14	5000	1.8349	51.376	0	100	753	0.15077	0.09798	-2.1384	0.12458	0.4012
+assay-robust	TIS18_unweighted	low	A size	salmon	GSE327166	79	14	5000	2.5316	49.367	0	100	922	0.18456	0.12338	-1.7961	0.18176	0.407
+assay-robust	TIS18_unweighted	low	A size	salmon	joint (weakest of three)	275	14	5000	2.5316	74.312	0.91743	100	431	0.086383	0.044791	-1.6342	0.11038	0.231
+assay-robust	TIS18_unweighted	low	A size	vendor	TCGA	87	14	5000	4.5977	50.575	0	100	1015	0.20316	0.10318	-1.4694	0.22316	0.4048
+assay-robust	TIS18_unweighted	low	A size	vendor	MESOMICS	109	14	5000	1.8349	51.376	0	100	749	0.14997	0.096981	-1.9579	0.14677	0.4042
+assay-robust	TIS18_unweighted	low	A size	vendor	GSE327166	79	14	5000	2.5316	50.633	0	100	922	0.18456	0.12777	-1.628	0.21096	0.4112
+assay-robust	TIS18_unweighted	low	A size	vendor	joint (weakest of three)	275	14	5000	4.5977	75.546	0.91743	100	573	0.11478	0.046791	-1.4694	0.13257	0.2282
+assay-robust	TIS18_unweighted	low	B1 expression	salmon	TCGA	87	14	5000	2.2989	17.241	0	98.851	1571	0.31434	0.21096	-1.6342	0.35973	0.4564
+assay-robust	TIS18_unweighted	low	B1 expression	salmon	MESOMICS	109	14	5000	1.8349	22.018	0	100	1281	0.25635	0.17417	-2.1384	0.23395	0.439
+assay-robust	TIS18_unweighted	low	B1 expression	salmon	GSE327166	79	14	5000	2.5316	18.987	0	100	1556	0.31134	0.22456	-1.7961	0.32134	0.4448
+assay-robust	TIS18_unweighted	low	B1 expression	salmon	joint (weakest of three)	275	14	5000	2.5316	41.379	0	100	854	0.17097	0.09918	-1.6342	0.21776	0.2544
+assay-robust	TIS18_unweighted	low	B1 expression	vendor	TCGA	87	14	5000	4.5977	12.644	0	97.701	1997	0.39952	0.22755	-1.4694	0.42851	0.4734
+assay-robust	TIS18_unweighted	low	B1 expression	vendor	MESOMICS	109	14	5000	1.8349	17.89	0	99.083	1411	0.28234	0.19076	-1.9579	0.29154	0.454
+assay-robust	TIS18_unweighted	low	B1 expression	vendor	GSE327166	79	14	5000	2.5316	13.924	0	100	1759	0.35193	0.26035	-1.628	0.39132	0.467
+assay-robust	TIS18_unweighted	low	B1 expression	vendor	joint (weakest of three)	275	14	5000	4.5977	35.443	0	100	1205	0.24115	0.11518	-1.4694	0.27534	0.2758
+assay-robust	TIS18_unweighted	low	B2 expression+shift	salmon	TCGA	87	14	5000	2.2989	20.69	0	98.851	1365	0.27315	0.16697	-1.6342	0.32154	0.4166
+assay-robust	TIS18_unweighted	low	B2 expression+shift	salmon	MESOMICS	109	14	5000	1.8349	31.193	0	100	1079	0.21596	0.13057	-2.1384	0.19796	0.4062
+assay-robust	TIS18_unweighted	low	B2 expression+shift	salmon	GSE327166	79	14	5000	2.5316	20.253	0	100	1486	0.29734	0.20756	-1.7961	0.30294	0.4326
+assay-robust	TIS18_unweighted	low	B2 expression+shift	salmon	joint (weakest of three)	275	14	5000	2.5316	48.276	0	100	714	0.14297	0.073785	-1.6342	0.19076	0.2272
+assay-robust	TIS18_unweighted	low	B2 expression+shift	vendor	TCGA	87	14	5000	4.5977	16.092	0	97.701	1823	0.36473	0.19816	-1.4694	0.39512	0.4434
+assay-robust	TIS18_unweighted	low	B2 expression+shift	vendor	MESOMICS	109	14	5000	1.8349	24.771	0	100	1190	0.23815	0.14797	-1.9579	0.25475	0.4296
+assay-robust	TIS18_unweighted	low	B2 expression+shift	vendor	GSE327166	79	14	5000	2.5316	15.19	0	100	1673	0.33473	0.24835	-1.628	0.37572	0.4654
+assay-robust	TIS18_unweighted	low	B2 expression+shift	vendor	joint (weakest of three)	275	14	5000	4.5977	42.529	0	100	1097	0.21956	0.089982	-1.4694	0.25155	0.2592
+strict (level 5, panel removed)	TEAD_score	high	A size	salmon	TCGA	87	138/140	5000	93.103	50.575	0	100	1150	0.23015	0.095181	1.8961	0.16217	0.3896
+strict (level 5, panel removed)	TEAD_score	high	A size	salmon	MESOMICS	109	138/140	5000	95.413	50.459	0	100	1029	0.20596	0.096181	1.8455	0.17556	0.3978
+strict (level 5, panel removed)	TEAD_score	high	A size	salmon	GSE327166	79	138/140	5000	100	50.633	0	100	609	0.12198	0.12198	2.6255	0.10178	0.3966
+strict (level 5, panel removed)	TEAD_score	high	A size	salmon	joint (weakest of three)	275	138/140	5000	93.103	26.594	0	99.083	682	0.13657	0.045791	1.8455	0.097181	0.222
+strict (level 5, panel removed)	TEAD_score	high	A size	vendor	TCGA	87	138/140	5000	96.552	50.575	0	100	933	0.18676	0.096381	2.0843	0.14297	0.4024
+strict (level 5, panel removed)	TEAD_score	high	A size	vendor	MESOMICS	109	138/140	5000	97.248	50.459	0	100	879	0.17596	0.10318	2.0173	0.15817	0.4058
+strict (level 5, panel removed)	TEAD_score	high	A size	vendor	GSE327166	79	138/140	5000	100	49.367	0	100	659	0.13197	0.13197	2.8748	0.088382	0.4136
+strict (level 5, panel removed)	TEAD_score	high	A size	vendor	joint (weakest of three)	275	138/140	5000	96.552	26.606	0	99.083	535	0.10718	0.04939	2.0173	0.092781	0.2412
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	salmon	TCGA	87	138	5000	93.103	48.276	0	100	1109	0.22196	0.090982	1.6327	0.19156	0.3936
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	salmon	MESOMICS	109	138	5000	95.413	49.541	0	100	981	0.19636	0.091782	1.6097	0.20156	0.401
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	salmon	GSE327166	79	138	5000	93.671	50.633	0	100	1171	0.23435	0.12158	1.5727	0.22635	0.3924
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	salmon	joint (weakest of three)	275	138	5000	93.103	26.606	0	99.083	673	0.13477	0.045791	1.5727	0.12438	0.2224
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	vendor	TCGA	87	138	5000	95.402	50.575	0	100	941	0.18836	0.091182	1.8042	0.17137	0.3898
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	vendor	MESOMICS	109	138	5000	97.248	49.541	0	100	822	0.16457	0.089782	1.7696	0.18256	0.3976
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	vendor	GSE327166	79	138	5000	97.468	51.899	0	100	927	0.18556	0.12617	1.7776	0.19896	0.4156
+strict (level 5, panel removed)	TEAD_positive_half	high	A size	vendor	joint (weakest of three)	275	138	5000	95.402	27.523	0	98.862	555	0.11118	0.043191	1.7696	0.10878	0.2286
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	salmon	TCGA	87	140	5000	12.644	49.425	0	100	1437	0.28754	0.10598	-1.3876	0.23875	0.3976
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	salmon	MESOMICS	109	140	5000	7.3394	47.706	0	100	1218	0.24375	0.10118	-1.1718	0.28274	0.4112
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	salmon	GSE327166	79	140	5000	2.5316	48.101	0	100	902	0.18056	0.12398	-2.495	0.11378	0.4012
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	salmon	joint (weakest of three)	275	140	5000	12.644	72.152	0.91743	100	888	0.17776	0.04779	-1.1718	0.17497	0.2252
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	vendor	TCGA	87	140	5000	10.345	49.425	0	100	1372	0.27455	0.10818	-1.5063	0.22296	0.3976
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	vendor	MESOMICS	109	140	5000	6.422	48.624	0	100	1147	0.22955	0.10098	-1.2638	0.26415	0.4056
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	vendor	GSE327166	79	140	5000	1.2658	49.367	0	100	820	0.16417	0.13057	-2.6271	0.10178	0.4146
+strict (level 5, panel removed)	TEAD_negative_half	low	A size	vendor	joint (weakest of three)	275	140	5000	10.345	73.394	0	100	852	0.17057	0.05139	-1.2638	0.16777	0.234
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	salmon	TCGA	87	138/140	5000	93.103	39.08	0	100	902	0.18056	0.075185	1.8961	0.11978	0.3868
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	salmon	MESOMICS	109	138/140	5000	95.413	49.541	0	100	949	0.18996	0.09958	1.8455	0.15957	0.3934
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	salmon	GSE327166	79	138/140	5000	100	44.304	0	100	553	0.11078	0.11078	2.6255	0.083783	0.3922
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	salmon	joint (weakest of three)	275	138/140	5000	93.103	19.54	0	98.734	516	0.10338	0.034193	1.8455	0.068986	0.2006
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	vendor	TCGA	87	138/140	5000	96.552	37.931	0	100	723	0.14477	0.080984	2.0843	0.10718	0.4002
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	vendor	MESOMICS	109	138/140	5000	97.248	48.624	0	100	851	0.17037	0.09998	2.0173	0.14277	0.4
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	vendor	GSE327166	79	138/140	5000	100	43.038	0	100	557	0.11158	0.11158	2.8748	0.068386	0.3996
+strict (level 5, panel removed)	TEAD_score	high	B1 expression	vendor	joint (weakest of three)	275	138/140	5000	96.552	18.987	0	98.734	387	0.077584	0.035993	2.0173	0.061188	0.2032
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	salmon	TCGA	87	138	5000	93.103	2.2989	0	70.115	99	0.019996	0.0059988	1.6327	0.013197	0.6486
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	salmon	MESOMICS	109	138	5000	95.413	6.422	0	94.495	234	0.046991	0.018796	1.6097	0.041392	0.5106
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	salmon	GSE327166	79	138	5000	93.671	2.5316	0	86.076	165	0.033193	0.011398	1.5727	0.025595	0.5816
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	salmon	joint (weakest of three)	275	138	5000	93.103	0.91743	0	55.172	50	0.010198	0.0017996	1.5727	0.0073985	0.3814
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	vendor	TCGA	87	138	5000	95.402	1.1494	0	54.023	40	0.0081984	0.0023995	1.8042	0.004999	0.751
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	vendor	MESOMICS	109	138	5000	97.248	2.7523	0	85.367	117	0.023595	0.012997	1.7696	0.021396	0.5916
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	vendor	GSE327166	79	138	5000	97.468	1.2658	0	67.089	46	0.0093981	0.005199	1.7776	0.0087982	0.6766
+strict (level 5, panel removed)	TEAD_positive_half	high	B1 expression	vendor	joint (weakest of three)	275	138	5000	95.402	0	0	36.709	13	0.0027994	0.0011998	1.7696	0.0017996	0.478
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	salmon	TCGA	87	140	5000	12.644	3.4483	0	83.908	3401	0.68026	0.32394	-1.3876	0.61588	0.5886
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	salmon	MESOMICS	109	140	5000	7.3394	6.422	0	93.578	2634	0.52689	0.27075	-1.1718	0.58848	0.519
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	salmon	GSE327166	79	140	5000	2.5316	2.5316	0	89.873	2536	0.5073	0.38272	-2.495	0.38892	0.5736
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	salmon	joint (weakest of three)	275	140	5000	12.644	12.658	0	97.468	2495	0.4991	0.17297	-1.1718	0.4923	0.3836
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	vendor	TCGA	87	140	5000	10.345	1.1494	0	71.264	3712	0.74245	0.41032	-1.5063	0.68986	0.676
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	vendor	MESOMICS	109	140	5000	6.422	2.7523	0	86.239	2977	0.59548	0.34113	-1.2638	0.65067	0.5868
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	vendor	GSE327166	79	140	5000	1.2658	1.2658	0	78.481	2829	0.56589	0.4873	-2.6271	0.46771	0.6588
+strict (level 5, panel removed)	TEAD_negative_half	low	B1 expression	vendor	joint (weakest of three)	275	140	5000	10.345	6.3291	0	93.103	2867	0.57349	0.24175	-1.2638	0.56989	0.4722
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	salmon	TCGA	87	138/140	5000	93.103	34.483	0	100	785	0.15717	0.059788	1.8961	0.09938	0.3724
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	salmon	MESOMICS	109	138/140	5000	95.413	43.119	0	100	888	0.17776	0.089582	1.8455	0.14757	0.3884
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	salmon	GSE327166	79	138/140	5000	100	48.101	0	100	577	0.11558	0.11558	2.6255	0.087383	0.3838
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	salmon	joint (weakest of three)	275	138/140	5000	93.103	20.183	0	98.734	511	0.10238	0.030994	1.8455	0.068186	0.194
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	vendor	TCGA	87	138/140	5000	96.552	33.333	0	100	585	0.11718	0.056789	2.0843	0.078384	0.3692
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	vendor	MESOMICS	109	138/140	5000	97.248	43.119	0	100	772	0.15457	0.087383	2.0173	0.12897	0.391
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	vendor	GSE327166	79	138/140	5000	100	46.835	0	100	584	0.11698	0.11698	2.8748	0.069986	0.385
+strict (level 5, panel removed)	TEAD_score	high	B2 expression+shift	vendor	joint (weakest of three)	275	138/140	5000	96.552	19.54	0	98.165	359	0.071986	0.032194	2.0173	0.054589	0.197
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	salmon	TCGA	87	138	5000	93.103	2.2989	0	67.816	69	0.013997	0.004799	1.6327	0.011398	0.6462
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	salmon	MESOMICS	109	138	5000	95.413	5.5046	0	91.743	184	0.036993	0.012398	1.6097	0.033193	0.513
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	salmon	GSE327166	79	138	5000	93.671	2.5316	0	82.342	162	0.032593	0.012597	1.5727	0.027994	0.5712
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	salmon	joint (weakest of three)	275	138	5000	93.103	0.91743	0	50.575	39	0.0079984	0.0017996	1.5727	0.0069986	0.3794
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	vendor	TCGA	87	138	5000	95.402	1.1494	0	50.575	33	0.0067986	0.0025995	1.8042	0.0043991	0.7322
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	vendor	MESOMICS	109	138	5000	97.248	3.6697	0	85.321	96	0.019396	0.0065987	1.7696	0.017397	0.5716
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	vendor	GSE327166	79	138	5000	97.468	1.2658	0	68.354	61	0.012398	0.0077984	1.7776	0.011398	0.6486
+strict (level 5, panel removed)	TEAD_positive_half	high	B2 expression+shift	vendor	joint (weakest of three)	275	138	5000	95.402	0	0	36.709	16	0.0033993	0.0009998	1.7696	0.0025995	0.4568
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	salmon	TCGA	87	140	5000	12.644	4.5977	0	86.207	3196	0.63927	0.28214	-1.3876	0.57189	0.5376
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	salmon	MESOMICS	109	140	5000	7.3394	7.3394	0	93.624	2547	0.5095	0.24535	-1.1718	0.56789	0.5064
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	salmon	GSE327166	79	140	5000	2.5316	2.5316	0	86.076	2634	0.52689	0.40612	-2.495	0.41672	0.589
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	salmon	joint (weakest of three)	275	140	5000	12.644	13.761	0	96.552	2425	0.4851	0.15997	-1.1718	0.4805	0.3668
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	vendor	TCGA	87	140	5000	10.345	2.2989	0	77.011	3502	0.70046	0.35053	-1.5063	0.63947	0.6202
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	vendor	MESOMICS	109	140	5000	6.422	3.6697	0	89.908	2848	0.56969	0.29934	-1.2638	0.61868	0.562
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	vendor	GSE327166	79	140	5000	1.2658	1.2658	0	77.215	2823	0.56469	0.4861	-2.6271	0.46351	0.6686
+strict (level 5, panel removed)	TEAD_negative_half	low	B2 expression+shift	vendor	joint (weakest of three)	275	140	5000	10.345	7.5949	0	94.253	2748	0.54969	0.21176	-1.2638	0.54549	0.444
+strict (level 5, panel removed)	TEAD_score	high	C sign	salmon	TCGA	87	138/140	5000	93.103	49.425	0	100	959	0.19196	0.066387	1.8961	0.12657	0.336
+strict (level 5, panel removed)	TEAD_score	high	C sign	salmon	MESOMICS	109	138/140	5000	95.413	48.624	0	100	803	0.16077	0.058188	1.8455	0.13177	0.3352
+strict (level 5, panel removed)	TEAD_score	high	C sign	salmon	GSE327166	79	138/140	5000	100	48.101	0	100	465	0.093181	0.093181	2.6255	0.071586	0.348
+strict (level 5, panel removed)	TEAD_score	high	C sign	salmon	joint (weakest of three)	275	138/140	5000	93.103	30.275	0	98.165	571	0.11438	0.029194	1.8455	0.073585	0.1934
+strict (level 5, panel removed)	TEAD_score	high	C sign	vendor	TCGA	87	138/140	5000	96.552	49.425	0	100	752	0.15057	0.069586	2.0843	0.10778	0.3354
+strict (level 5, panel removed)	TEAD_score	high	C sign	vendor	MESOMICS	109	138/140	5000	97.248	49.541	0	100	657	0.13157	0.062787	2.0173	0.11238	0.3418
+strict (level 5, panel removed)	TEAD_score	high	C sign	vendor	GSE327166	79	138/140	5000	100	49.367	0	100	502	0.10058	0.10058	2.8748	0.060588	0.3544
+strict (level 5, panel removed)	TEAD_score	high	C sign	vendor	joint (weakest of three)	275	138/140	5000	96.552	30.275	0	98.734	392	0.078584	0.032194	2.0173	0.069386	0.1998
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	salmon	TCGA	87	138	5000	93.103	79.31	35.632	98.851	1017	0.20356	0.027794	1.6327	0.13137	0.1378
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	salmon	MESOMICS	109	138	5000	95.413	77.064	30.275	99.083	788	0.15777	0.027395	1.6097	0.10838	0.1578
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	salmon	GSE327166	79	138	5000	93.671	50.633	15.19	93.671	298	0.059788	0.0069986	1.5727	0.028194	0.0412
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	salmon	joint (weakest of three)	275	138	5000	93.103	50.633	13.924	93.103	251	0.05039	0.0041992	1.5727	0.023995	0.0296
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	vendor	TCGA	87	138	5000	95.402	82.759	39.08	98.851	877	0.17556	0.041592	1.8042	0.11418	0.176
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	vendor	MESOMICS	109	138	5000	97.248	80.734	33.028	99.083	683	0.13677	0.039992	1.7696	0.095581	0.1954
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	vendor	GSE327166	79	138	5000	97.468	55.696	16.456	96.203	207	0.041592	0.011398	1.7776	0.025195	0.0614
+strict (level 5, panel removed)	TEAD_positive_half	high	C sign	vendor	joint (weakest of three)	275	138	5000	95.402	55.696	16.456	94.937	241	0.04839	0.004799	1.7696	0.021596	0.0482
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	salmon	TCGA	87	140	5000	12.644	80.46	37.931	98.851	20	0.0041992	0.00019996	-1.3876	0.0015997	0.1486
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	salmon	MESOMICS	109	140	5000	7.3394	77.982	32.11	99.083	11	0.0023995	0.00019996	-1.1718	0.0031994	0.1718
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	salmon	GSE327166	79	140	5000	2.5316	51.899	16.456	94.937	13	0.0027994	0.00079984	-2.495	0.00079984	0.046
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	salmon	joint (weakest of three)	275	140	5000	12.644	83.908	41.379	100	9	0.0019996	0.00019996	-1.1718	0.0017996	0.0354
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	vendor	TCGA	87	140	5000	10.345	82.759	40.23	98.851	11	0.0023995	0.00019996	-1.5063	0.0009998	0.1828
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	vendor	MESOMICS	109	140	5000	6.422	80.734	34.862	99.083	6	0.0013997	0.00019996	-1.2638	0.0017996	0.21
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	vendor	GSE327166	79	140	5000	1.2658	56.962	17.722	96.203	4	0.0009998	0.00079984	-2.6271	0.00039992	0.0632
+strict (level 5, panel removed)	TEAD_negative_half	low	C sign	vendor	joint (weakest of three)	275	140	5000	10.345	86.207	43.678	100	7	0.0015997	0.00019996	-1.2638	0.0009998	0.052
+strict (level 5, panel removed)	Wang22	high	A size	salmon	TCGA	87	10	5000	78.161	51.724	0	100	1783	0.35673	0.093781	0.65662	0.36793	0.4078
+strict (level 5, panel removed)	Wang22	high	A size	salmon	MESOMICS	109	10	5000	40.367	52.294	0	100	2822	0.56449	0.10118	-0.2946	0.57069	0.4158
+strict (level 5, panel removed)	Wang22	high	A size	salmon	GSE327166	79	10	5000	83.544	50.633	0	100	1616	0.32334	0.11598	1.0625	0.30314	0.4066
+strict (level 5, panel removed)	Wang22	high	A size	salmon	joint (weakest of three)	275	10	5000	40.367	27.586	0	98.851	2169	0.43391	0.043991	-0.2946	0.43991	0.2344
+strict (level 5, panel removed)	Wang22	high	A size	vendor	TCGA	87	10	5000	75.862	52.874	0	100	1839	0.36793	0.090982	0.55265	0.38832	0.4164
+strict (level 5, panel removed)	Wang22	high	A size	vendor	MESOMICS	109	10	5000	40.367	53.211	0	100	2841	0.56829	0.095181	-0.4024	0.59408	0.4206
+strict (level 5, panel removed)	Wang22	high	A size	vendor	GSE327166	79	10	5000	79.747	49.367	0	100	1769	0.35393	0.12038	0.90587	0.33173	0.4268
+strict (level 5, panel removed)	Wang22	high	A size	vendor	joint (weakest of three)	275	10	5000	40.367	27.848	0	98.851	2191	0.43831	0.038992	-0.4024	0.46351	0.2456
+strict (level 5, panel removed)	Wang22	high	B1 expression	salmon	TCGA	87	10	5000	78.161	8.046	0	97.701	683	0.13677	0.028994	0.65662	0.14617	0.5148
+strict (level 5, panel removed)	Wang22	high	B1 expression	salmon	MESOMICS	109	10	5000	40.367	14.679	0	99.083	1714	0.34293	0.038592	-0.2946	0.35313	0.4722
+strict (level 5, panel removed)	Wang22	high	B1 expression	salmon	GSE327166	79	10	5000	83.544	11.392	0	100	766	0.15337	0.05199	1.0625	0.14177	0.4908
+strict (level 5, panel removed)	Wang22	high	B1 expression	salmon	joint (weakest of three)	275	10	5000	40.367	2.7523	0	90.805	982	0.19656	0.010598	-0.2946	0.20476	0.303
+strict (level 5, panel removed)	Wang22	high	B1 expression	vendor	TCGA	87	10	5000	75.862	8.046	0	96.552	681	0.13637	0.021596	0.55265	0.15157	0.5196
+strict (level 5, panel removed)	Wang22	high	B1 expression	vendor	MESOMICS	109	10	5000	40.367	14.679	0	98.165	1693	0.33873	0.033393	-0.4024	0.36813	0.4714
+strict (level 5, panel removed)	Wang22	high	B1 expression	vendor	GSE327166	79	10	5000	79.747	11.392	0	98.734	826	0.16537	0.04799	0.90587	0.15137	0.4904
+strict (level 5, panel removed)	Wang22	high	B1 expression	vendor	joint (weakest of three)	275	10	5000	40.367	2.5316	0	88.073	964	0.19296	0.0073985	-0.4024	0.21996	0.3034
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	salmon	TCGA	87	10	5000	78.161	10.345	0	95.402	645	0.12917	0.023195	0.65662	0.13597	0.4646
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	salmon	MESOMICS	109	10	5000	40.367	12.844	0	98.165	1604	0.32094	0.033793	-0.2946	0.33193	0.445
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	salmon	GSE327166	79	10	5000	83.544	7.5949	0	97.468	567	0.11358	0.034393	1.0625	0.09978	0.498
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	salmon	joint (weakest of three)	275	10	5000	40.367	2.5316	0	85.057	868	0.17377	0.0091982	-0.2946	0.18136	0.2874
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	vendor	TCGA	87	10	5000	75.862	9.1954	0	95.402	663	0.13277	0.019396	0.55265	0.14637	0.4684
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	vendor	MESOMICS	109	10	5000	40.367	12.844	0	98.165	1588	0.31774	0.031194	-0.4024	0.35513	0.447
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	vendor	GSE327166	79	10	5000	79.747	7.5949	0	96.203	625	0.12517	0.029994	0.90587	0.11298	0.5004
+strict (level 5, panel removed)	Wang22	high	B2 expression+shift	vendor	joint (weakest of three)	275	10	5000	40.367	2.5316	0	83.933	860	0.17217	0.0071986	-0.4024	0.19556	0.2882
+strict (level 5, panel removed)	Core4_targets	high	A size	salmon	TCGA	87	4	5000	95.402	51.724	0	100	1046	0.20936	0.10178	2.066	0.16337	0.4246
+strict (level 5, panel removed)	Core4_targets	high	A size	salmon	MESOMICS	109	4	5000	85.321	52.294	0	100	1619	0.32394	0.10318	1.298	0.27475	0.4338
+strict (level 5, panel removed)	Core4_targets	high	A size	salmon	GSE327166	79	4	5000	96.203	49.367	0	100	1046	0.20936	0.12418	2.0114	0.18156	0.4268
+strict (level 5, panel removed)	Core4_targets	high	A size	salmon	joint (weakest of three)	275	4	5000	85.321	28.44	0	99.083	1041	0.20836	0.047391	1.298	0.17656	0.2468
+strict (level 5, panel removed)	Core4_targets	high	A size	vendor	TCGA	87	4	5000	95.402	50.575	0	100	1057	0.21156	0.09958	2.0426	0.16537	0.435
+strict (level 5, panel removed)	Core4_targets	high	A size	vendor	MESOMICS	109	4	5000	83.486	52.294	0	100	1677	0.33553	0.10198	1.2749	0.27714	0.439
+strict (level 5, panel removed)	Core4_targets	high	A size	vendor	GSE327166	79	4	5000	96.203	50	0	100	1053	0.21076	0.12657	1.982	0.18736	0.4364
+strict (level 5, panel removed)	Core4_targets	high	A size	vendor	joint (weakest of three)	275	4	5000	83.486	27.523	0	99.083	1129	0.22595	0.04799	1.2749	0.18056	0.2616
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	salmon	TCGA	87	4	5000	95.402	8.046	0	98.851	423	0.084783	0.034993	2.066	0.053789	0.5472
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	salmon	MESOMICS	109	4	5000	85.321	13.761	0	99.083	875	0.17516	0.04899	1.298	0.12917	0.4966
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	salmon	GSE327166	79	4	5000	96.203	10.127	0	100	462	0.092581	0.05219	2.0114	0.070386	0.5104
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	salmon	joint (weakest of three)	275	4	5000	85.321	2.5316	0	92.661	411	0.082384	0.011198	1.298	0.060388	0.3266
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	vendor	TCGA	87	4	5000	95.402	8.046	0	98.851	444	0.088982	0.033593	2.0426	0.058588	0.5406
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	vendor	MESOMICS	109	4	5000	83.486	14.679	0	99.083	977	0.19556	0.04759	1.2749	0.13317	0.491
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	vendor	GSE327166	79	4	5000	96.203	11.392	0	100	491	0.09838	0.054189	1.982	0.075185	0.503
+strict (level 5, panel removed)	Core4_targets	high	B1 expression	vendor	joint (weakest of three)	275	4	5000	83.486	2.7523	0	93.578	475	0.095181	0.0065987	1.2749	0.064187	0.3174
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	salmon	TCGA	87	4	5000	95.402	50.575	0	100	1087	0.21756	0.10358	2.066	0.13357	0.3874
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	salmon	MESOMICS	109	4	5000	85.321	41.284	0	100	1437	0.28754	0.093581	1.298	0.22376	0.3846
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	salmon	GSE327166	79	4	5000	96.203	18.987	0	100	464	0.092981	0.05239	2.0114	0.065587	0.4102
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	salmon	joint (weakest of three)	275	4	5000	85.321	12.658	0	97.701	654	0.13097	0.030394	1.298	0.09878	0.178
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	vendor	TCGA	87	4	5000	95.402	57.471	0	100	1185	0.23715	0.10558	2.0426	0.15237	0.4076
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	vendor	MESOMICS	109	4	5000	83.486	48.624	0	100	1695	0.33913	0.092182	1.2749	0.25795	0.406
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	vendor	GSE327166	79	4	5000	96.203	22.785	0	100	582	0.11658	0.068586	1.982	0.084583	0.4286
+strict (level 5, panel removed)	Core4_targets	high	B2 expression+shift	vendor	joint (weakest of three)	275	4	5000	83.486	16.456	0	98.734	831	0.16637	0.031194	1.2749	0.11658	0.2
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	salmon	TCGA	87	9	5000	4.5977	51.724	0	100	1001	0.20036	0.11158	-1.6162	0.19296	0.3954
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	salmon	MESOMICS	109	9	5000	1.8349	52.294	0	100	802	0.16057	0.10298	-2.1659	0.12877	0.4164
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	salmon	GSE327166	79	9	5000	2.5316	51.899	0	100	948	0.18976	0.13157	-1.7022	0.19516	0.4194
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	salmon	joint (weakest of three)	275	9	5000	4.5977	74.684	0	100	608	0.12178	0.05079	-1.6162	0.12058	0.2332
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	vendor	TCGA	87	9	5000	5.7471	51.724	0	100	1125	0.22515	0.11618	-1.4197	0.23315	0.4134
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	vendor	MESOMICS	109	9	5000	1.8349	51.376	0	100	831	0.16637	0.10938	-1.941	0.16357	0.4252
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	vendor	GSE327166	79	9	5000	7.5949	50.633	0	100	1314	0.26295	0.14157	-1.5071	0.23495	0.4324
+strict (level 5, panel removed)	TIS18_unweighted	low	A size	vendor	joint (weakest of three)	275	9	5000	7.5949	73.418	0	100	766	0.15337	0.054789	-1.4197	0.14857	0.2422
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	salmon	TCGA	87	9	5000	4.5977	18.391	0	98.851	1820	0.36413	0.22056	-1.6162	0.34993	0.455
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	salmon	MESOMICS	109	9	5000	1.8349	22.936	0	100	1317	0.26355	0.17876	-2.1659	0.23215	0.4442
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	salmon	GSE327166	79	9	5000	2.5316	18.987	0	100	1579	0.31594	0.24235	-1.7022	0.33653	0.4514
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	salmon	joint (weakest of three)	275	9	5000	4.5977	44.828	0	100	1126	0.22535	0.11318	-1.6162	0.22835	0.269
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	vendor	TCGA	87	9	5000	5.7471	14.943	0	97.701	1997	0.39952	0.23175	-1.4197	0.41072	0.4644
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	vendor	MESOMICS	109	9	5000	1.8349	21.101	0	99.083	1387	0.27754	0.18996	-1.941	0.28194	0.4438
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	vendor	GSE327166	79	9	5000	7.5949	16.456	0	100	2114	0.42292	0.25595	-1.5071	0.39172	0.4604
+strict (level 5, panel removed)	TIS18_unweighted	low	B1 expression	vendor	joint (weakest of three)	275	9	5000	7.5949	41.379	0	100	1371	0.27435	0.11938	-1.4197	0.26755	0.273
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	salmon	TCGA	87	9	5000	4.5977	19.54	0	98.851	1731	0.34633	0.19616	-1.6162	0.33893	0.4414
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	salmon	MESOMICS	109	9	5000	1.8349	26.606	0	100	1213	0.24275	0.15557	-2.1659	0.20956	0.425
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	salmon	GSE327166	79	9	5000	2.5316	31.646	0	100	1349	0.26995	0.19896	-1.7022	0.28494	0.4454
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	salmon	joint (weakest of three)	275	9	5000	4.5977	53.188	0	100	918	0.18376	0.085583	-1.6162	0.18476	0.235
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	vendor	TCGA	87	9	5000	5.7471	16.092	0	98.851	1960	0.39212	0.22056	-1.4197	0.40572	0.4584
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	vendor	MESOMICS	109	9	5000	1.8349	22.018	0	99.083	1332	0.26655	0.18296	-1.941	0.26835	0.4386
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	vendor	GSE327166	79	9	5000	7.5949	25.316	0	100	1826	0.36533	0.23035	-1.5071	0.34273	0.4612
+strict (level 5, panel removed)	TIS18_unweighted	low	B2 expression+shift	vendor	joint (weakest of three)	275	9	5000	7.5949	48.624	0	100	1214	0.24295	0.10458	-1.4197	0.23995	0.2544

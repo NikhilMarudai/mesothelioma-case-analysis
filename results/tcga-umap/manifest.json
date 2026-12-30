@@ -1,0 +1,31 @@
+{
+  "python": "3.13.14 (main, Jun 11 2026, 03:58:32) [Clang 22.1.3 ]",
+  "sklearn": "1.10.0",
+  "umap": "0.6.0",
+  "network_during_analysis": false,
+  "input_sha256": {
+    "analysis/tcga_umap.py": "2dbd9e6625af4c96b5bb336f3171ddf1d9e41d87de480ca6cf7597706e80435e",
+    "references/tcga-umap/reference_log2tpm1.tsv.gz": "37649fe8092cdd0a57026c005772b05fedc27741e333bfe27df3f3e9c782e080",
+    "references/tcga-umap/sample_selection.tsv": "87015318f76c0c5028309988ad96a6c8f5616efa050d5782f647b11a378351ae",
+    "references/tcga-umap/fetch_manifest.json": "b3b60c9fe87d574b405d5ffb1b3a07a9761f33549c801fd5250ee872a851d60d",
+    "results/hippo/provenance.json": "74d7abb12136b83cfa3c6969273ea161e32df3ce8b9813613917edbba5c55da1",
+    "inputs/RNA_CASE.geneTPM_nodup.csv": "d79d9f534e22ed9ccbcbb734e243baba52dc38307a652b956767469fb67baa20"
+  },
+  "output_sha256": {
+    "results/tcga-umap/summary.json": "ae5ed07554f0707a4a742f751e95dcc95c7548a15fc6b2b05f06a908094abe8f",
+    "results/tcga-umap/cluster_composition.tsv": "5394003c0e6fe1fae27796bb10ee68001f5e266fa1c03a8102b4b9c3ac1b9041",
+    "results/tcga-umap/tcga_umap_labeled.svg": "10bfc54e5843e62b960237a231a7b66580e15fa773fa63630603b21575e6ef76",
+    "results/tcga-umap/tcga_umap_labeled.png": "0a3ed8572c5db251afe3b9c2f10817cb2d62014cf16ea8ca8419045bc66c2aa6",
+    "results/tcga-umap/reference_PCA.tsv.gz": "a98a5cbfe82ebf558a172c5738a1ba3a91088e59ddc7a5ca019029ff0ca52e60",
+    "results/tcga-umap/projection_sensitivity.tsv": "3e0d195e76f1b4b25f50744aa214e1dd01036341b9dd865266808cf41cfac36a",
+    "results/tcga-umap/cluster_label_agreement.png": "f7e72218b0c1ef762b8f358d5db53932c5352d64b29b584e81ad5e149036b575",
+    "results/tcga-umap/reference_points.tsv": "93234d14b99794b36dd23d74adc8dea33ad6f935e6129b7a685c165188ae95fb",
+    "results/tcga-umap/project_neighbor_agreement.tsv": "6772621147f40bf5af03c51c120558e128f67eeddc8919ea112703da159b70b3",
+    "results/tcga-umap/patient_neighbors.png": "7a551eaaf210b5047602f7e647d72e6a731588e1206e4f9337f0a40cd5e4f5ee",
+    "results/tcga-umap/all_reference_embeddings.tsv.gz": "bb6aaf4b3042024cce06c20a51799fc76e5ca7e68ae3d602e982398496ffcf85",
+    "results/tcga-umap/gene_selection.tsv": "0287a1efe291f0416d17859e5ff1208f9c917d274eb2ca94fd1e86880dd448d0",
+    "results/tcga-umap/patient_neighbors.tsv": "4377e082d0b5047be8b1acdd0610291c4ee3cdec5dafcd344517b4a22acd1d0c",
+    "results/tcga-umap/patient_projection.tsv": "c4c98f82deaa66df3f81865835ca973744e91476d8d545b1292daa78406df831"
+  },
+  "render_note": "Final cluster plot re-rendered from unchanged saved coordinates after review; no numerical analysis change."
+}

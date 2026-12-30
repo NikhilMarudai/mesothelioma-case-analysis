@@ -1,0 +1,141 @@
+group	n	perturbation	contrast	median	max	patient_lower_of_two_tables	n_at_or_above_patient
+TCGA lung, unseen, ordinary	619	none	MESO vs NSCLC	-1.02102	-0.457015	0.517959	0
+TCGA lung, unseen, ordinary	619	none	MESO vs hard NSCLC	-1.15699	-0.503855	0.437337	0
+TCGA lung, unseen, ordinary	619	none	NSCLC contrast, mesothelioma genes only	-0.997589	-0.489717	-0.0871839	0
+TCGA lung, unseen, ordinary	619	none	NSCLC contrast, lung genes only	-1.04474	-0.244437	0.913867	0
+TCGA lung, unseen, ordinary	619	10% cerebellum	MESO vs NSCLC	-0.77748	-0.269639	0.517959	0
+TCGA lung, unseen, ordinary	619	10% cerebellum	MESO vs hard NSCLC	-0.910802	-0.298774	0.437337	0
+TCGA lung, unseen, ordinary	619	10% cerebellum	NSCLC contrast, mesothelioma genes only	-0.669519	-0.310636	-0.0871839	0
+TCGA lung, unseen, ordinary	619	10% cerebellum	NSCLC contrast, lung genes only	-0.893671	-0.0767442	0.913867	0
+TCGA lung, unseen, ordinary	619	30% cerebellum	MESO vs NSCLC	-0.556989	-0.102007	0.517959	0
+TCGA lung, unseen, ordinary	619	30% cerebellum	MESO vs hard NSCLC	-0.687613	-0.141367	0.437337	0
+TCGA lung, unseen, ordinary	619	30% cerebellum	NSCLC contrast, mesothelioma genes only	-0.436646	-0.178833	-0.0871839	0
+TCGA lung, unseen, ordinary	619	30% cerebellum	NSCLC contrast, lung genes only	-0.687352	0.0677998	0.913867	0
+TCGA lung, unseen, ordinary	619	50% cerebellum	MESO vs NSCLC	-0.386181	0.0117233	0.517959	0
+TCGA lung, unseen, ordinary	619	50% cerebellum	MESO vs hard NSCLC	-0.510679	-0.0264456	0.437337	0
+TCGA lung, unseen, ordinary	619	50% cerebellum	NSCLC contrast, mesothelioma genes only	-0.299752	-0.0912999	-0.0871839	0
+TCGA lung, unseen, ordinary	619	50% cerebellum	NSCLC contrast, lung genes only	-0.489175	0.184005	0.913867	0
+TCGA lung, unseen, ordinary	619	floor, median 1 TPM	MESO vs NSCLC	-1.02361	-0.425829	0.517959	0
+TCGA lung, unseen, ordinary	619	floor, median 1 TPM	MESO vs hard NSCLC	-1.14798	-0.451741	0.437337	0
+TCGA lung, unseen, ordinary	619	floor, median 1 TPM	NSCLC contrast, mesothelioma genes only	-1.05829	-0.533722	-0.0871839	0
+TCGA lung, unseen, ordinary	619	floor, median 1 TPM	NSCLC contrast, lung genes only	-0.998608	-0.159872	0.913867	0
+TCGA lung, unseen, ordinary	619	floor, median 3 TPM	MESO vs NSCLC	-0.977457	-0.385268	0.517959	0
+TCGA lung, unseen, ordinary	619	floor, median 3 TPM	MESO vs hard NSCLC	-1.09732	-0.38651	0.437337	0
+TCGA lung, unseen, ordinary	619	floor, median 3 TPM	NSCLC contrast, mesothelioma genes only	-1.04607	-0.509606	-0.0871839	0
+TCGA lung, unseen, ordinary	619	floor, median 3 TPM	NSCLC contrast, lung genes only	-0.929444	-0.084662	0.913867	0
+TCGA lung, unseen, ordinary	619	30% cerebellum + floor 3 TPM	MESO vs NSCLC	-0.549986	-0.136153	0.517959	0
+TCGA lung, unseen, ordinary	619	30% cerebellum + floor 3 TPM	MESO vs hard NSCLC	-0.669266	-0.130201	0.437337	0
+TCGA lung, unseen, ordinary	619	30% cerebellum + floor 3 TPM	NSCLC contrast, mesothelioma genes only	-0.517187	-0.172603	-0.0871839	0
+TCGA lung, unseen, ordinary	619	30% cerebellum + floor 3 TPM	NSCLC contrast, lung genes only	-0.605121	0.157206	0.913867	0
+TCGA lung, unseen, hard	174	none	MESO vs NSCLC	-0.820603	0.408952	0.517959	0
+TCGA lung, unseen, hard	174	none	MESO vs hard NSCLC	-1.013	0.273343	0.437337	0
+TCGA lung, unseen, hard	174	none	NSCLC contrast, mesothelioma genes only	-0.878817	0.894428	-0.0871839	1
+TCGA lung, unseen, hard	174	none	NSCLC contrast, lung genes only	-0.815053	0.525772	0.913867	0
+TCGA lung, unseen, hard	174	10% cerebellum	MESO vs NSCLC	-0.592549	0.498366	0.517959	0
+TCGA lung, unseen, hard	174	10% cerebellum	MESO vs hard NSCLC	-0.766348	0.37136	0.437337	0
+TCGA lung, unseen, hard	174	10% cerebellum	NSCLC contrast, mesothelioma genes only	-0.572753	0.903356	-0.0871839	2
+TCGA lung, unseen, hard	174	10% cerebellum	NSCLC contrast, lung genes only	-0.6484	0.662779	0.913867	0
+TCGA lung, unseen, hard	174	30% cerebellum	MESO vs NSCLC	-0.389843	0.538412	0.517959	1
+TCGA lung, unseen, hard	174	30% cerebellum	MESO vs hard NSCLC	-0.554965	0.42387	0.437337	0
+TCGA lung, unseen, hard	174	30% cerebellum	NSCLC contrast, mesothelioma genes only	-0.365252	0.839878	-0.0871839	2
+TCGA lung, unseen, hard	174	30% cerebellum	NSCLC contrast, lung genes only	-0.45273	0.726237	0.913867	0
+TCGA lung, unseen, hard	174	50% cerebellum	MESO vs NSCLC	-0.238914	0.5446	0.517959	1
+TCGA lung, unseen, hard	174	50% cerebellum	MESO vs hard NSCLC	-0.386803	0.442512	0.437337	1
+TCGA lung, unseen, hard	174	50% cerebellum	NSCLC contrast, mesothelioma genes only	-0.247646	0.738137	-0.0871839	6
+TCGA lung, unseen, hard	174	50% cerebellum	NSCLC contrast, lung genes only	-0.26995	0.757675	0.913867	0
+TCGA lung, unseen, hard	174	floor, median 1 TPM	MESO vs NSCLC	-0.823704	0.402304	0.517959	0
+TCGA lung, unseen, hard	174	floor, median 1 TPM	MESO vs hard NSCLC	-1.00035	0.245228	0.437337	0
+TCGA lung, unseen, hard	174	floor, median 1 TPM	NSCLC contrast, mesothelioma genes only	-0.958253	0.869605	-0.0871839	1
+TCGA lung, unseen, hard	174	floor, median 1 TPM	NSCLC contrast, lung genes only	-0.738849	0.586557	0.913867	0
+TCGA lung, unseen, hard	174	floor, median 3 TPM	MESO vs NSCLC	-0.787297	0.377696	0.517959	0
+TCGA lung, unseen, hard	174	floor, median 3 TPM	MESO vs hard NSCLC	-0.951762	0.214278	0.437337	0
+TCGA lung, unseen, hard	174	floor, median 3 TPM	NSCLC contrast, mesothelioma genes only	-0.974885	0.808759	-0.0871839	1
+TCGA lung, unseen, hard	174	floor, median 3 TPM	NSCLC contrast, lung genes only	-0.67471	0.550604	0.913867	0
+TCGA lung, unseen, hard	174	30% cerebellum + floor 3 TPM	MESO vs NSCLC	-0.385003	0.461165	0.517959	0
+TCGA lung, unseen, hard	174	30% cerebellum + floor 3 TPM	MESO vs hard NSCLC	-0.530998	0.327334	0.437337	0
+TCGA lung, unseen, hard	174	30% cerebellum + floor 3 TPM	NSCLC contrast, mesothelioma genes only	-0.458771	0.762528	-0.0871839	1
+TCGA lung, unseen, hard	174	30% cerebellum + floor 3 TPM	NSCLC contrast, lung genes only	-0.3543	0.665331	0.913867	0
+lung brain metastases GSE271259	34	none	MESO vs NSCLC	-0.889392	0.0129298	0.517767	0
+lung brain metastases GSE271259	34	none	MESO vs hard NSCLC	-1.11886	-0.151245	0.437146	0
+lung brain metastases GSE271259	34	none	NSCLC contrast, mesothelioma genes only	-1.04351	-0.647119	-0.0869725	0
+lung brain metastases GSE271259	34	none	NSCLC contrast, lung genes only	-0.800613	0.691899	0.913247	0
+lung brain metastases GSE271259	34	10% cerebellum	MESO vs NSCLC	-0.682883	0.21412	0.517767	0
+lung brain metastases GSE271259	34	10% cerebellum	MESO vs hard NSCLC	-0.893297	0.0932607	0.437146	0
+lung brain metastases GSE271259	34	10% cerebellum	NSCLC contrast, mesothelioma genes only	-0.741555	-0.494752	-0.0869725	0
+lung brain metastases GSE271259	34	10% cerebellum	NSCLC contrast, lung genes only	-0.663325	0.840853	0.913247	0
+lung brain metastases GSE271259	34	30% cerebellum	MESO vs NSCLC	-0.468181	0.341495	0.517767	0
+lung brain metastases GSE271259	34	30% cerebellum	MESO vs hard NSCLC	-0.681095	0.234585	0.437146	0
+lung brain metastases GSE271259	34	30% cerebellum	NSCLC contrast, mesothelioma genes only	-0.520739	-0.298825	-0.0869725	0
+lung brain metastases GSE271259	34	30% cerebellum	NSCLC contrast, lung genes only	-0.487325	0.889928	0.913247	0
+lung brain metastases GSE271259	34	50% cerebellum	MESO vs NSCLC	-0.303646	0.402764	0.517767	0
+lung brain metastases GSE271259	34	50% cerebellum	MESO vs hard NSCLC	-0.501894	0.310865	0.437146	0
+lung brain metastases GSE271259	34	50% cerebellum	NSCLC contrast, mesothelioma genes only	-0.370476	-0.17899	-0.0869725	0
+lung brain metastases GSE271259	34	50% cerebellum	NSCLC contrast, lung genes only	-0.315284	0.897532	0.913247	0
+lung brain metastases GSE271259	34	floor, median 1 TPM	MESO vs NSCLC	-0.909151	-0.00988275	0.517767	0
+lung brain metastases GSE271259	34	floor, median 1 TPM	MESO vs hard NSCLC	-1.12091	-0.178185	0.437146	0
+lung brain metastases GSE271259	34	floor, median 1 TPM	NSCLC contrast, mesothelioma genes only	-1.07914	-0.655453	-0.0869725	0
+lung brain metastases GSE271259	34	floor, median 1 TPM	NSCLC contrast, lung genes only	-0.754896	0.736701	0.913247	0
+lung brain metastases GSE271259	34	floor, median 3 TPM	MESO vs NSCLC	-0.892791	-0.0281833	0.517767	0
+lung brain metastases GSE271259	34	floor, median 3 TPM	MESO vs hard NSCLC	-1.1001	-0.211815	0.437146	0
+lung brain metastases GSE271259	34	floor, median 3 TPM	NSCLC contrast, mesothelioma genes only	-1.09141	-0.664732	-0.0869725	0
+lung brain metastases GSE271259	34	floor, median 3 TPM	NSCLC contrast, lung genes only	-0.687777	0.683139	0.913247	0
+lung brain metastases GSE271259	34	30% cerebellum + floor 3 TPM	MESO vs NSCLC	-0.501344	0.297546	0.517767	0
+lung brain metastases GSE271259	34	30% cerebellum + floor 3 TPM	MESO vs hard NSCLC	-0.684279	0.167223	0.437146	0
+lung brain metastases GSE271259	34	30% cerebellum + floor 3 TPM	NSCLC contrast, mesothelioma genes only	-0.58402	-0.348899	-0.0869725	0
+lung brain metastases GSE271259	34	30% cerebellum + floor 3 TPM	NSCLC contrast, lung genes only	-0.404258	0.827023	0.913247	0
+sarcomatoid lung GSE110205	13	none	MESO vs NSCLC	-0.543584	-0.0408447	0.548676	0
+sarcomatoid lung GSE110205	13	none	MESO vs hard NSCLC	-0.641912	-0.214722	0.465136	0
+sarcomatoid lung GSE110205	13	none	NSCLC contrast, mesothelioma genes only	-0.690993	-0.345434	-0.0440453	0
+sarcomatoid lung GSE110205	13	none	NSCLC contrast, lung genes only	-0.32788	0.539769	0.923734	0
+sarcomatoid lung GSE110205	13	10% cerebellum	MESO vs NSCLC	-0.231403	0.193194	0.548676	0
+sarcomatoid lung GSE110205	13	10% cerebellum	MESO vs hard NSCLC	-0.333502	0.0192531	0.465136	0
+sarcomatoid lung GSE110205	13	10% cerebellum	NSCLC contrast, mesothelioma genes only	-0.341089	-0.0952214	-0.0440453	0
+sarcomatoid lung GSE110205	13	10% cerebellum	NSCLC contrast, lung genes only	-0.0790562	0.688911	0.923734	0
+sarcomatoid lung GSE110205	13	30% cerebellum	MESO vs NSCLC	-0.0333398	0.321555	0.548676	0
+sarcomatoid lung GSE110205	13	30% cerebellum	MESO vs hard NSCLC	-0.125082	0.161537	0.465136	0
+sarcomatoid lung GSE110205	13	30% cerebellum	NSCLC contrast, mesothelioma genes only	-0.167576	0.0337586	-0.0440453	1
+sarcomatoid lung GSE110205	13	30% cerebellum	NSCLC contrast, lung genes only	0.118318	0.736711	0.923734	0
+sarcomatoid lung GSE110205	13	50% cerebellum	MESO vs NSCLC	0.0912795	0.386707	0.548676	0
+sarcomatoid lung GSE110205	13	50% cerebellum	MESO vs hard NSCLC	0.0159376	0.243665	0.465136	0
+sarcomatoid lung GSE110205	13	50% cerebellum	NSCLC contrast, mesothelioma genes only	-0.0888764	0.091589	-0.0440453	1
+sarcomatoid lung GSE110205	13	50% cerebellum	NSCLC contrast, lung genes only	0.267287	0.761197	0.923734	0
+sarcomatoid lung GSE110205	13	floor, median 1 TPM	MESO vs NSCLC	-0.487674	-0.0295482	0.548676	0
+sarcomatoid lung GSE110205	13	floor, median 1 TPM	MESO vs hard NSCLC	-0.538134	-0.199293	0.465136	0
+sarcomatoid lung GSE110205	13	floor, median 1 TPM	NSCLC contrast, mesothelioma genes only	-0.731569	-0.414382	-0.0440453	0
+sarcomatoid lung GSE110205	13	floor, median 1 TPM	NSCLC contrast, lung genes only	-0.320863	0.443347	0.923734	0
+sarcomatoid lung GSE110205	13	floor, median 3 TPM	MESO vs NSCLC	-0.427098	-0.0360532	0.548676	0
+sarcomatoid lung GSE110205	13	floor, median 3 TPM	MESO vs hard NSCLC	-0.545474	-0.138951	0.465136	0
+sarcomatoid lung GSE110205	13	floor, median 3 TPM	NSCLC contrast, mesothelioma genes only	-0.733457	-0.464801	-0.0440453	0
+sarcomatoid lung GSE110205	13	floor, median 3 TPM	NSCLC contrast, lung genes only	-0.239074	0.476927	0.923734	0
+sarcomatoid lung GSE110205	13	30% cerebellum + floor 3 TPM	MESO vs NSCLC	-0.0141384	0.290143	0.548676	0
+sarcomatoid lung GSE110205	13	30% cerebellum + floor 3 TPM	MESO vs hard NSCLC	-0.106294	0.211301	0.465136	0
+sarcomatoid lung GSE110205	13	30% cerebellum + floor 3 TPM	NSCLC contrast, mesothelioma genes only	-0.263978	-0.0909772	-0.0440453	0
+sarcomatoid lung GSE110205	13	30% cerebellum + floor 3 TPM	NSCLC contrast, lung genes only	0.152652	0.729373	0.923734	0
+external sarcomatoid mesothelioma	29	none	MESO vs NSCLC	0.55677	0.999594	0.517959	16
+external sarcomatoid mesothelioma	29	none	MESO vs hard NSCLC	0.462325	0.930886	0.437337	15
+external sarcomatoid mesothelioma	29	none	NSCLC contrast, mesothelioma genes only	0.0985181	0.786513	-0.0871839	19
+external sarcomatoid mesothelioma	29	none	NSCLC contrast, lung genes only	0.984711	1.12123	0.913867	21
+external sarcomatoid mesothelioma	29	10% cerebellum	MESO vs NSCLC	0.65593	1.01985	0.517959	23
+external sarcomatoid mesothelioma	29	10% cerebellum	MESO vs hard NSCLC	0.571823	0.973959	0.437337	21
+external sarcomatoid mesothelioma	29	10% cerebellum	NSCLC contrast, mesothelioma genes only	0.271201	0.796086	-0.0871839	22
+external sarcomatoid mesothelioma	29	10% cerebellum	NSCLC contrast, lung genes only	1.04968	1.15847	0.913867	24
+external sarcomatoid mesothelioma	29	30% cerebellum	MESO vs NSCLC	0.681345	0.982167	0.517959	25
+external sarcomatoid mesothelioma	29	30% cerebellum	MESO vs hard NSCLC	0.608447	0.946656	0.437337	22
+external sarcomatoid mesothelioma	29	30% cerebellum	NSCLC contrast, mesothelioma genes only	0.288763	0.772081	-0.0871839	27
+external sarcomatoid mesothelioma	29	30% cerebellum	NSCLC contrast, lung genes only	1.02676	1.12556	0.913867	24
+external sarcomatoid mesothelioma	29	50% cerebellum	MESO vs NSCLC	0.676779	0.92637	0.517959	26
+external sarcomatoid mesothelioma	29	50% cerebellum	MESO vs hard NSCLC	0.602605	0.893683	0.437337	25
+external sarcomatoid mesothelioma	29	50% cerebellum	NSCLC contrast, mesothelioma genes only	0.28233	0.714966	-0.0871839	28
+external sarcomatoid mesothelioma	29	50% cerebellum	NSCLC contrast, lung genes only	0.997241	1.07446	0.913867	24
+external sarcomatoid mesothelioma	29	floor, median 1 TPM	MESO vs NSCLC	0.536013	0.936817	0.517959	15
+external sarcomatoid mesothelioma	29	floor, median 1 TPM	MESO vs hard NSCLC	0.402049	0.877104	0.437337	12
+external sarcomatoid mesothelioma	29	floor, median 1 TPM	NSCLC contrast, mesothelioma genes only	-0.00723219	0.73954	-0.0871839	18
+external sarcomatoid mesothelioma	29	floor, median 1 TPM	NSCLC contrast, lung genes only	0.912752	1.16338	0.913867	14
+external sarcomatoid mesothelioma	29	floor, median 3 TPM	MESO vs NSCLC	0.474952	0.82367	0.517959	11
+external sarcomatoid mesothelioma	29	floor, median 3 TPM	MESO vs hard NSCLC	0.336616	0.77418	0.437337	10
+external sarcomatoid mesothelioma	29	floor, median 3 TPM	NSCLC contrast, mesothelioma genes only	-0.0724782	0.6485	-0.0871839	15
+external sarcomatoid mesothelioma	29	floor, median 3 TPM	NSCLC contrast, lung genes only	0.822343	1.11599	0.913867	9
+external sarcomatoid mesothelioma	29	30% cerebellum + floor 3 TPM	MESO vs NSCLC	0.584122	0.814991	0.517959	17
+external sarcomatoid mesothelioma	29	30% cerebellum + floor 3 TPM	MESO vs hard NSCLC	0.507546	0.794485	0.437337	17
+external sarcomatoid mesothelioma	29	30% cerebellum + floor 3 TPM	NSCLC contrast, mesothelioma genes only	0.153738	0.650695	-0.0871839	25
+external sarcomatoid mesothelioma	29	30% cerebellum + floor 3 TPM	NSCLC contrast, lung genes only	0.861359	1.09998	0.913867	8

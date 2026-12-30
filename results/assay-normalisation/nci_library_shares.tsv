@@ -1,0 +1,6 @@
+cohort	n	panel_of_coding_q05	panel_of_coding_median	panel_of_coding_q95	histone_of_coding_q05	histone_of_coding_median	histone_of_coding_q95	mito_coding_of_coding_and_mito_q05	mito_coding_of_coding_and_mito_median	mito_coding_of_coding_and_mito_q95	noncoding_of_coding_and_noncoding_q05	noncoding_of_coding_and_noncoding_median	noncoding_of_coding_and_noncoding_q95
+NCI mesothelioma	100	0.052333	0.063935	0.073739	0.0039887	0.0053414	0.0068396	0.0002332	0.0010374	0.0041039	0.12189	0.21059	0.38643
+TCGA frozen, polyA	89	0.046355	0.054922	0.066433	0.005489	0.011021	0.060107	0.0051442	0.068229	0.32346	0.0070962	0.015305	0.74962
+TCGA FFPE, ribo-depleted	54	0.057816	0.066873	0.076117	0.0094579	0.013353	0.024354	0.050348	0.13787	0.705	0.11236	0.29233	0.41804
+Exceptional Responders, FFPE capture	76	0.052985	0.067618	0.081124	0.010807	0.017986	0.039303	0.00022997	0.0012359	0.0071562	0.1358	0.25918	0.43553
+CMI, FFPE	107	0.056451	0.068666	0.078493	0.0096267	0.014771	0.023183	1.9569e-05	0.00020855	0.002784	0.15431	0.27203	0.47329

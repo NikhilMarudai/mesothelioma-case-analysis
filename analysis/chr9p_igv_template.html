@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chromosome 9p in the tumour DNA</title>
+<style>
+:root{color-scheme:light;--ink:#1b1f24;--mute:#5b6470;--line:#c8cdd4;--soft:#eef0f3;--gut:#f4f5f7;--a:#2a6fbd;--b:#e07b2e;--read:#b9bec6;--del:#fbeee0;--bar:#9aa3af}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 -apple-system,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:28px 22px 60px}
+h1{font-size:25px;margin:0 0 4px}h2{font-size:18px;margin:38px 0 6px}
+p{margin:6px 0 10px;max-width:860px}.sub{color:var(--mute)}
+ul{margin:6px 0 10px;padding-left:20px;max-width:880px}li{margin:4px 0}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:12px}
+.card{border:1px solid var(--line);border-radius:6px;padding:12px 14px;background:#fff}
+.card h3{margin:0 0 2px;font-size:15px}.card p{font-size:13.5px;margin:4px 0;color:var(--ink)}
+.num{font-weight:600}
+.igvrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px;align-items:start}
+.igv{border:1px solid #8f96a0;background:#fff}
+.igv .bar{background:var(--gut);border-bottom:1px solid var(--line);padding:5px 8px;font:12px/1.3 Menlo,Consolas,monospace;display:flex;justify-content:space-between;gap:8px}
+.igv .ttl{padding:8px 10px 0;font-weight:600;font-size:14px}
+.igv .cap{padding:6px 10px 10px;font-size:13px;border-top:1px solid var(--soft)}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;fill:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin:8px 0}
+.sw{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:5px;border-radius:2px}
+.wide{border:1px solid #8f96a0;margin-top:12px;overflow-x:auto}.wide svg{min-width:900px}
+.note{font-size:13.5px;color:var(--mute);max-width:880px}
+table{border-collapse:collapse;font-size:13.5px;margin:8px 0}td,th{border-bottom:1px solid var(--soft);padding:4px 12px 4px 0;text-align:left}th{color:var(--mute);font-weight:500}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+#tip{position:fixed;pointer-events:none;background:#1b1f24;color:#fff;font-size:12px;padding:4px 7px;border-radius:4px;display:none;z-index:9}
+@media(max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:820px){.cards,.igvrow{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>Chromosome 9p in the tumour DNA</h1>
+<p class="sub">Reads from the tumour exome (tumour tissue only, no matched normal sample), drawn the way a genome browser such as IGV draws them. Coordinates are GRCh38.</p>
+<div id="summary"></div>
+
+<h2>1. How to read the pictures</h2>
+<p>Everyone carries two copies of chromosome 9, one from each parent, shown here in <span class="sw" style="background:var(--a)"></span>blue and <span class="sw" style="background:var(--b)"></span>orange. The sequenced tissue is a mixture of about four tumour cells for every normal cell (about 80% tumour, estimated from these same reads). Two things are counted at each spot: how many reads pile up, and how they split between the blue and the orange version. Counting the copies in the mixture gives what each situation should look like.</p>
+<div class="cards" id="key"></div>
+
+<h2>2. The reads themselves, at three exons</h2>
+<p>Each window is 600 bases wide and drawn to the same scale. Every grey bar is one sequencing read. The marked column is a position where this person's two parental copies differ by one letter, so each read crossing it shows which copy it came from. The top strip is the read count at each base.</p>
+<div class="legend"><span><span class="sw" style="background:var(--read)"></span>one read</span><span><span class="sw" style="background:var(--a)"></span>read carries the more common letter</span><span><span class="sw" style="background:var(--b)"></span>read carries the other letter</span><span><span class="sw" style="background:#27408b"></span>exon captured by the assay</span></div>
+<div class="igvrow" id="reads"></div>
+<p class="note" id="readnote"></p>
+
+<h2>3. The whole stretch, 14 to 40 Mb</h2>
+<p>The same two measurements for every captured exon and every position where the two parental copies differ. The numbered flags mark the three windows above.</p>
+<div class="legend"><span><span class="sw" style="background:var(--bar)"></span>one captured exon</span><span><span class="sw" style="background:#1b1f24;height:3px;vertical-align:3px"></span>running median of 21 exons</span><span><span class="sw" style="background:var(--a)"></span>more common version</span><span><span class="sw" style="background:var(--b)"></span>other version</span><span><span class="sw" style="background:var(--del);border:1px solid #e5cfb4"></span>deletion as called by Caris (21.4–29.5 Mb)</span></div>
+<div class="wide" id="region"></div>
+<div id="regtable"></div>
+
+<h2>4. MTAP and CDKN2A themselves</h2>
+<p>These two genes belong to the set of about 720 genes the assay sequences far more deeply, so they are compared with other deep-sequenced genes, not with ordinary exons. Both windows use the same vertical scale.</p>
+<div class="igvrow" id="panel" style="grid-template-columns:repeat(2,1fr)"></div>
+<div id="paneltext"></div>
+
+<h2>5. How this was made, and its limits</h2>
+<ul>
+<li><b>Reads:</b> tumour DNA alignment from the Caris hybrid exome; mapping quality 20 or higher; secondary, supplementary and unmapped reads dropped; both reads of a pair counted.</li>
+<li><b>Depth scale in section 3:</b> mean depth of each captured exon divided by the median exon in 14.5–21.0 Mb, where the allele split shows both parental copies present. Interferon-cluster exons are left out (near-identical gene copies make reads map ambiguously).</li>
+<li><b>Window choice in section 2:</b> in each region, the exon containing a called heterozygous position whose depth and allele split were closest to that region's median. The deleted segment had few candidates; the window's depth relative to its region is given under the picture.</li>
+<li><b>No matched normal.</b> Exons differ in how well they are captured, so a single exon's depth is noisy (the grey bars in section 3 show how much). Regions are read from many exons together and from the allele split, which does not depend on capture efficiency.</li>
+<li><b>Tumour share (about 80%)</b> is an estimate from these reads, not a pathology measurement. The expected levels in section 1 move with it.</li>
+<li><b>Code and tables:</b> <code>analysis/chr9p_reads_extract.py</code>, <code>analysis/plot_chr9p_igv.py</code>, <code>results/cdkn2a-check/</code>; written up in <code>notes/copy-number-loh-2026-12-28.md</code>.</li>
+</ul>
+</main><div id="tip"></div>
+<script>
+const D=/*DATA*/;
+const A='#2a6fbd',B='#e07b2e',READ='#b9bec6',INK='#1b1f24',MUTE='#5b6470',LINE='#c8cdd4',EXON='#27408b';
+const NS='http://www.w3.org/2000/svg';
+function el(n,a,t){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e}
+function svg(w,h){return el('svg',{viewBox:`0 0 ${w} ${h}`,role:'img'})}
+const pct=x=>Math.round(x*100)+'%';
+const fmt=n=>n.toLocaleString('en-US');
+const tip=document.getElementById('tip');
+document.addEventListener('mousemove',e=>{const t=e.target.closest&&e.target.closest('[data-tip]');if(t){tip.textContent=t.dataset.tip;tip.style.display='block';tip.style.left=Math.min(e.clientX+12,innerWidth-260)+'px';tip.style.top=(e.clientY+14)+'px'}else tip.style.display='none'});
+
+/* ---------- section 1: key ---------- */
+(function(){
+ const S=[['Both copies kept in the tumour',[2,2,2,2],'Blue and orange are present in every cell.'],
+          ['One copy lost in the tumour',[1,1,1,1],'Tumour cells keep only blue. Orange comes from normal cells alone.'],
+          ['One lost, the other doubled',[3,3,3,3],'Tumour cells carry two blue copies and no orange. Depth is unchanged; only the split moves.'],
+          ['Both copies lost in the tumour',[0,0,0,0],'Only the normal cells contribute any DNA here.']];
+ const host=document.getElementById('key');
+ S.forEach(([name,t,txt])=>{
+  const nb=t.reduce((a,x)=>a+(x==3?2:x>=1?1:0),0)+1, no=t.filter(x=>x==2).length+1, tot=nb+no;
+  const c=document.createElement('div');c.className='card';
+  const s=svg(280,150);
+  // cells
+  for(let i=0;i<5;i++){const x=6+i*54,norm=i==4;
+   s.appendChild(el('rect',{x,y:8,width:44,height:50,rx:10,fill:norm?'#fff':'#f1f2f4',stroke:norm?'#8f96a0':'#b4bac3','stroke-dasharray':norm?'3 2':'none'}));
+   const k=norm?2:t[i];
+   if(k>=1)s.appendChild(el('rect',{x:x+13,y:16,width:7,height:34,rx:3,fill:A}));
+   if(k>=2)s.appendChild(el('rect',{x:x+25,y:16,width:7,height:34,rx:3,fill:k==3?A:B}));
+   s.appendChild(el('text',{x:x+22,y:72,'text-anchor':'middle','font-size':10.5,style:'fill:'+MUTE},norm?'normal':'tumour'));
+  }
+  // what the sequencer sees
+  s.appendChild(el('text',{x:8,y:96,'font-size':11.5,style:'fill:'+MUTE},'Reads expected (share of two-copy amount)'));
+  const W=262,w=W*tot/10;
+  s.appendChild(el('rect',{x:8,y:104,width:W,height:16,fill:'#fff',stroke:LINE}));
+  s.appendChild(el('rect',{x:8,y:104,width:w*nb/tot,height:16,fill:A}));
+  s.appendChild(el('rect',{x:8+w*nb/tot+(no?1.5:0),y:104,width:Math.max(0,w*no/tot-1.5),height:16,fill:B}));
+  s.appendChild(el('text',{x:8,y:139,'font-size':12.5,'font-weight':600},`${tot*10}% of the reads · split ${Math.round(nb/tot*100)} / ${Math.round(no/tot*100)}`));
+  c.innerHTML=`<h3>${name}</h3>`;c.appendChild(s);
+  const p=document.createElement('p');p.textContent=txt+` Copies in the mixture: ${nb} blue + ${no} orange = ${tot} of a possible 10.`;c.appendChild(p);
+  host.appendChild(c);
+ });
+})();
+
+/* ---------- section 2: read windows ---------- */
+const WIN=[['kept','① Left of the deletion'],['onelost','② Right of the deletion'],['deleted','③ Inside the deletion']];
+const rd={};
+(function(){
+ const pitch=2.1, rh=1.6, W=380, PADL=34, PADR=6, covH=64;
+ // pack
+ let maxRows=0,maxCov=0;
+ WIN.forEach(([k])=>{
+  const w=D.reads[k], R=w.reads.map(r=>({s:Math.max(r[0],w.lo),e:Math.min(r[1],w.hi),b:r[3]}));
+  const cnt={};R.forEach(r=>{if(r.b&&r.b!='-')cnt[r.b]=(cnt[r.b]||0)+1});
+  const ord=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
+  const maj=ord[0][0],min=ord[1][0];
+  const on=R.filter(r=>r.b==maj).concat(R.filter(r=>r.b==min)).concat(R.filter(r=>r.b&&r.b!=maj&&r.b!=min));
+  const rows=on.map(r=>[r]);
+  R.filter(r=>!r.b).sort((a,b)=>a.s-b.s).forEach(r=>{
+   let placed=false;
+   for(const row of rows){if(row.every(o=>r.e+4<o.s||r.s-4>o.e)){row.push(r);placed=true;break}}
+   if(!placed)rows.push([r]);
+  });
+  const cov=new Array(w.hi-w.lo+1).fill(0);R.forEach(r=>{for(let x=r.s;x<=r.e;x++)cov[x-w.lo]++});
+  rd[k]={w,rows,cov,maj,min,nmaj:ord[0][1],nmin:ord[1][1],other:on.length-ord[0][1]-ord[1][1],n:on.length};
+  maxRows=Math.max(maxRows,rows.length);maxCov=Math.max(maxCov,...cov);
+ });
+ const top=Math.ceil(maxCov/50)*50, readsH=maxRows*pitch+6, H=18+covH+8+readsH+34;
+ const host=document.getElementById('reads');
+ WIN.forEach(([k,title])=>{
+  const {w,rows,cov,maj,min,nmaj,nmin,n}=rd[k];
+  const X=p=>PADL+(p-w.lo)/(w.hi-w.lo)*(W-PADL-PADR);
+  const box=document.createElement('div');box.className='igv';
+  box.innerHTML=`<div class="bar"><span>chr9:${fmt(w.lo)}-${fmt(w.hi)}</span><span>${w.gene}</span></div><div class="ttl">${title}</div>`;
+  const s=svg(W,H);
+  // ruler
+  s.appendChild(el('line',{x1:PADL,x2:W-PADR,y1:12,y2:12,stroke:'#8f96a0'}));
+  for(let p=Math.ceil((w.lo+60)/200)*200;p<=w.hi-60;p+=200){s.appendChild(el('line',{x1:X(p),x2:X(p),y1:8,y2:12,stroke:'#8f96a0'}));s.appendChild(el('text',{x:X(p),y:7,'font-size':8,'text-anchor':'middle',style:'fill:'+MUTE},fmt(p)))}
+  // coverage
+  const y0=18+covH, cy=v=>y0-v/top*covH;
+  let d=`M${X(w.lo)},${y0}`;cov.forEach((v,i)=>{d+=`L${X(w.lo+i).toFixed(1)},${cy(v).toFixed(1)}`});d+=`L${X(w.hi)},${y0}Z`;
+  s.appendChild(el('path',{d,fill:'#aeb4bd'}));
+  s.appendChild(el('line',{x1:PADL,x2:W-PADR,y1:y0,y2:y0,stroke:LINE}));
+  [0,top/2,top].forEach(v=>{s.appendChild(el('text',{x:PADL-4,y:cy(v)+3,'font-size':8.5,'text-anchor':'end',style:'fill:'+MUTE},v))});
+  s.appendChild(el('line',{x1:PADL,x2:PADL,y1:18,y2:y0,stroke:LINE}));
+  const sx=X(w.snp), sw=Math.max(3,(W-PADL-PADR)/(w.hi-w.lo)*4);
+  s.appendChild(el('rect',{x:sx-sw/2,y:cy(nmaj),width:sw,height:y0-cy(nmaj),fill:A}));
+  s.appendChild(el('rect',{x:sx-sw/2,y:cy(nmaj+nmin),width:sw,height:cy(nmaj)-cy(nmaj+nmin),fill:B}));
+  // reads
+  const ry=y0+8;
+  s.appendChild(el('rect',{x:sx-sw/2-1,y:ry-2,width:sw+2,height:readsH,fill:'#f3f4f6'}));
+  rows.forEach((row,i)=>row.forEach(r=>{
+   s.appendChild(el('rect',{x:X(r.s),y:ry+i*pitch,width:Math.max(1,X(r.e)-X(r.s)),height:rh,fill:READ}));
+   if(r.b)s.appendChild(el('rect',{x:sx-sw/2,y:ry+i*pitch,width:sw,height:rh,fill:r.b==maj?A:r.b==min?B:'#555'}));
+  }));
+  // gene track
+  const gy=ry+readsH+8;
+  s.appendChild(el('line',{x1:PADL,x2:W-PADR,y1:gy+5,y2:gy+5,stroke:EXON,'stroke-width':1}));
+  w.targets.forEach(t=>{const a=Math.max(t[0],w.lo),b=Math.min(t[1],w.hi);s.appendChild(el('rect',{x:X(a),y:gy,width:X(b)-X(a),height:10,fill:EXON}))});
+  s.appendChild(el('text',{x:PADL,y:gy+22,'font-size':9.5,style:'fill:'+MUTE},w.gene+' · captured exon'));
+  box.appendChild(s);
+  const c=document.createElement('div');c.className='cap';
+  c.innerHTML=`<span class="num">${n} reads</span> cross the marked position: <span class="num" style="color:${INK}">${nmaj} ${maj}</span> and <span class="num">${nmin} ${min}</span>, a ${Math.round(nmaj/(nmaj+nmin)*100)} / ${Math.round(nmin/(nmaj+nmin)*100)} split.`;
+  box.appendChild(c);host.appendChild(box);
+ });
+ const k=rd.kept.n;
+ document.getElementById('readnote').innerHTML=`Against window ①, window ② has ${pct(rd.onelost.n/k)} of the reads at the marked position and window ③ has ${pct(rd.deleted.n/k)}. Single exons vary in how efficiently they are captured; across all ordinary exons the right flank sits at ${pct(D.reg_med.onelost)} and the deleted segment at ${pct(D.reg_med.deleted)} of the left flank (section 3). Window ③ is one of the deeper exons in its segment.`;
+})();
+
+/* ---------- section 3: region ---------- */
+(function(){
+ const W=1180,G=190,R=150,lo=14,hi=40,X=m=>G+(m-lo)/(hi-lo)*(W-G-R);
+ const tr={ideo:[6,30],ruler:[44,26],depth:[84,150],af:[252,74],panel:[346,104],state:[470,24]};
+ const H=506,s=svg(W,H);
+ const del=D.regions.deleted.map(x=>x/1e6);
+ s.appendChild(el('rect',{x:X(del[0]),y:tr.ruler[0]+22,width:X(del[1])-X(del[0]),height:tr.state[0]-tr.ruler[0]-26,fill:'#fbeee0'}));
+ const label=(y,a,b)=>{s.appendChild(el('rect',{x:0,y:y,width:G-12,height:b,fill:'#f4f5f7'}));a.forEach((t,i)=>s.appendChild(el('text',{x:8,y:y+15+i*13,'font-size':i?10.5:11.5,'font-weight':i?400:600,style:i?'fill:'+MUTE:''},t)))};
+ // ideogram
+ const L=138.4,IX=m=>G+m/L*(W-G-R),iy=tr.ideo[0]+8;
+ label(tr.ideo[0],['Chromosome 9'],tr.ideo[1]);
+ s.appendChild(el('rect',{x:IX(0),y:iy,width:IX(43)-IX(0),height:12,rx:6,fill:'#dfe2e7',stroke:'#8f96a0'}));
+ s.appendChild(el('rect',{x:IX(43),y:iy,width:IX(L)-IX(43),height:12,rx:6,fill:'#dfe2e7',stroke:'#8f96a0'}));
+ s.appendChild(el('rect',{x:IX(lo),y:iy-4,width:IX(hi)-IX(lo),height:20,fill:'none',stroke:'#d03030','stroke-width':1.6}));
+ s.appendChild(el('text',{x:IX(20),y:iy+26,'font-size':9.5,style:'fill:'+MUTE},'short arm (9p)'));s.appendChild(el('text',{x:IX(86),y:iy+26,'font-size':9.5,style:'fill:'+MUTE},'long arm (9q)'));
+ s.appendChild(el('text',{x:IX(hi)+6,y:iy+10,'font-size':9.5,style:'fill:#d03030'},'shown below'));
+ // ruler
+ label(tr.ruler[0],['Position (Mb)'],tr.ruler[1]);
+ const ry=tr.ruler[0]+22;s.appendChild(el('line',{x1:G,x2:W-R,y1:ry,y2:ry,stroke:'#8f96a0'}));
+ for(let m=lo;m<=hi;m+=2){s.appendChild(el('line',{x1:X(m),x2:X(m),y1:ry-5,y2:ry,stroke:'#8f96a0'}));s.appendChild(el('text',{x:X(m),y:ry-8,'font-size':10,'text-anchor':'middle',style:'fill:'+MUTE},m))}
+ WIN.forEach(([k],i)=>{const m=D.reads[k].snp/1e6;s.appendChild(el('path',{d:`M${X(m)},${ry} l-6,-9 h12 Z`,fill:INK}));s.appendChild(el('text',{x:X(m),y:ry-11,'font-size':11,'font-weight':700,'text-anchor':'middle'},'①②③'[['kept','onelost','deleted'].indexOf(k)]))});
+ // depth
+ const [dy,dh]=tr.depth,cap=2.5,Y=v=>dy+dh-Math.min(v,cap)/cap*dh;
+ label(dy,['Read depth','ordinary exons','100% = both copies kept'],dh);
+ D.tg.forEach(t=>s.appendChild(el('rect',{x:X(t[0])-0.6,y:Y(t[1]),width:1.2,height:dy+dh-Y(t[1]),fill:'#aab1bb','data-tip':`${t[2]} · ${t[0].toFixed(2)} Mb · ${pct(t[1])}`})));
+ [[1,'both kept, or one lost + doubled'],[0.6,'expected if one copy lost'],[0.2,'expected if both lost']].forEach(([v,t])=>{s.appendChild(el('line',{x1:G,x2:W-R,y1:Y(v),y2:Y(v),stroke:'#5b6470','stroke-width':.7,'stroke-dasharray':'4 3'}));
+  s.appendChild(el('text',{x:W-R+6,y:Y(v)+3,'font-size':9.5},t))});
+ let pth='';const hw=10,seg=m=>m<del[0]?0:m<del[1]?1:2;
+ [0,1,2].forEach(g=>{const tg=D.tg.filter(t=>seg(t[0])==g);for(let i=0;i<tg.length;i++){const a=Math.max(0,i-hw),b=Math.min(tg.length,i+hw+1);
+  const v=tg.slice(a,b).map(x=>x[1]).sort((p,q)=>p-q),m=v[v.length>>1];
+  const brk=i==0||tg[i][0]-tg[i-1][0]>1.5;
+  pth+=(brk||!pth?'M':'L')+X(tg[i][0]).toFixed(1)+','+Y(m).toFixed(1)}});
+ s.appendChild(el('path',{d:pth,fill:'none',stroke:INK,'stroke-width':1.8}));
+ s.appendChild(el('line',{x1:G,x2:G,y1:dy,y2:dy+dh,stroke:LINE}));
+ [0,1,2].forEach(v=>s.appendChild(el('text',{x:G-4,y:Y(v)+3,'font-size':9,'text-anchor':'end',style:'fill:'+MUTE},v*100+'%')));
+ // allele split
+ const [ay,ah]=tr.af;label(ay,['Allele split','where the two parental','copies differ'],ah);
+ D.hv.forEach(h=>{const x=X(h[0])-0.9,a=ah*h[1];
+  s.appendChild(el('rect',{x,y:ay+ah-a,width:1.8,height:a,fill:A,'data-tip':`${h[0].toFixed(2)} Mb · ${Math.round(h[1]*100)} / ${Math.round((1-h[1])*100)}`}));
+  s.appendChild(el('rect',{x,y:ay,width:1.8,height:ah-a,fill:B}))});
+ [[.5,'50 / 50'],[.83,'83 / 17']].forEach(([v,t])=>{s.appendChild(el('line',{x1:G-6,x2:G,y1:ay+ah-ah*v,y2:ay+ah-ah*v,stroke:MUTE}));s.appendChild(el('text',{x:G-8,y:ay+ah-ah*v+3,'font-size':9,'text-anchor':'end',style:'fill:'+MUTE},t))});
+ // panel genes (log scale)
+ const [py,ph]=tr.panel;label(py,['Deep-sequenced genes','median exon depth, % of the','typical such gene on 9q'],ph);
+ const lmin=Math.log2(0.1),lmax=Math.log2(5),PY=v=>py+ph-(Math.log2(Math.max(v,0.1))-lmin)/(lmax-lmin)*ph;
+ s.appendChild(el('rect',{x:G,y:PY(D.q_range[1]),width:W-G-R,height:PY(D.q_range[0])-PY(D.q_range[1]),fill:'#e9ecf0',opacity:.75}));
+ s.appendChild(el('text',{x:W-R+6,y:PY(1)+3,'font-size':9.5},'typical gene of this kind'));s.appendChild(el('text',{x:G+5,y:PY(D.q_range[0])-4,'font-size':9.5,style:'fill:'+MUTE},`range of the ${D.q_n} such genes on 9q (${pct(D.q_range[0])}–${pct(D.q_range[1])})`));
+ s.appendChild(el('line',{x1:G,x2:W-R,y1:PY(1),y2:PY(1),stroke:'#5b6470','stroke-width':.7,'stroke-dasharray':'4 3'}));
+ [0.1,0.2,0.5,1,2,5].forEach(v=>s.appendChild(el('text',{x:G-4,y:PY(v)+3,'font-size':9,'text-anchor':'end',style:'fill:'+MUTE},v*100+'%')));
+ s.appendChild(el('line',{x1:G,x2:G,y1:py,y2:py+ph,stroke:LINE}));
+ const off={CDKN2A:[10,-2,'start'],CDKN2B:[10,12,'start'],MTAP:[-8,4,'end'],MLLT3:[-8,4,'end']};
+ D.pgenes.forEach(g=>{const x=X(g[1]),y=PY(g[2]);
+  s.appendChild(el('line',{x1:x,x2:x,y1:PY(1),y2:y,stroke:'#6b7480','stroke-width':1.2}));
+  s.appendChild(el('circle',{cx:x,cy:y,r:4.5,fill:INK,stroke:'#fff','stroke-width':1.5,'data-tip':`${g[0]} · ${pct(g[2])} · ${g[3]} exons`}));
+  const o=off[g[0]]||[8,4,'start'];const tx=el('text',{x:x+o[0],y:y+o[1],'font-size':10.5,'font-weight':600,'text-anchor':o[2]},`${g[0]} ${pct(g[2])}`);tx.setAttribute('paint-order','stroke');tx.setAttribute('stroke','#fff');tx.setAttribute('stroke-width',3);s.appendChild(tx)});
+ // state
+ const [sy,sh]=tr.state;label(sy,['Reading of the tracks'],sh);
+ const st=[[14.49,20.98,'both copies present','#dfe2e7',INK],[21.38,29.49,'no tumour copy','#3a3f47','#fff'],[29.49,40,'one parental version missing','#aab1bb',INK]];
+ st.forEach(([a,b,t,f,c])=>{s.appendChild(el('rect',{x:X(a)+1,y:sy+3,width:X(b)-X(a)-2,height:sh-6,rx:3,fill:f}));s.appendChild(el('text',{x:(X(a)+X(b))/2,y:sy+16,'font-size':10.5,'text-anchor':'middle',style:'fill:'+c},t))});
+ s.appendChild(el('rect',{x:X(14)+1,y:sy+3,width:X(14.49)-X(14)-2,height:sh-6,rx:3,fill:'#aab1bb'}));
+ document.getElementById('region').appendChild(s);
+ const r=D.reg_af,m=D.reg_med,row=(n,k,rg)=>`<tr><td>${n}</td><td>${rg}</td><td class="r">${pct(m[k])}</td><td class="r">${r[k].balanced} of ${r[k].n}</td><td class="r">${Math.round(r[k].median*100)} / ${Math.round((1-r[k].median)*100)}</td></tr>`;
+ document.getElementById('regtable').innerHTML=`<table><tr><th>Region</th><th>Mb</th><th class="r">Median exon depth</th><th class="r">Positions split evenly (35–65%)</th><th class="r">Median split</th></tr>${row('Left flank','kept','14.5–21.0')}${row('Caris-called deletion','deleted','21.4–29.5')}${row('Right flank','onelost','29.5–40.8')}</table>
+ <p class="note"><b>Right flank, two readings.</b> Its split (${Math.round(r.onelost.median*100)} / ${Math.round((1-r.onelost.median)*100)}) is what a one-copy loss gives at about 80% tumour; its depth (${pct(m.onelost)} of the left flank) is what "one lost, the other doubled" gives, which at 80% tumour would split 90 / 10. The Brigham array calls this arm a mixture of both states. Exon depth compared across regions is the weaker of the two measurements here, because there is no matched normal to correct for how well each exon is captured. Under either reading one parental version is absent from the tumour on this flank, and the deleted segment is a further loss on top of it.</p>`;
+})();
+
+/* ---------- section 4: MTAP / CDKN2A ---------- */
+(function(){
+ const W=560,PADL=44,PADR=8,covH=170,H=covH+70;
+ const top=Math.ceil(Math.max(...Object.values(D.panel).map(p=>Math.max(...p.depth)),D.pbase)/500)*500;
+ const host=document.getElementById('panel');
+ ['MTAP','CDKN2A'].forEach(g=>{
+  const w=D.panel[g],X=p=>PADL+(p-w.lo)/(w.hi-w.lo)*(W-PADL-PADR);
+  const ord=Object.entries(w.alleles).filter(a=>a[0]!='-').sort((a,b)=>b[1]-a[1]);
+  const box=document.createElement('div');box.className='igv';
+  box.innerHTML=`<div class="bar"><span>chr9:${fmt(w.lo)}-${fmt(w.hi)}</span><span>${g}</span></div>`;
+  const s=svg(W,H),y0=22+covH,cy=v=>y0-v/top*covH;
+  for(let v=0;v<=top;v+=500){s.appendChild(el('line',{x1:PADL,x2:W-PADR,y1:cy(v),y2:cy(v),stroke:'#eef0f3'}));s.appendChild(el('text',{x:PADL-5,y:cy(v)+3,'font-size':9.5,'text-anchor':'end',style:'fill:'+MUTE},fmt(v)))}
+  let d=`M${X(w.lo)},${y0}`;w.depth.forEach((v,i)=>{d+=`L${X(w.lo+i).toFixed(1)},${cy(v).toFixed(1)}`});d+=`L${X(w.hi)},${y0}Z`;
+  s.appendChild(el('path',{d,fill:'#aeb4bd'}));
+  s.appendChild(el('line',{x1:PADL,x2:W-PADR,y1:cy(D.pbase),y2:cy(D.pbase),stroke:'#5b6470','stroke-dasharray':'4 3','stroke-width':.8}));
+  const tx=el('text',{x:W-PADR-3,y:cy(D.pbase)-4,'font-size':10,'text-anchor':'end'},`typical deep-sequenced exon on 9q (${fmt(D.pbase)} reads)`);tx.setAttribute('paint-order','stroke');tx.setAttribute('stroke','#fff');tx.setAttribute('stroke-width',3);s.appendChild(tx);
+  const sx=X(w.snp),sw=5,a=ord[0][1],b=ord[1][1];
+  s.appendChild(el('rect',{x:sx-sw/2,y:cy(a),width:sw,height:y0-cy(a),fill:A}));
+  s.appendChild(el('rect',{x:sx-sw/2,y:cy(a+b),width:sw,height:Math.max(1.5,cy(a)-cy(a+b)),fill:B}));
+  s.appendChild(el('text',{x:PADL,y:14,'font-size':10,style:'fill:'+MUTE},'reads at each base'));
+  const gy=y0+12;s.appendChild(el('line',{x1:PADL,x2:W-PADR,y1:gy+5,y2:gy+5,stroke:EXON}));
+  w.targets.forEach(t=>{const p=Math.max(t[0],w.lo),q=Math.min(t[1],w.hi);s.appendChild(el('rect',{x:X(p),y:gy,width:X(q)-X(p),height:10,fill:EXON}))});
+  s.appendChild(el('text',{x:PADL,y:gy+24,'font-size':10,style:'fill:'+MUTE},g+' · captured exons'));
+  box.appendChild(s);
+  const c=document.createElement('div');c.className='cap';
+  c.innerHTML=`At the marked position: <span class="num">${fmt(a+b)} reads</span>, ${a} ${ord[0][0]} and ${b} ${ord[1][0]}, a ${Math.round(a/(a+b)*100)} / ${Math.round(b/(a+b)*100)} split.`;
+  box.appendChild(c);host.appendChild(box);
+ });
+ const G=Object.fromEntries(D.pgenes.map(g=>[g[0],g[2]]));
+ document.getElementById('paneltext').innerHTML=`<ul>
+ <li><b>MTAP:</b> median exon depth is ${pct(G.MTAP)} of the typical deep-sequenced gene on 9q, lower than every one of the ${D.q_n} such genes there (lowest ${pct(D.q_range[0])}), with an even allele split. TEK, 5 Mb further along inside the same segment, reads ${pct(G.TEK)}.</li>
+ <li><b>CDKN2A:</b> the allele split is even, which rules out a one-copy loss in the tumour. Its depth, ${pct(G.CDKN2A)}, is inside the range of two-copy genes. An even split with ordinary depth is what two tumour copies would give; it is also what a gene captured unusually efficiently would give if only normal-cell DNA were left, because these genes differ ${Math.round(D.q_range[1]/D.q_range[0])}-fold in depth with no change in copy number. These reads alone do not separate the two.</li>
+ <li><b>Other measurements of CDKN2A:</b> Caris, which compares against its own reference samples, reports it deleted; p16 protein is absent on staining; the Brigham array reports one to two copies and the Brigham gene panel reports no copy-number change. The exons on both sides of it (MTAP, DMRTA1) are at the deleted level.</li>
+ <li><b>What would settle it from data:</b> the depth of CDKN2A relative to other deep-sequenced genes in other tumours run on this same assay. That ratio is the missing baseline.</li></ul>`;
+ document.getElementById('summary').innerHTML=`<ul>
+ <li>From 21.4 to 29.5 Mb, ordinary exons carry ${pct(D.reg_med.deleted)} of the reads seen where both copies are kept, and the two parental versions appear in equal amounts (${D.reg_af.deleted.balanced} of ${D.reg_af.deleted.n} positions). That is the pattern expected when the tumour cells have no copy and the reads come from normal cells.</li>
+ <li>MTAP lies inside this segment and shows the same pattern.</li>
+ <li>CDKN2A lies inside it too, but its read depth is not low. Section 4 shows what the reads do and do not say about it.</li>
+ <li>To the right of the segment (29.5–40 Mb) the split is about ${Math.round(D.reg_af.onelost.median*100)} / ${Math.round((1-D.reg_af.onelost.median)*100)}: one parental version is missing from the tumour. To the left (14.5–21 Mb) both are present.</li></ul>`;
+})();
+</script></body></html>

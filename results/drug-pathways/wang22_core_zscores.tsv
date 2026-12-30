@@ -1,0 +1,193 @@
+universe	set	table	genes_used	cohort	histology	n	patient_z	percentile	per_gene_z
+all genes	Wang22	salmon	22	TCGA	all	87	1.4133	100	MYOF +2.2, AMOTL2 +0.2, LATS2 +1.0, CCN2 +0.1, CCN1 -0.7, ANKRD1 +3.2, ASAP1 +3.2, AXL +3.5, F3 +0.9, IGFBP3 +0.3, CRIM1 +2.7, FJX1 -1.1, FOXF2 +2.9, GADD45A -0.7, CCDC80 -3.2, NT5E +1.5, DOCK5 +6.3, PTPN14 +3.3, ARHGEF17 -1.4, NUAK2 -1.3, TGFB2 +1.8, RBMS3 +6.5
+all genes	Wang22	salmon	22	TCGA	Epithelioid	57	1.4133	100	MYOF +2.2, AMOTL2 +0.2, LATS2 +1.0, CCN2 +0.1, CCN1 -0.7, ANKRD1 +3.2, ASAP1 +3.2, AXL +3.5, F3 +0.9, IGFBP3 +0.3, CRIM1 +2.7, FJX1 -1.1, FOXF2 +2.9, GADD45A -0.7, CCDC80 -3.2, NT5E +1.5, DOCK5 +6.3, PTPN14 +3.3, ARHGEF17 -1.4, NUAK2 -1.3, TGFB2 +1.8, RBMS3 +6.5
+all genes	Wang22	salmon	22	TCGA	Biphasic	23	1.4133	100	MYOF +2.2, AMOTL2 +0.2, LATS2 +1.0, CCN2 +0.1, CCN1 -0.7, ANKRD1 +3.2, ASAP1 +3.2, AXL +3.5, F3 +0.9, IGFBP3 +0.3, CRIM1 +2.7, FJX1 -1.1, FOXF2 +2.9, GADD45A -0.7, CCDC80 -3.2, NT5E +1.5, DOCK5 +6.3, PTPN14 +3.3, ARHGEF17 -1.4, NUAK2 -1.3, TGFB2 +1.8, RBMS3 +6.5
+all genes	Wang22	salmon	22	TCGA	Sarcomatoid	2	1.4133	100	MYOF +2.2, AMOTL2 +0.2, LATS2 +1.0, CCN2 +0.1, CCN1 -0.7, ANKRD1 +3.2, ASAP1 +3.2, AXL +3.5, F3 +0.9, IGFBP3 +0.3, CRIM1 +2.7, FJX1 -1.1, FOXF2 +2.9, GADD45A -0.7, CCDC80 -3.2, NT5E +1.5, DOCK5 +6.3, PTPN14 +3.3, ARHGEF17 -1.4, NUAK2 -1.3, TGFB2 +1.8, RBMS3 +6.5
+all genes	Wang22	vendor	22	TCGA	all	87	1.4165	100	MYOF +2.4, AMOTL2 +0.4, LATS2 +1.3, CCN2 -0.2, CCN1 -0.8, ANKRD1 +3.2, ASAP1 +3.7, AXL +3.7, F3 +0.8, IGFBP3 +0.3, CRIM1 +2.3, FJX1 -1.3, FOXF2 +2.1, GADD45A -0.2, CCDC80 -3.2, NT5E +1.5, DOCK5 +6.1, PTPN14 +3.8, ARHGEF17 -1.5, NUAK2 -1.2, TGFB2 +1.7, RBMS3 +6.3
+all genes	Wang22	vendor	22	TCGA	Epithelioid	57	1.4165	100	MYOF +2.4, AMOTL2 +0.4, LATS2 +1.3, CCN2 -0.2, CCN1 -0.8, ANKRD1 +3.2, ASAP1 +3.7, AXL +3.7, F3 +0.8, IGFBP3 +0.3, CRIM1 +2.3, FJX1 -1.3, FOXF2 +2.1, GADD45A -0.2, CCDC80 -3.2, NT5E +1.5, DOCK5 +6.1, PTPN14 +3.8, ARHGEF17 -1.5, NUAK2 -1.2, TGFB2 +1.7, RBMS3 +6.3
+all genes	Wang22	vendor	22	TCGA	Biphasic	23	1.4165	100	MYOF +2.4, AMOTL2 +0.4, LATS2 +1.3, CCN2 -0.2, CCN1 -0.8, ANKRD1 +3.2, ASAP1 +3.7, AXL +3.7, F3 +0.8, IGFBP3 +0.3, CRIM1 +2.3, FJX1 -1.3, FOXF2 +2.1, GADD45A -0.2, CCDC80 -3.2, NT5E +1.5, DOCK5 +6.1, PTPN14 +3.8, ARHGEF17 -1.5, NUAK2 -1.2, TGFB2 +1.7, RBMS3 +6.3
+all genes	Wang22	vendor	22	TCGA	Sarcomatoid	2	1.4165	100	MYOF +2.4, AMOTL2 +0.4, LATS2 +1.3, CCN2 -0.2, CCN1 -0.8, ANKRD1 +3.2, ASAP1 +3.7, AXL +3.7, F3 +0.8, IGFBP3 +0.3, CRIM1 +2.3, FJX1 -1.3, FOXF2 +2.1, GADD45A -0.2, CCDC80 -3.2, NT5E +1.5, DOCK5 +6.1, PTPN14 +3.8, ARHGEF17 -1.5, NUAK2 -1.2, TGFB2 +1.7, RBMS3 +6.3
+all genes	Wang22	salmon	22	MESOMICS	all	109	0.52121	82.569	MYOF +2.4, AMOTL2 -0.4, LATS2 -0.6, CCN2 -1.0, CCN1 -1.8, ANKRD1 +2.1, ASAP1 +2.7, AXL +2.8, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.8, FJX1 -2.9, FOXF2 +1.5, GADD45A -1.6, CCDC80 -2.9, NT5E +0.7, DOCK5 +4.1, PTPN14 +2.3, ARHGEF17 -2.7, NUAK2 -2.4, TGFB2 +1.5, RBMS3 +6.2
+all genes	Wang22	salmon	22	MESOMICS	Epithelioid	71	0.52121	94.366	MYOF +2.4, AMOTL2 -0.4, LATS2 -0.6, CCN2 -1.0, CCN1 -1.8, ANKRD1 +2.1, ASAP1 +2.7, AXL +2.8, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.8, FJX1 -2.9, FOXF2 +1.5, GADD45A -1.6, CCDC80 -2.9, NT5E +0.7, DOCK5 +4.1, PTPN14 +2.3, ARHGEF17 -2.7, NUAK2 -2.4, TGFB2 +1.5, RBMS3 +6.2
+all genes	Wang22	salmon	22	MESOMICS	Biphasic	25	0.52121	60	MYOF +2.4, AMOTL2 -0.4, LATS2 -0.6, CCN2 -1.0, CCN1 -1.8, ANKRD1 +2.1, ASAP1 +2.7, AXL +2.8, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.8, FJX1 -2.9, FOXF2 +1.5, GADD45A -1.6, CCDC80 -2.9, NT5E +0.7, DOCK5 +4.1, PTPN14 +2.3, ARHGEF17 -2.7, NUAK2 -2.4, TGFB2 +1.5, RBMS3 +6.2
+all genes	Wang22	salmon	22	MESOMICS	Sarcomatoid	13	0.52121	61.538	MYOF +2.4, AMOTL2 -0.4, LATS2 -0.6, CCN2 -1.0, CCN1 -1.8, ANKRD1 +2.1, ASAP1 +2.7, AXL +2.8, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.8, FJX1 -2.9, FOXF2 +1.5, GADD45A -1.6, CCDC80 -2.9, NT5E +0.7, DOCK5 +4.1, PTPN14 +2.3, ARHGEF17 -2.7, NUAK2 -2.4, TGFB2 +1.5, RBMS3 +6.2
+all genes	Wang22	vendor	22	MESOMICS	all	109	0.5429	83.486	MYOF +2.7, AMOTL2 -0.2, LATS2 -0.3, CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, ASAP1 +3.3, AXL +3.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.5, FJX1 -3.2, FOXF2 +0.9, GADD45A -1.1, CCDC80 -2.9, NT5E +0.6, DOCK5 +3.9, PTPN14 +2.8, ARHGEF17 -2.8, NUAK2 -2.2, TGFB2 +1.4, RBMS3 +6.0
+all genes	Wang22	vendor	22	MESOMICS	Epithelioid	71	0.5429	95.775	MYOF +2.7, AMOTL2 -0.2, LATS2 -0.3, CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, ASAP1 +3.3, AXL +3.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.5, FJX1 -3.2, FOXF2 +0.9, GADD45A -1.1, CCDC80 -2.9, NT5E +0.6, DOCK5 +3.9, PTPN14 +2.8, ARHGEF17 -2.8, NUAK2 -2.2, TGFB2 +1.4, RBMS3 +6.0
+all genes	Wang22	vendor	22	MESOMICS	Biphasic	25	0.5429	60	MYOF +2.7, AMOTL2 -0.2, LATS2 -0.3, CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, ASAP1 +3.3, AXL +3.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.5, FJX1 -3.2, FOXF2 +0.9, GADD45A -1.1, CCDC80 -2.9, NT5E +0.6, DOCK5 +3.9, PTPN14 +2.8, ARHGEF17 -2.8, NUAK2 -2.2, TGFB2 +1.4, RBMS3 +6.0
+all genes	Wang22	vendor	22	MESOMICS	Sarcomatoid	13	0.5429	61.538	MYOF +2.7, AMOTL2 -0.2, LATS2 -0.3, CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, ASAP1 +3.3, AXL +3.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.5, FJX1 -3.2, FOXF2 +0.9, GADD45A -1.1, CCDC80 -2.9, NT5E +0.6, DOCK5 +3.9, PTPN14 +2.8, ARHGEF17 -2.8, NUAK2 -2.2, TGFB2 +1.4, RBMS3 +6.0
+all genes	Wang22	salmon	22	GSE327166	all	79	0.19817	65.823	MYOF +1.9, AMOTL2 -0.7, LATS2 -0.9, CCN2 -0.9, CCN1 -2.7, ANKRD1 +3.0, ASAP1 +1.2, AXL +3.4, F3 -0.7, IGFBP3 -0.6, CRIM1 +0.6, FJX1 -1.6, FOXF2 +4.2, GADD45A -1.6, CCDC80 -4.4, NT5E +0.7, DOCK5 +2.8, PTPN14 +1.9, ARHGEF17 -5.2, NUAK2 -1.4, TGFB2 +1.8, RBMS3 +3.9
+all genes	Wang22	salmon	22	GSE327166	Epithelioid	40	0.19817	70	MYOF +1.9, AMOTL2 -0.7, LATS2 -0.9, CCN2 -0.9, CCN1 -2.7, ANKRD1 +3.0, ASAP1 +1.2, AXL +3.4, F3 -0.7, IGFBP3 -0.6, CRIM1 +0.6, FJX1 -1.6, FOXF2 +4.2, GADD45A -1.6, CCDC80 -4.4, NT5E +0.7, DOCK5 +2.8, PTPN14 +1.9, ARHGEF17 -5.2, NUAK2 -1.4, TGFB2 +1.8, RBMS3 +3.9
+all genes	Wang22	salmon	22	GSE327166	Biphasic	23	0.19817	65.217	MYOF +1.9, AMOTL2 -0.7, LATS2 -0.9, CCN2 -0.9, CCN1 -2.7, ANKRD1 +3.0, ASAP1 +1.2, AXL +3.4, F3 -0.7, IGFBP3 -0.6, CRIM1 +0.6, FJX1 -1.6, FOXF2 +4.2, GADD45A -1.6, CCDC80 -4.4, NT5E +0.7, DOCK5 +2.8, PTPN14 +1.9, ARHGEF17 -5.2, NUAK2 -1.4, TGFB2 +1.8, RBMS3 +3.9
+all genes	Wang22	salmon	22	GSE327166	Sarcomatoid	16	0.19817	56.25	MYOF +1.9, AMOTL2 -0.7, LATS2 -0.9, CCN2 -0.9, CCN1 -2.7, ANKRD1 +3.0, ASAP1 +1.2, AXL +3.4, F3 -0.7, IGFBP3 -0.6, CRIM1 +0.6, FJX1 -1.6, FOXF2 +4.2, GADD45A -1.6, CCDC80 -4.4, NT5E +0.7, DOCK5 +2.8, PTPN14 +1.9, ARHGEF17 -5.2, NUAK2 -1.4, TGFB2 +1.8, RBMS3 +3.9
+all genes	Wang22	vendor	22	GSE327166	all	79	0.22017	67.089	MYOF +2.3, AMOTL2 -0.4, LATS2 -0.4, CCN2 -1.3, CCN1 -2.8, ANKRD1 +3.0, ASAP1 +1.9, AXL +3.6, F3 -0.8, IGFBP3 -0.6, CRIM1 +0.3, FJX1 -2.0, FOXF2 +3.1, GADD45A -1.0, CCDC80 -4.5, NT5E +0.6, DOCK5 +2.5, PTPN14 +2.5, ARHGEF17 -5.3, NUAK2 -1.3, TGFB2 +1.7, RBMS3 +3.7
+all genes	Wang22	vendor	22	GSE327166	Epithelioid	40	0.22017	72.5	MYOF +2.3, AMOTL2 -0.4, LATS2 -0.4, CCN2 -1.3, CCN1 -2.8, ANKRD1 +3.0, ASAP1 +1.9, AXL +3.6, F3 -0.8, IGFBP3 -0.6, CRIM1 +0.3, FJX1 -2.0, FOXF2 +3.1, GADD45A -1.0, CCDC80 -4.5, NT5E +0.6, DOCK5 +2.5, PTPN14 +2.5, ARHGEF17 -5.3, NUAK2 -1.3, TGFB2 +1.7, RBMS3 +3.7
+all genes	Wang22	vendor	22	GSE327166	Biphasic	23	0.22017	65.217	MYOF +2.3, AMOTL2 -0.4, LATS2 -0.4, CCN2 -1.3, CCN1 -2.8, ANKRD1 +3.0, ASAP1 +1.9, AXL +3.6, F3 -0.8, IGFBP3 -0.6, CRIM1 +0.3, FJX1 -2.0, FOXF2 +3.1, GADD45A -1.0, CCDC80 -4.5, NT5E +0.6, DOCK5 +2.5, PTPN14 +2.5, ARHGEF17 -5.3, NUAK2 -1.3, TGFB2 +1.7, RBMS3 +3.7
+all genes	Wang22	vendor	22	GSE327166	Sarcomatoid	16	0.22017	56.25	MYOF +2.3, AMOTL2 -0.4, LATS2 -0.4, CCN2 -1.3, CCN1 -2.8, ANKRD1 +3.0, ASAP1 +1.9, AXL +3.6, F3 -0.8, IGFBP3 -0.6, CRIM1 +0.3, FJX1 -2.0, FOXF2 +3.1, GADD45A -1.0, CCDC80 -4.5, NT5E +0.6, DOCK5 +2.5, PTPN14 +2.5, ARHGEF17 -5.3, NUAK2 -1.3, TGFB2 +1.7, RBMS3 +3.7
+all genes	Core4_targets	salmon	4	TCGA	all	87	0.70008	90.805	CCN2 +0.1, CCN1 -0.7, ANKRD1 +3.2, AMOTL2 +0.2
+all genes	Core4_targets	salmon	4	TCGA	Epithelioid	57	0.70008	96.491	CCN2 +0.1, CCN1 -0.7, ANKRD1 +3.2, AMOTL2 +0.2
+all genes	Core4_targets	salmon	4	TCGA	Biphasic	23	0.70008	78.261	CCN2 +0.1, CCN1 -0.7, ANKRD1 +3.2, AMOTL2 +0.2
+all genes	Core4_targets	salmon	4	TCGA	Sarcomatoid	2	0.70008	50	CCN2 +0.1, CCN1 -0.7, ANKRD1 +3.2, AMOTL2 +0.2
+all genes	Core4_targets	vendor	4	TCGA	all	87	0.64458	86.207	CCN2 -0.2, CCN1 -0.8, ANKRD1 +3.2, AMOTL2 +0.4
+all genes	Core4_targets	vendor	4	TCGA	Epithelioid	57	0.64458	94.737	CCN2 -0.2, CCN1 -0.8, ANKRD1 +3.2, AMOTL2 +0.4
+all genes	Core4_targets	vendor	4	TCGA	Biphasic	23	0.64458	69.565	CCN2 -0.2, CCN1 -0.8, ANKRD1 +3.2, AMOTL2 +0.4
+all genes	Core4_targets	vendor	4	TCGA	Sarcomatoid	2	0.64458	0	CCN2 -0.2, CCN1 -0.8, ANKRD1 +3.2, AMOTL2 +0.4
+all genes	Core4_targets	salmon	4	MESOMICS	all	109	-0.2675	38.532	CCN2 -1.0, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.4
+all genes	Core4_targets	salmon	4	MESOMICS	Epithelioid	71	-0.2675	46.479	CCN2 -1.0, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.4
+all genes	Core4_targets	salmon	4	MESOMICS	Biphasic	25	-0.2675	28	CCN2 -1.0, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.4
+all genes	Core4_targets	salmon	4	MESOMICS	Sarcomatoid	13	-0.2675	15.385	CCN2 -1.0, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.4
+all genes	Core4_targets	vendor	4	MESOMICS	all	109	-0.31819	36.697	CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.2
+all genes	Core4_targets	vendor	4	MESOMICS	Epithelioid	71	-0.31819	45.07	CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.2
+all genes	Core4_targets	vendor	4	MESOMICS	Biphasic	25	-0.31819	28	CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.2
+all genes	Core4_targets	vendor	4	MESOMICS	Sarcomatoid	13	-0.31819	7.6923	CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.2
+all genes	Core4_targets	salmon	4	GSE327166	all	79	-0.34205	25.316	CCN2 -0.9, CCN1 -2.7, ANKRD1 +3.0, AMOTL2 -0.7
+all genes	Core4_targets	salmon	4	GSE327166	Epithelioid	40	-0.34205	25	CCN2 -0.9, CCN1 -2.7, ANKRD1 +3.0, AMOTL2 -0.7
+all genes	Core4_targets	salmon	4	GSE327166	Biphasic	23	-0.34205	26.087	CCN2 -0.9, CCN1 -2.7, ANKRD1 +3.0, AMOTL2 -0.7
+all genes	Core4_targets	salmon	4	GSE327166	Sarcomatoid	16	-0.34205	25	CCN2 -0.9, CCN1 -2.7, ANKRD1 +3.0, AMOTL2 -0.7
+all genes	Core4_targets	vendor	4	GSE327166	all	79	-0.39482	22.785	CCN2 -1.3, CCN1 -2.8, ANKRD1 +3.0, AMOTL2 -0.4
+all genes	Core4_targets	vendor	4	GSE327166	Epithelioid	40	-0.39482	20	CCN2 -1.3, CCN1 -2.8, ANKRD1 +3.0, AMOTL2 -0.4
+all genes	Core4_targets	vendor	4	GSE327166	Biphasic	23	-0.39482	26.087	CCN2 -1.3, CCN1 -2.8, ANKRD1 +3.0, AMOTL2 -0.4
+all genes	Core4_targets	vendor	4	GSE327166	Sarcomatoid	16	-0.39482	25	CCN2 -1.3, CCN1 -2.8, ANKRD1 +3.0, AMOTL2 -0.4
+panel removed	Wang22	salmon	21	TCGA	all	87	1.8279	100	MYOF +2.7, AMOTL2 +0.8, LATS2 +1.7, CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.5, ASAP1 +3.8, F3 +1.3, IGFBP3 +0.8, CRIM1 +3.2, FJX1 -0.6, FOXF2 +3.4, GADD45A -0.1, CCDC80 -2.8, NT5E +1.9, DOCK5 +7.1, PTPN14 +3.9, ARHGEF17 -0.6, NUAK2 -0.9, TGFB2 +2.1, RBMS3 +7.0
+panel removed	Wang22	salmon	21	TCGA	Epithelioid	57	1.8279	100	MYOF +2.7, AMOTL2 +0.8, LATS2 +1.7, CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.5, ASAP1 +3.8, F3 +1.3, IGFBP3 +0.8, CRIM1 +3.2, FJX1 -0.6, FOXF2 +3.4, GADD45A -0.1, CCDC80 -2.8, NT5E +1.9, DOCK5 +7.1, PTPN14 +3.9, ARHGEF17 -0.6, NUAK2 -0.9, TGFB2 +2.1, RBMS3 +7.0
+panel removed	Wang22	salmon	21	TCGA	Biphasic	23	1.8279	100	MYOF +2.7, AMOTL2 +0.8, LATS2 +1.7, CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.5, ASAP1 +3.8, F3 +1.3, IGFBP3 +0.8, CRIM1 +3.2, FJX1 -0.6, FOXF2 +3.4, GADD45A -0.1, CCDC80 -2.8, NT5E +1.9, DOCK5 +7.1, PTPN14 +3.9, ARHGEF17 -0.6, NUAK2 -0.9, TGFB2 +2.1, RBMS3 +7.0
+panel removed	Wang22	salmon	21	TCGA	Sarcomatoid	2	1.8279	100	MYOF +2.7, AMOTL2 +0.8, LATS2 +1.7, CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.5, ASAP1 +3.8, F3 +1.3, IGFBP3 +0.8, CRIM1 +3.2, FJX1 -0.6, FOXF2 +3.4, GADD45A -0.1, CCDC80 -2.8, NT5E +1.9, DOCK5 +7.1, PTPN14 +3.9, ARHGEF17 -0.6, NUAK2 -0.9, TGFB2 +2.1, RBMS3 +7.0
+panel removed	Wang22	vendor	21	TCGA	all	87	1.8418	100	MYOF +2.9, AMOTL2 +1.0, LATS2 +2.0, CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.5, ASAP1 +4.3, F3 +1.2, IGFBP3 +0.8, CRIM1 +2.9, FJX1 -0.9, FOXF2 +2.7, GADD45A +0.3, CCDC80 -2.8, NT5E +1.9, DOCK5 +6.9, PTPN14 +4.4, ARHGEF17 -0.7, NUAK2 -0.7, TGFB2 +2.0, RBMS3 +6.9
+panel removed	Wang22	vendor	21	TCGA	Epithelioid	57	1.8418	100	MYOF +2.9, AMOTL2 +1.0, LATS2 +2.0, CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.5, ASAP1 +4.3, F3 +1.2, IGFBP3 +0.8, CRIM1 +2.9, FJX1 -0.9, FOXF2 +2.7, GADD45A +0.3, CCDC80 -2.8, NT5E +1.9, DOCK5 +6.9, PTPN14 +4.4, ARHGEF17 -0.7, NUAK2 -0.7, TGFB2 +2.0, RBMS3 +6.9
+panel removed	Wang22	vendor	21	TCGA	Biphasic	23	1.8418	100	MYOF +2.9, AMOTL2 +1.0, LATS2 +2.0, CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.5, ASAP1 +4.3, F3 +1.2, IGFBP3 +0.8, CRIM1 +2.9, FJX1 -0.9, FOXF2 +2.7, GADD45A +0.3, CCDC80 -2.8, NT5E +1.9, DOCK5 +6.9, PTPN14 +4.4, ARHGEF17 -0.7, NUAK2 -0.7, TGFB2 +2.0, RBMS3 +6.9
+panel removed	Wang22	vendor	21	TCGA	Sarcomatoid	2	1.8418	100	MYOF +2.9, AMOTL2 +1.0, LATS2 +2.0, CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.5, ASAP1 +4.3, F3 +1.2, IGFBP3 +0.8, CRIM1 +2.9, FJX1 -0.9, FOXF2 +2.7, GADD45A +0.3, CCDC80 -2.8, NT5E +1.9, DOCK5 +6.9, PTPN14 +4.4, ARHGEF17 -0.7, NUAK2 -0.7, TGFB2 +2.0, RBMS3 +6.9
+panel removed	Wang22	salmon	21	MESOMICS	all	109	0.94552	100	MYOF +3.1, AMOTL2 +0.2, LATS2 +0.1, CCN2 -0.6, CCN1 -1.3, ANKRD1 +2.4, ASAP1 +3.4, F3 +0.1, IGFBP3 +0.3, CRIM1 +2.2, FJX1 -2.3, FOXF2 +1.9, GADD45A -1.0, CCDC80 -2.4, NT5E +1.1, DOCK5 +4.8, PTPN14 +2.9, ARHGEF17 -1.8, NUAK2 -1.9, TGFB2 +1.8, RBMS3 +6.8
+panel removed	Wang22	salmon	21	MESOMICS	Epithelioid	71	0.94552	100	MYOF +3.1, AMOTL2 +0.2, LATS2 +0.1, CCN2 -0.6, CCN1 -1.3, ANKRD1 +2.4, ASAP1 +3.4, F3 +0.1, IGFBP3 +0.3, CRIM1 +2.2, FJX1 -2.3, FOXF2 +1.9, GADD45A -1.0, CCDC80 -2.4, NT5E +1.1, DOCK5 +4.8, PTPN14 +2.9, ARHGEF17 -1.8, NUAK2 -1.9, TGFB2 +1.8, RBMS3 +6.8
+panel removed	Wang22	salmon	21	MESOMICS	Biphasic	25	0.94552	100	MYOF +3.1, AMOTL2 +0.2, LATS2 +0.1, CCN2 -0.6, CCN1 -1.3, ANKRD1 +2.4, ASAP1 +3.4, F3 +0.1, IGFBP3 +0.3, CRIM1 +2.2, FJX1 -2.3, FOXF2 +1.9, GADD45A -1.0, CCDC80 -2.4, NT5E +1.1, DOCK5 +4.8, PTPN14 +2.9, ARHGEF17 -1.8, NUAK2 -1.9, TGFB2 +1.8, RBMS3 +6.8
+panel removed	Wang22	salmon	21	MESOMICS	Sarcomatoid	13	0.94552	100	MYOF +3.1, AMOTL2 +0.2, LATS2 +0.1, CCN2 -0.6, CCN1 -1.3, ANKRD1 +2.4, ASAP1 +3.4, F3 +0.1, IGFBP3 +0.3, CRIM1 +2.2, FJX1 -2.3, FOXF2 +1.9, GADD45A -1.0, CCDC80 -2.4, NT5E +1.1, DOCK5 +4.8, PTPN14 +2.9, ARHGEF17 -1.8, NUAK2 -1.9, TGFB2 +1.8, RBMS3 +6.8
+panel removed	Wang22	vendor	21	MESOMICS	all	109	0.97728	100	MYOF +3.4, AMOTL2 +0.4, LATS2 +0.5, CCN2 -0.9, CCN1 -1.4, ANKRD1 +2.4, ASAP1 +4.0, F3 +0.1, IGFBP3 +0.3, CRIM1 +2.0, FJX1 -2.6, FOXF2 +1.3, GADD45A -0.5, CCDC80 -2.4, NT5E +1.1, DOCK5 +4.6, PTPN14 +3.5, ARHGEF17 -1.9, NUAK2 -1.7, TGFB2 +1.8, RBMS3 +6.7
+panel removed	Wang22	vendor	21	MESOMICS	Epithelioid	71	0.97728	100	MYOF +3.4, AMOTL2 +0.4, LATS2 +0.5, CCN2 -0.9, CCN1 -1.4, ANKRD1 +2.4, ASAP1 +4.0, F3 +0.1, IGFBP3 +0.3, CRIM1 +2.0, FJX1 -2.6, FOXF2 +1.3, GADD45A -0.5, CCDC80 -2.4, NT5E +1.1, DOCK5 +4.6, PTPN14 +3.5, ARHGEF17 -1.9, NUAK2 -1.7, TGFB2 +1.8, RBMS3 +6.7
+panel removed	Wang22	vendor	21	MESOMICS	Biphasic	25	0.97728	100	MYOF +3.4, AMOTL2 +0.4, LATS2 +0.5, CCN2 -0.9, CCN1 -1.4, ANKRD1 +2.4, ASAP1 +4.0, F3 +0.1, IGFBP3 +0.3, CRIM1 +2.0, FJX1 -2.6, FOXF2 +1.3, GADD45A -0.5, CCDC80 -2.4, NT5E +1.1, DOCK5 +4.6, PTPN14 +3.5, ARHGEF17 -1.9, NUAK2 -1.7, TGFB2 +1.8, RBMS3 +6.7
+panel removed	Wang22	vendor	21	MESOMICS	Sarcomatoid	13	0.97728	100	MYOF +3.4, AMOTL2 +0.4, LATS2 +0.5, CCN2 -0.9, CCN1 -1.4, ANKRD1 +2.4, ASAP1 +4.0, F3 +0.1, IGFBP3 +0.3, CRIM1 +2.0, FJX1 -2.6, FOXF2 +1.3, GADD45A -0.5, CCDC80 -2.4, NT5E +1.1, DOCK5 +4.6, PTPN14 +3.5, ARHGEF17 -1.9, NUAK2 -1.7, TGFB2 +1.8, RBMS3 +6.7
+panel removed	Wang22	salmon	21	GSE327166	all	79	0.70151	100	MYOF +2.9, AMOTL2 +0.2, LATS2 +0.2, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.3, ASAP1 +2.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.2, FJX1 -0.9, FOXF2 +4.8, GADD45A -0.9, CCDC80 -3.9, NT5E +1.2, DOCK5 +3.6, PTPN14 +2.7, ARHGEF17 -4.2, NUAK2 -0.9, TGFB2 +2.2, RBMS3 +4.5
+panel removed	Wang22	salmon	21	GSE327166	Epithelioid	40	0.70151	100	MYOF +2.9, AMOTL2 +0.2, LATS2 +0.2, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.3, ASAP1 +2.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.2, FJX1 -0.9, FOXF2 +4.8, GADD45A -0.9, CCDC80 -3.9, NT5E +1.2, DOCK5 +3.6, PTPN14 +2.7, ARHGEF17 -4.2, NUAK2 -0.9, TGFB2 +2.2, RBMS3 +4.5
+panel removed	Wang22	salmon	21	GSE327166	Biphasic	23	0.70151	100	MYOF +2.9, AMOTL2 +0.2, LATS2 +0.2, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.3, ASAP1 +2.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.2, FJX1 -0.9, FOXF2 +4.8, GADD45A -0.9, CCDC80 -3.9, NT5E +1.2, DOCK5 +3.6, PTPN14 +2.7, ARHGEF17 -4.2, NUAK2 -0.9, TGFB2 +2.2, RBMS3 +4.5
+panel removed	Wang22	salmon	21	GSE327166	Sarcomatoid	16	0.70151	100	MYOF +2.9, AMOTL2 +0.2, LATS2 +0.2, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.3, ASAP1 +2.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.2, FJX1 -0.9, FOXF2 +4.8, GADD45A -0.9, CCDC80 -3.9, NT5E +1.2, DOCK5 +3.6, PTPN14 +2.7, ARHGEF17 -4.2, NUAK2 -0.9, TGFB2 +2.2, RBMS3 +4.5
+panel removed	Wang22	vendor	21	GSE327166	all	79	0.73818	100	MYOF +3.3, AMOTL2 +0.5, LATS2 +0.7, CCN2 -0.8, CCN1 -2.3, ANKRD1 +3.3, ASAP1 +2.8, F3 -0.3, IGFBP3 -0.1, CRIM1 +0.9, FJX1 -1.3, FOXF2 +3.8, GADD45A -0.3, CCDC80 -3.9, NT5E +1.1, DOCK5 +3.4, PTPN14 +3.3, ARHGEF17 -4.3, NUAK2 -0.7, TGFB2 +2.1, RBMS3 +4.4
+panel removed	Wang22	vendor	21	GSE327166	Epithelioid	40	0.73818	100	MYOF +3.3, AMOTL2 +0.5, LATS2 +0.7, CCN2 -0.8, CCN1 -2.3, ANKRD1 +3.3, ASAP1 +2.8, F3 -0.3, IGFBP3 -0.1, CRIM1 +0.9, FJX1 -1.3, FOXF2 +3.8, GADD45A -0.3, CCDC80 -3.9, NT5E +1.1, DOCK5 +3.4, PTPN14 +3.3, ARHGEF17 -4.3, NUAK2 -0.7, TGFB2 +2.1, RBMS3 +4.4
+panel removed	Wang22	vendor	21	GSE327166	Biphasic	23	0.73818	100	MYOF +3.3, AMOTL2 +0.5, LATS2 +0.7, CCN2 -0.8, CCN1 -2.3, ANKRD1 +3.3, ASAP1 +2.8, F3 -0.3, IGFBP3 -0.1, CRIM1 +0.9, FJX1 -1.3, FOXF2 +3.8, GADD45A -0.3, CCDC80 -3.9, NT5E +1.1, DOCK5 +3.4, PTPN14 +3.3, ARHGEF17 -4.3, NUAK2 -0.7, TGFB2 +2.1, RBMS3 +4.4
+panel removed	Wang22	vendor	21	GSE327166	Sarcomatoid	16	0.73818	100	MYOF +3.3, AMOTL2 +0.5, LATS2 +0.7, CCN2 -0.8, CCN1 -2.3, ANKRD1 +3.3, ASAP1 +2.8, F3 -0.3, IGFBP3 -0.1, CRIM1 +0.9, FJX1 -1.3, FOXF2 +3.8, GADD45A -0.3, CCDC80 -3.9, NT5E +1.1, DOCK5 +3.4, PTPN14 +3.3, ARHGEF17 -4.3, NUAK2 -0.7, TGFB2 +2.1, RBMS3 +4.4
+panel removed	Core4_targets	salmon	4	TCGA	all	87	1.1285	95.402	CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.5, AMOTL2 +0.8
+panel removed	Core4_targets	salmon	4	TCGA	Epithelioid	57	1.1285	100	CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.5, AMOTL2 +0.8
+panel removed	Core4_targets	salmon	4	TCGA	Biphasic	23	1.1285	86.957	CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.5, AMOTL2 +0.8
+panel removed	Core4_targets	salmon	4	TCGA	Sarcomatoid	2	1.1285	50	CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.5, AMOTL2 +0.8
+panel removed	Core4_targets	vendor	4	TCGA	all	87	1.0905	95.402	CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.5, AMOTL2 +1.0
+panel removed	Core4_targets	vendor	4	TCGA	Epithelioid	57	1.0905	100	CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.5, AMOTL2 +1.0
+panel removed	Core4_targets	vendor	4	TCGA	Biphasic	23	1.0905	86.957	CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.5, AMOTL2 +1.0
+panel removed	Core4_targets	vendor	4	TCGA	Sarcomatoid	2	1.0905	50	CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.5, AMOTL2 +1.0
+panel removed	Core4_targets	salmon	4	MESOMICS	all	109	0.14983	56.881	CCN2 -0.6, CCN1 -1.3, ANKRD1 +2.4, AMOTL2 +0.2
+panel removed	Core4_targets	salmon	4	MESOMICS	Epithelioid	71	0.14983	64.789	CCN2 -0.6, CCN1 -1.3, ANKRD1 +2.4, AMOTL2 +0.2
+panel removed	Core4_targets	salmon	4	MESOMICS	Biphasic	25	0.14983	40	CCN2 -0.6, CCN1 -1.3, ANKRD1 +2.4, AMOTL2 +0.2
+panel removed	Core4_targets	salmon	4	MESOMICS	Sarcomatoid	13	0.14983	46.154	CCN2 -0.6, CCN1 -1.3, ANKRD1 +2.4, AMOTL2 +0.2
+panel removed	Core4_targets	vendor	4	MESOMICS	all	109	0.11567	56.881	CCN2 -0.9, CCN1 -1.4, ANKRD1 +2.4, AMOTL2 +0.4
+panel removed	Core4_targets	vendor	4	MESOMICS	Epithelioid	71	0.11567	64.789	CCN2 -0.9, CCN1 -1.4, ANKRD1 +2.4, AMOTL2 +0.4
+panel removed	Core4_targets	vendor	4	MESOMICS	Biphasic	25	0.11567	40	CCN2 -0.9, CCN1 -1.4, ANKRD1 +2.4, AMOTL2 +0.4
+panel removed	Core4_targets	vendor	4	MESOMICS	Sarcomatoid	13	0.11567	46.154	CCN2 -0.9, CCN1 -1.4, ANKRD1 +2.4, AMOTL2 +0.4
+panel removed	Core4_targets	salmon	4	GSE327166	all	79	0.18305	64.557	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.3, AMOTL2 +0.2
+panel removed	Core4_targets	salmon	4	GSE327166	Epithelioid	40	0.18305	80	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.3, AMOTL2 +0.2
+panel removed	Core4_targets	salmon	4	GSE327166	Biphasic	23	0.18305	52.174	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.3, AMOTL2 +0.2
+panel removed	Core4_targets	salmon	4	GSE327166	Sarcomatoid	16	0.18305	43.75	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.3, AMOTL2 +0.2
+panel removed	Core4_targets	vendor	4	GSE327166	all	79	0.1528	64.557	CCN2 -0.8, CCN1 -2.3, ANKRD1 +3.3, AMOTL2 +0.5
+panel removed	Core4_targets	vendor	4	GSE327166	Epithelioid	40	0.1528	80	CCN2 -0.8, CCN1 -2.3, ANKRD1 +3.3, AMOTL2 +0.5
+panel removed	Core4_targets	vendor	4	GSE327166	Biphasic	23	0.1528	52.174	CCN2 -0.8, CCN1 -2.3, ANKRD1 +3.3, AMOTL2 +0.5
+panel removed	Core4_targets	vendor	4	GSE327166	Sarcomatoid	16	0.1528	43.75	CCN2 -0.8, CCN1 -2.3, ANKRD1 +3.3, AMOTL2 +0.5
+assay-robust	Wang22	salmon	14	TCGA	all	87	0.87407	94.253	AMOTL2 +0.8, CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.4, F3 +1.2, IGFBP3 +0.7, CRIM1 +3.1, FJX1 -0.6, FOXF2 +3.3, GADD45A -0.2, CCDC80 -2.8, NT5E +1.9, NUAK2 -0.9, TGFB2 +2.1
+assay-robust	Wang22	salmon	14	TCGA	Epithelioid	57	0.87407	98.246	AMOTL2 +0.8, CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.4, F3 +1.2, IGFBP3 +0.7, CRIM1 +3.1, FJX1 -0.6, FOXF2 +3.3, GADD45A -0.2, CCDC80 -2.8, NT5E +1.9, NUAK2 -0.9, TGFB2 +2.1
+assay-robust	Wang22	salmon	14	TCGA	Biphasic	23	0.87407	86.957	AMOTL2 +0.8, CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.4, F3 +1.2, IGFBP3 +0.7, CRIM1 +3.1, FJX1 -0.6, FOXF2 +3.3, GADD45A -0.2, CCDC80 -2.8, NT5E +1.9, NUAK2 -0.9, TGFB2 +2.1
+assay-robust	Wang22	salmon	14	TCGA	Sarcomatoid	2	0.87407	50	AMOTL2 +0.8, CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.4, F3 +1.2, IGFBP3 +0.7, CRIM1 +3.1, FJX1 -0.6, FOXF2 +3.3, GADD45A -0.2, CCDC80 -2.8, NT5E +1.9, NUAK2 -0.9, TGFB2 +2.1
+assay-robust	Wang22	vendor	14	TCGA	all	87	0.78009	93.103	AMOTL2 +0.9, CCN2 +0.2, CCN1 -0.4, ANKRD1 +3.4, F3 +1.2, IGFBP3 +0.7, CRIM1 +2.8, FJX1 -0.9, FOXF2 +2.6, GADD45A +0.3, CCDC80 -2.8, NT5E +1.8, NUAK2 -0.8, TGFB2 +2.0
+assay-robust	Wang22	vendor	14	TCGA	Epithelioid	57	0.78009	98.246	AMOTL2 +0.9, CCN2 +0.2, CCN1 -0.4, ANKRD1 +3.4, F3 +1.2, IGFBP3 +0.7, CRIM1 +2.8, FJX1 -0.9, FOXF2 +2.6, GADD45A +0.3, CCDC80 -2.8, NT5E +1.8, NUAK2 -0.8, TGFB2 +2.0
+assay-robust	Wang22	vendor	14	TCGA	Biphasic	23	0.78009	82.609	AMOTL2 +0.9, CCN2 +0.2, CCN1 -0.4, ANKRD1 +3.4, F3 +1.2, IGFBP3 +0.7, CRIM1 +2.8, FJX1 -0.9, FOXF2 +2.6, GADD45A +0.3, CCDC80 -2.8, NT5E +1.8, NUAK2 -0.8, TGFB2 +2.0
+assay-robust	Wang22	vendor	14	TCGA	Sarcomatoid	2	0.78009	50	AMOTL2 +0.9, CCN2 +0.2, CCN1 -0.4, ANKRD1 +3.4, F3 +1.2, IGFBP3 +0.7, CRIM1 +2.8, FJX1 -0.9, FOXF2 +2.6, GADD45A +0.3, CCDC80 -2.8, NT5E +1.8, NUAK2 -0.8, TGFB2 +2.0
+assay-robust	Wang22	salmon	14	MESOMICS	all	109	-0.33309	21.101	AMOTL2 -0.2, CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, F3 -0.2, IGFBP3 -0.0, CRIM1 +1.9, FJX1 -2.9, FOXF2 +1.5, GADD45A -1.5, CCDC80 -2.8, NT5E +0.8, NUAK2 -2.4, TGFB2 +1.6
+assay-robust	Wang22	salmon	14	MESOMICS	Epithelioid	71	-0.33309	28.169	AMOTL2 -0.2, CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, F3 -0.2, IGFBP3 -0.0, CRIM1 +1.9, FJX1 -2.9, FOXF2 +1.5, GADD45A -1.5, CCDC80 -2.8, NT5E +0.8, NUAK2 -2.4, TGFB2 +1.6
+assay-robust	Wang22	salmon	14	MESOMICS	Biphasic	25	-0.33309	8	AMOTL2 -0.2, CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, F3 -0.2, IGFBP3 -0.0, CRIM1 +1.9, FJX1 -2.9, FOXF2 +1.5, GADD45A -1.5, CCDC80 -2.8, NT5E +0.8, NUAK2 -2.4, TGFB2 +1.6
+assay-robust	Wang22	salmon	14	MESOMICS	Sarcomatoid	13	-0.33309	7.6923	AMOTL2 -0.2, CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, F3 -0.2, IGFBP3 -0.0, CRIM1 +1.9, FJX1 -2.9, FOXF2 +1.5, GADD45A -1.5, CCDC80 -2.8, NT5E +0.8, NUAK2 -2.4, TGFB2 +1.6
+assay-robust	Wang22	vendor	14	MESOMICS	all	109	-0.40793	19.266	AMOTL2 -0.1, CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, F3 -0.2, IGFBP3 -0.0, CRIM1 +1.6, FJX1 -3.2, FOXF2 +1.0, GADD45A -1.0, CCDC80 -2.8, NT5E +0.7, NUAK2 -2.2, TGFB2 +1.5
+assay-robust	Wang22	vendor	14	MESOMICS	Epithelioid	71	-0.40793	25.352	AMOTL2 -0.1, CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, F3 -0.2, IGFBP3 -0.0, CRIM1 +1.6, FJX1 -3.2, FOXF2 +1.0, GADD45A -1.0, CCDC80 -2.8, NT5E +0.7, NUAK2 -2.2, TGFB2 +1.5
+assay-robust	Wang22	vendor	14	MESOMICS	Biphasic	25	-0.40793	8	AMOTL2 -0.1, CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, F3 -0.2, IGFBP3 -0.0, CRIM1 +1.6, FJX1 -3.2, FOXF2 +1.0, GADD45A -1.0, CCDC80 -2.8, NT5E +0.7, NUAK2 -2.2, TGFB2 +1.5
+assay-robust	Wang22	vendor	14	MESOMICS	Sarcomatoid	13	-0.40793	7.6923	AMOTL2 -0.1, CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, F3 -0.2, IGFBP3 -0.0, CRIM1 +1.6, FJX1 -3.2, FOXF2 +1.0, GADD45A -1.0, CCDC80 -2.8, NT5E +0.7, NUAK2 -2.2, TGFB2 +1.5
+assay-robust	Wang22	salmon	14	GSE327166	all	79	0.16964	65.823	AMOTL2 +0.1, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.2, FJX1 -0.9, FOXF2 +4.5, GADD45A -0.9, CCDC80 -4.0, NT5E +1.2, NUAK2 -0.9, TGFB2 +2.1
+assay-robust	Wang22	salmon	14	GSE327166	Epithelioid	40	0.16964	70	AMOTL2 +0.1, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.2, FJX1 -0.9, FOXF2 +4.5, GADD45A -0.9, CCDC80 -4.0, NT5E +1.2, NUAK2 -0.9, TGFB2 +2.1
+assay-robust	Wang22	salmon	14	GSE327166	Biphasic	23	0.16964	69.565	AMOTL2 +0.1, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.2, FJX1 -0.9, FOXF2 +4.5, GADD45A -0.9, CCDC80 -4.0, NT5E +1.2, NUAK2 -0.9, TGFB2 +2.1
+assay-robust	Wang22	salmon	14	GSE327166	Sarcomatoid	16	0.16964	50	AMOTL2 +0.1, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.1, F3 -0.3, IGFBP3 -0.1, CRIM1 +1.2, FJX1 -0.9, FOXF2 +4.5, GADD45A -0.9, CCDC80 -4.0, NT5E +1.2, NUAK2 -0.9, TGFB2 +2.1
+assay-robust	Wang22	vendor	14	GSE327166	all	79	0.05263	56.962	AMOTL2 +0.4, CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.1, F3 -0.3, IGFBP3 -0.2, CRIM1 +0.8, FJX1 -1.4, FOXF2 +3.6, GADD45A -0.3, CCDC80 -4.0, NT5E +1.1, NUAK2 -0.8, TGFB2 +2.0
+assay-robust	Wang22	vendor	14	GSE327166	Epithelioid	40	0.05263	62.5	AMOTL2 +0.4, CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.1, F3 -0.3, IGFBP3 -0.2, CRIM1 +0.8, FJX1 -1.4, FOXF2 +3.6, GADD45A -0.3, CCDC80 -4.0, NT5E +1.1, NUAK2 -0.8, TGFB2 +2.0
+assay-robust	Wang22	vendor	14	GSE327166	Biphasic	23	0.05263	52.174	AMOTL2 +0.4, CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.1, F3 -0.3, IGFBP3 -0.2, CRIM1 +0.8, FJX1 -1.4, FOXF2 +3.6, GADD45A -0.3, CCDC80 -4.0, NT5E +1.1, NUAK2 -0.8, TGFB2 +2.0
+assay-robust	Wang22	vendor	14	GSE327166	Sarcomatoid	16	0.05263	50	AMOTL2 +0.4, CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.1, F3 -0.3, IGFBP3 -0.2, CRIM1 +0.8, FJX1 -1.4, FOXF2 +3.6, GADD45A -0.3, CCDC80 -4.0, NT5E +1.1, NUAK2 -0.8, TGFB2 +2.0
+assay-robust	Core4_targets	salmon	4	TCGA	all	87	1.0867	95.402	CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +0.8
+assay-robust	Core4_targets	salmon	4	TCGA	Epithelioid	57	1.0867	100	CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +0.8
+assay-robust	Core4_targets	salmon	4	TCGA	Biphasic	23	1.0867	86.957	CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +0.8
+assay-robust	Core4_targets	salmon	4	TCGA	Sarcomatoid	2	1.0867	50	CCN2 +0.5, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +0.8
+assay-robust	Core4_targets	vendor	4	TCGA	all	87	1.0217	95.402	CCN2 +0.2, CCN1 -0.4, ANKRD1 +3.4, AMOTL2 +0.9
+assay-robust	Core4_targets	vendor	4	TCGA	Epithelioid	57	1.0217	100	CCN2 +0.2, CCN1 -0.4, ANKRD1 +3.4, AMOTL2 +0.9
+assay-robust	Core4_targets	vendor	4	TCGA	Biphasic	23	1.0217	86.957	CCN2 +0.2, CCN1 -0.4, ANKRD1 +3.4, AMOTL2 +0.9
+assay-robust	Core4_targets	vendor	4	TCGA	Sarcomatoid	2	1.0217	50	CCN2 +0.2, CCN1 -0.4, ANKRD1 +3.4, AMOTL2 +0.9
+assay-robust	Core4_targets	salmon	4	MESOMICS	all	109	-0.1929	41.284	CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.2
+assay-robust	Core4_targets	salmon	4	MESOMICS	Epithelioid	71	-0.1929	49.296	CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.2
+assay-robust	Core4_targets	salmon	4	MESOMICS	Biphasic	25	-0.1929	32	CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.2
+assay-robust	Core4_targets	salmon	4	MESOMICS	Sarcomatoid	13	-0.1929	15.385	CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.2
+assay-robust	Core4_targets	vendor	4	MESOMICS	all	109	-0.25397	37.615	CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.1
+assay-robust	Core4_targets	vendor	4	MESOMICS	Epithelioid	71	-0.25397	45.07	CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.1
+assay-robust	Core4_targets	vendor	4	MESOMICS	Biphasic	25	-0.25397	28	CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.1
+assay-robust	Core4_targets	vendor	4	MESOMICS	Sarcomatoid	13	-0.25397	15.385	CCN2 -1.3, CCN1 -1.8, ANKRD1 +2.1, AMOTL2 -0.1
+assay-robust	Core4_targets	salmon	4	GSE327166	all	79	0.13613	62.025	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.1, AMOTL2 +0.1
+assay-robust	Core4_targets	salmon	4	GSE327166	Epithelioid	40	0.13613	80	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.1, AMOTL2 +0.1
+assay-robust	Core4_targets	salmon	4	GSE327166	Biphasic	23	0.13613	47.826	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.1, AMOTL2 +0.1
+assay-robust	Core4_targets	salmon	4	GSE327166	Sarcomatoid	16	0.13613	37.5	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.1, AMOTL2 +0.1
+assay-robust	Core4_targets	vendor	4	GSE327166	all	79	0.072236	59.494	CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.1, AMOTL2 +0.4
+assay-robust	Core4_targets	vendor	4	GSE327166	Epithelioid	40	0.072236	80	CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.1, AMOTL2 +0.4
+assay-robust	Core4_targets	vendor	4	GSE327166	Biphasic	23	0.072236	43.478	CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.1, AMOTL2 +0.4
+assay-robust	Core4_targets	vendor	4	GSE327166	Sarcomatoid	16	0.072236	31.25	CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.1, AMOTL2 +0.4
+strict (level 5, panel removed)	Wang22	salmon	10	TCGA	all	87	0.67236	91.954	AMOTL2 +0.8, CCN2 +0.6, CCN1 -0.3, ANKRD1 +3.4, CRIM1 +3.2, FJX1 -0.6, FOXF2 +3.3, GADD45A -0.1, CCDC80 -2.8, NUAK2 -0.8
+strict (level 5, panel removed)	Wang22	salmon	10	TCGA	Epithelioid	57	0.67236	96.491	AMOTL2 +0.8, CCN2 +0.6, CCN1 -0.3, ANKRD1 +3.4, CRIM1 +3.2, FJX1 -0.6, FOXF2 +3.3, GADD45A -0.1, CCDC80 -2.8, NUAK2 -0.8
+strict (level 5, panel removed)	Wang22	salmon	10	TCGA	Biphasic	23	0.67236	82.609	AMOTL2 +0.8, CCN2 +0.6, CCN1 -0.3, ANKRD1 +3.4, CRIM1 +3.2, FJX1 -0.6, FOXF2 +3.3, GADD45A -0.1, CCDC80 -2.8, NUAK2 -0.8
+strict (level 5, panel removed)	Wang22	salmon	10	TCGA	Sarcomatoid	2	0.67236	50	AMOTL2 +0.8, CCN2 +0.6, CCN1 -0.3, ANKRD1 +3.4, CRIM1 +3.2, FJX1 -0.6, FOXF2 +3.3, GADD45A -0.1, CCDC80 -2.8, NUAK2 -0.8
+strict (level 5, panel removed)	Wang22	vendor	10	TCGA	all	87	0.57336	89.655	AMOTL2 +1.0, CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.4, CRIM1 +2.8, FJX1 -0.8, FOXF2 +2.6, GADD45A +0.4, CCDC80 -2.8, NUAK2 -0.7
+strict (level 5, panel removed)	Wang22	vendor	10	TCGA	Epithelioid	57	0.57336	94.737	AMOTL2 +1.0, CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.4, CRIM1 +2.8, FJX1 -0.8, FOXF2 +2.6, GADD45A +0.4, CCDC80 -2.8, NUAK2 -0.7
+strict (level 5, panel removed)	Wang22	vendor	10	TCGA	Biphasic	23	0.57336	78.261	AMOTL2 +1.0, CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.4, CRIM1 +2.8, FJX1 -0.8, FOXF2 +2.6, GADD45A +0.4, CCDC80 -2.8, NUAK2 -0.7
+strict (level 5, panel removed)	Wang22	vendor	10	TCGA	Sarcomatoid	2	0.57336	50	AMOTL2 +1.0, CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.4, CRIM1 +2.8, FJX1 -0.8, FOXF2 +2.6, GADD45A +0.4, CCDC80 -2.8, NUAK2 -0.7
+strict (level 5, panel removed)	Wang22	salmon	10	MESOMICS	all	109	-0.66733	9.1743	AMOTL2 -0.2, CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, CRIM1 +1.9, FJX1 -2.8, FOXF2 +1.5, GADD45A -1.5, CCDC80 -2.8, NUAK2 -2.3
+strict (level 5, panel removed)	Wang22	salmon	10	MESOMICS	Epithelioid	71	-0.66733	9.8592	AMOTL2 -0.2, CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, CRIM1 +1.9, FJX1 -2.8, FOXF2 +1.5, GADD45A -1.5, CCDC80 -2.8, NUAK2 -2.3
+strict (level 5, panel removed)	Wang22	salmon	10	MESOMICS	Biphasic	25	-0.66733	8	AMOTL2 -0.2, CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, CRIM1 +1.9, FJX1 -2.8, FOXF2 +1.5, GADD45A -1.5, CCDC80 -2.8, NUAK2 -2.3
+strict (level 5, panel removed)	Wang22	salmon	10	MESOMICS	Sarcomatoid	13	-0.66733	7.6923	AMOTL2 -0.2, CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, CRIM1 +1.9, FJX1 -2.8, FOXF2 +1.5, GADD45A -1.5, CCDC80 -2.8, NUAK2 -2.3
+strict (level 5, panel removed)	Wang22	vendor	10	MESOMICS	all	109	-0.74088	6.422	AMOTL2 -0.0, CCN2 -1.2, CCN1 -1.7, ANKRD1 +2.1, CRIM1 +1.6, FJX1 -3.2, FOXF2 +1.0, GADD45A -0.9, CCDC80 -2.8, NUAK2 -2.2
+strict (level 5, panel removed)	Wang22	vendor	10	MESOMICS	Epithelioid	71	-0.74088	5.6338	AMOTL2 -0.0, CCN2 -1.2, CCN1 -1.7, ANKRD1 +2.1, CRIM1 +1.6, FJX1 -3.2, FOXF2 +1.0, GADD45A -0.9, CCDC80 -2.8, NUAK2 -2.2
+strict (level 5, panel removed)	Wang22	vendor	10	MESOMICS	Biphasic	25	-0.74088	8	AMOTL2 -0.0, CCN2 -1.2, CCN1 -1.7, ANKRD1 +2.1, CRIM1 +1.6, FJX1 -3.2, FOXF2 +1.0, GADD45A -0.9, CCDC80 -2.8, NUAK2 -2.2
+strict (level 5, panel removed)	Wang22	vendor	10	MESOMICS	Sarcomatoid	13	-0.74088	7.6923	AMOTL2 -0.0, CCN2 -1.2, CCN1 -1.7, ANKRD1 +2.1, CRIM1 +1.6, FJX1 -3.2, FOXF2 +1.0, GADD45A -0.9, CCDC80 -2.8, NUAK2 -2.2
+strict (level 5, panel removed)	Wang22	salmon	10	GSE327166	all	79	-0.093144	40.506	AMOTL2 +0.1, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.0, CRIM1 +1.2, FJX1 -1.0, FOXF2 +4.3, GADD45A -0.9, CCDC80 -4.0, NUAK2 -1.0
+strict (level 5, panel removed)	Wang22	salmon	10	GSE327166	Epithelioid	40	-0.093144	40	AMOTL2 +0.1, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.0, CRIM1 +1.2, FJX1 -1.0, FOXF2 +4.3, GADD45A -0.9, CCDC80 -4.0, NUAK2 -1.0
+strict (level 5, panel removed)	Wang22	salmon	10	GSE327166	Biphasic	23	-0.093144	39.13	AMOTL2 +0.1, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.0, CRIM1 +1.2, FJX1 -1.0, FOXF2 +4.3, GADD45A -0.9, CCDC80 -4.0, NUAK2 -1.0
+strict (level 5, panel removed)	Wang22	salmon	10	GSE327166	Sarcomatoid	16	-0.093144	43.75	AMOTL2 +0.1, CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.0, CRIM1 +1.2, FJX1 -1.0, FOXF2 +4.3, GADD45A -0.9, CCDC80 -4.0, NUAK2 -1.0
+strict (level 5, panel removed)	Wang22	vendor	10	GSE327166	all	79	-0.21511	31.646	AMOTL2 +0.4, CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.0, CRIM1 +0.8, FJX1 -1.4, FOXF2 +3.4, GADD45A -0.3, CCDC80 -4.0, NUAK2 -0.8
+strict (level 5, panel removed)	Wang22	vendor	10	GSE327166	Epithelioid	40	-0.21511	27.5	AMOTL2 +0.4, CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.0, CRIM1 +0.8, FJX1 -1.4, FOXF2 +3.4, GADD45A -0.3, CCDC80 -4.0, NUAK2 -0.8
+strict (level 5, panel removed)	Wang22	vendor	10	GSE327166	Biphasic	23	-0.21511	34.783	AMOTL2 +0.4, CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.0, CRIM1 +0.8, FJX1 -1.4, FOXF2 +3.4, GADD45A -0.3, CCDC80 -4.0, NUAK2 -0.8
+strict (level 5, panel removed)	Wang22	vendor	10	GSE327166	Sarcomatoid	16	-0.21511	37.5	AMOTL2 +0.4, CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.0, CRIM1 +0.8, FJX1 -1.4, FOXF2 +3.4, GADD45A -0.3, CCDC80 -4.0, NUAK2 -0.8
+strict (level 5, panel removed)	Core4_targets	salmon	4	TCGA	all	87	1.126	95.402	CCN2 +0.6, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +0.8
+strict (level 5, panel removed)	Core4_targets	salmon	4	TCGA	Epithelioid	57	1.126	100	CCN2 +0.6, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +0.8
+strict (level 5, panel removed)	Core4_targets	salmon	4	TCGA	Biphasic	23	1.126	86.957	CCN2 +0.6, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +0.8
+strict (level 5, panel removed)	Core4_targets	salmon	4	TCGA	Sarcomatoid	2	1.126	50	CCN2 +0.6, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +0.8
+strict (level 5, panel removed)	Core4_targets	vendor	4	TCGA	all	87	1.068	95.402	CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +1.0
+strict (level 5, panel removed)	Core4_targets	vendor	4	TCGA	Epithelioid	57	1.068	100	CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +1.0
+strict (level 5, panel removed)	Core4_targets	vendor	4	TCGA	Biphasic	23	1.068	86.957	CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +1.0
+strict (level 5, panel removed)	Core4_targets	vendor	4	TCGA	Sarcomatoid	2	1.068	50	CCN2 +0.2, CCN1 -0.3, ANKRD1 +3.4, AMOTL2 +1.0
+strict (level 5, panel removed)	Core4_targets	salmon	4	MESOMICS	all	109	-0.17657	42.202	CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.2
+strict (level 5, panel removed)	Core4_targets	salmon	4	MESOMICS	Epithelioid	71	-0.17657	50.704	CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.2
+strict (level 5, panel removed)	Core4_targets	salmon	4	MESOMICS	Biphasic	25	-0.17657	32	CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.2
+strict (level 5, panel removed)	Core4_targets	salmon	4	MESOMICS	Sarcomatoid	13	-0.17657	15.385	CCN2 -0.9, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.2
+strict (level 5, panel removed)	Core4_targets	vendor	4	MESOMICS	all	109	-0.23135	41.284	CCN2 -1.2, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.0
+strict (level 5, panel removed)	Core4_targets	vendor	4	MESOMICS	Epithelioid	71	-0.23135	49.296	CCN2 -1.2, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.0
+strict (level 5, panel removed)	Core4_targets	vendor	4	MESOMICS	Biphasic	25	-0.23135	32	CCN2 -1.2, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.0
+strict (level 5, panel removed)	Core4_targets	vendor	4	MESOMICS	Sarcomatoid	13	-0.23135	15.385	CCN2 -1.2, CCN1 -1.7, ANKRD1 +2.1, AMOTL2 -0.0
+strict (level 5, panel removed)	Core4_targets	salmon	4	GSE327166	all	79	0.10402	62.025	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.0, AMOTL2 +0.1
+strict (level 5, panel removed)	Core4_targets	salmon	4	GSE327166	Epithelioid	40	0.10402	80	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.0, AMOTL2 +0.1
+strict (level 5, panel removed)	Core4_targets	salmon	4	GSE327166	Biphasic	23	0.10402	47.826	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.0, AMOTL2 +0.1
+strict (level 5, panel removed)	Core4_targets	salmon	4	GSE327166	Sarcomatoid	16	0.10402	37.5	CCN2 -0.5, CCN1 -2.2, ANKRD1 +3.0, AMOTL2 +0.1
+strict (level 5, panel removed)	Core4_targets	vendor	4	GSE327166	all	79	0.051104	58.228	CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.0, AMOTL2 +0.4
+strict (level 5, panel removed)	Core4_targets	vendor	4	GSE327166	Epithelioid	40	0.051104	80	CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.0, AMOTL2 +0.4
+strict (level 5, panel removed)	Core4_targets	vendor	4	GSE327166	Biphasic	23	0.051104	39.13	CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.0, AMOTL2 +0.4
+strict (level 5, panel removed)	Core4_targets	vendor	4	GSE327166	Sarcomatoid	16	0.051104	31.25	CCN2 -0.9, CCN1 -2.3, ANKRD1 +3.0, AMOTL2 +0.4

@@ -1,0 +1,16 @@
+cohort	correction	pairs	TEAD_spearman	TEAD_percentile_MAE	TEAD_median_shift	TEAD_polyA_sd	random_set_median_abs_shift_in_sd	random_set_median_within_pair_sd_ratio	partner_polyA_extreme_rate_vs_TCGA
+Tempus paired pancreas	C0 none	79	0.54238	37.813	-0.025863	0.017669	1.1062	0.94289	0.302
+Tempus paired pancreas	C1 paired-capture shift	79	0.54662	42.767	-0.033618	0.017669	1.1513	0.94758	0.302
+Tempus paired pancreas	C2 mean shift, all cohorts	79	0.54584	29.324	-0.014868	0.017669	1.0991	0.9291	0.302
+Tempus paired pancreas	C3 shrunken shift	79	0.54474	30.695	-0.016467	0.017669	1.0997	0.93212	0.302
+Tempus paired pancreas	C4 shrunken shift + 10 directions	79	0.54628	21.186	-0.0048453	0.019387	1.017	0.93633	0.2536
+SU2C paired prostate	C0 none	146	0.95171	8.6882	0.0060583	0.027057	0.11565	0.48214	0.3943
+SU2C paired prostate	C1 paired-capture shift	146	0.95111	34.777	0.034306	0.027057	0.8552	0.54632	0.3943
+SU2C paired prostate	C2 mean shift, all cohorts	146	0.95269	16.512	0.014048	0.027057	0.41695	0.49614	0.3943
+SU2C paired prostate	C3 shrunken shift	146	0.95314	13.888	0.011568	0.027057	0.3849	0.49332	0.3943
+SU2C paired prostate	C4 shrunken shift + 10 directions	146	0.96278	17.113	0.015606	0.026938	0.36681	0.48237	0.4012
+TCGA FFPE paired	C0 none	51	0.89276	19.55	-0.022236	0.030579	0.52001	0.74676	0.3262
+TCGA FFPE paired	C1 paired-capture shift	51	0.89738	13.203	-0.0092817	0.030579	0.6822	0.74177	0.3262
+TCGA FFPE paired	C2 mean shift, all cohorts	51	0.89665	15.649	-0.015925	0.030579	0.53842	0.73746	0.3262
+TCGA FFPE paired	C3 shrunken shift	51	0.89548	17.145	-0.018592	0.030579	0.50644	0.73978	0.3262
+TCGA FFPE paired	C4 shrunken shift + 10 directions	51	0.93457	16.165	-0.018254	0.034159	0.48355	0.72493	0.3258

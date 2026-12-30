@@ -1,0 +1,157 @@
+reference	table	label	n	distance_to_class_average	order
+TCGA + meningioma + CUP	salmon	MESO	87	16.0553	1
+TCGA + meningioma + CUP	salmon	SARC	100	16.8153	2
+TCGA + meningioma + CUP	salmon	ESCA	100	16.9158	3
+TCGA + meningioma + CUP	salmon	LUSC	100	17.1068	4
+TCGA + meningioma + CUP	salmon	BRCA	100	17.1108	5
+TCGA + meningioma + CUP	salmon	SKCM	100	17.115	6
+TCGA + meningioma + CUP	salmon	LUAD	100	17.5671	7
+TCGA + meningioma + CUP	salmon	UCS	57	17.5967	8
+TCGA + meningioma + CUP	salmon	BLCA	100	17.6563	9
+TCGA + meningioma + CUP	salmon	CESC	100	17.8228	10
+TCGA + meningioma + CUP	salmon	STAD	100	17.8769	11
+TCGA + meningioma + CUP	salmon	HNSC	100	17.9164	12
+TCGA + meningioma + CUP	salmon	OV	100	17.9685	13
+TCGA + meningioma + CUP	salmon	UCEC	100	18.0528	14
+TCGA + meningioma + CUP	salmon	ACC	77	18.1738	15
+TCGA + meningioma + CUP	salmon	TGCT	100	18.1874	16
+TCGA + meningioma + CUP	salmon	CHOL	36	18.5815	17
+TCGA + meningioma + CUP	salmon	GBM	100	18.6704	18
+TCGA + meningioma + CUP	salmon	PAAD	100	18.7256	19
+TCGA + meningioma + CUP	salmon	THCA	100	18.9851	20
+TCGA + meningioma + CUP	salmon	THYM	100	19.0079	21
+TCGA + meningioma + CUP	salmon	COAD	100	19.0216	22
+TCGA + meningioma + CUP	salmon	KIRC	100	19.06	23
+TCGA + meningioma + CUP	salmon	PRAD	100	19.0794	24
+TCGA + meningioma + CUP	salmon	READ	92	19.1179	25
+TCGA + meningioma + CUP	salmon	KIRP	100	19.261	26
+TCGA + meningioma + CUP	salmon	CUP	29	19.2709	27
+TCGA + meningioma + CUP	salmon	UVM	79	19.3078	28
+TCGA + meningioma + CUP	salmon	MEN GSE183653	185	19.3639	29
+TCGA + meningioma + CUP	salmon	DLBC	47	19.3774	30
+TCGA + meningioma + CUP	salmon	KICH	66	19.6627	31
+TCGA + meningioma + CUP	salmon	MEN-NF2	9	19.7576	32
+TCGA + meningioma + CUP	salmon	LAML	100	19.9364	33
+TCGA + meningioma + CUP	salmon	MEN-BAP1	13	20.0886	34
+TCGA + meningioma + CUP	salmon	LGG	100	20.2428	35
+TCGA + meningioma + CUP	salmon	PCPG	100	20.5138	36
+TCGA + meningioma + CUP	salmon	LIHC	100	20.8923	37
+TCGA + meningioma + CUP	salmon	MEN-H3K27me3loss	7	21.4563	38
+TCGA + meningioma + CUP	salmon	MEN GSE252291	279	21.8039	39
+TCGA + meningioma + CUP	vendor	MESO	87	16.3597	1
+TCGA + meningioma + CUP	vendor	SARC	100	17.1139	2
+TCGA + meningioma + CUP	vendor	ESCA	100	17.3875	3
+TCGA + meningioma + CUP	vendor	SKCM	100	17.3979	4
+TCGA + meningioma + CUP	vendor	LUSC	100	17.4978	5
+TCGA + meningioma + CUP	vendor	BRCA	100	17.5446	6
+TCGA + meningioma + CUP	vendor	UCS	57	17.7223	7
+TCGA + meningioma + CUP	vendor	LUAD	100	17.932	8
+TCGA + meningioma + CUP	vendor	BLCA	100	17.9371	9
+TCGA + meningioma + CUP	vendor	CESC	100	18.0841	10
+TCGA + meningioma + CUP	vendor	HNSC	100	18.1418	11
+TCGA + meningioma + CUP	vendor	UCEC	100	18.1739	12
+TCGA + meningioma + CUP	vendor	OV	100	18.2517	13
+TCGA + meningioma + CUP	vendor	STAD	100	18.2684	14
+TCGA + meningioma + CUP	vendor	TGCT	100	18.2996	15
+TCGA + meningioma + CUP	vendor	ACC	77	18.6392	16
+TCGA + meningioma + CUP	vendor	CHOL	36	18.6831	17
+TCGA + meningioma + CUP	vendor	PAAD	100	18.7826	18
+TCGA + meningioma + CUP	vendor	GBM	100	18.8923	19
+TCGA + meningioma + CUP	vendor	THYM	100	19.1414	20
+TCGA + meningioma + CUP	vendor	UVM	79	19.248	21
+TCGA + meningioma + CUP	vendor	THCA	100	19.3194	22
+TCGA + meningioma + CUP	vendor	COAD	100	19.3286	23
+TCGA + meningioma + CUP	vendor	PRAD	100	19.3363	24
+TCGA + meningioma + CUP	vendor	KIRP	100	19.431	25
+TCGA + meningioma + CUP	vendor	READ	92	19.4488	26
+TCGA + meningioma + CUP	vendor	KIRC	100	19.4791	27
+TCGA + meningioma + CUP	vendor	DLBC	47	19.6188	28
+TCGA + meningioma + CUP	vendor	MEN-BAP1	13	19.8657	29
+TCGA + meningioma + CUP	vendor	MEN GSE183653	185	20.0264	30
+TCGA + meningioma + CUP	vendor	KICH	66	20.045	31
+TCGA + meningioma + CUP	vendor	MEN-NF2	9	20.0796	32
+TCGA + meningioma + CUP	vendor	LGG	100	20.2128	33
+TCGA + meningioma + CUP	vendor	LAML	100	20.4989	34
+TCGA + meningioma + CUP	vendor	PCPG	100	20.5633	35
+TCGA + meningioma + CUP	vendor	CUP	29	20.6233	36
+TCGA + meningioma + CUP	vendor	MEN-H3K27me3loss	7	21.1403	37
+TCGA + meningioma + CUP	vendor	LIHC	100	21.1516	38
+TCGA + meningioma + CUP	vendor	MEN GSE252291	279	22.2221	39
+TCGA + meningioma + CUP + external MESO	salmon	MESO	275	16.3066	1
+TCGA + meningioma + CUP + external MESO	salmon	SARC	100	16.8153	2
+TCGA + meningioma + CUP + external MESO	salmon	ESCA	100	16.9158	3
+TCGA + meningioma + CUP + external MESO	salmon	LUSC	100	17.1068	4
+TCGA + meningioma + CUP + external MESO	salmon	BRCA	100	17.1108	5
+TCGA + meningioma + CUP + external MESO	salmon	SKCM	100	17.115	6
+TCGA + meningioma + CUP + external MESO	salmon	LUAD	100	17.5671	7
+TCGA + meningioma + CUP + external MESO	salmon	UCS	57	17.5967	8
+TCGA + meningioma + CUP + external MESO	salmon	BLCA	100	17.6563	9
+TCGA + meningioma + CUP + external MESO	salmon	CESC	100	17.8228	10
+TCGA + meningioma + CUP + external MESO	salmon	STAD	100	17.8769	11
+TCGA + meningioma + CUP + external MESO	salmon	HNSC	100	17.9164	12
+TCGA + meningioma + CUP + external MESO	salmon	OV	100	17.9685	13
+TCGA + meningioma + CUP + external MESO	salmon	UCEC	100	18.0528	14
+TCGA + meningioma + CUP + external MESO	salmon	ACC	77	18.1738	15
+TCGA + meningioma + CUP + external MESO	salmon	TGCT	100	18.1874	16
+TCGA + meningioma + CUP + external MESO	salmon	CHOL	36	18.5815	17
+TCGA + meningioma + CUP + external MESO	salmon	GBM	100	18.6704	18
+TCGA + meningioma + CUP + external MESO	salmon	PAAD	100	18.7256	19
+TCGA + meningioma + CUP + external MESO	salmon	THCA	100	18.9851	20
+TCGA + meningioma + CUP + external MESO	salmon	THYM	100	19.0079	21
+TCGA + meningioma + CUP + external MESO	salmon	COAD	100	19.0216	22
+TCGA + meningioma + CUP + external MESO	salmon	KIRC	100	19.06	23
+TCGA + meningioma + CUP + external MESO	salmon	PRAD	100	19.0794	24
+TCGA + meningioma + CUP + external MESO	salmon	READ	92	19.1179	25
+TCGA + meningioma + CUP + external MESO	salmon	KIRP	100	19.261	26
+TCGA + meningioma + CUP + external MESO	salmon	CUP	29	19.2709	27
+TCGA + meningioma + CUP + external MESO	salmon	UVM	79	19.3078	28
+TCGA + meningioma + CUP + external MESO	salmon	MEN GSE183653	185	19.3639	29
+TCGA + meningioma + CUP + external MESO	salmon	DLBC	47	19.3774	30
+TCGA + meningioma + CUP + external MESO	salmon	KICH	66	19.6627	31
+TCGA + meningioma + CUP + external MESO	salmon	MEN-NF2	9	19.7576	32
+TCGA + meningioma + CUP + external MESO	salmon	LAML	100	19.9364	33
+TCGA + meningioma + CUP + external MESO	salmon	MEN-BAP1	13	20.0886	34
+TCGA + meningioma + CUP + external MESO	salmon	LGG	100	20.2428	35
+TCGA + meningioma + CUP + external MESO	salmon	PCPG	100	20.5138	36
+TCGA + meningioma + CUP + external MESO	salmon	LIHC	100	20.8923	37
+TCGA + meningioma + CUP + external MESO	salmon	MEN-H3K27me3loss	7	21.4563	38
+TCGA + meningioma + CUP + external MESO	salmon	MEN GSE252291	279	21.8039	39
+TCGA + meningioma + CUP + external MESO	vendor	MESO	275	16.6727	1
+TCGA + meningioma + CUP + external MESO	vendor	SARC	100	17.1139	2
+TCGA + meningioma + CUP + external MESO	vendor	ESCA	100	17.3875	3
+TCGA + meningioma + CUP + external MESO	vendor	SKCM	100	17.3979	4
+TCGA + meningioma + CUP + external MESO	vendor	LUSC	100	17.4978	5
+TCGA + meningioma + CUP + external MESO	vendor	BRCA	100	17.5446	6
+TCGA + meningioma + CUP + external MESO	vendor	UCS	57	17.7223	7
+TCGA + meningioma + CUP + external MESO	vendor	LUAD	100	17.932	8
+TCGA + meningioma + CUP + external MESO	vendor	BLCA	100	17.9371	9
+TCGA + meningioma + CUP + external MESO	vendor	CESC	100	18.0841	10
+TCGA + meningioma + CUP + external MESO	vendor	HNSC	100	18.1418	11
+TCGA + meningioma + CUP + external MESO	vendor	UCEC	100	18.1739	12
+TCGA + meningioma + CUP + external MESO	vendor	OV	100	18.2517	13
+TCGA + meningioma + CUP + external MESO	vendor	STAD	100	18.2684	14
+TCGA + meningioma + CUP + external MESO	vendor	TGCT	100	18.2996	15
+TCGA + meningioma + CUP + external MESO	vendor	ACC	77	18.6392	16
+TCGA + meningioma + CUP + external MESO	vendor	CHOL	36	18.6831	17
+TCGA + meningioma + CUP + external MESO	vendor	PAAD	100	18.7826	18
+TCGA + meningioma + CUP + external MESO	vendor	GBM	100	18.8923	19
+TCGA + meningioma + CUP + external MESO	vendor	THYM	100	19.1414	20
+TCGA + meningioma + CUP + external MESO	vendor	UVM	79	19.248	21
+TCGA + meningioma + CUP + external MESO	vendor	THCA	100	19.3194	22
+TCGA + meningioma + CUP + external MESO	vendor	COAD	100	19.3286	23
+TCGA + meningioma + CUP + external MESO	vendor	PRAD	100	19.3363	24
+TCGA + meningioma + CUP + external MESO	vendor	KIRP	100	19.431	25
+TCGA + meningioma + CUP + external MESO	vendor	READ	92	19.4488	26
+TCGA + meningioma + CUP + external MESO	vendor	KIRC	100	19.4791	27
+TCGA + meningioma + CUP + external MESO	vendor	DLBC	47	19.6188	28
+TCGA + meningioma + CUP + external MESO	vendor	MEN-BAP1	13	19.8657	29
+TCGA + meningioma + CUP + external MESO	vendor	MEN GSE183653	185	20.0264	30
+TCGA + meningioma + CUP + external MESO	vendor	KICH	66	20.045	31
+TCGA + meningioma + CUP + external MESO	vendor	MEN-NF2	9	20.0796	32
+TCGA + meningioma + CUP + external MESO	vendor	LGG	100	20.2128	33
+TCGA + meningioma + CUP + external MESO	vendor	LAML	100	20.4989	34
+TCGA + meningioma + CUP + external MESO	vendor	PCPG	100	20.5633	35
+TCGA + meningioma + CUP + external MESO	vendor	CUP	29	20.6233	36
+TCGA + meningioma + CUP + external MESO	vendor	MEN-H3K27me3loss	7	21.1403	37
+TCGA + meningioma + CUP + external MESO	vendor	LIHC	100	21.1516	38
+TCGA + meningioma + CUP + external MESO	vendor	MEN GSE252291	279	22.2221	39

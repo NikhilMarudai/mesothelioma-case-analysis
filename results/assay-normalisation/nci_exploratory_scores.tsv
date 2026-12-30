@@ -1,0 +1,31 @@
+score	null	table	genes	tested	percentile_in_NCI	z_in_NCI	p_z	p_percentile	random_sets_beyond_95_5	set_genes_with_widened_pool	NCI_tumours_with_p_z_05	NCI_tumours_with_p_percentile_05
+TEAD score	A size	salmon	315	high	96	2.2013	0.11418	0.18056	0.3874	0	0.06	0.06
+TEAD score	A size	vendor	315	high	97	2.4193	0.10538	0.18036	0.4116	0	0.06	0.06
+TEAD score	B1 expression	salmon	315	high	96	2.2013	0.084583	0.13917	0.3738	0	0.06	0.04
+TEAD score	B1 expression	vendor	315	high	97	2.4193	0.061988	0.11658	0.4052	0	0.06	0.04
+TEAD score	B2 expression+shift	salmon	315	high	96	2.2013	0.093381	0.15597	0.3778	0	0.05	0.05
+TEAD score	B2 expression+shift	vendor	315	high	97	2.4193	0.074385	0.12997	0.4106	0	0.05	0.05
+TEAD positive half	A size	salmon	160	high	99	2.417	0.10338	0.12498	0.3978	0	0.07	0.06
+TEAD positive half	A size	vendor	160	high	99	2.5456	0.09918	0.12897	0.4184	0	0.07	0.06
+TEAD positive half	B1 expression	salmon	160	high	99	2.417	0.0035993	0.0071986	0.6328	0	0.08	0.03
+TEAD positive half	B1 expression	vendor	160	high	99	2.5456	0.0009998	0.0037992	0.7396	0	0.08	0.03
+TEAD positive half	B2 expression+shift	salmon	160	high	99	2.417	0.012398	0.024995	0.4008	0	0.06	0.04
+TEAD positive half	B2 expression+shift	vendor	160	high	99	2.5456	0.0035993	0.010598	0.5648	0	0.06	0.04
+TEAD negative half	A size	salmon	155	low	48	0.00050941	0.5001	0.4927	0.3976	0	0.05	0.05
+TEAD negative half	A size	vendor	155	low	36	-0.29712	0.44691	0.43791	0.4202	0	0.05	0.05
+TEAD negative half	B1 expression	salmon	155	low	48	0.00050941	0.85923	0.85803	0.5866	0	0.04	0.05
+TEAD negative half	B1 expression	vendor	155	low	36	-0.29712	0.84783	0.84663	0.6418	0	0.04	0.05
+TEAD negative half	B2 expression+shift	salmon	155	low	48	0.00050941	0.72426	0.72306	0.4248	0	0.04	0.05
+TEAD negative half	B2 expression+shift	vendor	155	low	36	-0.29712	0.75505	0.75225	0.521	0	0.04	0.05
+TIS18 (off-panel genes)	A size	salmon	14	low	3	-1.7517	0.17576	0.17417	0.3986	0	0.01	0.01
+TIS18 (off-panel genes)	A size	vendor	14	low	3	-1.5805	0.20836	0.18236	0.4132	0	0.01	0.01
+TIS18 (off-panel genes)	B1 expression	salmon	14	low	3	-1.7517	0.32194	0.31194	0.4514	0	0.01	0.01
+TIS18 (off-panel genes)	B1 expression	vendor	14	low	3	-1.5805	0.40072	0.35153	0.491	0	0.01	0.01
+TIS18 (off-panel genes)	B2 expression+shift	salmon	14	low	3	-1.7517	0.37832	0.36393	0.464	0	0.01	0.01
+TIS18 (off-panel genes)	B2 expression+shift	vendor	14	low	3	-1.5805	0.44731	0.38952	0.4962	0	0.01	0.01
+epithelioid minus sarcomatoid	A size	salmon	200	low	4	-1.8015	0.17277	0.19116	0.3958	0	0.06	0.05
+epithelioid minus sarcomatoid	A size	vendor	200	low	3	-1.9719	0.15657	0.17816	0.4192	0	0.06	0.05
+epithelioid minus sarcomatoid	B1 expression	salmon	200	low	4	-1.8015	0.39192	0.40092	0.4786	0	0.06	0.05
+epithelioid minus sarcomatoid	B1 expression	vendor	200	low	3	-1.9719	0.40012	0.41492	0.5176	0	0.06	0.05
+epithelioid minus sarcomatoid	B2 expression+shift	salmon	200	low	4	-1.8015	0.12997	0.12398	0.285	0	0.05	0.04
+epithelioid minus sarcomatoid	B2 expression+shift	vendor	200	low	3	-1.9719	0.19816	0.19776	0.3416	0	0.05	0.04

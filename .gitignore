@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+inputs/
+references/
+report/site/
+report/private_terms.txt

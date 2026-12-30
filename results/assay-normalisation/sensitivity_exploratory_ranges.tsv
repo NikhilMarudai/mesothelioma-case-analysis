@@ -1,0 +1,91 @@
+score	cohort	group	samples	uncorrected_median	lowest	highest	median_width	widest
+TEAD negative half	GSE327166	30 ordinary mesotheliomas	10	69.872	0	100	66.026	84.615
+TEAD negative half	GSE327166	Caris older assay, 12 tumours	12	72.152	0	100	75.949	87.342
+TEAD negative half	GSE327166	Caris pancreatic	1	96.203	75.949	100	24.051	24.051
+TEAD negative half	GSE327166	Caris rectal	1	96.203	45.57	100	54.43	54.43
+TEAD negative half	GSE327166	patient, Salmon	1	1.2658	1.2658	51.899	50.633	50.633
+TEAD negative half	GSE327166	patient, vendor	1	1.2658	1.2658	37.975	36.709	36.709
+TEAD negative half	MESOMICS	30 ordinary mesotheliomas	10	57.87	5.5556	95.37	42.593	61.111
+TEAD negative half	MESOMICS	Caris older assay, 12 tumours	12	86.697	2.7523	100	47.706	79.817
+TEAD negative half	MESOMICS	Caris pancreatic	1	97.248	88.991	100	11.009	11.009
+TEAD negative half	MESOMICS	Caris rectal	1	95.413	71.56	97.248	25.688	25.688
+TEAD negative half	MESOMICS	patient, Salmon	1	11.009	7.3394	77.982	70.642	70.642
+TEAD negative half	MESOMICS	patient, vendor	1	5.5046	5.5046	69.725	64.22	64.22
+TEAD negative half	TCGA	30 ordinary mesotheliomas	10	50.581	0	100	43.605	74.419
+TEAD negative half	TCGA	Caris older assay, 12 tumours	12	97.701	2.2989	100	39.08	85.057
+TEAD negative half	TCGA	Caris pancreatic	1	100	100	100	0	0
+TEAD negative half	TCGA	Caris rectal	1	100	83.908	100	16.092	16.092
+TEAD negative half	TCGA	patient, Salmon	1	14.943	9.1954	90.805	81.609	81.609
+TEAD negative half	TCGA	patient, vendor	1	10.345	10.345	85.057	74.713	74.713
+TEAD positive half	GSE327166	30 ordinary mesotheliomas	10	59.615	11.538	100	28.846	43.59
+TEAD positive half	GSE327166	Caris older assay, 12 tumours	12	0	0	21.519	1.8987	20.253
+TEAD positive half	GSE327166	Caris pancreatic	1	0	0	0	0	0
+TEAD positive half	GSE327166	Caris rectal	1	3.7975	2.5316	48.101	45.57	45.57
+TEAD positive half	GSE327166	patient, Salmon	1	91.139	87.342	97.468	10.127	10.127
+TEAD positive half	GSE327166	patient, vendor	1	93.671	89.873	98.734	8.8608	8.8608
+TEAD positive half	MESOMICS	30 ordinary mesotheliomas	10	41.204	3.7037	85.185	25.463	30.556
+TEAD positive half	MESOMICS	Caris older assay, 12 tumours	12	0	0	51.376	15.596	46.789
+TEAD positive half	MESOMICS	Caris pancreatic	1	0	0	0	0	0
+TEAD positive half	MESOMICS	Caris rectal	1	23.853	22.018	64.22	42.202	42.202
+TEAD positive half	MESOMICS	patient, Salmon	1	95.413	88.991	97.248	8.2569	8.2569
+TEAD positive half	MESOMICS	patient, vendor	1	96.33	93.578	98.165	4.5872	4.5872
+TEAD positive half	TCGA	30 ordinary mesotheliomas	10	52.326	13.953	100	16.279	24.419
+TEAD positive half	TCGA	Caris older assay, 12 tumours	12	0	0	45.977	10.92	44.828
+TEAD positive half	TCGA	Caris pancreatic	1	0	0	0	0	0
+TEAD positive half	TCGA	Caris rectal	1	20.69	20.69	64.368	43.678	43.678
+TEAD positive half	TCGA	patient, Salmon	1	94.253	85.057	95.402	10.345	10.345
+TEAD positive half	TCGA	patient, vendor	1	94.253	91.954	96.552	4.5977	4.5977
+TEAD score	GSE327166	30 ordinary mesotheliomas	10	37.821	6.4103	100	23.718	37.179
+TEAD score	GSE327166	Caris older assay, 12 tumours	12	0	0	50.633	1.2658	35.443
+TEAD score	GSE327166	Caris pancreatic	1	0	0	0	0	0
+TEAD score	GSE327166	Caris rectal	1	1.2658	1.2658	39.241	37.975	37.975
+TEAD score	GSE327166	patient, Salmon	1	98.734	89.873	98.734	8.8608	8.8608
+TEAD score	GSE327166	patient, vendor	1	100	91.139	100	8.8608	8.8608
+TEAD score	MESOMICS	30 ordinary mesotheliomas	10	37.963	11.111	84.259	15.741	30.556
+TEAD score	MESOMICS	Caris older assay, 12 tumours	12	0	0	59.633	3.6697	21.101
+TEAD score	MESOMICS	Caris pancreatic	1	0	0	0	0	0
+TEAD score	MESOMICS	Caris rectal	1	9.1743	5.5046	40.367	34.862	34.862
+TEAD score	MESOMICS	patient, Salmon	1	95.413	88.991	95.413	6.422	6.422
+TEAD score	MESOMICS	patient, vendor	1	95.413	91.743	95.413	3.6697	3.6697
+TEAD score	TCGA	30 ordinary mesotheliomas	10	50.581	2.3256	100	26.744	37.209
+TEAD score	TCGA	Caris older assay, 12 tumours	12	0	0	47.126	0.57471	21.839
+TEAD score	TCGA	Caris pancreatic	1	0	0	0	0	0
+TEAD score	TCGA	Caris rectal	1	2.2989	1.1494	31.034	29.885	29.885
+TEAD score	TCGA	patient, Salmon	1	93.103	80.46	93.103	12.644	12.644
+TEAD score	TCGA	patient, vendor	1	94.253	85.057	94.253	9.1954	9.1954
+TIS18 (off-panel genes)	GSE327166	30 ordinary mesotheliomas	10	55.128	2.5641	87.179	18.59	38.462
+TIS18 (off-panel genes)	GSE327166	Caris older assay, 12 tumours	12	1.2658	0	59.494	18.354	44.304
+TIS18 (off-panel genes)	GSE327166	Caris pancreatic	1	3.7975	3.7975	45.57	41.772	41.772
+TIS18 (off-panel genes)	GSE327166	Caris rectal	1	0	0	5.0633	5.0633	5.0633
+TIS18 (off-panel genes)	GSE327166	patient, Salmon	1	2.5316	2.5316	29.114	26.582	26.582
+TIS18 (off-panel genes)	GSE327166	patient, vendor	1	2.5316	2.5316	37.975	35.443	35.443
+TIS18 (off-panel genes)	MESOMICS	30 ordinary mesotheliomas	10	44.444	0	95.37	29.167	42.593
+TIS18 (off-panel genes)	MESOMICS	Caris older assay, 12 tumours	12	0.91743	0	53.211	13.303	42.202
+TIS18 (off-panel genes)	MESOMICS	Caris pancreatic	1	2.7523	2.7523	35.78	33.028	33.028
+TIS18 (off-panel genes)	MESOMICS	Caris rectal	1	0	0	1.8349	1.8349	1.8349
+TIS18 (off-panel genes)	MESOMICS	patient, Salmon	1	1.8349	1.8349	23.853	22.018	22.018
+TIS18 (off-panel genes)	MESOMICS	patient, vendor	1	1.8349	1.8349	28.44	26.606	26.606
+TIS18 (off-panel genes)	TCGA	30 ordinary mesotheliomas	10	68.023	3.4884	95.349	23.837	41.86
+TIS18 (off-panel genes)	TCGA	Caris older assay, 12 tumours	12	1.1494	0	62.069	27.011	40.23
+TIS18 (off-panel genes)	TCGA	Caris pancreatic	1	6.8966	6.8966	51.724	44.828	44.828
+TIS18 (off-panel genes)	TCGA	Caris rectal	1	0	0	4.5977	4.5977	4.5977
+TIS18 (off-panel genes)	TCGA	patient, Salmon	1	2.2989	2.2989	37.931	35.632	35.632
+TIS18 (off-panel genes)	TCGA	patient, vendor	1	4.5977	4.5977	43.678	39.08	39.08
+epithelioid minus sarcomatoid	GSE327166	30 ordinary mesotheliomas	10	58.333	15.385	98.718	15.385	32.051
+epithelioid minus sarcomatoid	GSE327166	Caris older assay, 12 tumours	12	39.873	15.19	48.101	13.291	18.987
+epithelioid minus sarcomatoid	GSE327166	Caris pancreatic	1	48.101	30.38	48.101	17.722	17.722
+epithelioid minus sarcomatoid	GSE327166	Caris rectal	1	40.506	25.316	40.506	15.19	15.19
+epithelioid minus sarcomatoid	GSE327166	patient, Salmon	1	25.316	24.051	26.582	2.5316	2.5316
+epithelioid minus sarcomatoid	GSE327166	patient, vendor	1	25.316	20.253	25.316	5.0633	5.0633
+epithelioid minus sarcomatoid	MESOMICS	30 ordinary mesotheliomas	10	33.796	11.111	100	8.7963	33.333
+epithelioid minus sarcomatoid	MESOMICS	Caris older assay, 12 tumours	12	30.275	9.1743	37.615	11.927	18.349
+epithelioid minus sarcomatoid	MESOMICS	Caris pancreatic	1	37.615	19.266	37.615	18.349	18.349
+epithelioid minus sarcomatoid	MESOMICS	Caris rectal	1	30.275	17.431	30.275	12.844	12.844
+epithelioid minus sarcomatoid	MESOMICS	patient, Salmon	1	19.266	14.679	19.266	4.5872	4.5872
+epithelioid minus sarcomatoid	MESOMICS	patient, vendor	1	16.514	12.844	19.266	6.422	6.422
+epithelioid minus sarcomatoid	TCGA	30 ordinary mesotheliomas	10	30.814	0	94.186	9.8837	33.721
+epithelioid minus sarcomatoid	TCGA	Caris older assay, 12 tumours	12	21.264	10.345	33.333	7.4713	17.241
+epithelioid minus sarcomatoid	TCGA	Caris pancreatic	1	32.184	16.092	32.184	16.092	16.092
+epithelioid minus sarcomatoid	TCGA	Caris rectal	1	22.989	13.793	22.989	9.1954	9.1954
+epithelioid minus sarcomatoid	TCGA	patient, Salmon	1	13.793	11.494	13.793	2.2989	2.2989
+epithelioid minus sarcomatoid	TCGA	patient, vendor	1	11.494	10.345	13.793	3.4483	3.4483

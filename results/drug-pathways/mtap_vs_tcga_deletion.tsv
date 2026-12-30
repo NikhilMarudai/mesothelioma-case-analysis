@@ -1,0 +1,5 @@
+scope	table	n_deleted	n_retained	median_TPM_deleted	median_TPM_retained	AUC_retained_over_deleted	patient_TPM	raw_TPM_percentile_in_deleted	raw_TPM_percentile_in_retained	panel_relative_percentile_in_deleted	panel_relative_percentile_in_retained	ref_adjusted_percentile_in_deleted	ref_adjusted_percentile_in_retained	ref_adjusted_lo_in_retained	ref_adjusted_hi_in_retained
+TCGA MESO	salmon	32	55	1.9447	8.8833	0.9517	5.5143	93.75	18.182	3.125	0	9.375	0	0	0
+TCGA MESO	vendor	32	55	1.9447	8.8833	0.9517	4.8775	93.75	18.182	0	0	9.375	0	0	0
+TCGA pan-cancer	salmon	244	2698	2.0399	12.127	0.9596	5.5143	87.705	14.529	1.2295	0	12.295	0.037064	0	0.18718
+TCGA pan-cancer	vendor	244	2698	2.0399	12.127	0.9596	4.8775	85.656	11.564	0.40984	0	6.5574	0	0	0.15011

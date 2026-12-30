@@ -1,0 +1,173 @@
+{
+  "genes": {
+    "shared_with_vendor": 17733,
+    "shared_with_both": 17724,
+    "dropped": [
+      "CT47A10",
+      "CXorf49B",
+      "DEFB103A",
+      "DEFB104A",
+      "DEFB107A",
+      "PRR23D2",
+      "SPANXA2",
+      "SSX4B",
+      "VCY1B"
+    ]
+  },
+  "vendor_salmon_spearman_shared_genes": 0.9586326474922149,
+  "count_to_TPM_conversion_check": {
+    "n": 42,
+    "median_spearman": 0.971840267869319,
+    "median_mean_sq_rank_distance": 83.15916442871094,
+    "median_d15_author_TPM": 22.587552883683237,
+    "median_d15_from_counts": 24.98776812726075,
+    "same_top_label": 0.9523809523809523
+  },
+  "capture_shift_correlation": [
+    [
+      1.0,
+      0.499,
+      0.495
+    ],
+    [
+      0.499,
+      1.0,
+      0.453
+    ],
+    [
+      0.495,
+      0.453,
+      1.0
+    ]
+  ],
+  "reproduces_published_d15": {
+    "all": [
+      25.345175974291703,
+      25.341389922323714
+    ],
+    "var2000": [
+      10.874810383617886,
+      10.89573754578366
+    ],
+    "pca50": [
+      5.780122834164106,
+      5.761610253998522
+    ]
+  },
+  "share_of_OncoKB_elevation_sum_of_squares_explained_by_one_constant": {
+    "patient, vendor table": 0.43009018898010254,
+    "patient, Salmon table": 0.407301664352417
+  },
+  "patient_factor_log2": {
+    "salmon_one": 1.4739007949829102,
+    "salmon_strata": {
+      "Caris 2021 public menu": 4.1169891357421875,
+      "other targeted-panel genes (MSK-IMPACT / Foundation)": 1.3395060300827026,
+      "other OncoKB": 0.6738855838775635,
+      "TruSight RNA only": 0.3249173164367676
+    },
+    "vendor_one": 1.5461030006408691
+  },
+  "MET500_pairs": {
+    "n": 372,
+    "median_d15_capture": 18.13988964098169,
+    "median_d15_polyA": 18.299828843325194,
+    "same_top_label": 0.9139784946236559
+  },
+  "subtype_reproduction_max_abs_percentile_difference": 0.0,
+  "subtype_universe_genes": [
+    17707,
+    17698
+  ],
+  "reference_patient_source": {
+    "file": "quant.sf",
+    "sha256": "0f23b2a41020c6c072846fac399944810a72c8da6f6a21895001070c9431398a",
+    "transcripts_without_gene": 0,
+    "score_universe_genes_missing": 0
+  },
+  "subtype_null": {
+    "level 5 minus capture-shifted": {
+      "heldout_AUC": {
+        "E_vs_S": 0.99375,
+        "E_vs_BS": 0.9179487179487179
+      },
+      "correlation_training_statistic_vs_capture_shift": -0.02742786050988006,
+      "panel_genes_in_universe": 39,
+      "panel_genes_in_score": 3
+    },
+    "original universe": {
+      "heldout_AUC": {
+        "E_vs_S": 0.99375,
+        "E_vs_BS": 0.916025641025641
+      },
+      "correlation_training_statistic_vs_capture_shift": -0.04405477819277759,
+      "panel_genes_in_universe": 707,
+      "panel_genes_in_score": 7
+    },
+    "patient, Salmon": {
+      "joint_p": {
+        "A size": 0.09698060387922415,
+        "B1 expression": 0.1191761647670466,
+        "B2 expression+shift": 0.13537292541491702,
+        "C poles shuffled": 0.14457108578284344
+      },
+      "rule1_distinguishable": false,
+      "rule2_genome_wide_lean": true
+    },
+    "patient, vendor": {
+      "joint_p": {
+        "A size": 0.08358328334333133,
+        "B1 expression": 0.09338132373525294,
+        "B2 expression+shift": 0.09458108378324336,
+        "C poles shuffled": 0.11697660467906419
+      },
+      "rule1_distinguishable": false,
+      "rule2_genome_wide_lean": true
+    },
+    "other Caris patient (pancreatic), Salmon": {
+      "joint_p": {
+        "A size": 0.28394321135772843,
+        "B1 expression": 0.48210357928414316,
+        "B2 expression+shift": 0.4527094581083783,
+        "C poles shuffled": 0.2705458908218356
+      },
+      "rule1_distinguishable": false,
+      "rule2_genome_wide_lean": false
+    },
+    "capture_controls_meeting_rule2": {
+      "n": 219,
+      "meeting": 115
+    },
+    "joint_p05_by_group": {
+      "A size: Biphasic": "34 of 71",
+      "A size: Epithelioid": "10 of 168",
+      "A size: Not specified": "0 of 5",
+      "A size: Sarcomatoid": "30 of 31",
+      "A size: capture/FFPE control": "2 of 219",
+      "B1 expression: Biphasic": "38 of 71",
+      "B1 expression: Epithelioid": "15 of 168",
+      "B1 expression: Not specified": "2 of 5",
+      "B1 expression: Sarcomatoid": "27 of 31",
+      "B1 expression: capture/FFPE control": "0 of 219",
+      "B2 expression+shift: Biphasic": "37 of 71",
+      "B2 expression+shift: Epithelioid": "13 of 168",
+      "B2 expression+shift: Not specified": "2 of 5",
+      "B2 expression+shift: Sarcomatoid": "27 of 31",
+      "B2 expression+shift: capture/FFPE control": "1 of 219",
+      "C poles shuffled: Biphasic": "7 of 71",
+      "C poles shuffled: Epithelioid": "1 of 168",
+      "C poles shuffled: Not specified": "0 of 5",
+      "C poles shuffled: Sarcomatoid": "3 of 31",
+      "C poles shuffled: capture/FFPE control": "0 of 219"
+    },
+    "as_low_as_patient_in_all_three_cohorts": {
+      "Biphasic": "23 of 71",
+      "Epithelioid": "5 of 168",
+      "Not specified": "0 of 5",
+      "Sarcomatoid": "28 of 31",
+      "capture/FFPE control": "134 of 219"
+    },
+    "TCGA_MESO_score_max_abs_difference_between_the_two_loads": 0.0
+  },
+  "n_reference": 3041
+}

@@ -1,0 +1,17 @@
+contrast	tumours	score	n_altered	n_wild_type	AUC	lo	hi	cohens_d	share_altered_p05	share_wild_type_p05
+NF2 truncated or deeply deleted	all	within-sample, positive half	27	52	0.7557	0.64168	0.86538	1.0025	0.55556	0.17308
+NF2 truncated or deeply deleted	all	within-sample, positive minus negative	27	52	0.76852	0.64243	0.87397	1.1016	0.59259	0.11538
+NF2 truncated or deeply deleted	all	cohort score (mean rank, positive minus negative)	27	52	0.76994	0.64601	0.88679	1.0707		
+NF2 truncated or deeply deleted	all	cohort score, positive half	27	52	0.74359	0.61321	0.85755	0.91155		
+NF2 truncated or deeply deleted	epithelioid only	within-sample, positive half	15	38	0.78246	0.63855	0.89825	1.0682	0.6	0.18421
+NF2 truncated or deeply deleted	epithelioid only	within-sample, positive minus negative	15	38	0.77368	0.62281	0.89303	1.0668	0.6	0.15789
+NF2 truncated or deeply deleted	epithelioid only	cohort score (mean rank, positive minus negative)	15	38	0.78246	0.64557	0.90004	1.1025		
+NF2 truncated or deeply deleted	epithelioid only	cohort score, positive half	15	38	0.78947	0.65434	0.89825	1.1357		
+NF2 / LATS1 / LATS2 truncated or deeply deleted	all	within-sample, positive half	31	52	0.73573	0.61661	0.84369	0.95435	0.54839	0.17308
+NF2 / LATS1 / LATS2 truncated or deeply deleted	all	within-sample, positive minus negative	31	52	0.74876	0.62221	0.86042	1.0371	0.58065	0.11538
+NF2 / LATS1 / LATS2 truncated or deeply deleted	all	cohort score (mean rank, positive minus negative)	31	52	0.74938	0.62405	0.85609	0.9988		
+NF2 / LATS1 / LATS2 truncated or deeply deleted	all	cohort score, positive half	31	52	0.72208	0.59552	0.84057	0.84668		
+NF2 / LATS1 / LATS2 truncated or deeply deleted	epithelioid only	within-sample, positive half	17	38	0.71981	0.56192	0.85913	0.82908	0.52941	0.18421
+NF2 / LATS1 / LATS2 truncated or deeply deleted	epithelioid only	within-sample, positive minus negative	17	38	0.71672	0.56188	0.8483	0.81602	0.52941	0.15789
+NF2 / LATS1 / LATS2 truncated or deeply deleted	epithelioid only	cohort score (mean rank, positive minus negative)	17	38	0.72291	0.57272	0.85604	0.81299		
+NF2 / LATS1 / LATS2 truncated or deeply deleted	epithelioid only	cohort score, positive half	17	38	0.71517	0.56347	0.85139	0.79552		

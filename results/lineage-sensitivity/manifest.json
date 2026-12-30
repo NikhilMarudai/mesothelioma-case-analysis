@@ -1,0 +1,38 @@
+{
+  "python": "3.13.14 (main, Jun 11 2026, 03:58:32) [Clang 22.1.3 ]",
+  "sklearn": "1.10.0",
+  "network": false,
+  "input_sha256": {
+    "results/lineage/case_scores.tsv": "81d92316878d8881676d72bb04bab4ee591c6c94cb914ab14e3ba556d81e930c",
+    "references/MESOMICS_gene_FPKM_matrix_1_50.csv": "b2aee5cb0a128218566137a1bde65f8e6d42555c4df121e69035c74d0a107f9a",
+    "references/MESOMICS_TableS2-3_SamplesOverview.xlsx": "b1241d03fc36f06cbce420329a187ed3b9a6cf185f8a0c0fae8bb2aa76fecb4c",
+    "references/lineage/gencode_v39_transcripts.tsv.gz": "222d37ae40cf13cb4db5c53fa6edc167975d96fe85ca49ecb16dd5602bae80c2",
+    "results/lineage/feature_universe.tsv": "a283d3420e976b1b7fb164f089ba016edb59be85926c6c99b53d5b6f7b90672c",
+    "results/hippo/provenance.json": "74d7abb12136b83cfa3c6969273ea161e32df3ce8b9813613917edbba5c55da1",
+    "references/lineage/GSE183653_family.soft.gz": "86a3a433c09295d6c53ecd7fbaf3de76bb91184df4170a3320c9772cbcf9b3f8",
+    "references/lineage/treehouse_selection.tsv": "d8bd81b086cd1aa8a95ba223466161e40db9c0c3a5745e463e5ac064d69b2366",
+    "references/lineage/GSE252291_UWFHCC_log2tpm_122823.txt.gz": "1f0a2a8fbdcaad582c9e40547fb7571e6915e4424a4f88befc4b0621b992854e",
+    "references/hgnc_complete_set.txt": "e6f1e245ac6bf195bb71f5b7f0f19f0eff29aebb566efa93a75caae8d0d90526",
+    "references/MESOMICS_gene_FPKM_matrix_101_129.csv": "198b2b25e2ee6a65936fc325cb9f35698de3d54d55920da4617707f676706260",
+    "inputs/RNA_CASE.geneTPM_nodup.csv": "d79d9f534e22ed9ccbcbb734e243baba52dc38307a652b956767469fb67baa20",
+    "analysis/lineage_sensitivity.py": "9533f8d4fba343dec842afcebc9d6743adb91b063418b891bbfd5493f9a17174",
+    "results/lineage/case_sensitivity.tsv": "5cc9d2ef916912ae15ce81d682d44d0298a246d2430fecab303210eb3a92449e",
+    "analysis/classify_lineage.py": "2d4c092a5f9d806200760307e45d25bd7b965484d1f3fd9486602de352009c9f",
+    "references/MESOMICS_gene_FPKM_matrix_51_100.csv": "618da654cfec7f4d1855c11dbf383e5d3b684916dbd834ac72bc3f752c877a1b",
+    "references/lineage/treehouse_log2tpm1.tsv.gz": "a7e2cb856f65203da33d33e1b2fd91dd1c69dbeb4c942e0c8417ecb5ab6de49b",
+    "references/lineage/GSE183653_meningioma_tpm.csv.gz": "ac488f357911b0105e7a3c5b8aea7664830fe9b47902451a2a62e4ab567156f0"
+  },
+  "output_sha256": {
+    "results/lineage-sensitivity/summary.json": "b8e8c077f673b7da730d57c69f83af70e31a5cd2b4c7e4fd6a8b0dadd6d4ee5e",
+    "results/lineage-sensitivity/reference_gene_lengths.tsv": "4098a099816e01f40a5b2af81e766361a1f57a27086c383c2daf9c2f63eefa61",
+    "results/lineage-sensitivity/marker_context.png": "a47c902701bafb0fc3235767f89013dfb60372db095a65f90330c0261ae1063a",
+    "results/lineage-sensitivity/external_predictions.tsv": "68e89cd83ccd190d3670c875d60a664ee3147eadfa98fca3c95a65700a3603a7",
+    "results/lineage-sensitivity/controlled_comparisons.tsv": "11bda7cb23e65a29b06fbd2423cb33d617cf3f59f45b80765bab79003ca402bd",
+    "results/lineage-sensitivity/gene_switch_evidence.tsv": "2d087cfb225492e588cd033c9fd3bba16bf716b12ca664d56d4065bac132ca19",
+    "results/lineage-sensitivity/reference_switch.png": "df81efcfd830ed4a3c8c660e5b0f263f922c69fecafb5163e0120e221e9fdc1e",
+    "results/lineage-sensitivity/reference_cv.tsv": "b7a52817cca32eca905551edc59c724841a63b3e9b737d6803369580684ab591",
+    "results/lineage-sensitivity/length_fingerprint.tsv": "470c6ded76031a96eb1d6dd422f830389fe4b05dfc4597f08df077e6a421b8c5",
+    "results/lineage-sensitivity/lineage_marker_context.tsv": "f31bc015e59ba670295af8950f317a5c0803bcc23237cf6a7d34f682995fe9e4",
+    "results/lineage-sensitivity/equal_size_repeats.tsv": "bcd689c538c5345b56ffd37899a350767fc4134517159c8c6c4ba3cadc3cba67"
+  }
+}

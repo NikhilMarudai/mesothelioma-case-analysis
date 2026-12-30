@@ -1,0 +1,7 @@
+counted_over	genes	older_median	pancreatic	rectal	pairs	shared_shift_sd	pair_rms	T	tead_error	tead_r	E_capture	E0_polyA
+transcript TPM (as before)	9509	0.4812	0.4578	0.3958	12	0.25521	0.36544	19.18	14.455	0.40909	0.2442	0.1908
+whole gene, recount3	9509	0.5198	0.5442	0.482	12	0.25768	0.36726	17.46	14.455	0.49091	0.3558	0.2812
+common territory	9509	0.525	0.545	0.482	12	0.27318	0.39185	18.24	14.5	0.58182	0.3738	0.3068
+transcript TPM (as before) + self-fitted curve	9509	0.3152	0.2388	0.2102	12	0.21264	0.33237	16.26	9.8182	0.69091	0.1796	0.1528
+whole gene, recount3 + self-fitted curve	9509	0.2944	0.2528	0.2068	12	0.21022	0.32466	13.44	9.8636	0.61818	0.1892	0.1898
+common territory + self-fitted curve	9509	0.299	0.245	0.2006	12	0.22307	0.34899	13.48	10.273	0.81818	0.188	0.177

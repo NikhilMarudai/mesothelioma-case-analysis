@@ -1,0 +1,33 @@
+universe	set	null	genes	genes_with_widened_stratum
+all genes	TEAD	B1 expression	474	0
+all genes	TEAD	B2 expression+shift	474	13
+all genes	Wang22	B1 expression	22	0
+all genes	Wang22	B2 expression+shift	22	0
+all genes	Core4_targets	B1 expression	4	0
+all genes	Core4_targets	B2 expression+shift	4	0
+all genes	TIS18_unweighted	B1 expression	18	0
+all genes	TIS18_unweighted	B2 expression+shift	18	2
+panel removed	TEAD	B1 expression	446	0
+panel removed	TEAD	B2 expression+shift	446	1
+panel removed	Wang22	B1 expression	21	0
+panel removed	Wang22	B2 expression+shift	21	0
+panel removed	Core4_targets	B1 expression	4	0
+panel removed	Core4_targets	B2 expression+shift	4	0
+panel removed	TIS18_unweighted	B1 expression	16	0
+panel removed	TIS18_unweighted	B2 expression+shift	16	0
+assay-robust	TEAD	B1 expression	315	0
+assay-robust	TEAD	B2 expression+shift	315	0
+assay-robust	Wang22	B1 expression	14	0
+assay-robust	Wang22	B2 expression+shift	14	0
+assay-robust	Core4_targets	B1 expression	4	0
+assay-robust	Core4_targets	B2 expression+shift	4	0
+assay-robust	TIS18_unweighted	B1 expression	14	0
+assay-robust	TIS18_unweighted	B2 expression+shift	14	0
+strict (level 5, panel removed)	TEAD	B1 expression	278	0
+strict (level 5, panel removed)	TEAD	B2 expression+shift	278	0
+strict (level 5, panel removed)	Wang22	B1 expression	10	0
+strict (level 5, panel removed)	Wang22	B2 expression+shift	10	0
+strict (level 5, panel removed)	Core4_targets	B1 expression	4	0
+strict (level 5, panel removed)	Core4_targets	B2 expression+shift	4	0
+strict (level 5, panel removed)	TIS18_unweighted	B1 expression	9	0
+strict (level 5, panel removed)	TIS18_unweighted	B2 expression+shift	9	0

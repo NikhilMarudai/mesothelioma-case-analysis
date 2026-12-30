@@ -1,0 +1,158 @@
+{
+  "script": "analysis/report_figures.py",
+  "command": ".venv/bin/python analysis/report_figures.py",
+  "network": false,
+  "inputs": [
+    "results/hippo/provenance.json",
+    "references/tcga-umap/sample_selection.tsv",
+    "references/tcga-umap/reference_log2tpm1.tsv.gz",
+    "inputs/ (this tumour's vendor gene table; file name withheld)",
+    "references/outlier/toil_samples.tsv",
+    "references/outlier/toil_reference_log2tpm001.tsv.gz",
+    "references/normal-cerebellum/gencode.v23.annotation.gene.probemap",
+    "references/hgnc_complete_set.txt",
+    "references/MESOMICS_gene_FPKM_matrix_1_50.csv",
+    "references/MESOMICS_gene_FPKM_matrix_51_100.csv",
+    "references/MESOMICS_gene_FPKM_matrix_101_129.csv",
+    "references/MESOMICS_TableS2-3_SamplesOverview.xlsx",
+    "references/meso-extra/GSE327166_bulkRNA_TPM_matrix.tsv.gz",
+    "references/meso-extra/GSE327166_bulkRNA_sample_metadata.tsv.gz",
+    "references/lineage/GSE183653_meningioma_tpm.csv.gz",
+    "references/lineage/GSE252291_UWFHCC_log2tpm_122823.txt.gz",
+    "results/capture-robust-map/gene_filters.tsv.gz",
+    "results/requant/salmon_gencode_v23_gene_tpm.tsv",
+    "results/capture-robust-map/patient_by_filter_level.tsv",
+    "results/cup-meningioma-controls/patient_neighbours.tsv",
+    "results/assay-normalisation/same_assay_neighbour_control.tsv",
+    "results/assay-normalisation/sensitivity_neighbours.tsv",
+    "references/TCGA_MESO_clinical.tsv",
+    "results/capture-robust-map/subtype_percentiles.tsv",
+    "results/capture-robust-map/subtype_null_patient.tsv",
+    "results/capture-robust-map/subtype_score_info.tsv",
+    "results/capture-robust-map/subtype_axis_other_tumours.tsv",
+    "results/capture-robust-map/tcga_label_control.tsv",
+    "results/capture-robust-map/calibration_summary.tsv"
+  ],
+  "gene_sets": {
+    "map_and_neighbours": 10749,
+    "neighbour_controls_table": 10740,
+    "subtype_axis_universe": 10732,
+    "subtype_axis_score": [
+      100,
+      100
+    ]
+  },
+  "neighbours": 15,
+  "seeds": {
+    "umap_shown": 41,
+    "umap_checked": [
+      7,
+      123
+    ],
+    "label_layout_and_jitter": 41
+  },
+  "umap": {
+    "n_components": 2,
+    "n_neighbors": 15,
+    "min_dist": 0.9,
+    "spread": 2.0,
+    "metric": "euclidean",
+    "n_jobs": 1
+  },
+  "placement": "umap transform() on a map fitted to TCGA only; same rank space, metric and 15 neighbours as the neighbour count",
+  "placement_check": {
+    "41": {
+      "tumour_xy": [
+        10.1,
+        -2.807
+      ],
+      "mean_of_15_neighbours_xy": [
+        10.569,
+        -3.112
+      ],
+      "distance_between_the_two": 0.56,
+      "median_distance_of_mesotheliomas_from_their_centre": 1.119,
+      "nearest_15_points_in_2D": "14 MESO, 1 KICH"
+    },
+    "7": {
+      "tumour_xy": [
+        15.904,
+        -2.147
+      ],
+      "mean_of_15_neighbours_xy": [
+        15.604,
+        -2.222
+      ],
+      "distance_between_the_two": 0.31,
+      "median_distance_of_mesotheliomas_from_their_centre": 1.201,
+      "nearest_15_points_in_2D": "15 MESO"
+    },
+    "123": {
+      "tumour_xy": [
+        12.293,
+        0.631
+      ],
+      "mean_of_15_neighbours_xy": [
+        12.03,
+        0.021
+      ],
+      "distance_between_the_two": 0.665,
+      "median_distance_of_mesotheliomas_from_their_centre": 1.155,
+      "nearest_15_points_in_2D": "14 MESO, 1 THYM"
+    }
+  },
+  "neighbour_check_against_recorded_tables": {
+    "salmon, all": {
+      "neighbours": "15 MESO",
+      "recorded": "15 MESO",
+      "d15": 17.426628079949168,
+      "recorded_d15": 17.4266
+    },
+    "salmon, var2000": {
+      "neighbours": "15 MESO",
+      "recorded": "15 MESO",
+      "d15": 9.646233652565572,
+      "recorded_d15": 9.64623
+    },
+    "salmon, pca50": {
+      "neighbours": "14 MESO, 1 KICH",
+      "recorded": "14 MESO, 1 KICH",
+      "d15": 4.946452765948811,
+      "recorded_d15": 4.94645
+    },
+    "vendor, all": {
+      "neighbours": "15 MESO",
+      "recorded": "15 MESO",
+      "d15": 17.80999266127861,
+      "recorded_d15": 17.81
+    },
+    "vendor, var2000": {
+      "neighbours": "15 MESO",
+      "recorded": "15 MESO",
+      "d15": 9.870624574265372,
+      "recorded_d15": 9.87062
+    },
+    "vendor, pca50": {
+      "neighbours": "14 MESO, 1 KICH",
+      "recorded": "14 MESO, 1 KICH",
+      "d15": 4.9928866996889765,
+      "recorded_d15": 4.99289
+    }
+  },
+  "versions": {
+    "python": "3.13.14",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "umap": "0.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "outputs": [
+    "fig_map_pancancer.png",
+    "fig_map_pancancer.svg",
+    "fig_neighbours.png",
+    "fig_subtype.png",
+    "captions.md"
+  ]
+}

@@ -1,0 +1,7 @@
+tumours	n	median	q95	pct_of_NCI_at_or_below	share_at_or_above_patient_salmon
+NCI, left out in turn	100	0.0835	0.19708		
+patient, Salmon	1	0.3968	0.3968	100	
+patient, vendor	1	0.421	0.421	100	1
+TCGA	87	0.3234	0.39096	99	0.022989
+MESOMICS	109	0.3688	0.45984	100	0.21101
+GSE327166	79	0.2852	0.35128	99	0

@@ -1,0 +1,201 @@
+signature	side	gene	worst_pair_AUC	median_rank_MESO	median_rank_meningioma	median_rank_BAP1_meningioma	patient_rank_salmon	patient_rank_vendor	patient_salmon_nearer_to
+all mesotheliomas	higher in mesothelioma	DDT	0.996989	0.799193	0.263464	0.256612	0.858144	0.840949	mesothelioma
+all mesotheliomas	higher in mesothelioma	TRIM16	0.994556	0.666449	0.369747	0.326698	0.562471	0.579946	mesothelioma
+all mesotheliomas	higher in mesothelioma	PPIA	0.991247	0.990749	0.953867	0.933558	0.935053	0.909541	meningioma
+all mesotheliomas	higher in mesothelioma	SLC12A8	0.985123	0.912485	0.286983	0.28745	0.75806	0.753014	mesothelioma
+all mesotheliomas	higher in mesothelioma	STRADA	0.984257	0.665888	0.393047	0.359406	0.718438	0.720961	mesothelioma
+all mesotheliomas	higher in mesothelioma	TTC39C	0.979753	0.627325	0.332337	0.359593	0.635455	0.594244	mesothelioma
+all mesotheliomas	higher in mesothelioma	EVA1A	0.976273	0.549949	0.195247	0.249603	0.444912	0.433885	mesothelioma
+all mesotheliomas	higher in mesothelioma	RNF31	0.97352	0.73272	0.368377	0.237548	0.850575	0.836277	mesothelioma
+all mesotheliomas	higher in mesothelioma	KRT8	0.972501	0.993708	0.433106	0.560415	0.967947	0.983086	mesothelioma
+all mesotheliomas	higher in mesothelioma	RFFL	0.971375	0.621811	0.421331	0.418746	0.602374	0.634146	mesothelioma
+all mesotheliomas	higher in mesothelioma	TUBA1C	0.967918	0.971405	0.682335	0.75236	0.990562	0.988693	mesothelioma
+all mesotheliomas	higher in mesothelioma	IL15RA	0.966055	0.713345	0.416472	0.426876	0.661527	0.661527	mesothelioma
+all mesotheliomas	higher in mesothelioma	VDR	0.962908	0.610301	0.270162	0.311466	0.393234	0.427624	meningioma
+all mesotheliomas	higher in mesothelioma	NNMT	0.962607	0.990141	0.62396	0.607046	0.977385	0.985796	mesothelioma
+all mesotheliomas	higher in mesothelioma	ROR2	0.962346	0.781952	0.250537	0.264835	0.47818	0.569573	meningioma
+all mesotheliomas	higher in mesothelioma	OPN3	0.961889	0.639598	0.366913	0.355948	0.554341	0.520979	mesothelioma
+all mesotheliomas	higher in mesothelioma	ARHGAP8	0.961102	0.308258	0.118618	0.116905	0.326231	0.386226	mesothelioma
+all mesotheliomas	higher in mesothelioma	AP1S3	0.960236	0.524001	0.250101	0.206429	0.918139	0.876086	mesothelioma
+all mesotheliomas	higher in mesothelioma	HSD17B6	0.959625	0.737501	0.258356	0.26904	0.716849	0.704514	mesothelioma
+all mesotheliomas	higher in mesothelioma	IL7	0.955552	0.399869	0.182101	0.194748	0.484814	0.343706	mesothelioma
+all mesotheliomas	higher in mesothelioma	DPP4	0.954085	0.683145	0.250039	0.222035	0.678254	0.53238	mesothelioma
+all mesotheliomas	higher in mesothelioma	KLC1	0.951123	0.74071	0.479457	0.514064	0.963835	0.966732	mesothelioma
+all mesotheliomas	higher in mesothelioma	STEAP1	0.948618	0.700137	0.285114	0.255911	0.315391	0.19344	meningioma
+all mesotheliomas	higher in mesothelioma	CHI3L1	0.947387	0.91764	0.304613	0.293711	0.512289	0.517522	meningioma
+all mesotheliomas	higher in mesothelioma	KCND2	0.946536	0.302184	0.0818771	0.118867	0.206149	0.209887	mesothelioma
+all mesotheliomas	higher in mesothelioma	TMPRSS3	0.946378	0.677912	0.121998	0.160172	0.268012	0.31969	meningioma
+all mesotheliomas	higher in mesothelioma	TMEM200A	0.945748	0.438962	0.236146	0.240912	0.27717	0.12896	meningioma
+all mesotheliomas	higher in mesothelioma	C1orf159	0.943791	0.566022	0.337445	0.421456	0.334735	0.324549	meningioma
+all mesotheliomas	higher in mesothelioma	ST6GALNAC5	0.943243	0.510949	0.133477	0.165125	0.410242	0.372769	mesothelioma
+all mesotheliomas	higher in mesothelioma	TDO2	0.942423	0.427343	0.105956	0.151855	0.0424259	0.0344828	meningioma
+all mesotheliomas	higher in mesothelioma	WNT2	0.942177	0.439242	0.103697	0.091113	0.654331	0.681245	mesothelioma
+all mesotheliomas	higher in mesothelioma	FAP	0.938854	0.754073	0.298165	0.275488	0.517054	0.418185	meningioma
+all mesotheliomas	higher in mesothelioma	CCZ1B	0.937079	0.749058	0.464879	0.426502	0.962994	0.966171	mesothelioma
+all mesotheliomas	higher in mesothelioma	PTGER3	0.936623	0.419478	0.165779	0.130549	0.29044	0.238482	meningioma
+all mesotheliomas	higher in mesothelioma	CD200	0.936502	0.925116	0.486839	0.359032	0.46762	0.492851	meningioma
+all mesotheliomas	higher in mesothelioma	SERPINB7	0.936469	0.413964	0.069791	0.0641529	0.369031	0.27446	mesothelioma
+all mesotheliomas	higher in mesothelioma	EEF1A1	0.935546	0.999751	0.996885	0.996355	0.769648	0.757593	meningioma
+all mesotheliomas	higher in mesothelioma	ANXA8L1	0.934827	0.924213	0.247391	0.280067	0.97832	0.969722	mesothelioma
+all mesotheliomas	higher in mesothelioma	SMPD3	0.933698	0.690231	0.266704	0.341837	0.144286	0.298383	meningioma
+all mesotheliomas	higher in mesothelioma	CALB2	0.932061	0.978631	0.283899	0.176712	0.79002	0.85777	mesothelioma
+all mesotheliomas	higher in mesothelioma	TRIM59	0.931345	0.527022	0.276765	0.233343	0.529857	0.366134	mesothelioma
+all mesotheliomas	higher in mesothelioma	MOXD1	0.92787	0.576535	0.258761	0.327072	0.265209	0.168582	meningioma
+all mesotheliomas	higher in mesothelioma	CDCP1	0.92667	0.690091	0.367255	0.424353	0.65022	0.671526	mesothelioma
+all mesotheliomas	higher in mesothelioma	ANXA8	0.925888	0.944195	0.299287	0.321278	0.980656	0.993085	mesothelioma
+all mesotheliomas	higher in mesothelioma	C1GALT1	0.925291	0.764415	0.479145	0.466125	0.867582	0.798617	mesothelioma
+all mesotheliomas	higher in mesothelioma	LUM	0.925101	0.988194	0.638289	0.3281	0.996262	0.984301	mesothelioma
+all mesotheliomas	higher in mesothelioma	PDLIM3	0.925024	0.791484	0.314207	0.322026	0.530324	0.577049	meningioma
+all mesotheliomas	higher in mesothelioma	GPR68	0.922491	0.474457	0.242252	0.206523	0.17204	0.30885	meningioma
+all mesotheliomas	higher in mesothelioma	PSMA6	0.922372	0.767561	0.417313	0.407252	0.981217	0.966639	mesothelioma
+all mesotheliomas	higher in mesothelioma	CFL1	0.921969	0.988194	0.94689	0.908513	0.972432	0.984394	mesothelioma
+all mesotheliomas	higher in meningioma	ZIC5	0.995589	0.099648	0.794599	0.816746	0.417344	0.269881	mesothelioma
+all mesotheliomas	higher in meningioma	ADCY5	0.987752	0.29206	0.862443	0.941407	0.480049	0.302775	mesothelioma
+all mesotheliomas	higher in meningioma	PLCD4	0.983939	0.382706	0.795377	0.805719	0.45164	0.557611	mesothelioma
+all mesotheliomas	higher in meningioma	FOXC2	0.983238	0.245958	0.976793	0.981777	0.786842	0.686478	meningioma
+all mesotheliomas	higher in meningioma	PDZD4	0.980846	0.435318	0.909105	0.966732	0.5378	0.638632	mesothelioma
+all mesotheliomas	higher in meningioma	JAM3	0.980842	0.659783	0.975205	0.983927	0.654892	0.735632	mesothelioma
+all mesotheliomas	higher in meningioma	LRRC31	0.979152	0.0514905	0.335031	0.343239	0.313429	0.303243	meningioma
+all mesotheliomas	higher in meningioma	ITIH2	0.978939	0.148024	0.861571	0.556303	0.122138	0.169797	mesothelioma
+all mesotheliomas	higher in meningioma	ADRB1	0.978874	0.20333	0.709342	0.628913	0.217456	0.190356	mesothelioma
+all mesotheliomas	higher in meningioma	OLFML2A	0.97575	0.465143	0.95583	0.922437	0.71526	0.738436	meningioma
+all mesotheliomas	higher in meningioma	ADORA2B	0.974878	0.347865	0.880759	0.959443	0.431642	0.389309	mesothelioma
+all mesotheliomas	higher in meningioma	LRFN2	0.973381	0.0558048	0.436065	0.770676	0.12868	0.206756	mesothelioma
+all mesotheliomas	higher in meningioma	SLC6A20	0.972635	0.157711	0.842102	0.773012	0.105411	0.202037	mesothelioma
+all mesotheliomas	higher in meningioma	SLC6A13	0.970564	0.219886	0.744198	0.967947	0.489861	0.498458	meningioma
+all mesotheliomas	higher in meningioma	KIAA1755	0.969004	0.389746	0.897393	0.949537	0.464349	0.335576	mesothelioma
+all mesotheliomas	higher in meningioma	SLC22A8	0.968531	0.0513659	0.31131	0.340342	0.363798	0.33296	meningioma
+all mesotheliomas	higher in meningioma	TEX36	0.968285	0.0517086	0.356914	0.254836	0.0517709	0.0329876	mesothelioma
+all mesotheliomas	higher in meningioma	LRP4	0.967773	0.342149	0.702769	0.785627	0.34165	0.385291	mesothelioma
+all mesotheliomas	higher in meningioma	FOXD2	0.96732	0.273448	0.882441	0.922157	0.283525	0.3438	mesothelioma
+all mesotheliomas	higher in meningioma	INPP5J	0.966853	0.283868	0.630751	0.696103	0.37389	0.399869	mesothelioma
+all mesotheliomas	higher in meningioma	DIRAS2	0.966827	0.134427	0.675825	0.492664	0.106158	0.275675	mesothelioma
+all mesotheliomas	higher in meningioma	ITGA10	0.965686	0.354577	0.9106	0.977759	0.361648	0.352584	mesothelioma
+all mesotheliomas	higher in meningioma	AFAP1L1	0.965451	0.462106	0.93119	0.971124	0.45435	0.514531	mesothelioma
+all mesotheliomas	higher in meningioma	OLAH	0.965081	0.123555	0.456468	0.282777	0.03766	0.0421456	mesothelioma
+all mesotheliomas	higher in meningioma	ALLC	0.964858	0.077812	0.53319	0.523783	0.158023	0.198206	mesothelioma
+all mesotheliomas	higher in meningioma	PAF1	0.963809	0.848861	0.948042	0.982432	0.800206	0.88702	mesothelioma
+all mesotheliomas	higher in meningioma	FOXC1	0.963452	0.616017	0.987073	0.994487	0.878142	0.802448	meningioma
+all mesotheliomas	higher in meningioma	EDN3	0.961626	0.0806311	0.583715	0.522661	0.192412	0.234277	mesothelioma
+all mesotheliomas	higher in meningioma	FOXD1	0.960774	0.379933	0.922032	0.958695	0.727876	0.672087	meningioma
+all mesotheliomas	higher in meningioma	SCUBE3	0.960079	0.238249	0.756939	0.659751	0.421643	0.415942	mesothelioma
+all mesotheliomas	higher in meningioma	UNC79	0.956211	0.145485	0.327571	0.332399	0.359125	0.360434	meningioma
+all mesotheliomas	higher in meningioma	MGAT3	0.956162	0.343223	0.788151	0.933464	0.475563	0.447341	mesothelioma
+all mesotheliomas	higher in meningioma	IZUMO1R	0.953654	0.126047	0.530698	0.317073	0.231754	0.147369	mesothelioma
+all mesotheliomas	higher in meningioma	NAP1L2	0.952715	0.367769	0.789147	0.884216	0.311092	0.30913	mesothelioma
+all mesotheliomas	higher in meningioma	RAB3IL1	0.949788	0.702676	0.949724	0.985328	0.548267	0.479301	mesothelioma
+all mesotheliomas	higher in meningioma	NSMF	0.948326	0.803757	0.964365	0.970096	0.785441	0.812447	mesothelioma
+all mesotheliomas	higher in meningioma	ITM2A	0.948118	0.680077	0.98184	0.938043	0.700495	0.690029	mesothelioma
+all mesotheliomas	higher in meningioma	CYP4X1	0.945776	0.402486	0.896894	0.755817	0.119054	0.023923	mesothelioma
+all mesotheliomas	higher in meningioma	SMAD9	0.944638	0.365433	0.773012	0.554995	0.508924	0.508364	mesothelioma
+all mesotheliomas	higher in meningioma	KIAA1210	0.944321	0.0983397	0.357381	0.215214	0.11298	0.115129	mesothelioma
+all mesotheliomas	higher in meningioma	ZIC1	0.9439	0.131639	0.749369	0.571535	0.624334	0.692926	meningioma
+all mesotheliomas	higher in meningioma	ATP1A2	0.942662	0.250693	0.807744	0.997196	0.489394	0.540697	mesothelioma
+all mesotheliomas	higher in meningioma	PLA2R1	0.942291	0.47033	0.813102	0.959536	0.463228	0.459396	mesothelioma
+all mesotheliomas	higher in meningioma	ABCG2	0.941541	0.28474	0.668318	0.660312	0.413887	0.358378	mesothelioma
+all mesotheliomas	higher in meningioma	ATP1B2	0.94151	0.307744	0.749774	0.593029	0.465284	0.553593	mesothelioma
+all mesotheliomas	higher in meningioma	USP51	0.941	0.341183	0.638227	0.56434	0.438277	0.375666	mesothelioma
+all mesotheliomas	higher in meningioma	PABPC5	0.94002	0.324004	0.604025	0.544342	0.0472853	0.0307448	mesothelioma
+all mesotheliomas	higher in meningioma	CHRM1	0.939857	0.0923434	0.436408	0.486777	0.0385011	0.0428932	mesothelioma
+all mesotheliomas	higher in meningioma	FREM2	0.93859	0.110052	0.463539	0.281002	0.109149	0.284927	mesothelioma
+all mesotheliomas	higher in meningioma	OLFM4	0.937836	0.0659596	0.386381	0.615176	0.0982151	0.07261	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	DDT	0.996258	0.799193	0.263464	0.256612	0.858144	0.840949	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	TRIM16	0.992464	0.666449	0.369747	0.326698	0.562471	0.579946	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	PPIA	0.990683	0.990749	0.953867	0.933558	0.935053	0.909541	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	RNF31	0.989605	0.73272	0.368377	0.237548	0.850575	0.836277	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	EVA1A	0.984893	0.549949	0.195247	0.249603	0.444912	0.433885	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	STRADA	0.982125	0.665888	0.393047	0.359406	0.718438	0.720961	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	OPN3	0.980947	0.639598	0.366913	0.355948	0.554341	0.520979	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	TTC39C	0.980036	0.627325	0.332337	0.359593	0.635455	0.594244	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	SLC12A8	0.976407	0.912485	0.286983	0.28745	0.75806	0.753014	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	TUBA1C	0.968276	0.971405	0.682335	0.75236	0.990562	0.988693	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	KLC1	0.96824	0.74071	0.479457	0.514064	0.963835	0.966732	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	FAP	0.963243	0.754073	0.298165	0.275488	0.517054	0.418185	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	CFL1	0.96138	0.988194	0.94689	0.908513	0.972432	0.984394	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	TMEM200A	0.956899	0.438962	0.236146	0.240912	0.27717	0.12896	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	MMP11	0.95391	0.755568	0.353674	0.314457	0.463041	0.507336	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	IL7	0.953721	0.399869	0.182101	0.194748	0.484814	0.343706	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	PDLIM3	0.953721	0.791484	0.314207	0.322026	0.530324	0.577049	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	IL15RA	0.951906	0.713345	0.416472	0.426876	0.661527	0.661527	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	KRT8	0.950486	0.993708	0.433106	0.560415	0.967947	0.983086	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	ARHGAP8	0.949896	0.308258	0.118618	0.116905	0.326231	0.386226	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	RFFL	0.948689	0.621811	0.421331	0.418746	0.602374	0.634146	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	RGS3	0.948276	0.747625	0.413575	0.474815	0.612653	0.680497	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	LUM	0.948108	0.988194	0.638289	0.3281	0.996262	0.984301	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	CCZ1B	0.947887	0.749058	0.464879	0.426502	0.962994	0.966171	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	ST6GALNAC5	0.94431	0.510949	0.133477	0.165125	0.410242	0.372769	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	NNMT	0.943728	0.990141	0.62396	0.607046	0.977385	0.985796	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	NBPF19	0.94227	0.458041	0.202302	0.124942	0.823474	0.871788	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	ROR2	0.942069	0.781952	0.250537	0.264835	0.47818	0.569573	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	SLC16A3	0.937276	0.874918	0.562377	0.595271	0.853659	0.751145	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	PSMA6	0.936173	0.767561	0.417313	0.407252	0.981217	0.966639	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	DCBLD1	0.935862	0.692287	0.403763	0.472946	0.920755	0.912718	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	VDR	0.935784	0.610301	0.270162	0.311466	0.393234	0.427624	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	CERCAM	0.934824	0.875557	0.588979	0.546584	0.66704	0.715447	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	WNT2	0.933622	0.439242	0.103697	0.091113	0.654331	0.681245	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	STEAP1	0.93319	0.700137	0.285114	0.255911	0.315391	0.19344	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	C1orf159	0.932987	0.566022	0.337445	0.421456	0.334735	0.324549	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	HSD17B6	0.932803	0.737501	0.258356	0.26904	0.716849	0.704514	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	SLC43A3	0.931624	0.81455	0.497243	0.370339	0.71797	0.684609	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	MOXD1	0.930654	0.576535	0.258761	0.327072	0.265209	0.168582	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	EEF1A1	0.929938	0.999751	0.996885	0.996355	0.769648	0.757593	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	LHX9	0.926497	0.253403	0.0694951	0.0741519	0.208952	0.237361	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	CXCL13	0.924649	0.509251	0.138679	0.0760677	0.248855	0.132604	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	KCND2	0.92196	0.302184	0.0818771	0.118867	0.206149	0.209887	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	KRT7	0.920825	0.9496	0.245585	0.270535	0.975984	0.991963	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	PTGER3	0.918848	0.419478	0.165779	0.130549	0.29044	0.238482	meningioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	AARSD1	0.913933	0.6524	0.331651	0.289973	0.719372	0.756658	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	CCBE1	0.913081	0.28907	0.125082	0.146248	0.547799	0.619568	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	ANKHD1	0.912543	0.657509	0.280379	0.262312	0.948977	0.907392	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	DPP4	0.91027	0.683145	0.250039	0.222035	0.678254	0.53238	mesothelioma
+non-epithelioid mesotheliomas only	higher in mesothelioma	TMPRSS3	0.90971	0.677912	0.121998	0.160172	0.268012	0.31969	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	ZIC5	0.993103	0.099648	0.794599	0.816746	0.417344	0.269881	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	ADCY5	0.986215	0.29206	0.862443	0.941407	0.480049	0.302775	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	PLCD4	0.983965	0.382706	0.795377	0.805719	0.45164	0.557611	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	ADRB1	0.977809	0.20333	0.709342	0.628913	0.217456	0.190356	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	JAM3	0.973731	0.659783	0.975205	0.983927	0.654892	0.735632	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	ITIH2	0.972175	0.148024	0.861571	0.556303	0.122138	0.169797	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	FOXC2	0.970982	0.245958	0.976793	0.981777	0.786842	0.686478	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	DIRAS2	0.969938	0.134427	0.675825	0.492664	0.106158	0.275675	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	NAP1L2	0.96824	0.367769	0.789147	0.884216	0.311092	0.30913	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	OLFML2A	0.967852	0.465143	0.95583	0.922437	0.71526	0.738436	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	SLC6A20	0.967332	0.157711	0.842102	0.773012	0.105411	0.202037	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	FOXC1	0.963585	0.616017	0.987073	0.994487	0.878142	0.802448	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	FOXD2	0.962589	0.273448	0.882441	0.922157	0.283525	0.3438	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	EDN3	0.961234	0.0806311	0.583715	0.522661	0.192412	0.234277	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	LRRC31	0.95957	0.0514905	0.335031	0.343239	0.313429	0.303243	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	PDZD4	0.95957	0.435318	0.909105	0.966732	0.5378	0.638632	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	UNC79	0.958143	0.145485	0.327571	0.332399	0.359125	0.360434	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	KIAA1755	0.957173	0.389746	0.897393	0.949537	0.464349	0.335576	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	SLC22A8	0.957081	0.0513659	0.31131	0.340342	0.363798	0.33296	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	USP51	0.956443	0.341183	0.638227	0.56434	0.438277	0.375666	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	TEX36	0.953971	0.0517086	0.356914	0.254836	0.0517709	0.0329876	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	SOBP	0.953497	0.313584	0.670996	0.853191	0.44865	0.364265	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	LRP4	0.95244	0.342149	0.702769	0.785627	0.34165	0.385291	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	ABCG2	0.952302	0.28474	0.668318	0.660312	0.413887	0.358378	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	IZUMO1R	0.948966	0.126047	0.530698	0.317073	0.231754	0.147369	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	OLAH	0.948966	0.123555	0.456468	0.282777	0.03766	0.0421456	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	AFAP1L1	0.948902	0.462106	0.93119	0.971124	0.45435	0.514531	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	ITM2A	0.946461	0.680077	0.98184	0.938043	0.700495	0.690029	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	KIAA1210	0.946331	0.0983397	0.357381	0.215214	0.11298	0.115129	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	ITGA10	0.945519	0.354577	0.9106	0.977759	0.361648	0.352584	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	INPP5J	0.945405	0.283868	0.630751	0.696103	0.37389	0.399869	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	SLC6A13	0.945305	0.219886	0.744198	0.967947	0.489861	0.498458	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	ADORA2B	0.94501	0.347865	0.880759	0.959443	0.431642	0.389309	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	LRFN2	0.944397	0.0558048	0.436065	0.770676	0.12868	0.206756	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	CLU	0.943855	0.978569	0.999439	0.99972	0.989066	0.99187	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	CYP4X1	0.94303	0.402486	0.896894	0.755817	0.119054	0.023923	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	KLHL15	0.941662	0.41493	0.673644	0.76049	0.665639	0.648631	meningioma
+non-epithelioid mesotheliomas only	higher in meningioma	NSMF	0.941536	0.803757	0.964365	0.970096	0.785441	0.812447	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	MGAT3	0.941394	0.343223	0.788151	0.933464	0.475563	0.447341	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	TMOD1	0.940502	0.501448	0.946703	0.990749	0.339127	0.292776	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	CYP4Z1	0.940072	0.155842	0.47223	0.405943	0.12382	0.0576582	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	SPTLC3	0.93916	0.429648	0.914463	0.936735	0.604523	0.599196	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	ATP1A2	0.937769	0.250693	0.807744	0.997196	0.489394	0.540697	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	SMAD9	0.937387	0.365433	0.773012	0.554995	0.508924	0.508364	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	PAF1	0.937189	0.848861	0.948042	0.982432	0.800206	0.88702	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	USH1C	0.936311	0.148133	0.52101	0.530511	0.224185	0.260069	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	DSP	0.935989	0.776033	0.983584	0.984114	0.774414	0.822727	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	TDRD15	0.93478	0.0578606	0.346229	0.507803	0.0922344	0.0172881	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	ALLC	0.93276	0.077812	0.53319	0.523783	0.158023	0.198206	mesothelioma
+non-epithelioid mesotheliomas only	higher in meningioma	JAM2	0.932414	0.446547	0.948385	0.908794	0.555556	0.435473	mesothelioma

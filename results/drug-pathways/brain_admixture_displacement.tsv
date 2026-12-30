@@ -1,0 +1,113 @@
+tissue	fraction	set	n	median_displacement
+Brain - Cerebellum	0.1	TEAD_positive_half	87	-0.01894
+Brain - Cerebellum	0.1	TEAD_negative_half	87	-0.0016278
+Brain - Cerebellum	0.1	Wang22	87	-0.022241
+Brain - Cerebellum	0.1	Core4_targets	87	-0.016804
+Brain - Cerebellum	0.1	TIS18_unweighted	87	-0.036234
+Brain - Cerebellum	0.1	ADIPOGENESIS	87	-0.0039821
+Brain - Cerebellum	0.1	ALLOGRAFT_REJECTION	87	-0.0208
+Brain - Cerebellum	0.1	ANDROGEN_RESPONSE	87	-0.0059174
+Brain - Cerebellum	0.1	ANGIOGENESIS	87	-0.015242
+Brain - Cerebellum	0.1	APICAL_JUNCTION	87	0.015241
+Brain - Cerebellum	0.1	APICAL_SURFACE	87	-0.0058538
+Brain - Cerebellum	0.1	APOPTOSIS	87	-0.0062862
+Brain - Cerebellum	0.1	BILE_ACID_METABOLISM	87	-0.009026
+Brain - Cerebellum	0.1	CHOLESTEROL_HOMEOSTASIS	87	0.015278
+Brain - Cerebellum	0.1	COAGULATION	87	-0.011894
+Brain - Cerebellum	0.1	COMPLEMENT	87	-0.00039396
+Brain - Cerebellum	0.1	DNA_REPAIR	87	-0.0085163
+Brain - Cerebellum	0.1	E2F_TARGETS	87	-0.01984
+Brain - Cerebellum	0.1	EPITHELIAL_MESENCHYMAL_TRANSITION	87	-0.011231
+Brain - Cerebellum	0.1	ESTROGEN_RESPONSE_EARLY	87	-0.00166
+Brain - Cerebellum	0.1	ESTROGEN_RESPONSE_LATE	87	-0.0044345
+Brain - Cerebellum	0.1	FATTY_ACID_METABOLISM	87	0.0015144
+Brain - Cerebellum	0.1	G2M_CHECKPOINT	87	-0.023214
+Brain - Cerebellum	0.1	GLYCOLYSIS	87	-0.0048147
+Brain - Cerebellum	0.1	HEDGEHOG_SIGNALING	87	0.036399
+Brain - Cerebellum	0.1	HEME_METABOLISM	87	0.0055736
+Brain - Cerebellum	0.1	HYPOXIA	87	0.0082162
+Brain - Cerebellum	0.1	IL2_STAT5_SIGNALING	87	-0.013894
+Brain - Cerebellum	0.1	IL6_JAK_STAT3_SIGNALING	87	-0.018429
+Brain - Cerebellum	0.1	INFLAMMATORY_RESPONSE	87	-0.031508
+Brain - Cerebellum	0.1	INTERFERON_ALPHA_RESPONSE	87	-0.020899
+Brain - Cerebellum	0.1	INTERFERON_GAMMA_RESPONSE	87	-0.024059
+Brain - Cerebellum	0.1	KRAS_SIGNALING_DN	87	0.01944
+Brain - Cerebellum	0.1	KRAS_SIGNALING_UP	87	-0.0013454
+Brain - Cerebellum	0.1	MITOTIC_SPINDLE	87	-0.0093412
+Brain - Cerebellum	0.1	MTORC1_SIGNALING	87	-0.0088433
+Brain - Cerebellum	0.1	MYC_TARGETS_V1	87	-0.0056657
+Brain - Cerebellum	0.1	MYC_TARGETS_V2	87	-0.012926
+Brain - Cerebellum	0.1	MYOGENESIS	87	0.02033
+Brain - Cerebellum	0.1	NOTCH_SIGNALING	87	-0.0050205
+Brain - Cerebellum	0.1	OXIDATIVE_PHOSPHORYLATION	87	-0.0024846
+Brain - Cerebellum	0.1	P53_PATHWAY	87	-0.0076169
+Brain - Cerebellum	0.1	PANCREAS_BETA_CELLS	87	0.093112
+Brain - Cerebellum	0.1	PEROXISOME	87	0.0096958
+Brain - Cerebellum	0.1	PI3K_AKT_MTOR_SIGNALING	87	0.0046964
+Brain - Cerebellum	0.1	PROTEIN_SECRETION	87	7.6693e-05
+Brain - Cerebellum	0.1	REACTIVE_OXYGEN_SPECIES_PATHWAY	87	0.0052446
+Brain - Cerebellum	0.1	SPERMATOGENESIS	87	0.0014132
+Brain - Cerebellum	0.1	TGF_BETA_SIGNALING	87	-0.016031
+Brain - Cerebellum	0.1	TNFA_SIGNALING_VIA_NFKB	87	-0.023325
+Brain - Cerebellum	0.1	UNFOLDED_PROTEIN_RESPONSE	87	-0.0034943
+Brain - Cerebellum	0.1	UV_RESPONSE_DN	87	0.00044467
+Brain - Cerebellum	0.1	UV_RESPONSE_UP	87	0.0015302
+Brain - Cerebellum	0.1	WNT_BETA_CATENIN_SIGNALING	87	-0.016523
+Brain - Cerebellum	0.1	XENOBIOTIC_METABOLISM	87	-0.0045149
+Brain - Cerebellum	0.1	TEAD_score	87	-0.017029
+Brain - Spinal Cord (Cervical C-1)	0.2	TEAD_positive_half	87	-0.0076875
+Brain - Spinal Cord (Cervical C-1)	0.2	TEAD_negative_half	87	0.0028731
+Brain - Spinal Cord (Cervical C-1)	0.2	Wang22	87	-0.015592
+Brain - Spinal Cord (Cervical C-1)	0.2	Core4_targets	87	-0.012698
+Brain - Spinal Cord (Cervical C-1)	0.2	TIS18_unweighted	87	-0.026009
+Brain - Spinal Cord (Cervical C-1)	0.2	ADIPOGENESIS	87	0.0054482
+Brain - Spinal Cord (Cervical C-1)	0.2	ALLOGRAFT_REJECTION	87	-0.018747
+Brain - Spinal Cord (Cervical C-1)	0.2	ANDROGEN_RESPONSE	87	0.008406
+Brain - Spinal Cord (Cervical C-1)	0.2	ANGIOGENESIS	87	-0.0091085
+Brain - Spinal Cord (Cervical C-1)	0.2	APICAL_JUNCTION	87	0.01283
+Brain - Spinal Cord (Cervical C-1)	0.2	APICAL_SURFACE	87	-0.0044748
+Brain - Spinal Cord (Cervical C-1)	0.2	APOPTOSIS	87	-0.00086768
+Brain - Spinal Cord (Cervical C-1)	0.2	BILE_ACID_METABOLISM	87	0.015352
+Brain - Spinal Cord (Cervical C-1)	0.2	CHOLESTEROL_HOMEOSTASIS	87	0.038219
+Brain - Spinal Cord (Cervical C-1)	0.2	COAGULATION	87	-0.0063467
+Brain - Spinal Cord (Cervical C-1)	0.2	COMPLEMENT	87	0.0029685
+Brain - Spinal Cord (Cervical C-1)	0.2	DNA_REPAIR	87	-0.0092027
+Brain - Spinal Cord (Cervical C-1)	0.2	E2F_TARGETS	87	-0.020764
+Brain - Spinal Cord (Cervical C-1)	0.2	EPITHELIAL_MESENCHYMAL_TRANSITION	87	-0.0070449
+Brain - Spinal Cord (Cervical C-1)	0.2	ESTROGEN_RESPONSE_EARLY	87	-0.0045329
+Brain - Spinal Cord (Cervical C-1)	0.2	ESTROGEN_RESPONSE_LATE	87	0.00064253
+Brain - Spinal Cord (Cervical C-1)	0.2	FATTY_ACID_METABOLISM	87	0.0093547
+Brain - Spinal Cord (Cervical C-1)	0.2	G2M_CHECKPOINT	87	-0.02395
+Brain - Spinal Cord (Cervical C-1)	0.2	GLYCOLYSIS	87	-0.00086853
+Brain - Spinal Cord (Cervical C-1)	0.2	HEDGEHOG_SIGNALING	87	0.024453
+Brain - Spinal Cord (Cervical C-1)	0.2	HEME_METABOLISM	87	0.010191
+Brain - Spinal Cord (Cervical C-1)	0.2	HYPOXIA	87	0.013434
+Brain - Spinal Cord (Cervical C-1)	0.2	IL2_STAT5_SIGNALING	87	-0.0043739
+Brain - Spinal Cord (Cervical C-1)	0.2	IL6_JAK_STAT3_SIGNALING	87	-0.015138
+Brain - Spinal Cord (Cervical C-1)	0.2	INFLAMMATORY_RESPONSE	87	-0.01163
+Brain - Spinal Cord (Cervical C-1)	0.2	INTERFERON_ALPHA_RESPONSE	87	-0.010652
+Brain - Spinal Cord (Cervical C-1)	0.2	INTERFERON_GAMMA_RESPONSE	87	-0.014501
+Brain - Spinal Cord (Cervical C-1)	0.2	KRAS_SIGNALING_DN	87	0.0068853
+Brain - Spinal Cord (Cervical C-1)	0.2	KRAS_SIGNALING_UP	87	0.014039
+Brain - Spinal Cord (Cervical C-1)	0.2	MITOTIC_SPINDLE	87	-0.0084066
+Brain - Spinal Cord (Cervical C-1)	0.2	MTORC1_SIGNALING	87	0.002325
+Brain - Spinal Cord (Cervical C-1)	0.2	MYC_TARGETS_V1	87	-0.0064641
+Brain - Spinal Cord (Cervical C-1)	0.2	MYC_TARGETS_V2	87	-0.018463
+Brain - Spinal Cord (Cervical C-1)	0.2	MYOGENESIS	87	0.031804
+Brain - Spinal Cord (Cervical C-1)	0.2	NOTCH_SIGNALING	87	-0.0088784
+Brain - Spinal Cord (Cervical C-1)	0.2	OXIDATIVE_PHOSPHORYLATION	87	0.002652
+Brain - Spinal Cord (Cervical C-1)	0.2	P53_PATHWAY	87	-0.0022797
+Brain - Spinal Cord (Cervical C-1)	0.2	PANCREAS_BETA_CELLS	87	0.049662
+Brain - Spinal Cord (Cervical C-1)	0.2	PEROXISOME	87	0.023219
+Brain - Spinal Cord (Cervical C-1)	0.2	PI3K_AKT_MTOR_SIGNALING	87	-0.00046265
+Brain - Spinal Cord (Cervical C-1)	0.2	PROTEIN_SECRETION	87	0.0074012
+Brain - Spinal Cord (Cervical C-1)	0.2	REACTIVE_OXYGEN_SPECIES_PATHWAY	87	0.0055693
+Brain - Spinal Cord (Cervical C-1)	0.2	SPERMATOGENESIS	87	0.0064733
+Brain - Spinal Cord (Cervical C-1)	0.2	TGF_BETA_SIGNALING	87	-0.013103
+Brain - Spinal Cord (Cervical C-1)	0.2	TNFA_SIGNALING_VIA_NFKB	87	-0.011814
+Brain - Spinal Cord (Cervical C-1)	0.2	UNFOLDED_PROTEIN_RESPONSE	87	-0.0028815
+Brain - Spinal Cord (Cervical C-1)	0.2	UV_RESPONSE_DN	87	-0.0022262
+Brain - Spinal Cord (Cervical C-1)	0.2	UV_RESPONSE_UP	87	0.0085216
+Brain - Spinal Cord (Cervical C-1)	0.2	WNT_BETA_CATENIN_SIGNALING	87	-0.0052013
+Brain - Spinal Cord (Cervical C-1)	0.2	XENOBIOTIC_METABOLISM	87	-0.00013373
+Brain - Spinal Cord (Cervical C-1)	0.2	TEAD_score	87	-0.010012

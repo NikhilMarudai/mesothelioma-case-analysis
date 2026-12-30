@@ -1,0 +1,155 @@
+{
+  "reference_samples": 3041,
+  "projects": 33,
+  "project_names": {
+    "ACC": "Adrenocortical carcinoma",
+    "BLCA": "Bladder urothelial carcinoma",
+    "BRCA": "Breast invasive carcinoma",
+    "CESC": "Cervical cancer",
+    "CHOL": "Cholangiocarcinoma",
+    "COAD": "Colon adenocarcinoma",
+    "DLBC": "Diffuse large B-cell lymphoma",
+    "ESCA": "Esophageal carcinoma",
+    "GBM": "Glioblastoma",
+    "HNSC": "Head/neck squamous carcinoma",
+    "KICH": "Kidney chromophobe",
+    "KIRC": "Kidney clear cell carcinoma",
+    "KIRP": "Kidney papillary carcinoma",
+    "LAML": "Acute myeloid leukemia",
+    "LGG": "Lower-grade glioma",
+    "LIHC": "Liver hepatocellular carcinoma",
+    "LUAD": "Lung adenocarcinoma",
+    "LUSC": "Lung squamous carcinoma",
+    "MESO": "Mesothelioma",
+    "OV": "Ovarian serous carcinoma",
+    "PAAD": "Pancreatic adenocarcinoma",
+    "PCPG": "Pheochromocytoma/paraganglioma",
+    "PRAD": "Prostate adenocarcinoma",
+    "READ": "Rectum adenocarcinoma",
+    "SARC": "Sarcoma",
+    "SKCM": "Cutaneous melanoma",
+    "STAD": "Stomach adenocarcinoma",
+    "TGCT": "Testicular germ cell tumor",
+    "THCA": "Thyroid carcinoma",
+    "THYM": "Thymoma",
+    "UCEC": "Uterine endometrial carcinoma",
+    "UCS": "Uterine carcinosarcoma",
+    "UVM": "Uveal melanoma"
+  },
+  "feature_universe": 17733,
+  "missing_symbols_excluded": [
+    "BPY2B",
+    "BPY2C",
+    "CT47A2",
+    "CT47A3",
+    "CT47A4",
+    "CT47A5",
+    "CT47A8",
+    "CT47A9",
+    "F8A3",
+    "FAM25C",
+    "GAGE12D",
+    "GAGE12G",
+    "OR4F16",
+    "PIGY",
+    "PPIAL4F",
+    "PRR20B",
+    "PRR20C",
+    "PRR20D",
+    "PRR20E",
+    "USP17L25",
+    "USP17L26",
+    "USP17L27",
+    "USP17L28",
+    "USP17L29",
+    "USP17L30"
+  ],
+  "selected_features": 2000,
+  "PCA_components": 50,
+  "PCA_variance_explained": 0.7631827592849731,
+  "UMAP": {
+    "n_neighbors": 30,
+    "min_dist": 0.25,
+    "metric": "euclidean",
+    "seed": 41,
+    "compatibility_layout": true
+  },
+  "patient_assay_gene_availability_defines_common_universe": true,
+  "labels_used_for_embedding": false,
+  "patient_used_for_fit": false,
+  "reference_label_agreement_is_descriptive_not_heldout": true,
+  "balanced_sampling_caveat": "Neighborhood class counts are not prevalence estimates or diagnostic probabilities.",
+  "random_same_project_baseline": 0.030966268021253397,
+  "spaces": {
+    "all_gene_ranks": {
+      "same_project_neighbor_agreement": 0.8455990354050202,
+      "macro_same_project_agreement": 0.8453131139774791,
+      "patient_15th_neighbor_distance": 25.34138992104544,
+      "patient_15th_distance_percentile": 100.0,
+      "patient_top15_counts": {
+        "MESO": 13,
+        "ESCA": 1,
+        "UCEC": 1
+      }
+    },
+    "selected_gene_ranks": {
+      "same_project_neighbor_agreement": 0.8434944645401732,
+      "macro_same_project_agreement": 0.8430502115508438,
+      "patient_15th_neighbor_distance": 10.895737570474552,
+      "patient_15th_distance_percentile": 99.60539296284117,
+      "patient_top15_counts": {
+        "MESO": 15
+      }
+    },
+    "PCA50": {
+      "same_project_neighbor_agreement": 0.8388687931601447,
+      "macro_same_project_agreement": 0.8378518920073474,
+      "patient_15th_neighbor_distance": 5.76044408004499,
+      "patient_15th_distance_percentile": 96.54718842486024,
+      "patient_top15_counts": {
+        "MESO": 13,
+        "KICH": 1,
+        "ESCA": 1
+      }
+    },
+    "UMAP2D": {
+      "same_project_neighbor_agreement": 0.8374876685300888,
+      "macro_same_project_agreement": 0.8377794275908078,
+      "patient_top15_counts": {
+        "MESO": 15
+      },
+      "neighbor_overlap_with_PCA": 0.4
+    }
+  },
+  "clusters": {
+    "PCA50": {
+      "n_clusters": 22,
+      "coverage": 0.8197961196974679,
+      "with_noise": {
+        "ARI": 0.4232755860742021,
+        "AMI": 0.7747537814316902
+      },
+      "assigned_only": {
+        "ARI": 0.6557478452466201,
+        "AMI": 0.8947707025255512
+      }
+    },
+    "UMAP2D": {
+      "n_clusters": 31,
+      "coverage": 0.9773100953633673,
+      "with_noise": {
+        "ARI": 0.6071527338669199,
+        "AMI": 0.8460426704796014
+      },
+      "assigned_only": {
+        "ARI": 0.6204824205522276,
+        "AMI": 0.862804781838493
+      }
+    }
+  },
+  "trustworthiness_PCA_to_UMAP15": 0.9939626009517087,
+  "patient_PCA_reconstruction_residual": 8.121175765991211,
+  "patient_residual_percentile_against_fitted_references": 100.0,
+  "meningioma_present": false,
+  "diagnostic_status": "Exploratory reference projection; no diagnosis or confidence calibration"
+}

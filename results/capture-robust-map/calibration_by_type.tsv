@@ -1,0 +1,622 @@
+cohort	level	type	site	space	n	median_d15	median_percentile	share_at_or_above_99th	share_beyond_every_TCGA	patient_d15	n_at_or_beyond_patient	n_scored_for_label	label_correct	n_MESO_majority	n_as_many_MESO_as_patient	commonest_labels
+GSE183653 (meningioma)	0 all shared genes	meningioma	other site	all	185	22.3053	100	0.994595	0.956757	25.2527	1	0		78	40	MESO:144; SARC:24; KIRC:5; BRCA:3
+GSE183653 (meningioma)	0 all shared genes	meningioma	other site	var2000	185	11.0514	99.704	0.962162	0	10.6721	157	0		48	3	SARC:110; MESO:68; GBM:4; LGG:2
+GSE183653 (meningioma)	0 all shared genes	meningioma	other site	pca50	185	5.41578	93.9494	0	0	5.69479	42	0		8	5	SARC:168; MESO:12; LGG:2; GBM:2
+GSE183653 (meningioma)	4 minus silent in TCGA	meningioma	other site	all	185	21.5776	100	0.994595	0.945946	22.8536	15	0		68	23	MESO:139; SARC:31; KIRC:5; LGG:4
+GSE183653 (meningioma)	4 minus silent in TCGA	meningioma	other site	var2000	185	11.3686	99.7698	0.956757	0	10.6732	174	0		48	3	SARC:112; MESO:65; GBM:4; LGG:2
+GSE183653 (meningioma)	4 minus silent in TCGA	meningioma	other site	pca50	185	5.63526	95.462	0.0108108	0	5.81431	55	0		8	5	SARC:168; MESO:12; LGG:2; GBM:2
+GSE183653 (meningioma)	5 minus capture-shifted	meningioma	other site	all	185	17.4983	100	0.983784	0.643243	17.4266	103	0		77	1	MESO:139; SARC:32; LGG:4; KIRC:3
+GSE183653 (meningioma)	5 minus capture-shifted	meningioma	other site	var2000	185	10.4797	99.6054	0.951351	0	9.64623	177	0		39	1	SARC:114; MESO:64; GBM:4; LGG:2
+GSE183653 (meningioma)	5 minus capture-shifted	meningioma	other site	pca50	185	5.08559	94.9359	0.0108108	0	4.94645	125	0		6	0	SARC:172; MESO:8; LGG:2; GBM:2
+GSE245467 brain mets	0 all shared genes	BRCA	brain metastasis	all	18	24.0087	100	1	1	25.2527	5	18	1	0	0	BRCA:18
+GSE245467 brain mets	0 all shared genes	BRCA	brain metastasis	var2000	18	10.2415	98.9148	0.444444	0	10.6721	7	18	1	0	0	BRCA:18
+GSE245467 brain mets	0 all shared genes	BRCA	brain metastasis	pca50	18	5.55852	94.9194	0	0	5.69479	7	18	0.888889	0	0	BRCA:16; CESC:2
+GSE245467 brain mets	0 all shared genes	KDNY	brain metastasis	all	5	23.8074	100	1	1	25.2527	0	5	1	0	0	KIRC:4; KIRP:1
+GSE245467 brain mets	0 all shared genes	KDNY	brain metastasis	var2000	5	10.3409	99.145	0.6	0	10.6721	1	5	1	0	0	KIRC:4; KIRP:1
+GSE245467 brain mets	0 all shared genes	KDNY	brain metastasis	pca50	5	5.68978	95.8566	0	0	5.69479	2	5	1	0	0	KIRC:4; KIRP:1
+GSE245467 brain mets	0 all shared genes	LUNG	brain metastasis	all	17	25.2719	100	1	1	25.2527	9	17	0.764706	0	0	LUAD:13; ESCA:2; DLBC:1; SKCM:1
+GSE245467 brain mets	0 all shared genes	LUNG	brain metastasis	var2000	17	11.1567	99.8027	0.941176	0.117647	10.6721	12	17	0.882353	0	0	LUAD:15; DLBC:1; UVM:1
+GSE245467 brain mets	0 all shared genes	LUNG	brain metastasis	pca50	17	6.35749	98.7833	0.411765	0	5.69479	15	17	0.882353	0	0	LUAD:15; DLBC:1; SARC:1
+GSE245467 brain mets	0 all shared genes	SKCM	brain metastasis	all	14	24.4554	100	1	1	25.2527	3	14	0.857143	0	0	SKCM:12; MESO:1; STAD:1
+GSE245467 brain mets	0 all shared genes	SKCM	brain metastasis	var2000	14	9.43084	95.6264	0.142857	0	10.6721	1	14	0.928571	0	0	SKCM:13; SARC:1
+GSE245467 brain mets	0 all shared genes	SKCM	brain metastasis	pca50	14	4.36414	74.778	0.0714286	0	5.69479	1	14	0.928571	0	0	SKCM:13; SARC:1
+GSE245467 brain mets	4 minus silent in TCGA	BRCA	brain metastasis	all	18	23.4719	100	1	1	22.8536	14	18	1	0	0	BRCA:18
+GSE245467 brain mets	4 minus silent in TCGA	BRCA	brain metastasis	var2000	18	10.5713	99.1943	0.611111	0	10.6732	8	18	0.888889	0	0	BRCA:16; CESC:2
+GSE245467 brain mets	4 minus silent in TCGA	BRCA	brain metastasis	pca50	18	5.61512	95.2812	0	0	5.81431	7	18	0.888889	0	0	BRCA:16; CESC:2
+GSE245467 brain mets	4 minus silent in TCGA	KDNY	brain metastasis	all	5	23.3093	100	1	1	22.8536	3	5	1	0	0	KIRC:4; KIRP:1
+GSE245467 brain mets	4 minus silent in TCGA	KDNY	brain metastasis	var2000	5	10.8513	99.5067	0.6	0	10.6732	3	5	1	0	0	KIRC:4; KIRP:1
+GSE245467 brain mets	4 minus silent in TCGA	KDNY	brain metastasis	pca50	5	6.22448	98.4873	0	0	5.81431	3	5	1	0	0	KIRC:4; KIRP:1
+GSE245467 brain mets	4 minus silent in TCGA	LUNG	brain metastasis	all	17	24.6836	100	1	1	22.8536	16	17	0.823529	0	0	LUAD:14; DLBC:1; SKCM:1; ESCA:1
+GSE245467 brain mets	4 minus silent in TCGA	LUNG	brain metastasis	var2000	17	11.2861	99.7369	0.941176	0.0588235	10.6732	14	17	0.823529	0	0	LUAD:14; DLBC:1; SKCM:1; BLCA:1
+GSE245467 brain mets	4 minus silent in TCGA	LUNG	brain metastasis	pca50	17	6.20222	98.3558	0.352941	0	5.81431	15	17	0.823529	0	0	LUAD:14; DLBC:1; SARC:1; CESC:1
+GSE245467 brain mets	4 minus silent in TCGA	SKCM	brain metastasis	all	14	23.7113	100	1	1	22.8536	11	14	0.857143	0	0	SKCM:12; MESO:1; STAD:1
+GSE245467 brain mets	4 minus silent in TCGA	SKCM	brain metastasis	var2000	14	9.70898	96.7116	0.142857	0	10.6732	1	14	0.928571	0	0	SKCM:13; SARC:1
+GSE245467 brain mets	4 minus silent in TCGA	SKCM	brain metastasis	pca50	14	4.53077	77.9513	0.0714286	0	5.81431	1	14	0.928571	0	0	SKCM:13; SARC:1
+GSE245467 brain mets	5 minus capture-shifted	BRCA	brain metastasis	all	18	17.6226	100	1	0.611111	17.4266	11	18	1	0	0	BRCA:18
+GSE245467 brain mets	5 minus capture-shifted	BRCA	brain metastasis	var2000	18	9.51718	98.586	0.444444	0	9.64623	8	18	0.944444	0	0	BRCA:17; CESC:1
+GSE245467 brain mets	5 minus capture-shifted	BRCA	brain metastasis	pca50	18	4.93671	93.2259	0	0	4.94645	9	18	0.888889	0	0	BRCA:16; CESC:2
+GSE245467 brain mets	5 minus capture-shifted	KDNY	brain metastasis	all	5	17.4594	100	1	0.6	17.4266	3	5	1	0	0	KIRC:4; KIRP:1
+GSE245467 brain mets	5 minus capture-shifted	KDNY	brain metastasis	var2000	5	9.8388	99.1121	0.6	0	9.64623	3	5	1	0	0	KIRC:4; KIRP:1
+GSE245467 brain mets	5 minus capture-shifted	KDNY	brain metastasis	pca50	5	5.34605	96.4157	0	0	4.94645	3	5	1	0	0	KIRC:3; KIRP:2
+GSE245467 brain mets	5 minus capture-shifted	LUNG	brain metastasis	all	17	18.5072	100	1	0.882353	17.4266	15	17	0.823529	0	0	LUAD:14; SKCM:2; GBM:1
+GSE245467 brain mets	5 minus capture-shifted	LUNG	brain metastasis	var2000	17	10.3869	99.5725	0.705882	0.0588235	9.64623	13	17	0.823529	0	0	LUAD:14; DLBC:1; UVM:1; GBM:1
+GSE245467 brain mets	5 minus capture-shifted	LUNG	brain metastasis	pca50	17	5.52433	97.4679	0.235294	0	4.94645	15	17	0.823529	0	0	LUAD:14; SARC:2; BRCA:1
+GSE245467 brain mets	5 minus capture-shifted	SKCM	brain metastasis	all	14	17.6321	100	1	0.642857	17.4266	9	14	0.857143	1	0	SKCM:12; MESO:1; LUAD:1
+GSE245467 brain mets	5 minus capture-shifted	SKCM	brain metastasis	var2000	14	8.98603	96.6623	0.142857	0	9.64623	2	14	0.928571	0	0	SKCM:13; SARC:1
+GSE245467 brain mets	5 minus capture-shifted	SKCM	brain metastasis	pca50	14	3.91182	71.9007	0.0714286	0	4.94645	1	14	0.928571	0	0	SKCM:13; SARC:1
+GSE252291 (meningioma)	0 all shared genes	meningioma	other site	all	279	24.1875	100	1	1	25.2527	6	0		230	187	MESO:256; SARC:10; GBM:5; THCA:4
+GSE252291 (meningioma)	0 all shared genes	meningioma	other site	var2000	279	11.0924	99.7369	0.97491	0	10.6721	254	0		166	7	MESO:204; SARC:65; GBM:6; CESC:1
+GSE252291 (meningioma)	0 all shared genes	meningioma	other site	pca50	279	5.3342	93.1601	0.0107527	0	5.69479	41	0		45	9	SARC:208; MESO:65; GBM:2; CESC:1
+GSE252291 (meningioma)	4 minus silent in TCGA	meningioma	other site	all	279	23.3942	100	1	1	22.8536	241	0		228	129	MESO:249; SARC:16; GBM:5; THCA:5
+GSE252291 (meningioma)	4 minus silent in TCGA	meningioma	other site	var2000	279	11.4662	99.8027	0.978495	0	10.6732	271	0		162	5	MESO:190; SARC:79; GBM:4; CESC:1
+GSE252291 (meningioma)	4 minus silent in TCGA	meningioma	other site	pca50	279	5.43487	93.3246	0.0107527	0	5.81431	35	0		31	5	SARC:221; MESO:52; GBM:2; CESC:1
+GSE252291 (meningioma)	5 minus capture-shifted	meningioma	other site	all	279	18.8922	100	1	0.996416	17.4266	278	0		225	19	MESO:250; SARC:13; THCA:7; GBM:5
+GSE252291 (meningioma)	5 minus capture-shifted	meningioma	other site	var2000	279	10.5865	99.6712	0.97491	0	9.64623	274	0		148	5	MESO:195; SARC:73; GBM:3; THCA:2
+GSE252291 (meningioma)	5 minus capture-shifted	meningioma	other site	pca50	279	5.03262	94.3768	0.00358423	0	4.94645	168	0		20	0	SARC:237; MESO:37; GBM:2; CESC:1
+GSE271259 lung brain mets	0 all shared genes	LUAD	brain metastasis	all	34	23.9387	100	1	1	25.2527	7	34	0.852941	0	0	LUAD:29; BRCA:2; BLCA:1; UCEC:1
+GSE271259 lung brain mets	0 all shared genes	LUAD	brain metastasis	var2000	34	10.8078	99.589	0.882353	0.0588235	10.6721	23	34	0.794118	0	0	LUAD:27; SARC:2; LUSC:2; BRCA:1
+GSE271259 lung brain mets	0 all shared genes	LUAD	brain metastasis	pca50	34	5.86052	97.0569	0.235294	0	5.69479	21	34	0.823529	0	0	LUAD:28; SARC:2; STAD:1; UCEC:1
+GSE271259 lung brain mets	4 minus silent in TCGA	LUAD	brain metastasis	all	34	23.0157	100	1	1	22.8536	22	34	0.794118	0	0	LUAD:27; BRCA:2; ESCA:2; BLCA:1
+GSE271259 lung brain mets	4 minus silent in TCGA	LUAD	brain metastasis	var2000	34	10.9987	99.6054	0.882353	0.0294118	10.6732	28	34	0.794118	0	0	LUAD:27; LUSC:3; BLCA:2; BRCA:1
+GSE271259 lung brain mets	4 minus silent in TCGA	LUAD	brain metastasis	pca50	34	5.84818	96.6623	0.205882	0	5.81431	19	34	0.823529	0	0	LUAD:28; CESC:2; BLCA:1; LUSC:1
+GSE271259 lung brain mets	5 minus capture-shifted	LUAD	brain metastasis	all	34	16.7161	99.8356	1	0.294118	17.4266	9	34	0.852941	0	0	LUAD:29; LUSC:3; BRCA:1; GBM:1
+GSE271259 lung brain mets	5 minus capture-shifted	LUAD	brain metastasis	var2000	34	9.94337	99.293	0.676471	0	9.64623	23	34	0.794118	0	0	LUAD:27; SARC:2; UCEC:2; BRCA:1
+GSE271259 lung brain mets	5 minus capture-shifted	LUAD	brain metastasis	pca50	34	5.18429	95.61	0.176471	0	4.94645	23	34	0.823529	0	0	LUAD:28; BRCA:1; LUSC:1; UCEC:1
+GSE327166 (MESO)	0 all shared genes	MESO	other site	all	79	18.2279	98.7175	0.455696	0.0379747	25.2527	0	79	0.962025	67	61	MESO:76; SKCM:2; LUAD:1
+GSE327166 (MESO)	0 all shared genes	MESO	other site	var2000	79	7.87718	66.8859	0	0	10.6721	0	79	0.886076	67	59	MESO:70; SARC:6; DLBC:3
+GSE327166 (MESO)	0 all shared genes	MESO	other site	pca50	79	4.20358	69.418	0	0	5.69479	3	79	0.835443	65	63	MESO:66; SARC:11; DLBC:2
+GSE327166 (MESO)	4 minus silent in TCGA	MESO	other site	all	79	17.4686	98.8162	0.43038	0.0253165	22.8536	0	79	0.962025	68	60	MESO:76; SKCM:2; LUAD:1
+GSE327166 (MESO)	4 minus silent in TCGA	MESO	other site	var2000	79	8.1407	71.0293	0	0	10.6732	0	79	0.886076	68	56	MESO:70; SARC:6; DLBC:3
+GSE327166 (MESO)	4 minus silent in TCGA	MESO	other site	pca50	79	4.28609	71.5554	0	0	5.81431	2	79	0.848101	65	63	MESO:67; SARC:12
+GSE327166 (MESO)	5 minus capture-shifted	MESO	other site	all	79	13.1984	92.338	0.0632911	0	17.4266	0	79	0.962025	72	55	MESO:76; SARC:2; LUAD:1
+GSE327166 (MESO)	5 minus capture-shifted	MESO	other site	var2000	79	7.31756	63.9921	0	0	9.64623	0	79	0.911392	70	59	MESO:72; SARC:4; DLBC:3
+GSE327166 (MESO)	5 minus capture-shifted	MESO	other site	pca50	79	3.66113	62.2821	0	0	4.94645	5	79	0.848101	66	60	MESO:67; SARC:10; DLBC:2
+GSE345865 breast	0 all shared genes	BRCA	other site	all	42	22.5876	100	1	0.857143	25.2527	9	42	0.880952	0	0	BRCA:37; ESCA:3; STAD:1; LUAD:1
+GSE345865 breast	0 all shared genes	BRCA	other site	var2000	42	9.7081	97.4351	0.309524	0.047619	10.6721	10	42	0.97619	0	0	BRCA:41; SARC:1
+GSE345865 breast	0 all shared genes	BRCA	other site	pca50	42	5.09412	90.2499	0.119048	0	5.69479	12	42	0.928571	0	0	BRCA:39; SARC:2; LUAD:1
+GSE345865 breast	4 minus silent in TCGA	BRCA	other site	all	42	21.7028	100	1	0.809524	22.8536	18	42	0.880952	0	0	BRCA:37; ESCA:3; STAD:1; LUAD:1
+GSE345865 breast	4 minus silent in TCGA	BRCA	other site	var2000	42	9.89065	97.5173	0.285714	0.047619	10.6732	10	42	0.97619	0	0	BRCA:41; SARC:1
+GSE345865 breast	4 minus silent in TCGA	BRCA	other site	pca50	42	5.23362	91.5159	0.047619	0	5.81431	10	42	0.952381	0	0	BRCA:40; SARC:2
+GSE345865 breast	5 minus capture-shifted	BRCA	other site	all	42	16.4402	99.8027	0.880952	0.380952	17.3651	16	42	0.97619	0	0	BRCA:41; STAD:1
+GSE345865 breast	5 minus capture-shifted	BRCA	other site	var2000	42	8.89117	96.2348	0.214286	0.0238095	9.6634	11	42	0.97619	0	0	BRCA:41; SARC:1
+GSE345865 breast	5 minus capture-shifted	BRCA	other site	pca50	42	4.45673	85.3995	0	0	5.06129	9	42	0.97619	0	0	BRCA:41; SARC:1
+MESOMICS (MESO)	0 all shared genes	MESO	other site	all	109	18.2313	98.7175	0.440367	0.0366972	25.2527	0	109	0.93578	97	95	MESO:102; LUAD:4; BLCA:2; SARC:1
+MESOMICS (MESO)	0 all shared genes	MESO	other site	var2000	109	8.26502	77.1786	0.00917431	0	10.6721	0	109	0.899083	97	82	MESO:98; SARC:4; LUAD:4; BLCA:2
+MESOMICS (MESO)	0 all shared genes	MESO	other site	pca50	109	3.89563	59.783	0	0	5.69479	5	109	0.87156	94	92	MESO:95; SARC:8; LUAD:4; BLCA:2
+MESOMICS (MESO)	4 minus silent in TCGA	MESO	other site	all	109	17.6479	98.9806	0.458716	0.0183486	22.8536	0	109	0.917431	97	92	MESO:100; LUAD:4; BLCA:3; SARC:2
+MESOMICS (MESO)	4 minus silent in TCGA	MESO	other site	var2000	109	8.54574	81.4206	0.00917431	0	10.6732	0	109	0.880734	95	82	MESO:96; SARC:6; LUAD:4; BLCA:2
+MESOMICS (MESO)	4 minus silent in TCGA	MESO	other site	pca50	109	4.01299	61.7889	0	0	5.81431	5	109	0.889908	95	90	MESO:97; SARC:6; LUAD:4; BLCA:2
+MESOMICS (MESO)	5 minus capture-shifted	MESO	other site	all	109	13.8608	96.0539	0.12844	0.00917431	17.4266	1	109	0.926606	96	79	MESO:101; LUAD:4; SARC:2; BLCA:2
+MESOMICS (MESO)	5 minus capture-shifted	MESO	other site	var2000	109	7.72078	75.3699	0.00917431	0	9.64623	1	109	0.908257	97	84	MESO:99; LUAD:4; SARC:3; BLCA:2
+MESOMICS (MESO)	5 minus capture-shifted	MESO	other site	pca50	109	3.65177	61.9204	0	0	4.94645	10	109	0.87156	95	88	MESO:95; SARC:8; LUAD:4; BLCA:2
+MET500 capture	0 all shared genes	ACC	other site	all	8	18.2981	98.734	0.5	0	25.2527	0	8	0.875	0	0	ACC:7; LUAD:1
+MET500 capture	0 all shared genes	ACC	other site	var2000	8	9.34185	94.9523	0.125	0	10.6721	0	8	0.875	0	0	ACC:7; LIHC:1
+MET500 capture	0 all shared genes	ACC	other site	pca50	8	4.78304	84.3308	0.125	0	5.69479	3	8	0.875	0	0	ACC:7; LIHC:1
+MET500 capture	0 all shared genes	BLCA	other site	all	16	18.3084	98.8326	0.5	0.25	25.2527	0	16	0.3125	0	0	BLCA:5; CESC:3; HNSC:2; UCEC:2
+MET500 capture	0 all shared genes	BLCA	other site	var2000	16	9.6464	96.9747	0.25	0	10.6721	3	16	0.5	0	0	BLCA:8; UCEC:2; CESC:2; HNSC:1
+MET500 capture	0 all shared genes	BLCA	other site	pca50	16	5.39454	93.6698	0.125	0	5.69479	5	16	0.4375	0	0	BLCA:7; UCEC:2; CESC:2; ESCA:1
+MET500 capture	0 all shared genes	BRCA	brain metastasis	all	3	18.4919	99.0464	0.666667	0	25.2527	0	3	1	0	0	BRCA:3
+MET500 capture	0 all shared genes	BRCA	brain metastasis	var2000	3	9.75972	97.6652	0.333333	0	10.6721	1	3	1	0	0	BRCA:3
+MET500 capture	0 all shared genes	BRCA	brain metastasis	pca50	3	5.2547	92.0092	0	0	5.69479	1	3	1	0	0	BRCA:3
+MET500 capture	0 all shared genes	BRCA	other site	all	89	18.2311	98.7175	0.438202	0.0337079	25.2527	1	89	0.820225	2	1	BRCA:73; LIHC:8; CHOL:2; MESO:2
+MET500 capture	0 all shared genes	BRCA	other site	var2000	89	9.36007	95.1661	0.146067	0.011236	10.6721	7	89	0.808989	0	0	BRCA:72; LIHC:9; CHOL:3; SARC:2
+MET500 capture	0 all shared genes	BRCA	other site	pca50	89	5.00235	88.655	0.123596	0.011236	5.69479	24	89	0.797753	0	0	BRCA:71; LIHC:11; SARC:3; CHOL:2
+MET500 capture	0 all shared genes	CHOL	brain metastasis	all	1	20.1228	99.7698	1	0	25.2527	0	1	0	0	0	PAAD:1
+MET500 capture	0 all shared genes	CHOL	brain metastasis	var2000	1	9.96339	98.3887	0	0	10.6721	0	1	0	0	0	PAAD:1
+MET500 capture	0 all shared genes	CHOL	brain metastasis	pca50	1	5.55321	94.903	0	0	5.69479	0	1	0	0	0	STAD:1
+MET500 capture	0 all shared genes	CHOL	other site	all	24	17.7599	97.9448	0.333333	0.0833333	25.2527	0	24	0.5	0	0	CHOL:12; PAAD:4; LIHC:3; ESCA:1
+MET500 capture	0 all shared genes	CHOL	other site	var2000	24	9.539	96.4485	0.166667	0	10.6721	4	24	0.583333	0	0	CHOL:14; PAAD:5; LIHC:1; ESCA:1
+MET500 capture	0 all shared genes	CHOL	other site	pca50	24	5.29543	92.6998	0.125	0	5.69479	9	24	0.5	0	0	CHOL:12; PAAD:4; LIHC:3; STAD:3
+MET500 capture	0 all shared genes	COLO	other site	all	10	16.7607	94.8043	0.2	0.1	25.2527	0	10	0.7	0	0	COAD:5; READ:2; PAAD:1; BRCA:1
+MET500 capture	0 all shared genes	COLO	other site	var2000	10	8.71099	86.5176	0.2	0	10.6721	2	10	0.8	0	0	COAD:4; READ:4; BRCA:1; STAD:1
+MET500 capture	0 all shared genes	COLO	other site	pca50	10	4.96107	87.9974	0.1	0	5.69479	3	10	0.6	0	0	READ:4; STAD:2; COAD:2; BRCA:1
+MET500 capture	0 all shared genes	ESCA	other site	all	12	18.1331	98.4709	0.5	0	25.2527	0	12	0.25	0	0	ESCA:3; PAAD:2; LIHC:2; COAD:2
+MET500 capture	0 all shared genes	ESCA	other site	var2000	12	9.71301	97.3693	0.25	0	10.6721	2	12	0.416667	0	0	STAD:3; ESCA:2; PAAD:2; LIHC:2
+MET500 capture	0 all shared genes	ESCA	other site	pca50	12	5.5808	95.0674	0.0833333	0	5.69479	5	12	0.583333	0	0	STAD:5; ESCA:2; LIHC:2; PAAD:1
+MET500 capture	0 all shared genes	GBM	other site	all	5	15.125	79.1187	0	0	25.2527	0	5	1	0	0	GBM:5
+MET500 capture	0 all shared genes	GBM	other site	var2000	5	6.96407	42.486	0	0	10.6721	0	5	1	0	0	GBM:5
+MET500 capture	0 all shared genes	GBM	other site	pca50	5	2.96781	28.8721	0	0	5.69479	0	5	1	0	0	GBM:5
+MET500 capture	0 all shared genes	HCC	other site	all	5	16.9561	95.6593	0.4	0	25.2527	0	5	1	0	0	LIHC:5
+MET500 capture	0 all shared genes	HCC	other site	var2000	5	8.7335	86.9451	0.2	0	10.6721	0	5	1	0	0	LIHC:5
+MET500 capture	0 all shared genes	HCC	other site	pca50	5	4.58842	80.6971	0	0	5.69479	1	5	1	0	0	LIHC:5
+MET500 capture	0 all shared genes	HNSC	other site	all	24	16.8325	95.2318	0.0833333	0	25.2527	0	24	0.416667	0	0	HNSC:10; LUSC:8; CESC:3; BLCA:2
+MET500 capture	0 all shared genes	HNSC	other site	var2000	24	8.62903	85.1365	0.0833333	0	10.6721	1	24	0.375	0	0	HNSC:9; ESCA:5; CESC:4; LUSC:4
+MET500 capture	0 all shared genes	HNSC	other site	pca50	24	4.70506	83.3443	0.0416667	0	5.69479	2	24	0.25	0	0	LUSC:7; HNSC:6; CESC:5; ESCA:3
+MET500 capture	0 all shared genes	KDNY	brain metastasis	all	1	17.9479	98.2243	0	0	25.2527	0	1	1	0	0	KIRC:1
+MET500 capture	0 all shared genes	KDNY	brain metastasis	var2000	1	9.45798	95.8895	0	0	10.6721	0	1	1	0	0	KIRC:1
+MET500 capture	0 all shared genes	KDNY	brain metastasis	pca50	1	5.03273	89.3456	0	0	5.69479	0	1	1	0	0	KIRC:1
+MET500 capture	0 all shared genes	KDNY	other site	all	6	18.144	98.6024	0.166667	0	25.2527	0	6	0.666667	0	0	KIRC:3; KICH:1; BLCA:1; LIHC:1
+MET500 capture	0 all shared genes	KDNY	other site	var2000	6	9.24925	93.9329	0	0	10.6721	0	6	0.833333	0	0	KIRC:3; KICH:1; KIRP:1; LIHC:1
+MET500 capture	0 all shared genes	KDNY	other site	pca50	6	5.21413	91.5817	0	0	5.69479	2	6	0.666667	0	0	KIRC:3; KICH:1; UCEC:1; LIHC:1
+MET500 capture	0 all shared genes	LUNG	brain metastasis	all	1	17.9307	98.2243	0	0	25.2527	0	1	1	0	0	LUAD:1
+MET500 capture	0 all shared genes	LUNG	brain metastasis	var2000	1	9.70099	97.3035	0	0	10.6721	0	1	1	0	0	LUAD:1
+MET500 capture	0 all shared genes	LUNG	brain metastasis	pca50	1	5.17522	91.1871	0	0	5.69479	0	1	1	0	0	LUAD:1
+MET500 capture	0 all shared genes	LUNG	other site	all	23	17.9292	98.2243	0.391304	0.173913	25.2527	0	23	0.652174	2	2	LUAD:14; MESO:3; LIHC:2; CESC:1
+MET500 capture	0 all shared genes	LUNG	other site	var2000	23	9.48272	96.1197	0.26087	0.0434783	10.6721	5	23	0.608696	2	2	LUAD:13; MESO:2; LIHC:2; PAAD:1
+MET500 capture	0 all shared genes	LUNG	other site	pca50	23	5.23856	91.8777	0.130435	0	5.69479	6	23	0.652174	2	2	LUAD:14; MESO:2; LIHC:2; PAAD:1
+MET500 capture	0 all shared genes	MISC	brain metastasis	all	2	20.9547	99.9671	1	0.5	25.2527	0	0		1	1	MESO:1; GBM:1
+MET500 capture	0 all shared genes	MISC	brain metastasis	var2000	2	10.9816	99.6876	1	0	10.6721	2	0		0	0	MESO:1; GBM:1
+MET500 capture	0 all shared genes	MISC	brain metastasis	pca50	2	5.67358	95.7415	0	0	5.69479	1	0		0	0	SARC:1; GBM:1
+MET500 capture	0 all shared genes	MISC	other site	all	37	18.2683	98.7833	0.459459	0.216216	25.2527	0	0		5	1	MESO:7; UCEC:4; LUAD:4; PAAD:3
+MET500 capture	0 all shared genes	MISC	other site	var2000	37	9.71785	97.4351	0.27027	0.0540541	10.6721	7	0		5	0	MESO:5; SARC:4; UCEC:3; LIHC:3
+MET500 capture	0 all shared genes	MISC	other site	pca50	37	5.54307	94.8043	0.189189	0	5.69479	15	0		1	0	SARC:7; MESO:4; STAD:4; BRCA:4
+MET500 capture	0 all shared genes	OV	other site	all	13	18.0059	98.3558	0.384615	0.0769231	25.2527	1	13	0.769231	0	0	OV:10; UCEC:1; DLBC:1; LUAD:1
+MET500 capture	0 all shared genes	OV	other site	var2000	13	8.93755	90.3321	0.153846	0.0769231	10.6721	2	13	0.615385	0	0	OV:8; UCEC:2; CHOL:1; DLBC:1
+MET500 capture	0 all shared genes	OV	other site	pca50	13	4.41746	76.1592	0.153846	0.0769231	5.69479	4	13	0.615385	0	0	OV:8; UCEC:2; CHOL:1; DLBC:1
+MET500 capture	0 all shared genes	PAAD	other site	all	12	19.0409	99.3094	0.583333	0.416667	25.2527	0	12	0.416667	0	0	PAAD:5; LIHC:2; TGCT:1; UCS:1
+MET500 capture	0 all shared genes	PAAD	other site	var2000	12	11.1386	99.7369	0.666667	0.0833333	10.6721	7	12	0.0833333	0	0	TGCT:2; STAD:2; LIHC:2; ACC:1
+MET500 capture	0 all shared genes	PAAD	other site	pca50	12	6.5059	99.0464	0.5	0.0833333	5.69479	8	12	0.166667	0	0	TGCT:2; STAD:2; PAAD:2; LIHC:2
+MET500 capture	0 all shared genes	PRAD	brain metastasis	all	1	19.9742	99.7698	1	0	25.2527	0	1	1	0	0	PRAD:1
+MET500 capture	0 all shared genes	PRAD	brain metastasis	var2000	1	9.41102	95.5278	0	0	10.6721	0	1	1	0	0	PRAD:1
+MET500 capture	0 all shared genes	PRAD	brain metastasis	pca50	1	4.69112	83.1305	0	0	5.69479	0	1	1	0	0	PRAD:1
+MET500 capture	0 all shared genes	PRAD	other site	all	85	17.923	98.2243	0.352941	0.129412	25.2527	2	85	0.8	0	0	PRAD:68; UCEC:3; DLBC:2; COAD:2
+MET500 capture	0 all shared genes	PRAD	other site	var2000	85	9.16467	93.0944	0.152941	0.0352941	10.6721	12	85	0.835294	0	0	PRAD:71; UCEC:4; DLBC:3; LIHC:2
+MET500 capture	0 all shared genes	PRAD	other site	pca50	85	5.07646	90.0362	0.117647	0	5.69479	24	85	0.811765	0	0	PRAD:69; UCEC:5; LIHC:4; DLBC:3
+MET500 capture	0 all shared genes	SARC	other site	all	57	19.8918	99.704	0.701754	0.280702	25.2527	0	57	0.649123	0	0	SARC:37; MESO:8; LUAD:4; UCS:3
+MET500 capture	0 all shared genes	SARC	other site	var2000	57	9.76401	97.6652	0.315789	0	10.6721	11	57	0.684211	0	0	SARC:39; LUAD:5; UCS:4; TGCT:3
+MET500 capture	0 all shared genes	SARC	other site	pca50	57	4.79996	84.8734	0.0175439	0	5.69479	7	57	0.77193	0	0	SARC:44; LUAD:5; DLBC:2; UCS:2
+MET500 capture	0 all shared genes	SECR	brain metastasis	all	1	19.6603	99.6054	1	0	25.2527	0	0		0	0	BRCA:1
+MET500 capture	0 all shared genes	SECR	brain metastasis	var2000	1	10.4554	99.2766	1	0	10.6721	0	0		0	0	BRCA:1
+MET500 capture	0 all shared genes	SECR	brain metastasis	pca50	1	5.83444	96.9747	0	0	5.69479	1	0		0	0	BRCA:1
+MET500 capture	0 all shared genes	SECR	other site	all	19	19.7242	99.6712	0.947368	0.157895	25.2527	0	0		2	0	BRCA:11; MESO:4; CESC:2; SKCM:1
+MET500 capture	0 all shared genes	SECR	other site	var2000	19	10.3885	99.1779	0.578947	0	10.6721	4	0		1	0	BRCA:11; MESO:3; CESC:2; HNSC:1
+MET500 capture	0 all shared genes	SECR	other site	pca50	19	5.81496	96.9089	0.105263	0	5.69479	11	0		0	0	BRCA:11; SARC:2; ESCA:1; CESC:1
+MET500 capture	0 all shared genes	SKCM	other site	all	12	17.1399	96.2841	0.166667	0.0833333	25.2527	0	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 capture	0 all shared genes	SKCM	other site	var2000	12	8.19452	75.485	0.0833333	0	10.6721	1	12	0.75	0	0	SKCM:9; BRCA:1; SARC:1; UVM:1
+MET500 capture	0 all shared genes	SKCM	other site	pca50	12	3.89884	59.9309	0	0	5.69479	1	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 capture	0 all shared genes	STAD	other site	all	8	19.388	99.4739	0.625	0.375	25.2527	0	8	0.25	0	0	SARC:4; SKCM:1; STAD:1; PCPG:1
+MET500 capture	0 all shared genes	STAD	other site	var2000	8	9.97796	98.438	0.375	0	10.6721	2	8	0.25	0	0	SARC:4; SKCM:1; STAD:1; PCPG:1
+MET500 capture	0 all shared genes	STAD	other site	pca50	8	5.1845	90.217	0.25	0	5.69479	2	8	0.25	0	0	SARC:4; SKCM:1; STAD:1; PCPG:1
+MET500 capture	0 all shared genes	TGCT	other site	all	3	19.873	99.704	1	0.333333	25.2527	0	3	0	0	0	PCPG:1; READ:1; ESCA:1
+MET500 capture	0 all shared genes	TGCT	other site	var2000	3	10.6756	99.5396	1	0	10.6721	2	3	0.666667	0	0	TGCT:2; PCPG:1
+MET500 capture	0 all shared genes	TGCT	other site	pca50	3	6.40052	98.9148	0.333333	0	5.69479	3	3	0.666667	0	0	TGCT:2; PCPG:1
+MET500 capture	0 all shared genes	THCA	other site	all	4	21.5626	99.9671	0.75	0.5	25.2527	1	4	0.5	1	0	THCA:2; SARC:1; MESO:1
+MET500 capture	0 all shared genes	THCA	other site	var2000	4	10.3141	99.0299	0.5	0.25	10.6721	1	4	0.5	0	0	THCA:2; SARC:1; MESO:1
+MET500 capture	0 all shared genes	THCA	other site	pca50	4	5.70733	95.3634	0.25	0	5.69479	2	4	0.25	0	0	UCEC:1; THCA:1; SARC:1; MESO:1
+MET500 capture	0 all shared genes	THYM	other site	all	2	19.01	97.2049	0.5	0.5	25.2527	0	2	1	0	0	THYM:2
+MET500 capture	0 all shared genes	THYM	other site	var2000	2	9.25309	77.5074	0.5	0	10.6721	1	2	1	0	0	THYM:2
+MET500 capture	0 all shared genes	THYM	other site	pca50	2	5.0487	70.5853	0.5	0	5.69479	1	2	1	0	0	THYM:2
+MET500 capture	4 minus silent in TCGA	ACC	other site	all	8	17.5501	98.8491	0.375	0	22.8536	0	8	1	0	0	ACC:8
+MET500 capture	4 minus silent in TCGA	ACC	other site	var2000	8	9.59785	95.9553	0.125	0	10.6732	0	8	0.875	0	0	ACC:7; LIHC:1
+MET500 capture	4 minus silent in TCGA	ACC	other site	pca50	8	4.82196	84.3637	0.125	0	5.81431	3	8	0.875	0	0	ACC:7; LIHC:1
+MET500 capture	4 minus silent in TCGA	BLCA	other site	all	16	17.493	98.8162	0.4375	0.125	22.8536	0	16	0.375	0	0	BLCA:6; HNSC:2; UCEC:2; CESC:2
+MET500 capture	4 minus silent in TCGA	BLCA	other site	var2000	16	9.74848	96.8596	0.1875	0	10.6732	3	16	0.4375	0	0	BLCA:7; HNSC:2; UCEC:2; CESC:2
+MET500 capture	4 minus silent in TCGA	BLCA	other site	pca50	16	5.43188	93.3246	0.125	0	5.81431	5	16	0.4375	0	0	BLCA:7; UCEC:2; CESC:2; ESCA:1
+MET500 capture	4 minus silent in TCGA	BRCA	brain metastasis	all	3	17.7639	98.9806	0.333333	0	22.8536	0	3	1	0	0	BRCA:3
+MET500 capture	4 minus silent in TCGA	BRCA	brain metastasis	var2000	3	9.79821	97.0404	0.333333	0	10.6732	1	3	1	0	0	BRCA:3
+MET500 capture	4 minus silent in TCGA	BRCA	brain metastasis	pca50	3	5.13034	90.0362	0	0	5.81431	1	3	1	0	0	BRCA:3
+MET500 capture	4 minus silent in TCGA	BRCA	other site	all	89	17.5054	98.8491	0.404494	0.0224719	22.8536	1	89	0.820225	1	0	BRCA:73; LIHC:8; CHOL:2; SARC:2
+MET500 capture	4 minus silent in TCGA	BRCA	other site	var2000	89	9.53765	95.7251	0.168539	0.011236	10.6732	11	89	0.808989	0	0	BRCA:72; LIHC:10; SARC:2; CESC:1
+MET500 capture	4 minus silent in TCGA	BRCA	other site	pca50	89	4.94681	87.0109	0.123596	0.011236	5.81431	25	89	0.797753	0	0	BRCA:71; LIHC:11; SARC:3; CHOL:1
+MET500 capture	4 minus silent in TCGA	CHOL	brain metastasis	all	1	18.5792	99.4081	1	0	22.8536	0	1	0	0	0	PAAD:1
+MET500 capture	4 minus silent in TCGA	CHOL	brain metastasis	var2000	1	10.0472	98.1585	0	0	10.6732	0	1	0	0	0	PAAD:1
+MET500 capture	4 minus silent in TCGA	CHOL	brain metastasis	pca50	1	5.65904	95.6264	0	0	5.81431	0	1	0	0	0	STAD:1
+MET500 capture	4 minus silent in TCGA	CHOL	other site	all	24	17.0855	98.1914	0.333333	0	22.8536	0	24	0.458333	0	0	CHOL:11; PAAD:5; LIHC:3; ESCA:1
+MET500 capture	4 minus silent in TCGA	CHOL	other site	var2000	24	9.76366	96.9089	0.208333	0	10.6732	4	24	0.5	0	0	CHOL:12; PAAD:6; LIHC:2; ESCA:1
+MET500 capture	4 minus silent in TCGA	CHOL	other site	pca50	24	5.51465	94.2453	0.125	0	5.81431	9	24	0.5	0	0	CHOL:12; STAD:4; LIHC:3; PAAD:3
+MET500 capture	4 minus silent in TCGA	COLO	other site	all	10	16.1239	95.3469	0.2	0.1	22.8536	0	10	0.7	0	0	COAD:5; READ:2; PAAD:1; BRCA:1
+MET500 capture	4 minus silent in TCGA	COLO	other site	var2000	10	8.93387	88.0631	0.2	0	10.6732	2	10	0.7	0	0	READ:6; PAAD:1; BRCA:1; STAD:1
+MET500 capture	4 minus silent in TCGA	COLO	other site	pca50	10	4.95534	87.0766	0.1	0	5.81431	3	10	0.6	0	0	COAD:3; READ:3; PAAD:1; BRCA:1
+MET500 capture	4 minus silent in TCGA	ESCA	other site	all	12	17.3954	98.6024	0.333333	0	22.8536	0	12	0.25	0	0	ESCA:2; PAAD:2; LIHC:2; COAD:2
+MET500 capture	4 minus silent in TCGA	ESCA	other site	var2000	12	9.88284	97.4351	0.25	0	10.6732	2	12	0.5	0	0	STAD:4; ESCA:2; LIHC:2; PAAD:1
+MET500 capture	4 minus silent in TCGA	ESCA	other site	pca50	12	5.73326	96.0375	0.0833333	0	5.81431	4	12	0.666667	0	0	STAD:7; LIHC:2; ESCA:1; MESO:1
+MET500 capture	4 minus silent in TCGA	GBM	other site	all	5	14.5524	80.6314	0.2	0	22.8536	0	5	1	0	0	GBM:5
+MET500 capture	4 minus silent in TCGA	GBM	other site	var2000	5	7.35137	49.4574	0	0	10.6732	0	5	1	0	0	GBM:5
+MET500 capture	4 minus silent in TCGA	GBM	other site	pca50	5	3.07728	30.3847	0	0	5.81431	0	5	1	0	0	GBM:5
+MET500 capture	4 minus silent in TCGA	HCC	other site	all	5	16.1434	95.3634	0.4	0	22.8536	0	5	1	0	0	LIHC:5
+MET500 capture	4 minus silent in TCGA	HCC	other site	var2000	5	8.95854	88.5893	0.2	0	10.6732	1	5	1	0	0	LIHC:5
+MET500 capture	4 minus silent in TCGA	HCC	other site	pca50	5	4.55472	78.5268	0	0	5.81431	1	5	1	0	0	LIHC:5
+MET500 capture	4 minus silent in TCGA	HNSC	other site	all	24	15.9652	94.6235	0.0833333	0	22.8536	0	24	0.416667	0	0	HNSC:10; LUSC:8; CESC:3; BLCA:2
+MET500 capture	4 minus silent in TCGA	HNSC	other site	var2000	24	8.66377	83.5416	0.0833333	0	10.6732	1	24	0.458333	0	0	HNSC:11; LUSC:4; CESC:4; ESCA:3
+MET500 capture	4 minus silent in TCGA	HNSC	other site	pca50	24	4.6672	81.174	0.0416667	0	5.81431	1	24	0.333333	0	0	HNSC:8; LUSC:7; CESC:5; ESCA:2
+MET500 capture	4 minus silent in TCGA	KDNY	brain metastasis	all	1	17.3783	98.7175	0	0	22.8536	0	1	1	0	0	KIRC:1
+MET500 capture	4 minus silent in TCGA	KDNY	brain metastasis	var2000	1	9.67409	96.5472	0	0	10.6732	0	1	1	0	0	KIRC:1
+MET500 capture	4 minus silent in TCGA	KDNY	brain metastasis	pca50	1	5.19341	90.924	0	0	5.81431	0	1	1	0	0	KIRC:1
+MET500 capture	4 minus silent in TCGA	KDNY	other site	all	6	17.4285	98.7669	0.166667	0	22.8536	0	6	0.666667	0	0	KIRC:3; KICH:1; BLCA:1; LIHC:1
+MET500 capture	4 minus silent in TCGA	KDNY	other site	var2000	6	9.66224	96.4979	0	0	10.6732	0	6	0.833333	0	0	KIRC:3; KICH:1; KIRP:1; LIHC:1
+MET500 capture	4 minus silent in TCGA	KDNY	other site	pca50	6	5.34396	92.6176	0.166667	0	5.81431	2	6	0.666667	0	0	KIRC:3; KICH:1; UCEC:1; LIHC:1
+MET500 capture	4 minus silent in TCGA	LUNG	brain metastasis	all	1	17.3188	98.6189	0	0	22.8536	0	1	1	0	0	LUAD:1
+MET500 capture	4 minus silent in TCGA	LUNG	brain metastasis	var2000	1	9.88361	97.5666	0	0	10.6732	0	1	1	0	0	LUAD:1
+MET500 capture	4 minus silent in TCGA	LUNG	brain metastasis	pca50	1	5.08736	89.3456	0	0	5.81431	0	1	1	0	0	LUAD:1
+MET500 capture	4 minus silent in TCGA	LUNG	other site	all	23	17.1728	98.4545	0.347826	0.0869565	22.8536	2	23	0.652174	2	2	LUAD:14; MESO:3; LIHC:2; CESC:1
+MET500 capture	4 minus silent in TCGA	LUNG	other site	var2000	23	9.64707	96.4157	0.26087	0.0434783	10.6732	5	23	0.608696	2	2	LUAD:13; MESO:2; LIHC:2; PAAD:1
+MET500 capture	4 minus silent in TCGA	LUNG	other site	pca50	23	5.35722	92.6669	0.130435	0	5.81431	5	23	0.652174	2	2	LUAD:14; MESO:2; LIHC:2; PAAD:1
+MET500 capture	4 minus silent in TCGA	MISC	brain metastasis	all	2	20.2443	99.9671	1	0.5	22.8536	0	0		1	0	MESO:1; GBM:1
+MET500 capture	4 minus silent in TCGA	MISC	brain metastasis	var2000	2	11.2621	99.7369	1	0	10.6732	2	0		1	0	MESO:1; GBM:1
+MET500 capture	4 minus silent in TCGA	MISC	brain metastasis	pca50	2	5.81909	96.465	0	0	5.81431	1	0		0	0	SARC:1; GBM:1
+MET500 capture	4 minus silent in TCGA	MISC	other site	all	37	17.4651	98.8162	0.432432	0.189189	22.8536	0	0		3	1	MESO:7; UCEC:3; PAAD:3; LIHC:3
+MET500 capture	4 minus silent in TCGA	MISC	other site	var2000	37	9.83889	97.2378	0.324324	0.0540541	10.6732	9	0		4	0	MESO:5; SARC:4; UCEC:3; LIHC:3
+MET500 capture	4 minus silent in TCGA	MISC	other site	pca50	37	5.53873	94.4755	0.189189	0	5.81431	14	0		1	0	SARC:6; STAD:4; UCEC:3; LIHC:3
+MET500 capture	4 minus silent in TCGA	OV	other site	all	13	17.1411	98.3558	0.384615	0.0769231	22.8536	1	13	0.769231	0	0	OV:10; UCEC:1; DLBC:1; LUAD:1
+MET500 capture	4 minus silent in TCGA	OV	other site	var2000	13	9.13607	91.3515	0.153846	0.0769231	10.6732	2	13	0.692308	0	0	OV:9; UCEC:2; DLBC:1; LUAD:1
+MET500 capture	4 minus silent in TCGA	OV	other site	pca50	13	4.444	75.929	0.153846	0.0769231	5.81431	4	13	0.615385	0	0	OV:8; UCEC:2; LIHC:1; DLBC:1
+MET500 capture	4 minus silent in TCGA	PAAD	other site	all	12	18.2925	99.2766	0.583333	0.333333	22.8536	0	12	0.416667	0	0	PAAD:5; LIHC:2; TGCT:1; UCS:1
+MET500 capture	4 minus silent in TCGA	PAAD	other site	var2000	12	11.3019	99.7534	0.666667	0.0833333	10.6732	7	12	0.25	0	0	PAAD:3; LIHC:2; TGCT:1; UCS:1
+MET500 capture	4 minus silent in TCGA	PAAD	other site	pca50	12	6.47222	98.9642	0.5	0.0833333	5.81431	8	12	0.166667	0	0	UCS:2; STAD:2; PAAD:2; LIHC:2
+MET500 capture	4 minus silent in TCGA	PRAD	brain metastasis	all	1	19.0013	99.7369	1	0	22.8536	0	1	1	0	0	PRAD:1
+MET500 capture	4 minus silent in TCGA	PRAD	brain metastasis	var2000	1	9.6503	96.4157	0	0	10.6732	0	1	1	0	0	PRAD:1
+MET500 capture	4 minus silent in TCGA	PRAD	brain metastasis	pca50	1	4.8198	84.3144	0	0	5.81431	0	1	1	0	0	PRAD:1
+MET500 capture	4 minus silent in TCGA	PRAD	other site	all	85	17.1324	98.29	0.341176	0.0823529	22.8536	2	85	0.8	0	0	PRAD:68; UCEC:3; DLBC:2; COAD:2
+MET500 capture	4 minus silent in TCGA	PRAD	other site	var2000	85	9.37327	93.8836	0.141176	0.0352941	10.6732	12	85	0.811765	0	0	PRAD:69; UCEC:5; DLBC:2; COAD:2
+MET500 capture	4 minus silent in TCGA	PRAD	other site	pca50	85	5.18028	90.8583	0.117647	0	5.81431	22	85	0.764706	0	0	PRAD:65; UCEC:5; LIHC:4; DLBC:3
+MET500 capture	4 minus silent in TCGA	SARC	other site	all	57	19.0807	99.7369	0.684211	0.245614	22.8536	1	57	0.649123	0	0	SARC:37; MESO:6; LUAD:4; UCS:3
+MET500 capture	4 minus silent in TCGA	SARC	other site	var2000	57	10.0354	98.1256	0.403509	0	10.6732	17	57	0.701754	0	0	SARC:40; LUAD:5; UCS:5; DLBC:2
+MET500 capture	4 minus silent in TCGA	SARC	other site	pca50	57	5.0241	88.3591	0.0175439	0	5.81431	8	57	0.789474	0	0	SARC:45; LUAD:5; DLBC:2; LIHC:2
+MET500 capture	4 minus silent in TCGA	SECR	brain metastasis	all	1	18.6794	99.5067	1	0	22.8536	0	0		0	0	BRCA:1
+MET500 capture	4 minus silent in TCGA	SECR	brain metastasis	var2000	1	10.7143	99.4081	1	0	10.6732	1	0		0	0	BRCA:1
+MET500 capture	4 minus silent in TCGA	SECR	brain metastasis	pca50	1	5.92275	97.0404	0	0	5.81431	1	0		0	0	BRCA:1
+MET500 capture	4 minus silent in TCGA	SECR	other site	all	19	18.8588	99.6054	0.842105	0.157895	22.8536	0	0		1	0	BRCA:11; MESO:4; CESC:2; SKCM:1
+MET500 capture	4 minus silent in TCGA	SECR	other site	var2000	19	10.6338	99.2766	0.631579	0	10.6732	8	0		0	0	BRCA:12; MESO:3; ESCA:1; CESC:1
+MET500 capture	4 minus silent in TCGA	SECR	other site	pca50	19	5.90334	96.9747	0.0526316	0	5.81431	10	0		0	0	BRCA:12; MESO:2; ESCA:1; SKCM:1
+MET500 capture	4 minus silent in TCGA	SKCM	other site	all	12	16.3337	96.2019	0.0833333	0.0833333	22.8536	0	12	0.75	0	0	SKCM:9; BRCA:1; SARC:1; UVM:1
+MET500 capture	4 minus silent in TCGA	SKCM	other site	var2000	12	8.44672	79.0858	0.0833333	0	10.6732	1	12	0.75	0	0	SKCM:9; BRCA:1; SARC:1; UVM:1
+MET500 capture	4 minus silent in TCGA	SKCM	other site	pca50	12	4.02446	62.4301	0	0	5.81431	2	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 capture	4 minus silent in TCGA	STAD	other site	all	8	18.621	99.5232	0.625	0.375	22.8536	0	8	0.25	0	0	SARC:4; SKCM:1; STAD:1; PCPG:1
+MET500 capture	4 minus silent in TCGA	STAD	other site	var2000	8	10.3312	98.8326	0.5	0.125	10.6732	3	8	0.25	0	0	SARC:4; SKCM:1; STAD:1; PCPG:1
+MET500 capture	4 minus silent in TCGA	STAD	other site	pca50	8	5.20782	90.8254	0.25	0	5.81431	2	8	0.25	0	0	SARC:4; SKCM:1; STAD:1; PCPG:1
+MET500 capture	4 minus silent in TCGA	TGCT	other site	all	3	19.0942	99.7369	1	0.333333	22.8536	0	3	0.333333	0	0	PCPG:1; READ:1; TGCT:1
+MET500 capture	4 minus silent in TCGA	TGCT	other site	var2000	3	10.8192	99.441	1	0	10.6732	3	3	0.666667	0	0	TGCT:2; PCPG:1
+MET500 capture	4 minus silent in TCGA	TGCT	other site	pca50	3	6.46838	98.9148	0.333333	0	5.81431	3	3	0.666667	0	0	TGCT:2; PCPG:1
+MET500 capture	4 minus silent in TCGA	THCA	other site	all	4	20.6549	99.9671	0.75	0.5	22.8536	1	4	0.5	0	0	THCA:2; SARC:1; MESO:1
+MET500 capture	4 minus silent in TCGA	THCA	other site	var2000	4	10.5211	99.1286	0.75	0.25	10.6732	1	4	0.5	0	0	THCA:2; SARC:1; MESO:1
+MET500 capture	4 minus silent in TCGA	THCA	other site	pca50	4	5.80708	95.7909	0.25	0	5.81431	2	4	0.25	0	0	UCEC:1; THCA:1; SARC:1; MESO:1
+MET500 capture	4 minus silent in TCGA	THYM	other site	all	2	18.233	97.4515	0.5	0.5	22.8536	0	2	1	0	0	THYM:2
+MET500 capture	4 minus silent in TCGA	THYM	other site	var2000	2	9.43309	79.2338	0.5	0	10.6732	1	2	1	0	0	THYM:2
+MET500 capture	4 minus silent in TCGA	THYM	other site	pca50	2	4.99977	69.4508	0.5	0	5.81431	1	2	1	0	0	THYM:2
+MET500 capture	5 minus capture-shifted	ACC	other site	all	8	14.6178	98.2078	0.25	0	17.4266	0	8	0.75	0	0	ACC:6; LIHC:1; LUAD:1
+MET500 capture	5 minus capture-shifted	ACC	other site	var2000	8	9.03337	96.876	0	0	9.64623	3	8	0.75	0	0	ACC:6; LIHC:1; LUAD:1
+MET500 capture	5 minus capture-shifted	ACC	other site	pca50	8	4.50385	85.6955	0.25	0	4.94645	3	8	0.875	0	0	ACC:7; LIHC:1
+MET500 capture	5 minus capture-shifted	BLCA	other site	all	16	14.3341	97.5501	0.375	0.125	17.4266	2	16	0.3125	0	0	BLCA:5; CESC:3; HNSC:2; UCEC:2
+MET500 capture	5 minus capture-shifted	BLCA	other site	var2000	16	8.83925	95.3634	0.1875	0	9.64623	4	16	0.4375	0	0	BLCA:7; CESC:2; ESCA:1; UCS:1
+MET500 capture	5 minus capture-shifted	BLCA	other site	pca50	16	4.90106	92.8149	0.1875	0	4.94645	7	16	0.4375	0	0	BLCA:7; UCEC:2; CESC:2; ESCA:1
+MET500 capture	5 minus capture-shifted	BRCA	brain metastasis	all	3	14.3983	97.7968	0.333333	0	17.4266	0	3	1	0	0	BRCA:3
+MET500 capture	5 minus capture-shifted	BRCA	brain metastasis	var2000	3	9.10093	97.1062	0.333333	0	9.64623	1	3	1	0	0	BRCA:3
+MET500 capture	5 minus capture-shifted	BRCA	brain metastasis	pca50	3	4.64295	89.7402	0	0	4.94645	1	3	1	0	0	BRCA:3
+MET500 capture	5 minus capture-shifted	BRCA	other site	all	89	14.1372	97.1062	0.213483	0.011236	17.4266	1	89	0.797753	1	0	BRCA:71; LIHC:8; CHOL:4; SARC:2
+MET500 capture	5 minus capture-shifted	BRCA	other site	var2000	89	8.63653	93.1273	0.134831	0.011236	9.64623	16	89	0.797753	0	0	BRCA:71; LIHC:11; CHOL:2; CESC:2
+MET500 capture	5 minus capture-shifted	BRCA	other site	pca50	89	4.40076	84.8405	0.146067	0.011236	4.94645	34	89	0.764045	0	0	BRCA:68; LIHC:11; CHOL:4; SARC:3
+MET500 capture	5 minus capture-shifted	CHOL	brain metastasis	all	1	15.9244	99.6054	1	0	17.4266	0	1	0	0	0	PAAD:1
+MET500 capture	5 minus capture-shifted	CHOL	brain metastasis	var2000	1	9.4306	98.1585	0	0	9.64623	0	1	0	0	0	PAAD:1
+MET500 capture	5 minus capture-shifted	CHOL	brain metastasis	pca50	1	5.25293	95.9224	0	0	4.94645	1	1	0	0	0	STAD:1
+MET500 capture	5 minus capture-shifted	CHOL	other site	all	24	13.8486	96.021	0.166667	0	17.4266	0	24	0.5	0	0	CHOL:12; PAAD:4; LIHC:3; ESCA:1
+MET500 capture	5 minus capture-shifted	CHOL	other site	var2000	24	8.86672	95.5936	0.166667	0	9.64623	4	24	0.541667	0	0	CHOL:13; PAAD:4; LIHC:3; STAD:2
+MET500 capture	5 minus capture-shifted	CHOL	other site	pca50	24	4.83185	91.9928	0.125	0	4.94645	11	24	0.541667	0	0	CHOL:13; PAAD:4; LIHC:3; STAD:2
+MET500 capture	5 minus capture-shifted	COLO	other site	all	10	12.8387	88.3591	0.2	0	17.4266	0	10	0.7	0	0	COAD:6; PAAD:1; BRCA:1; STAD:1
+MET500 capture	5 minus capture-shifted	COLO	other site	var2000	10	8.03067	83.0319	0.2	0	9.64623	2	10	0.7	0	0	READ:4; COAD:3; BRCA:1; STAD:1
+MET500 capture	5 minus capture-shifted	COLO	other site	pca50	10	4.54605	87.8329	0.1	0	4.94645	4	10	0.7	0	0	COAD:4; READ:3; BRCA:1; STAD:1
+MET500 capture	5 minus capture-shifted	ESCA	other site	all	12	14.3802	97.7146	0.25	0	17.4266	0	12	0.333333	0	0	ESCA:3; LIHC:2; COAD:2; PAAD:1
+MET500 capture	5 minus capture-shifted	ESCA	other site	var2000	12	9.0032	96.4979	0.25	0	9.64623	3	12	0.5	0	0	STAD:4; ESCA:2; LIHC:2; PAAD:1
+MET500 capture	5 minus capture-shifted	ESCA	other site	pca50	12	5.12908	95.2318	0.166667	0	4.94645	8	12	0.666667	0	0	STAD:6; ESCA:2; LIHC:2; UCEC:1
+MET500 capture	5 minus capture-shifted	GBM	other site	all	5	11.6902	69.8783	0	0	17.4266	0	5	1	0	0	GBM:5
+MET500 capture	5 minus capture-shifted	GBM	other site	var2000	5	6.7172	46.7609	0	0	9.64623	0	5	1	0	0	GBM:5
+MET500 capture	5 minus capture-shifted	GBM	other site	pca50	5	2.78257	29.6284	0	0	4.94645	0	5	1	0	0	GBM:5
+MET500 capture	5 minus capture-shifted	HCC	other site	all	5	13.3445	93.2917	0.4	0	17.4266	0	5	1	0	0	LIHC:5
+MET500 capture	5 minus capture-shifted	HCC	other site	var2000	5	8.22168	86.9122	0.2	0	9.64623	1	5	1	0	0	LIHC:5
+MET500 capture	5 minus capture-shifted	HCC	other site	pca50	5	4.06697	76.2578	0	0	4.94645	2	5	1	0	0	LIHC:5
+MET500 capture	5 minus capture-shifted	HNSC	other site	all	24	12.9388	89.7567	0.0833333	0	17.4266	0	24	0.333333	0	0	LUSC:8; HNSC:8; CESC:4; BLCA:2
+MET500 capture	5 minus capture-shifted	HNSC	other site	var2000	24	7.99827	82.4893	0.0833333	0	9.64623	2	24	0.291667	0	0	HNSC:7; CESC:6; ESCA:5; LUSC:4
+MET500 capture	5 minus capture-shifted	HNSC	other site	pca50	24	4.31516	82.9661	0.0416667	0	4.94645	4	24	0.25	0	0	CESC:6; LUSC:6; HNSC:6; ESCA:3
+MET500 capture	5 minus capture-shifted	KDNY	brain metastasis	all	1	14.2409	97.4022	0	0	17.4266	0	1	1	0	0	KIRC:1
+MET500 capture	5 minus capture-shifted	KDNY	brain metastasis	var2000	1	9.02308	96.876	0	0	9.64623	0	1	1	0	0	KIRC:1
+MET500 capture	5 minus capture-shifted	KDNY	brain metastasis	pca50	1	4.93439	93.2917	0	0	4.94645	0	1	1	0	0	KIRC:1
+MET500 capture	5 minus capture-shifted	KDNY	other site	all	6	14.2367	97.4022	0.166667	0	17.4266	0	6	0.666667	0	0	KIRC:3; KICH:1; BLCA:1; LIHC:1
+MET500 capture	5 minus capture-shifted	KDNY	other site	var2000	6	8.83866	95.1332	0	0	9.64623	0	6	0.666667	0	0	KIRC:3; KICH:1; UCEC:1; LIHC:1
+MET500 capture	5 minus capture-shifted	KDNY	other site	pca50	6	4.88152	92.6176	0.166667	0	4.94645	2	6	0.666667	0	0	KIRC:3; KICH:1; UCEC:1; LIHC:1
+MET500 capture	5 minus capture-shifted	LUNG	brain metastasis	all	1	14.0719	96.9089	0	0	17.4266	0	1	1	0	0	LUAD:1
+MET500 capture	5 minus capture-shifted	LUNG	brain metastasis	var2000	1	8.93607	96.4814	0	0	9.64623	0	1	1	0	0	LUAD:1
+MET500 capture	5 minus capture-shifted	LUNG	brain metastasis	pca50	1	4.63093	89.4114	0	0	4.94645	0	1	1	0	0	LUAD:1
+MET500 capture	5 minus capture-shifted	LUNG	other site	all	23	13.8565	96.0539	0.26087	0.0869565	17.4266	2	23	0.565217	2	2	LUAD:13; MESO:3; LIHC:2; PRAD:1
+MET500 capture	5 minus capture-shifted	LUNG	other site	var2000	23	8.81667	94.9688	0.217391	0.0434783	9.64623	5	23	0.652174	2	2	LUAD:14; MESO:2; LIHC:2; BRCA:1
+MET500 capture	5 minus capture-shifted	LUNG	other site	pca50	23	4.8152	91.8448	0.130435	0	4.94645	7	23	0.652174	2	2	LUAD:14; MESO:2; LIHC:2; PAAD:1
+MET500 capture	5 minus capture-shifted	MISC	brain metastasis	all	2	16.6881	99.8191	1	0	17.4266	0	0		1	0	MESO:1; GBM:1
+MET500 capture	5 minus capture-shifted	MISC	brain metastasis	var2000	2	10.4387	99.6218	1	0	9.64623	2	0		1	0	MESO:1; GBM:1
+MET500 capture	5 minus capture-shifted	MISC	brain metastasis	pca50	2	5.33136	96.2677	0	0	4.94645	2	0		0	0	SARC:1; GBM:1
+MET500 capture	5 minus capture-shifted	MISC	other site	all	37	14.3307	97.7639	0.297297	0.108108	17.4266	4	0		5	0	MESO:7; UCEC:4; PAAD:3; OV:3
+MET500 capture	5 minus capture-shifted	MISC	other site	var2000	37	9.01433	96.8103	0.243243	0.027027	9.64623	11	0		4	0	MESO:6; SARC:4; LIHC:3; CHOL:3
+MET500 capture	5 minus capture-shifted	MISC	other site	pca50	37	5.07564	94.8701	0.189189	0	4.94645	22	0		1	0	SARC:7; STAD:4; UCEC:3; LIHC:3
+MET500 capture	5 minus capture-shifted	OV	other site	all	13	13.9376	96.5472	0.153846	0.0769231	17.4266	1	13	0.692308	0	0	OV:9; CHOL:1; UCEC:1; DLBC:1
+MET500 capture	5 minus capture-shifted	OV	other site	var2000	13	8.42468	90.0362	0.153846	0.0769231	9.64623	2	13	0.615385	0	0	OV:8; UCEC:2; CHOL:1; DLBC:1
+MET500 capture	5 minus capture-shifted	OV	other site	pca50	13	4.08753	76.7182	0.153846	0.0769231	4.94645	4	13	0.615385	0	0	OV:8; UCEC:2; LIHC:1; DLBC:1
+MET500 capture	5 minus capture-shifted	PAAD	other site	all	12	15.0541	98.9313	0.5	0.333333	17.4266	4	12	0.25	0	0	PAAD:3; UCS:2; LIHC:2; UVM:1
+MET500 capture	5 minus capture-shifted	PAAD	other site	var2000	12	10.3418	99.5561	0.583333	0.166667	9.64623	7	12	0.25	0	0	PAAD:3; STAD:2; LIHC:2; TGCT:1
+MET500 capture	5 minus capture-shifted	PAAD	other site	pca50	12	6.03104	98.997	0.5	0.0833333	4.94645	10	12	0.166667	0	0	UCS:2; STAD:2; PAAD:2; LIHC:2
+MET500 capture	5 minus capture-shifted	PRAD	brain metastasis	all	1	15.0504	99.1121	1	0	17.4266	0	1	1	0	0	PRAD:1
+MET500 capture	5 minus capture-shifted	PRAD	brain metastasis	var2000	1	8.80344	94.7715	0	0	9.64623	0	1	1	0	0	PRAD:1
+MET500 capture	5 minus capture-shifted	PRAD	brain metastasis	pca50	1	4.20545	80.0066	0	0	4.94645	0	1	1	0	0	PRAD:1
+MET500 capture	5 minus capture-shifted	PRAD	other site	all	85	13.9747	96.6787	0.235294	0.0705882	17.4266	5	85	0.8	0	0	PRAD:68; UCEC:4; DLBC:2; COAD:2
+MET500 capture	5 minus capture-shifted	PRAD	other site	var2000	85	8.53063	91.6146	0.141176	0.0470588	9.64623	13	85	0.811765	0	0	PRAD:69; LIHC:3; UCEC:3; DLBC:2
+MET500 capture	5 minus capture-shifted	PRAD	other site	pca50	85	4.68846	90.365	0.129412	0.0117647	4.94645	33	85	0.776471	0	0	PRAD:66; UCEC:6; LIHC:4; DLBC:3
+MET500 capture	5 minus capture-shifted	SARC	other site	all	57	15.5754	99.4081	0.596491	0.140351	17.4266	6	57	0.631579	0	0	SARC:36; MESO:7; LUAD:5; UCS:4
+MET500 capture	5 minus capture-shifted	SARC	other site	var2000	57	9.25467	97.5995	0.368421	0	9.64623	23	57	0.666667	0	0	SARC:38; LUAD:5; UCS:5; DLBC:2
+MET500 capture	5 minus capture-shifted	SARC	other site	pca50	57	4.60001	88.9181	0.0350877	0	4.94645	18	57	0.77193	0	0	SARC:44; LUAD:5; DLBC:2; UCS:2
+MET500 capture	5 minus capture-shifted	SECR	brain metastasis	all	1	15.1663	99.2437	1	0	17.4266	0	0		0	0	BRCA:1
+MET500 capture	5 minus capture-shifted	SECR	brain metastasis	var2000	1	9.67083	98.9477	0	0	9.64623	1	0		0	0	BRCA:1
+MET500 capture	5 minus capture-shifted	SECR	brain metastasis	pca50	1	5.39577	96.876	0	0	4.94645	1	0		0	0	BRCA:1
+MET500 capture	5 minus capture-shifted	SECR	other site	all	19	15.4143	99.3423	0.684211	0.0526316	17.4266	1	0		2	0	BRCA:11; MESO:4; CESC:2; SKCM:1
+MET500 capture	5 minus capture-shifted	SECR	other site	var2000	19	9.58755	98.7175	0.368421	0	9.64623	8	0		0	0	BRCA:12; MESO:3; ESCA:1; CESC:1
+MET500 capture	5 minus capture-shifted	SECR	other site	pca50	19	5.30917	96.2841	0.0526316	0	4.94645	15	0		0	0	BRCA:11; SARC:2; ESCA:1; CESC:1
+MET500 capture	5 minus capture-shifted	SKCM	other site	all	12	13.2022	92.075	0.0833333	0.0833333	17.4266	1	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 capture	5 minus capture-shifted	SKCM	other site	var2000	12	7.76377	76.8662	0.0833333	0	9.64623	1	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 capture	5 minus capture-shifted	SKCM	other site	pca50	12	3.66731	62.5617	0	0	4.94645	2	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 capture	5 minus capture-shifted	STAD	other site	all	8	15.2556	99.1779	0.5	0.25	17.4266	2	8	0.25	0	0	SARC:3; SKCM:1; MESO:1; STAD:1
+MET500 capture	5 minus capture-shifted	STAD	other site	var2000	8	9.46862	98.3558	0.375	0.125	9.64623	3	8	0.25	0	0	SARC:4; SKCM:1; STAD:1; PCPG:1
+MET500 capture	5 minus capture-shifted	STAD	other site	pca50	8	4.75793	90.5788	0.25	0	4.94645	4	8	0.25	0	0	SARC:4; SKCM:1; STAD:1; PCPG:1
+MET500 capture	5 minus capture-shifted	TGCT	other site	all	3	15.7063	99.4081	1	0.333333	17.4266	0	3	0.333333	0	0	PCPG:1; READ:1; TGCT:1
+MET500 capture	5 minus capture-shifted	TGCT	other site	var2000	3	10.0604	99.4739	1	0	9.64623	3	3	0.666667	0	0	TGCT:2; PCPG:1
+MET500 capture	5 minus capture-shifted	TGCT	other site	pca50	3	5.90999	98.7504	0.333333	0	4.94645	3	3	0.666667	0	0	TGCT:2; PCPG:1
+MET500 capture	5 minus capture-shifted	THCA	other site	all	4	16.6103	99.7698	0.75	0.5	17.4266	1	4	0.5	1	0	THCA:2; SARC:1; MESO:1
+MET500 capture	5 minus capture-shifted	THCA	other site	var2000	4	9.58186	98.4709	0.5	0.25	9.64623	2	4	0.5	0	0	THCA:2; SARC:1; MESO:1
+MET500 capture	5 minus capture-shifted	THCA	other site	pca50	4	5.29041	95.758	0.25	0	4.94645	3	4	0.25	0	0	UCEC:1; THCA:1; SARC:1; MESO:1
+MET500 capture	5 minus capture-shifted	THYM	other site	all	2	14.8082	93.5383	0.5	0	17.4266	0	2	1	0	0	THYM:2
+MET500 capture	5 minus capture-shifted	THYM	other site	var2000	2	8.78669	79.4476	0.5	0	9.64623	1	2	1	0	0	THYM:2
+MET500 capture	5 minus capture-shifted	THYM	other site	pca50	2	4.61349	69.4837	0.5	0	4.94645	1	2	1	0	0	THYM:2
+MET500 polyA	0 all shared genes	ACC	other site	all	7	18.0254	98.3887	0.285714	0	25.2527	0	7	1	0	0	ACC:7
+MET500 polyA	0 all shared genes	ACC	other site	var2000	7	9.07549	91.9763	0.142857	0	10.6721	0	7	0.857143	0	0	ACC:6; LIHC:1
+MET500 polyA	0 all shared genes	ACC	other site	pca50	7	4.16858	68.6287	0	0	5.69479	1	7	0.857143	0	0	ACC:6; LIHC:1
+MET500 polyA	0 all shared genes	BLCA	other site	all	14	18.5299	99.0793	0.571429	0.285714	25.2527	1	14	0.357143	0	0	BLCA:5; CESC:3; UCEC:2; PAAD:1
+MET500 polyA	0 all shared genes	BLCA	other site	var2000	14	9.90547	98.1914	0.357143	0.142857	10.6721	4	14	0.571429	0	0	BLCA:8; UCEC:2; HNSC:1; CESC:1
+MET500 polyA	0 all shared genes	BLCA	other site	pca50	14	5.6553	95.6429	0.214286	0	5.69479	6	14	0.5	0	0	BLCA:7; LUSC:2; HNSC:1; UCS:1
+MET500 polyA	0 all shared genes	BRCA	brain metastasis	all	2	18.7291	99.1943	1	0	25.2527	0	2	1	0	0	BRCA:2
+MET500 polyA	0 all shared genes	BRCA	brain metastasis	var2000	2	9.70503	97.2049	0	0	10.6721	0	2	1	0	0	BRCA:2
+MET500 polyA	0 all shared genes	BRCA	brain metastasis	pca50	2	4.8844	84.265	0	0	5.69479	0	2	1	0	0	BRCA:2
+MET500 polyA	0 all shared genes	BRCA	other site	all	65	18.4108	98.9806	0.492308	0.0461538	25.2527	1	65	0.861538	0	0	BRCA:56; LIHC:6; CHOL:1; HNSC:1
+MET500 polyA	0 all shared genes	BRCA	other site	var2000	65	9.52654	96.2841	0.246154	0.0153846	10.6721	10	65	0.8	0	0	BRCA:52; LIHC:7; CHOL:4; CESC:1
+MET500 polyA	0 all shared genes	BRCA	other site	pca50	65	5.26313	92.2065	0.169231	0	5.69479	22	65	0.8	0	0	BRCA:52; LIHC:8; CHOL:3; CESC:1
+MET500 polyA	0 all shared genes	CHOL	brain metastasis	all	1	17.0602	96.2183	0	0	25.2527	0	1	0	0	0	PAAD:1
+MET500 polyA	0 all shared genes	CHOL	brain metastasis	var2000	1	9.50219	96.2183	0	0	10.6721	0	1	0	0	0	PAAD:1
+MET500 polyA	0 all shared genes	CHOL	brain metastasis	pca50	1	5.2209	91.7133	0	0	5.69479	0	1	0	0	0	PAAD:1
+MET500 polyA	0 all shared genes	CHOL	other site	all	19	18.0391	98.4216	0.368421	0.0526316	25.2527	0	19	0.421053	0	0	CHOL:8; PAAD:4; LIHC:2; UCEC:1
+MET500 polyA	0 all shared genes	CHOL	other site	var2000	19	9.6769	97.2378	0.263158	0	10.6721	4	19	0.473684	0	0	CHOL:9; PAAD:4; LIHC:2; UCS:1
+MET500 polyA	0 all shared genes	CHOL	other site	pca50	19	5.3105	92.9957	0.157895	0	5.69479	7	19	0.526316	0	0	CHOL:10; STAD:3; LIHC:2; PAAD:2
+MET500 polyA	0 all shared genes	COLO	other site	all	10	16.6691	94.6399	0.3	0.2	25.2527	1	10	0.7	0	0	COAD:5; READ:2; LUAD:1; BRCA:1
+MET500 polyA	0 all shared genes	COLO	other site	var2000	10	8.41448	80.4176	0.3	0.1	10.6721	3	10	0.7	0	0	READ:4; COAD:3; STAD:2; BRCA:1
+MET500 polyA	0 all shared genes	COLO	other site	pca50	10	4.08565	65.85	0.3	0	5.69479	3	10	0.7	0	0	READ:5; STAD:2; COAD:2; BRCA:1
+MET500 polyA	0 all shared genes	ESCA	other site	all	9	18.9089	99.2437	0.666667	0.222222	25.2527	0	9	0.222222	0	0	ESCA:2; PAAD:2; COAD:2; LIHC:1
+MET500 polyA	0 all shared genes	ESCA	other site	var2000	9	10.0456	98.6189	0.333333	0	10.6721	2	9	0.222222	0	0	PAAD:2; LIHC:2; ESCA:1; TGCT:1
+MET500 polyA	0 all shared genes	ESCA	other site	pca50	9	6.00064	97.6652	0.111111	0	5.69479	7	9	0.444444	0	0	ESCA:2; LIHC:2; STAD:2; PAAD:1
+MET500 polyA	0 all shared genes	GBM	other site	all	4	14.9303	76.6524	0	0	25.2527	0	4	1	0	0	GBM:4
+MET500 polyA	0 all shared genes	GBM	other site	var2000	4	6.8578	40.5623	0	0	10.6721	0	4	1	0	0	GBM:4
+MET500 polyA	0 all shared genes	GBM	other site	pca50	4	2.8558	25.4357	0	0	5.69479	0	4	1	0	0	GBM:4
+MET500 polyA	0 all shared genes	HCC	other site	all	5	17.2168	96.7445	0.2	0	25.2527	0	5	1	0	0	LIHC:5
+MET500 polyA	0 all shared genes	HCC	other site	var2000	5	8.74224	87.2082	0.2	0	10.6721	0	5	1	0	0	LIHC:5
+MET500 polyA	0 all shared genes	HCC	other site	pca50	5	4.64227	81.7823	0	0	5.69479	1	5	1	0	0	LIHC:5
+MET500 polyA	0 all shared genes	HNSC	other site	all	21	17.0812	96.2841	0.142857	0	25.2527	0	21	0.333333	0	0	LUSC:7; HNSC:7; CESC:4; BLCA:2
+MET500 polyA	0 all shared genes	HNSC	other site	var2000	21	8.82912	88.3591	0.0952381	0	10.6721	1	21	0.285714	0	0	HNSC:6; CESC:5; LUSC:5; ESCA:4
+MET500 polyA	0 all shared genes	HNSC	other site	pca50	21	4.67109	82.7688	0.047619	0	5.69479	2	21	0.238095	0	0	LUSC:6; CESC:5; HNSC:5; BLCA:3
+MET500 polyA	0 all shared genes	KDNY	other site	all	5	18.3019	98.8162	0.2	0	25.2527	0	5	0.6	0	0	KIRC:3; BLCA:1; LIHC:1
+MET500 polyA	0 all shared genes	KDNY	other site	var2000	5	9.23861	93.7849	0.2	0	10.6721	0	5	0.6	0	0	KIRC:3; PAAD:1; LIHC:1
+MET500 polyA	0 all shared genes	KDNY	other site	pca50	5	4.9337	87.537	0	0	5.69479	1	5	0.6	0	0	KIRC:3; UCEC:1; LIHC:1
+MET500 polyA	0 all shared genes	LUNG	brain metastasis	all	1	17.8016	97.9283	0	0	25.2527	0	1	1	0	0	LUAD:1
+MET500 polyA	0 all shared genes	LUNG	brain metastasis	var2000	1	9.70678	97.3035	0	0	10.6721	0	1	1	0	0	LUAD:1
+MET500 polyA	0 all shared genes	LUNG	brain metastasis	pca50	1	5.04153	89.4771	0	0	5.69479	0	1	1	0	0	LUAD:1
+MET500 polyA	0 all shared genes	LUNG	other site	all	17	18.2911	98.8162	0.470588	0.176471	25.2527	0	17	0.588235	1	1	LUAD:9; LIHC:2; MESO:2; CESC:1
+MET500 polyA	0 all shared genes	LUNG	other site	var2000	17	9.66118	97.2049	0.352941	0	10.6721	4	17	0.588235	1	1	LUAD:9; LIHC:2; MESO:2; CESC:1
+MET500 polyA	0 all shared genes	LUNG	other site	pca50	17	5.32204	93.1273	0.117647	0	5.69479	5	17	0.647059	1	1	LUAD:10; LIHC:2; CHOL:1; LUSC:1
+MET500 polyA	0 all shared genes	MISC	brain metastasis	all	2	21.5639	100	1	1	25.2527	0	0		1	1	MESO:1; GBM:1
+MET500 polyA	0 all shared genes	MISC	brain metastasis	var2000	2	11.182	99.7369	1	0	10.6721	2	0		1	0	MESO:1; GBM:1
+MET500 polyA	0 all shared genes	MISC	brain metastasis	pca50	2	5.72252	96.1855	0	0	5.69479	2	0		0	0	SARC:1; GBM:1
+MET500 polyA	0 all shared genes	MISC	other site	all	29	18.7452	99.2108	0.517241	0.241379	25.2527	0	0		4	1	MESO:4; UCEC:3; SARC:3; PAAD:3
+MET500 polyA	0 all shared genes	MISC	other site	var2000	29	10.042	98.6189	0.37931	0.103448	10.6721	8	0		3	0	SARC:4; MESO:4; LIHC:3; CHOL:3
+MET500 polyA	0 all shared genes	MISC	other site	pca50	29	5.48326	94.4426	0.310345	0	5.69479	13	0		1	0	SARC:6; LIHC:3; CHOL:3; OV:3
+MET500 polyA	0 all shared genes	OV	other site	all	11	17.7147	97.8297	0.272727	0	25.2527	0	11	0.909091	0	0	OV:10; UCEC:1
+MET500 polyA	0 all shared genes	OV	other site	var2000	11	8.65664	85.827	0	0	10.6721	0	11	0.818182	0	0	OV:9; UCEC:2
+MET500 polyA	0 all shared genes	OV	other site	pca50	11	4.25506	71.4239	0	0	5.69479	1	11	0.818182	0	0	OV:9; UCEC:2
+MET500 polyA	0 all shared genes	PAAD	other site	all	12	19.0083	99.2766	0.666667	0.416667	25.2527	0	12	0.416667	0	0	PAAD:5; LIHC:2; TGCT:1; UCS:1
+MET500 polyA	0 all shared genes	PAAD	other site	var2000	12	11.2918	99.7369	0.583333	0.166667	10.6721	7	12	0.25	0	0	PAAD:3; TGCT:2; LIHC:2; ACC:1
+MET500 polyA	0 all shared genes	PAAD	other site	pca50	12	6.43642	98.8655	0.5	0.166667	5.69479	7	12	0.333333	0	0	PAAD:4; TGCT:2; LIHC:2; ACC:1
+MET500 polyA	0 all shared genes	PRAD	other site	all	69	17.9351	98.2243	0.391304	0.115942	25.2527	0	69	0.782609	0	0	PRAD:54; UCS:2; COAD:2; LIHC:2
+MET500 polyA	0 all shared genes	PRAD	other site	var2000	69	9.21214	93.6534	0.202899	0.0289855	10.6721	10	69	0.811594	0	0	PRAD:56; UCEC:4; DLBC:2; COAD:2
+MET500 polyA	0 all shared genes	PRAD	other site	pca50	69	5.31197	92.9957	0.101449	0	5.69479	22	69	0.811594	0	0	PRAD:56; UCEC:4; LIHC:3; DLBC:2
+MET500 polyA	0 all shared genes	SARC	other site	all	43	20.5731	99.9342	0.72093	0.418605	25.2527	1	43	0.674419	1	1	SARC:29; MESO:5; TGCT:3; LUAD:2
+MET500 polyA	0 all shared genes	SARC	other site	var2000	43	10.2655	98.9806	0.488372	0	10.6721	14	43	0.697674	0	0	SARC:30; UCS:3; TGCT:3; LUAD:2
+MET500 polyA	0 all shared genes	SARC	other site	pca50	43	4.9774	88.2604	0.0232558	0	5.69479	3	43	0.837209	0	0	SARC:36; LUAD:2; LIHC:2; DLBC:1
+MET500 polyA	0 all shared genes	SECR	brain metastasis	all	1	19.9689	99.7698	1	0	25.2527	0	0		0	0	BRCA:1
+MET500 polyA	0 all shared genes	SECR	brain metastasis	var2000	1	10.692	99.5725	1	0	10.6721	1	0		0	0	BRCA:1
+MET500 polyA	0 all shared genes	SECR	brain metastasis	pca50	1	6.07332	98.1256	0	0	5.69479	1	0		0	0	BRCA:1
+MET500 polyA	0 all shared genes	SECR	other site	all	12	19.9474	99.7205	1	0.333333	25.2527	0	0		1	0	BRCA:7; MESO:3; CESC:2
+MET500 polyA	0 all shared genes	SECR	other site	var2000	12	10.5734	99.4245	0.75	0	10.6721	6	0		1	0	BRCA:7; MESO:2; CESC:2; HNSC:1
+MET500 polyA	0 all shared genes	SECR	other site	pca50	12	6.01354	97.7803	0.25	0	5.69479	8	0		0	0	BRCA:7; SARC:2; ESCA:1; CESC:1
+MET500 polyA	0 all shared genes	SKCM	other site	all	12	17.7932	98.027	0.166667	0	25.2527	0	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 polyA	0 all shared genes	SKCM	other site	var2000	12	8.35536	79.5955	0	0	10.6721	0	12	0.75	0	0	SKCM:9; BRCA:1; SARC:1; UVM:1
+MET500 polyA	0 all shared genes	SKCM	other site	pca50	12	4.23032	70.7826	0	0	5.69479	2	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 polyA	0 all shared genes	STAD	other site	all	7	20.0219	99.7698	0.571429	0.428571	25.2527	0	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	0 all shared genes	STAD	other site	var2000	7	10.3828	99.145	0.571429	0	10.6721	2	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	0 all shared genes	STAD	other site	pca50	7	5.60996	95.2976	0.285714	0	5.69479	3	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	0 all shared genes	TGCT	other site	all	2	20.1113	99.7698	1	0	25.2527	0	2	0.5	0	0	READ:1; TGCT:1
+MET500 polyA	0 all shared genes	TGCT	other site	var2000	2	10.8928	99.6218	1	0	10.6721	2	2	1	0	0	TGCT:2
+MET500 polyA	0 all shared genes	TGCT	other site	pca50	2	6.55911	99.2601	1	0	5.69479	2	2	1	0	0	TGCT:2
+MET500 polyA	0 all shared genes	THCA	other site	all	1	20.3688	99.9342	1	0	25.2527	0	1	1	0	0	THCA:1
+MET500 polyA	0 all shared genes	THCA	other site	var2000	1	10.0426	98.6189	0	0	10.6721	0	1	1	0	0	THCA:1
+MET500 polyA	0 all shared genes	THCA	other site	pca50	1	6.0758	98.1256	0	0	5.69479	1	1	1	0	0	THCA:1
+MET500 polyA	0 all shared genes	THYM	other site	all	3	20.7247	99.9342	0.666667	0.333333	25.2527	0	3	0.666667	0	0	THYM:2; PCPG:1
+MET500 polyA	0 all shared genes	THYM	other site	var2000	3	11.0083	99.6712	0.666667	0.333333	10.6721	2	3	0.666667	0	0	THYM:2; PCPG:1
+MET500 polyA	0 all shared genes	THYM	other site	pca50	3	6.6303	99.3423	0.666667	0	5.69479	2	3	0.666667	0	0	THYM:2; PAAD:1
+MET500 polyA	4 minus silent in TCGA	ACC	other site	all	7	17.4168	98.7504	0.285714	0	22.8536	0	7	1	0	0	ACC:7
+MET500 polyA	4 minus silent in TCGA	ACC	other site	var2000	7	9.15276	91.5817	0.142857	0	10.6732	1	7	0.857143	0	0	ACC:6; LIHC:1
+MET500 polyA	4 minus silent in TCGA	ACC	other site	pca50	7	4.20306	68.8589	0.142857	0	5.81431	1	7	0.857143	0	0	ACC:6; LIHC:1
+MET500 polyA	4 minus silent in TCGA	BLCA	other site	all	14	17.83	99.0628	0.571429	0.214286	22.8536	1	14	0.428571	0	0	BLCA:6; HNSC:2; UCEC:2; READ:1
+MET500 polyA	4 minus silent in TCGA	BLCA	other site	var2000	14	9.98053	97.879	0.357143	0.142857	10.6732	5	14	0.5	0	0	BLCA:7; HNSC:2; UCEC:2; CESC:1
+MET500 polyA	4 minus silent in TCGA	BLCA	other site	pca50	14	5.50088	94.1795	0.214286	0	5.81431	5	14	0.5	0	0	BLCA:7; LUSC:2; STAD:1; ESCA:1
+MET500 polyA	4 minus silent in TCGA	BRCA	brain metastasis	all	2	18.0588	99.2108	1	0	22.8536	0	2	1	0	0	BRCA:2
+MET500 polyA	4 minus silent in TCGA	BRCA	brain metastasis	var2000	2	9.84677	97.3035	0	0	10.6732	0	2	1	0	0	BRCA:2
+MET500 polyA	4 minus silent in TCGA	BRCA	brain metastasis	pca50	2	4.98637	86.5505	0	0	5.81431	0	2	1	0	0	BRCA:2
+MET500 polyA	4 minus silent in TCGA	BRCA	other site	all	65	17.7244	98.9806	0.476923	0.0461538	22.8536	1	65	0.876923	0	0	BRCA:57; LIHC:6; HNSC:1; LUSC:1
+MET500 polyA	4 minus silent in TCGA	BRCA	other site	var2000	65	9.74019	96.8103	0.276923	0.0153846	10.6732	14	65	0.830769	0	0	BRCA:54; LIHC:8; CESC:1; CHOL:1
+MET500 polyA	4 minus silent in TCGA	BRCA	other site	pca50	65	5.18296	90.8583	0.169231	0	5.81431	21	65	0.8	0	0	BRCA:52; LIHC:9; CHOL:2; CESC:1
+MET500 polyA	4 minus silent in TCGA	CHOL	brain metastasis	all	1	16.4821	96.9089	0	0	22.8536	0	1	0	0	0	COAD:1
+MET500 polyA	4 minus silent in TCGA	CHOL	brain metastasis	var2000	1	9.62897	96.3828	0	0	10.6732	0	1	0	0	0	PAAD:1
+MET500 polyA	4 minus silent in TCGA	CHOL	brain metastasis	pca50	1	5.29233	92.2065	0	0	5.81431	0	1	0	0	0	STAD:1
+MET500 polyA	4 minus silent in TCGA	CHOL	other site	all	19	17.5494	98.9148	0.368421	0.0526316	22.8536	0	19	0.368421	0	0	CHOL:7; PAAD:5; LIHC:2; UCEC:1
+MET500 polyA	4 minus silent in TCGA	CHOL	other site	var2000	19	10.0212	98.0927	0.315789	0	10.6732	5	19	0.421053	0	0	CHOL:8; PAAD:4; LIHC:2; ESCA:2
+MET500 polyA	4 minus silent in TCGA	CHOL	other site	pca50	19	5.56897	94.903	0.157895	0	5.81431	8	19	0.473684	0	0	CHOL:9; STAD:4; LIHC:2; PAAD:2
+MET500 polyA	4 minus silent in TCGA	COLO	other site	all	10	16.0118	94.8208	0.3	0.2	22.8536	1	10	0.7	0	0	COAD:4; READ:3; LUAD:1; BRCA:1
+MET500 polyA	4 minus silent in TCGA	COLO	other site	var2000	10	8.5894	81.8481	0.3	0	10.6732	3	10	0.8	0	0	READ:5; COAD:3; BRCA:1; STAD:1
+MET500 polyA	4 minus silent in TCGA	COLO	other site	pca50	10	4.11243	65.4883	0.3	0	5.81431	3	10	0.7	0	0	READ:4; COAD:3; STAD:2; BRCA:1
+MET500 polyA	4 minus silent in TCGA	ESCA	other site	all	9	18.2185	99.2766	0.555556	0	22.8536	0	9	0.333333	0	0	ESCA:2; PAAD:2; LIHC:1; MESO:1
+MET500 polyA	4 minus silent in TCGA	ESCA	other site	var2000	9	10.2366	98.6846	0.333333	0	10.6732	2	9	0.444444	0	0	ESCA:2; LIHC:2; STAD:2; PAAD:1
+MET500 polyA	4 minus silent in TCGA	ESCA	other site	pca50	9	5.82434	96.5472	0.111111	0	5.81431	5	9	0.555556	0	0	STAD:3; ESCA:2; LIHC:2; TGCT:1
+MET500 polyA	4 minus silent in TCGA	GBM	other site	all	4	14.4454	79.0201	0	0	22.8536	0	4	1	0	0	GBM:4
+MET500 polyA	4 minus silent in TCGA	GBM	other site	var2000	4	7.27298	47.6981	0	0	10.6732	0	4	1	0	0	GBM:4
+MET500 polyA	4 minus silent in TCGA	GBM	other site	pca50	4	3.01209	28.4446	0	0	5.81431	0	4	1	0	0	GBM:4
+MET500 polyA	4 minus silent in TCGA	HCC	other site	all	5	16.5328	97.1062	0.2	0	22.8536	0	5	1	0	0	LIHC:5
+MET500 polyA	4 minus silent in TCGA	HCC	other site	var2000	5	8.98801	88.951	0.2	0	10.6732	1	5	1	0	0	LIHC:5
+MET500 polyA	4 minus silent in TCGA	HCC	other site	pca50	5	4.60283	79.7764	0	0	5.81431	2	5	1	0	0	LIHC:5
+MET500 polyA	4 minus silent in TCGA	HNSC	other site	all	21	16.5203	97.0733	0.0952381	0	22.8536	0	21	0.380952	0	0	HNSC:8; LUSC:7; CESC:4; BLCA:1
+MET500 polyA	4 minus silent in TCGA	HNSC	other site	var2000	21	8.77359	85.2351	0.0952381	0	10.6732	1	21	0.333333	0	0	HNSC:7; CESC:5; ESCA:4; LUSC:4
+MET500 polyA	4 minus silent in TCGA	HNSC	other site	pca50	21	4.72314	82.3085	0.047619	0	5.81431	1	21	0.238095	0	0	LUSC:6; CESC:6; HNSC:5; ESCA:3
+MET500 polyA	4 minus silent in TCGA	KDNY	other site	all	5	17.5795	98.9148	0.2	0	22.8536	0	5	0.6	0	0	KIRC:3; BLCA:1; LIHC:1
+MET500 polyA	4 minus silent in TCGA	KDNY	other site	var2000	5	9.70969	96.7116	0.2	0	10.6732	0	5	0.6	0	0	KIRC:3; PAAD:1; LIHC:1
+MET500 polyA	4 minus silent in TCGA	KDNY	other site	pca50	5	5.10663	89.7402	0	0	5.81431	1	5	0.6	0	0	KIRC:3; UCEC:1; LIHC:1
+MET500 polyA	4 minus silent in TCGA	LUNG	brain metastasis	all	1	17.189	98.4545	0	0	22.8536	0	1	1	0	0	LUAD:1
+MET500 polyA	4 minus silent in TCGA	LUNG	brain metastasis	var2000	1	9.83141	97.2049	0	0	10.6732	0	1	1	0	0	LUAD:1
+MET500 polyA	4 minus silent in TCGA	LUNG	brain metastasis	pca50	1	4.98616	87.6028	0	0	5.81431	0	1	1	0	0	LUAD:1
+MET500 polyA	4 minus silent in TCGA	LUNG	other site	all	17	17.5742	98.9148	0.470588	0.176471	22.8536	0	17	0.588235	1	1	LUAD:9; LIHC:2; MESO:2; CESC:1
+MET500 polyA	4 minus silent in TCGA	LUNG	other site	var2000	17	9.82077	97.1391	0.352941	0	10.6732	4	17	0.588235	1	1	LUAD:9; LIHC:2; MESO:2; CESC:1
+MET500 polyA	4 minus silent in TCGA	LUNG	other site	pca50	17	5.30334	92.338	0.117647	0	5.81431	5	17	0.647059	1	1	LUAD:10; LIHC:2; CHOL:1; LUSC:1
+MET500 polyA	4 minus silent in TCGA	MISC	brain metastasis	all	2	20.8699	100	1	1	22.8536	0	0		1	0	MESO:1; GBM:1
+MET500 polyA	4 minus silent in TCGA	MISC	brain metastasis	var2000	2	11.5042	99.7863	1	0	10.6732	2	0		1	0	MESO:1; GBM:1
+MET500 polyA	4 minus silent in TCGA	MISC	brain metastasis	pca50	2	5.84216	96.5801	0	0	5.81431	1	0		0	0	SARC:1; GBM:1
+MET500 polyA	4 minus silent in TCGA	MISC	other site	all	29	18.0255	99.2108	0.517241	0.206897	22.8536	1	0		3	1	SARC:4; MESO:4; UCEC:3; PAAD:3
+MET500 polyA	4 minus silent in TCGA	MISC	other site	var2000	29	10.241	98.6846	0.413793	0.103448	10.6732	9	0		3	0	SARC:4; MESO:4; LIHC:3; CHOL:3
+MET500 polyA	4 minus silent in TCGA	MISC	other site	pca50	29	5.65359	95.5607	0.275862	0	5.81431	12	0		1	0	SARC:6; LIHC:3; CHOL:3; OV:3
+MET500 polyA	4 minus silent in TCGA	OV	other site	all	11	17.1128	98.2243	0.272727	0	22.8536	0	11	0.909091	0	0	OV:10; UCEC:1
+MET500 polyA	4 minus silent in TCGA	OV	other site	var2000	11	9.02158	89.5429	0	0	10.6732	0	11	0.818182	0	0	OV:9; UCEC:2
+MET500 polyA	4 minus silent in TCGA	OV	other site	pca50	11	4.33003	72.6735	0	0	5.81431	1	11	0.818182	0	0	OV:9; UCEC:2
+MET500 polyA	4 minus silent in TCGA	PAAD	other site	all	12	18.3538	99.3259	0.583333	0.416667	22.8536	1	12	0.333333	0	0	PAAD:4; LIHC:2; TGCT:1; UCS:1
+MET500 polyA	4 minus silent in TCGA	PAAD	other site	var2000	12	11.4934	99.7205	0.583333	0.25	10.6732	7	12	0.25	0	0	PAAD:3; LIHC:2; TGCT:1; UCS:1
+MET500 polyA	4 minus silent in TCGA	PAAD	other site	pca50	12	6.58712	99.1121	0.5	0.166667	5.81431	7	12	0.333333	0	0	PAAD:4; LIHC:2; TGCT:1; UCS:1
+MET500 polyA	4 minus silent in TCGA	PRAD	other site	all	69	17.368	98.7175	0.362319	0.115942	22.8536	0	69	0.782609	0	0	PRAD:54; UCEC:4; UCS:2; DLBC:2
+MET500 polyA	4 minus silent in TCGA	PRAD	other site	var2000	69	9.50129	95.3305	0.217391	0.0434783	10.6732	12	69	0.811594	0	0	PRAD:56; UCEC:4; DLBC:2; LIHC:2
+MET500 polyA	4 minus silent in TCGA	PRAD	other site	pca50	69	5.27673	92.0092	0.115942	0	5.81431	23	69	0.782609	0	0	PRAD:54; UCEC:4; LIHC:3; DLBC:2
+MET500 polyA	4 minus silent in TCGA	SARC	other site	all	43	19.8417	99.9342	0.72093	0.372093	22.8536	2	43	0.651163	1	1	SARC:28; MESO:3; TGCT:3; LUAD:2
+MET500 polyA	4 minus silent in TCGA	SARC	other site	var2000	43	10.5901	99.2108	0.55814	0.0232558	10.6732	20	43	0.674419	0	0	SARC:29; UCS:6; LUAD:2; DLBC:2
+MET500 polyA	4 minus silent in TCGA	SARC	other site	pca50	43	5.18105	90.8583	0.0232558	0	5.81431	3	43	0.813953	0	0	SARC:35; LUAD:2; DLBC:2; LIHC:2
+MET500 polyA	4 minus silent in TCGA	SECR	brain metastasis	all	1	19.1336	99.7369	1	0	22.8536	0	0		0	0	BRCA:1
+MET500 polyA	4 minus silent in TCGA	SECR	brain metastasis	var2000	1	10.9103	99.5396	1	0	10.6732	1	0		0	0	BRCA:1
+MET500 polyA	4 minus silent in TCGA	SECR	brain metastasis	pca50	1	6.14836	98.2243	0	0	5.81431	1	0		0	0	BRCA:1
+MET500 polyA	4 minus silent in TCGA	SECR	other site	all	12	19.2357	99.8027	1	0.25	22.8536	0	0		1	0	BRCA:7; MESO:3; CESC:2
+MET500 polyA	4 minus silent in TCGA	SECR	other site	var2000	12	10.8786	99.5232	0.833333	0	10.6732	8	0		1	0	BRCA:6; MESO:2; CESC:2; HNSC:1
+MET500 polyA	4 minus silent in TCGA	SECR	other site	pca50	12	6.07188	97.7803	0.166667	0	5.81431	8	0		0	0	BRCA:7; ESCA:1; MESO:1; CESC:1
+MET500 polyA	4 minus silent in TCGA	SKCM	other site	all	12	17.1352	98.2407	0.166667	0	22.8536	0	12	0.75	0	0	SKCM:9; BRCA:1; SARC:1; UVM:1
+MET500 polyA	4 minus silent in TCGA	SKCM	other site	var2000	12	8.61093	82.6702	0	0	10.6732	0	12	0.75	0	0	SKCM:9; BRCA:1; SARC:1; UVM:1
+MET500 polyA	4 minus silent in TCGA	SKCM	other site	pca50	12	4.30724	71.3088	0	0	5.81431	2	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 polyA	4 minus silent in TCGA	STAD	other site	all	7	19.2297	99.7698	0.571429	0.285714	22.8536	0	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	4 minus silent in TCGA	STAD	other site	var2000	7	10.6407	99.2766	0.571429	0.142857	10.6732	3	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	4 minus silent in TCGA	STAD	other site	pca50	7	5.65806	95.6264	0.285714	0	5.81431	2	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	4 minus silent in TCGA	TGCT	other site	all	2	19.3594	99.7863	1	0	22.8536	0	2	0.5	0	0	READ:1; TGCT:1
+MET500 polyA	4 minus silent in TCGA	TGCT	other site	var2000	2	11.1644	99.704	1	0	10.6732	2	2	1	0	0	TGCT:2
+MET500 polyA	4 minus silent in TCGA	TGCT	other site	pca50	2	6.56515	99.1121	1	0	5.81431	2	2	1	0	0	TGCT:2
+MET500 polyA	4 minus silent in TCGA	THCA	other site	all	1	19.7771	99.9342	1	0	22.8536	0	1	1	0	0	THCA:1
+MET500 polyA	4 minus silent in TCGA	THCA	other site	var2000	1	10.3898	98.9477	0	0	10.6732	0	1	1	0	0	THCA:1
+MET500 polyA	4 minus silent in TCGA	THCA	other site	pca50	1	6.13933	98.1914	0	0	5.81431	1	1	1	0	0	THCA:1
+MET500 polyA	4 minus silent in TCGA	THYM	other site	all	3	19.8909	99.9342	0.666667	0.333333	22.8536	1	3	0.666667	0	0	THYM:2; PCPG:1
+MET500 polyA	4 minus silent in TCGA	THYM	other site	var2000	3	11.1163	99.6383	0.666667	0.333333	10.6732	2	3	0.666667	0	0	THYM:2; PCPG:1
+MET500 polyA	4 minus silent in TCGA	THYM	other site	pca50	3	6.60819	99.145	0.666667	0	5.81431	2	3	0.666667	0	0	THYM:2; PAAD:1
+MET500 polyA	5 minus capture-shifted	ACC	other site	all	7	14.2958	97.6324	0.142857	0	17.4266	0	7	1	0	0	ACC:7
+MET500 polyA	5 minus capture-shifted	ACC	other site	var2000	7	8.62446	92.93	0.142857	0	9.64623	1	7	0.857143	0	0	ACC:6; LIHC:1
+MET500 polyA	5 minus capture-shifted	ACC	other site	pca50	7	3.86262	70.1085	0.142857	0	4.94645	2	7	0.857143	0	0	ACC:6; LIHC:1
+MET500 polyA	5 minus capture-shifted	BLCA	other site	all	14	14.5432	98.0763	0.428571	0.142857	17.4266	2	14	0.428571	0	0	BLCA:6; HNSC:2; CESC:2; BRCA:1
+MET500 polyA	5 minus capture-shifted	BLCA	other site	var2000	14	9.16135	97.2871	0.357143	0.142857	9.64623	5	14	0.428571	0	0	BLCA:6; HNSC:2; READ:1; UCS:1
+MET500 polyA	5 minus capture-shifted	BLCA	other site	pca50	14	5.02181	94.2453	0.214286	0	4.94645	8	14	0.5	0	0	BLCA:7; UCEC:2; ESCA:1; CESC:1
+MET500 polyA	5 minus capture-shifted	BRCA	brain metastasis	all	2	14.6279	98.2572	0	0	17.4266	0	2	1	0	0	BRCA:2
+MET500 polyA	5 minus capture-shifted	BRCA	brain metastasis	var2000	2	9.09453	96.5965	0	0	9.64623	0	2	1	0	0	BRCA:2
+MET500 polyA	5 minus capture-shifted	BRCA	brain metastasis	pca50	2	4.36155	81.6014	0	0	4.94645	0	2	1	0	0	BRCA:2
+MET500 polyA	5 minus capture-shifted	BRCA	other site	all	65	14.2828	97.6324	0.276923	0.0461538	17.4266	3	65	0.815385	0	0	BRCA:53; LIHC:6; CHOL:4; CESC:1
+MET500 polyA	5 minus capture-shifted	BRCA	other site	var2000	65	8.76448	94.4097	0.246154	0	9.64623	18	65	0.8	0	0	BRCA:52; LIHC:8; CHOL:3; CESC:1
+MET500 polyA	5 minus capture-shifted	BRCA	other site	pca50	65	4.582	88.5235	0.184615	0	4.94645	29	65	0.8	0	0	BRCA:52; LIHC:9; CHOL:2; CESC:2
+MET500 polyA	5 minus capture-shifted	CHOL	brain metastasis	all	1	13.5826	94.7715	0	0	17.4266	0	1	0	0	0	PAAD:1
+MET500 polyA	5 minus capture-shifted	CHOL	brain metastasis	var2000	1	8.85151	95.4949	0	0	9.64623	0	1	0	0	0	PAAD:1
+MET500 polyA	5 minus capture-shifted	CHOL	brain metastasis	pca50	1	4.8524	92.2723	0	0	4.94645	0	1	0	0	0	STAD:1
+MET500 polyA	5 minus capture-shifted	CHOL	other site	all	19	14.1082	97.0076	0.263158	0.0526316	17.4266	1	19	0.421053	0	0	CHOL:8; PAAD:4; LIHC:2; UCEC:1
+MET500 polyA	5 minus capture-shifted	CHOL	other site	var2000	19	9.16098	97.2378	0.315789	0	9.64623	7	19	0.526316	0	0	CHOL:10; LIHC:2; ESCA:2; PAAD:2
+MET500 polyA	5 minus capture-shifted	CHOL	other site	pca50	19	5.05951	94.6728	0.157895	0	4.94645	10	19	0.526316	0	0	CHOL:10; STAD:4; LIHC:2; UCS:1
+MET500 polyA	5 minus capture-shifted	COLO	other site	all	10	13.0003	90.2828	0.3	0.1	17.4266	1	10	0.7	0	0	COAD:4; READ:3; STAD:2; BRCA:1
+MET500 polyA	5 minus capture-shifted	COLO	other site	var2000	10	7.88622	79.1516	0.3	0	9.64623	3	10	0.7	0	0	READ:4; COAD:3; BRCA:1; STAD:1
+MET500 polyA	5 minus capture-shifted	COLO	other site	pca50	10	3.72853	64.9129	0.3	0	4.94645	3	10	0.7	0	0	READ:4; COAD:3; BRCA:1; STAD:1
+MET500 polyA	5 minus capture-shifted	ESCA	other site	all	9	15.0105	99.0793	0.555556	0	17.4266	0	9	0.333333	0	0	ESCA:2; LIHC:2; PAAD:1; MESO:1
+MET500 polyA	5 minus capture-shifted	ESCA	other site	var2000	9	9.53871	98.6189	0.222222	0	9.64623	3	9	0.444444	0	0	ESCA:2; LIHC:2; STAD:2; PAAD:1
+MET500 polyA	5 minus capture-shifted	ESCA	other site	pca50	9	5.44965	97.0404	0.111111	0	4.94645	7	9	0.444444	0	0	ESCA:2; STAD:2; LIHC:2; UCEC:1
+MET500 polyA	5 minus capture-shifted	GBM	other site	all	4	11.4684	65.3403	0	0	17.4266	0	4	1	0	0	GBM:4
+MET500 polyA	5 minus capture-shifted	GBM	other site	var2000	4	6.68889	45.9717	0	0	9.64623	0	4	1	0	0	GBM:4
+MET500 polyA	5 minus capture-shifted	GBM	other site	pca50	4	2.72861	27.8856	0	0	4.94645	0	4	1	0	0	GBM:4
+MET500 polyA	5 minus capture-shifted	HCC	other site	all	5	13.4193	93.8507	0.2	0	17.4266	0	5	1	0	0	LIHC:5
+MET500 polyA	5 minus capture-shifted	HCC	other site	var2000	5	8.1535	85.3667	0.2	0	9.64623	1	5	1	0	0	LIHC:5
+MET500 polyA	5 minus capture-shifted	HCC	other site	pca50	5	4.10161	77.4416	0	0	4.94645	2	5	1	0	0	LIHC:5
+MET500 polyA	5 minus capture-shifted	HNSC	other site	all	21	13.4698	94.1795	0.0952381	0	17.4266	0	21	0.333333	0	0	HNSC:7; CESC:6; LUSC:6; BLCA:1
+MET500 polyA	5 minus capture-shifted	HNSC	other site	var2000	21	8.23575	87.241	0.0952381	0	9.64623	2	21	0.285714	0	0	CESC:7; HNSC:6; ESCA:4; LUSC:3
+MET500 polyA	5 minus capture-shifted	HNSC	other site	pca50	21	4.21806	80.3683	0.047619	0	4.94645	3	21	0.190476	0	0	CESC:8; LUSC:5; HNSC:4; ESCA:3
+MET500 polyA	5 minus capture-shifted	KDNY	other site	all	5	14.4857	97.9612	0	0	17.4266	0	5	0.6	0	0	KIRC:3; BLCA:1; LIHC:1
+MET500 polyA	5 minus capture-shifted	KDNY	other site	var2000	5	8.83304	95.2647	0	0	9.64623	0	5	0.6	0	0	KIRC:3; DLBC:1; LIHC:1
+MET500 polyA	5 minus capture-shifted	KDNY	other site	pca50	5	4.5147	87.3397	0	0	4.94645	1	5	0.6	0	0	KIRC:3; UCEC:1; LIHC:1
+MET500 polyA	5 minus capture-shifted	LUNG	brain metastasis	all	1	13.9666	96.6458	0	0	17.4266	0	1	1	0	0	LUAD:1
+MET500 polyA	5 minus capture-shifted	LUNG	brain metastasis	var2000	1	8.93744	96.4814	0	0	9.64623	0	1	1	0	0	LUAD:1
+MET500 polyA	5 minus capture-shifted	LUNG	brain metastasis	pca50	1	4.596	88.8524	0	0	4.94645	0	1	1	0	0	LUAD:1
+MET500 polyA	5 minus capture-shifted	LUNG	other site	all	17	14.3063	97.6652	0.235294	0.117647	17.4266	2	17	0.529412	1	1	LUAD:9; LIHC:2; MESO:2; CESC:1
+MET500 polyA	5 minus capture-shifted	LUNG	other site	var2000	17	9.00563	96.7445	0.235294	0.0588235	9.64623	4	17	0.647059	1	1	LUAD:10; LIHC:2; CHOL:1; ESCA:1
+MET500 polyA	5 minus capture-shifted	LUNG	other site	pca50	17	4.82355	91.8448	0.117647	0	4.94645	7	17	0.647059	1	1	LUAD:10; LIHC:2; CHOL:1; LUSC:1
+MET500 polyA	5 minus capture-shifted	MISC	brain metastasis	all	2	17.1335	99.9507	1	0.5	17.4266	0	0		1	0	MESO:1; GBM:1
+MET500 polyA	5 minus capture-shifted	MISC	brain metastasis	var2000	2	10.71	99.7205	1	0	9.64623	2	0		1	0	MESO:1; GBM:1
+MET500 polyA	5 minus capture-shifted	MISC	brain metastasis	pca50	2	5.38996	96.6458	0	0	4.94645	2	0		0	0	SARC:1; GBM:1
+MET500 polyA	5 minus capture-shifted	MISC	other site	all	29	14.5689	98.1256	0.448276	0.172414	17.4266	4	0		3	0	CHOL:4; MESO:4; UCEC:3; SARC:3
+MET500 polyA	5 minus capture-shifted	MISC	other site	var2000	29	9.50127	98.586	0.344828	0.103448	9.64623	12	0		3	0	SARC:4; MESO:4; LIHC:3; CHOL:3
+MET500 polyA	5 minus capture-shifted	MISC	other site	pca50	29	5.04409	94.4097	0.275862	0	4.94645	17	0		1	0	SARC:6; UCEC:3; LIHC:3; CHOL:3
+MET500 polyA	5 minus capture-shifted	OV	other site	all	11	13.6364	95.1003	0.0909091	0	17.4266	0	11	0.909091	0	0	OV:10; UCEC:1
+MET500 polyA	5 minus capture-shifted	OV	other site	var2000	11	8.41336	89.9046	0	0	9.64623	1	11	0.818182	0	0	OV:9; UCEC:2
+MET500 polyA	5 minus capture-shifted	OV	other site	pca50	11	4.01715	75.1069	0	0	4.94645	1	11	0.818182	0	0	OV:9; UCEC:2
+MET500 polyA	5 minus capture-shifted	PAAD	other site	all	12	15.0683	98.8326	0.5	0.333333	17.4266	4	12	0.333333	0	0	PAAD:4; LIHC:2; TGCT:1; UCS:1
+MET500 polyA	5 minus capture-shifted	PAAD	other site	var2000	12	10.3936	99.5561	0.583333	0.25	9.64623	7	12	0.333333	0	0	PAAD:4; LIHC:2; TGCT:1; UCS:1
+MET500 polyA	5 minus capture-shifted	PAAD	other site	pca50	12	6.21623	99.2601	0.5	0.0833333	4.94645	9	12	0.333333	0	0	PAAD:4; LIHC:2; TGCT:1; UCS:1
+MET500 polyA	5 minus capture-shifted	PRAD	other site	all	69	14.0458	96.876	0.289855	0.0869565	17.4266	6	69	0.782609	0	0	PRAD:54; UCEC:4; DLBC:2; COAD:2
+MET500 polyA	5 minus capture-shifted	PRAD	other site	var2000	69	8.67929	93.5219	0.188406	0.0434783	9.64623	15	69	0.811594	0	0	PRAD:56; UCEC:4; DLBC:2; LIHC:2
+MET500 polyA	5 minus capture-shifted	PRAD	other site	pca50	69	4.79709	91.6804	0.130435	0	4.94645	30	69	0.768116	0	0	PRAD:53; UCEC:4; BRCA:3; LIHC:3
+MET500 polyA	5 minus capture-shifted	SARC	other site	all	43	16.0974	99.6712	0.72093	0.209302	17.4266	8	43	0.674419	1	0	SARC:29; MESO:5; LUAD:2; LIHC:2
+MET500 polyA	5 minus capture-shifted	SARC	other site	var2000	43	9.84077	99.1121	0.55814	0.0232558	9.64623	24	43	0.627907	0	0	SARC:27; UCS:7; LUAD:2; DLBC:2
+MET500 polyA	5 minus capture-shifted	SARC	other site	pca50	43	4.73579	90.8254	0.0232558	0	4.94645	12	43	0.813953	0	0	SARC:35; LUAD:2; DLBC:2; LIHC:2
+MET500 polyA	5 minus capture-shifted	SECR	brain metastasis	all	1	15.5573	99.4081	1	0	17.4266	0	0		0	0	BRCA:1
+MET500 polyA	5 minus capture-shifted	SECR	brain metastasis	var2000	1	9.89455	99.2437	1	0	9.64623	1	0		0	0	BRCA:1
+MET500 polyA	5 minus capture-shifted	SECR	brain metastasis	pca50	1	5.50294	97.3035	0	0	4.94645	1	0		0	0	BRCA:1
+MET500 polyA	5 minus capture-shifted	SECR	other site	all	12	15.6834	99.4081	0.75	0	17.4266	0	0		1	0	BRCA:7; MESO:2; CESC:2; HNSC:1
+MET500 polyA	5 minus capture-shifted	SECR	other site	var2000	12	9.90475	99.2437	0.75	0	9.64623	9	0		0	0	BRCA:8; MESO:2; HNSC:1; CESC:1
+MET500 polyA	5 minus capture-shifted	SECR	other site	pca50	12	5.49604	97.2378	0.25	0	4.94645	11	0		0	0	BRCA:7; SARC:2; ESCA:1; CESC:1
+MET500 polyA	5 minus capture-shifted	SKCM	other site	all	12	13.6699	95.1825	0	0	17.4266	0	12	0.75	0	0	SKCM:9; BRCA:1; SARC:1; UVM:1
+MET500 polyA	5 minus capture-shifted	SKCM	other site	var2000	12	7.9493	81.5028	0	0	9.64623	0	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 polyA	5 minus capture-shifted	SKCM	other site	pca50	12	3.90388	71.6376	0	0	4.94645	2	12	0.833333	0	0	SKCM:10; BRCA:1; SARC:1
+MET500 polyA	5 minus capture-shifted	STAD	other site	all	7	15.6085	99.4081	0.571429	0.285714	17.4266	2	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	5 minus capture-shifted	STAD	other site	var2000	7	9.83778	99.1121	0.571429	0.142857	9.64623	4	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	5 minus capture-shifted	STAD	other site	pca50	7	4.99719	94.0151	0.285714	0	4.94645	4	7	0.285714	0	0	SARC:3; SKCM:1; STAD:1; PCPG:1
+MET500 polyA	5 minus capture-shifted	TGCT	other site	all	2	15.9067	99.5561	1	0	17.4266	0	2	0.5	0	0	READ:1; TGCT:1
+MET500 polyA	5 minus capture-shifted	TGCT	other site	var2000	2	10.2805	99.5396	1	0	9.64623	2	2	1	0	0	TGCT:2
+MET500 polyA	5 minus capture-shifted	TGCT	other site	pca50	2	6.01825	99.1121	1	0	4.94645	2	2	1	0	0	TGCT:2
+MET500 polyA	5 minus capture-shifted	THCA	other site	all	1	15.8797	99.5725	1	0	17.4266	0	1	1	0	0	THCA:1
+MET500 polyA	5 minus capture-shifted	THCA	other site	var2000	1	9.34534	97.8625	0	0	9.64623	0	1	1	0	0	THCA:1
+MET500 polyA	5 minus capture-shifted	THCA	other site	pca50	1	5.4912	97.2049	0	0	4.94645	1	1	1	0	0	THCA:1
+MET500 polyA	5 minus capture-shifted	THYM	other site	all	3	16.4896	99.7369	0.666667	0.333333	17.4266	1	3	0.666667	0	0	THYM:2; PCPG:1
+MET500 polyA	5 minus capture-shifted	THYM	other site	var2000	3	10.4821	99.6054	0.666667	0.333333	9.64623	2	3	0.666667	0	0	THYM:2; PCPG:1
+MET500 polyA	5 minus capture-shifted	THYM	other site	pca50	3	6.08607	99.2108	0.666667	0	4.94645	2	3	0.666667	0	0	THYM:2; PCPG:1
+Treehouse hybrid capture	0 all shared genes	GBM	other site	all	45	19.6508	99.6054	0.955556	0.222222	25.2527	0	45	1	0	0	LGG:27; GBM:18
+Treehouse hybrid capture	0 all shared genes	GBM	other site	var2000	45	7.52937	57.4153	0.0222222	0	10.6721	0	45	1	0	0	GBM:32; LGG:13
+Treehouse hybrid capture	0 all shared genes	GBM	other site	pca50	45	3.89075	59.5857	0	0	5.69479	2	45	1	0	0	GBM:30; LGG:15
+Treehouse hybrid capture	4 minus silent in TCGA	GBM	other site	all	45	19.1362	99.7369	0.955556	0.2	22.8536	0	45	1	0	0	LGG:25; GBM:20
+Treehouse hybrid capture	4 minus silent in TCGA	GBM	other site	var2000	45	7.91641	64.8142	0.0222222	0	10.6732	1	45	1	0	0	GBM:29; LGG:16
+Treehouse hybrid capture	4 minus silent in TCGA	GBM	other site	pca50	45	4.06389	63.5975	0.0222222	0	5.81431	3	45	1	0	0	GBM:28; LGG:17
+Treehouse hybrid capture	5 minus capture-shifted	GBM	other site	all	45	14.2025	96.5472	0.2	0	17.9046	0	45	1	0	0	GBM:27; LGG:18
+Treehouse hybrid capture	5 minus capture-shifted	GBM	other site	var2000	45	7.22358	59.1253	0.0222222	0	9.85996	1	45	1	0	0	GBM:29; LGG:16
+Treehouse hybrid capture	5 minus capture-shifted	GBM	other site	pca50	45	3.61581	60.046	0	0	5.09535	2	45	0.977778	0	0	GBM:30; LGG:14; SARC:1
+Vareslija breast pairs	0 all shared genes	BRCA	brain metastasis	all	22	24.6485	100	1	1	25.2527	9	22	1	0	0	BRCA:22
+Vareslija breast pairs	0 all shared genes	BRCA	brain metastasis	var2000	22	10.7878	99.589	0.863636	0.0909091	10.6721	14	22	1	0	0	BRCA:22
+Vareslija breast pairs	0 all shared genes	BRCA	brain metastasis	pca50	22	5.26708	92.3709	0.0454545	0	5.69479	5	22	1	0	0	BRCA:22
+Vareslija breast pairs	0 all shared genes	BRCA	other site	all	22	24.3993	100	1	1	25.2527	6	22	1	0	0	BRCA:22
+Vareslija breast pairs	0 all shared genes	BRCA	other site	var2000	22	10.0707	98.6353	0.318182	0	10.6721	1	22	1	0	0	BRCA:22
+Vareslija breast pairs	0 all shared genes	BRCA	other site	pca50	22	4.77104	84.4952	0	0	5.69479	0	22	1	0	0	BRCA:22
+Vareslija breast pairs	4 minus silent in TCGA	BRCA	brain metastasis	all	22	23.5877	100	1	1	22.8536	18	22	1	0	0	BRCA:22
+Vareslija breast pairs	4 minus silent in TCGA	BRCA	brain metastasis	var2000	22	11.0525	99.6218	0.954545	0.0454545	10.6732	17	22	1	0	0	BRCA:22
+Vareslija breast pairs	4 minus silent in TCGA	BRCA	brain metastasis	pca50	22	5.3922	93.1273	0.0454545	0	5.81431	6	22	1	0	0	BRCA:22
+Vareslija breast pairs	4 minus silent in TCGA	BRCA	other site	all	22	23.3362	100	1	1	22.8536	14	22	1	0	0	BRCA:22
+Vareslija breast pairs	4 minus silent in TCGA	BRCA	other site	var2000	22	10.3496	98.8655	0.363636	0	10.6732	3	22	1	0	0	BRCA:22
+Vareslija breast pairs	4 minus silent in TCGA	BRCA	other site	pca50	22	4.93138	86.6656	0	0	5.81431	1	22	1	0	0	BRCA:22
+Vareslija breast pairs	5 minus capture-shifted	BRCA	brain metastasis	all	22	18.2806	100	1	0.818182	17.6734	16	22	1	0	0	BRCA:22
+Vareslija breast pairs	5 minus capture-shifted	BRCA	brain metastasis	var2000	22	10.116	99.4574	0.727273	0.0454545	9.79994	17	22	1	0	0	BRCA:22
+Vareslija breast pairs	5 minus capture-shifted	BRCA	brain metastasis	pca50	22	4.88694	91.9106	0.0454545	0	4.95104	9	22	1	0	0	BRCA:22
+Vareslija breast pairs	5 minus capture-shifted	BRCA	other site	all	22	17.3852	99.9507	1	0.454545	17.6734	8	22	1	0	0	BRCA:22
+Vareslija breast pairs	5 minus capture-shifted	BRCA	other site	var2000	22	9.22634	97.3693	0.0454545	0	9.79994	2	22	1	0	0	BRCA:22
+Vareslija breast pairs	5 minus capture-shifted	BRCA	other site	pca50	22	4.14465	77.1786	0	0	4.95104	2	22	1	0	0	BRCA:22

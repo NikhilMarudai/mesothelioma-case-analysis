@@ -1,0 +1,79 @@
+counted_over	sample	assay	type	extreme	own_type_of_15
+transcript TPM (as before)	thyroid_SRR13448218	older	THCA	0.4468	15
+transcript TPM (as before)	thyroid_SRR13448220	older	THCA	0.4724	15
+transcript TPM (as before)	thyroid_SRR13448222	older	THCA	0.4816	15
+transcript TPM (as before)	thyroid_SRR13448224	older	THCA	0.4102	15
+transcript TPM (as before)	thyroid_SRR13448227	older	THCA	0.4852	15
+transcript TPM (as before)	thyroid_SRR13448229	older	THCA	0.525	15
+transcript TPM (as before)	thyroid_SRR13448233	older	THCA	0.515	15
+transcript TPM (as before)	thyroid_SRR13448235	older	THCA	0.4138	15
+transcript TPM (as before)	prostate_SRR30758321	older	PRAD	0.4548	15
+transcript TPM (as before)	prostate_SRR30758319	older	PRAD	0.5638	1
+transcript TPM (as before)	prostate_SRR30758317	older	PRAD	0.4812	15
+transcript TPM (as before)	pancreatic	hybrid	PAAD	0.4578	5
+transcript TPM (as before)	rectal	hybrid	COAD/READ	0.3958	15
+whole gene, recount3	thyroid_SRR13448218	older	THCA	0.468	15
+whole gene, recount3	thyroid_SRR13448220	older	THCA	0.5244	15
+whole gene, recount3	thyroid_SRR13448222	older	THCA	0.5198	15
+whole gene, recount3	thyroid_SRR13448224	older	THCA	0.443	15
+whole gene, recount3	thyroid_SRR13448227	older	THCA	0.4978	15
+whole gene, recount3	thyroid_SRR13448229	older	THCA	0.5732	15
+whole gene, recount3	thyroid_SRR13448233	older	THCA	0.5412	15
+whole gene, recount3	thyroid_SRR13448235	older	THCA	0.455	15
+whole gene, recount3	prostate_SRR30758321	older	PRAD	0.4736	15
+whole gene, recount3	prostate_SRR30758319	older	PRAD	0.5978	1
+whole gene, recount3	prostate_SRR30758317	older	PRAD	0.542	15
+whole gene, recount3	pancreatic	hybrid	PAAD	0.5442	9
+whole gene, recount3	rectal	hybrid	COAD/READ	0.482	15
+common territory	thyroid_SRR13448218	older	THCA	0.5118	15
+common territory	thyroid_SRR13448220	older	THCA	0.5408	15
+common territory	thyroid_SRR13448222	older	THCA	0.521	15
+common territory	thyroid_SRR13448224	older	THCA	0.4812	15
+common territory	thyroid_SRR13448227	older	THCA	0.524	15
+common territory	thyroid_SRR13448229	older	THCA	0.5792	15
+common territory	thyroid_SRR13448233	older	THCA	0.556	15
+common territory	thyroid_SRR13448235	older	THCA	0.4676	15
+common territory	prostate_SRR30758321	older	PRAD	0.525	15
+common territory	prostate_SRR30758319	older	PRAD	0.6134	1
+common territory	prostate_SRR30758317	older	PRAD	0.5492	15
+common territory	pancreatic	hybrid	PAAD	0.545	3
+common territory	rectal	hybrid	COAD/READ	0.482	15
+transcript TPM (as before) + self-fitted curve	thyroid_SRR13448218	older	THCA	0.2804	15
+transcript TPM (as before) + self-fitted curve	thyroid_SRR13448220	older	THCA	0.2846	15
+transcript TPM (as before) + self-fitted curve	thyroid_SRR13448222	older	THCA	0.329	15
+transcript TPM (as before) + self-fitted curve	thyroid_SRR13448224	older	THCA	0.2496	15
+transcript TPM (as before) + self-fitted curve	thyroid_SRR13448227	older	THCA	0.2844	15
+transcript TPM (as before) + self-fitted curve	thyroid_SRR13448229	older	THCA	0.3284	15
+transcript TPM (as before) + self-fitted curve	thyroid_SRR13448233	older	THCA	0.361	15
+transcript TPM (as before) + self-fitted curve	thyroid_SRR13448235	older	THCA	0.256	15
+transcript TPM (as before) + self-fitted curve	prostate_SRR30758321	older	PRAD	0.3152	15
+transcript TPM (as before) + self-fitted curve	prostate_SRR30758319	older	PRAD	0.409	0
+transcript TPM (as before) + self-fitted curve	prostate_SRR30758317	older	PRAD	0.3282	15
+transcript TPM (as before) + self-fitted curve	pancreatic	hybrid	PAAD	0.2388	4
+transcript TPM (as before) + self-fitted curve	rectal	hybrid	COAD/READ	0.2102	15
+whole gene, recount3 + self-fitted curve	thyroid_SRR13448218	older	THCA	0.2774	15
+whole gene, recount3 + self-fitted curve	thyroid_SRR13448220	older	THCA	0.2876	15
+whole gene, recount3 + self-fitted curve	thyroid_SRR13448222	older	THCA	0.3198	15
+whole gene, recount3 + self-fitted curve	thyroid_SRR13448224	older	THCA	0.2438	15
+whole gene, recount3 + self-fitted curve	thyroid_SRR13448227	older	THCA	0.2792	15
+whole gene, recount3 + self-fitted curve	thyroid_SRR13448229	older	THCA	0.3152	15
+whole gene, recount3 + self-fitted curve	thyroid_SRR13448233	older	THCA	0.349	15
+whole gene, recount3 + self-fitted curve	thyroid_SRR13448235	older	THCA	0.246	15
+whole gene, recount3 + self-fitted curve	prostate_SRR30758321	older	PRAD	0.2944	15
+whole gene, recount3 + self-fitted curve	prostate_SRR30758319	older	PRAD	0.42	0
+whole gene, recount3 + self-fitted curve	prostate_SRR30758317	older	PRAD	0.328	15
+whole gene, recount3 + self-fitted curve	pancreatic	hybrid	PAAD	0.2528	5
+whole gene, recount3 + self-fitted curve	rectal	hybrid	COAD/READ	0.2068	15
+common territory + self-fitted curve	thyroid_SRR13448218	older	THCA	0.2652	15
+common territory + self-fitted curve	thyroid_SRR13448220	older	THCA	0.2866	15
+common territory + self-fitted curve	thyroid_SRR13448222	older	THCA	0.299	15
+common territory + self-fitted curve	thyroid_SRR13448224	older	THCA	0.2338	15
+common territory + self-fitted curve	thyroid_SRR13448227	older	THCA	0.2724	15
+common territory + self-fitted curve	thyroid_SRR13448229	older	THCA	0.3034	15
+common territory + self-fitted curve	thyroid_SRR13448233	older	THCA	0.3276	15
+common territory + self-fitted curve	thyroid_SRR13448235	older	THCA	0.2428	15
+common territory + self-fitted curve	prostate_SRR30758321	older	PRAD	0.2998	15
+common territory + self-fitted curve	prostate_SRR30758319	older	PRAD	0.4018	0
+common territory + self-fitted curve	prostate_SRR30758317	older	PRAD	0.3182	15
+common territory + self-fitted curve	pancreatic	hybrid	PAAD	0.245	3
+common territory + self-fitted curve	rectal	hybrid	COAD/READ	0.2006	15

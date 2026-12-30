@@ -1,0 +1,145 @@
+universe	genes	space	sample	neighbours_15	top	n_PAAD	n_MESO	d15	percentile_in_TCGA	ratio_to_TCGA_max	ratio_to_TCGA_median	rank_nearest_PAAD	rank_nearest_MESO	nearest_40	d15_over_patient_salmon
+all genes	17710	all	patient, Salmon	11 MESO, 2 ESCA, 1 UCEC, 1 COAD	MESO	0	11	25.253	100	1.2141	1.8902	130	2	22 MESO, 9 ESCA, 2 COAD, 2 LUAD, 1 UCEC, 1 STAD, 1 KICH, 1 KIRP, 1 BLCA	1
+all genes	17710	var2000	patient, Salmon	15 MESO	MESO	0	15	10.692	99.573	0.87606	1.4716	822	1	36 MESO, 2 SARC, 1 ESCA, 1 KICH	1
+all genes	17710	pca50	patient, Salmon	11 MESO, 1 KICH, 1 ESCA, 1 LUAD, 1 SARC	MESO	0	11	5.7603	96.613	0.69621	1.595	495	1	30 MESO, 3 SARC, 2 LUAD, 1 KICH, 1 ESCA, 1 KIRC, 1 BLCA, 1 LUSC	1
+all genes	17710	all	patient, vendor	13 MESO, 1 ESCA, 1 UCEC	MESO	0	13	25.336	100	1.2181	1.8964	101	1	28 MESO, 6 ESCA, 1 UCEC, 1 KICH, 1 KIRP, 1 LUAD, 1 BLCA, 1 STAD	1.0033
+all genes	17710	var2000	patient, vendor	15 MESO	MESO	0	15	10.9	99.605	0.89308	1.5001	731	1	37 MESO, 1 KICH, 1 ESCA, 1 SARC	1.0194
+all genes	17710	pca50	patient, vendor	13 MESO, 1 KICH, 1 ESCA	MESO	0	13	5.8215	96.975	0.70361	1.612	425	1	32 MESO, 2 LUAD, 2 SARC, 1 KICH, 1 ESCA, 1 KIRC, 1 LUSC	1.0106
+all genes	17710	all	Caris hybrid: pancreatic (TN25)	7 STAD, 4 ESCA, 3 COAD, 1 PAAD	STAD	1	0	29.165	100	1.4022	2.1829	9	554	16 ESCA, 15 STAD, 3 COAD, 2 PAAD, 2 CHOL, 2 UCEC	1.1549
+all genes	17710	var2000	Caris hybrid: pancreatic (TN25)	7 CHOL, 3 PAAD, 3 ESCA, 1 LIHC, 1 STAD	CHOL	3	0	12.257	100	1.0043	1.687	3	851	13 CHOL, 10 STAD, 7 ESCA, 6 PAAD, 3 LIHC, 1 READ	1.1464
+all genes	17710	pca50	Caris hybrid: pancreatic (TN25)	8 CHOL, 3 STAD, 2 LIHC, 2 ESCA	CHOL	0	0	6.4267	98.981	0.77676	1.7795	52	804	17 CHOL, 14 STAD, 6 ESCA, 3 LIHC	1.1157
+all genes	17710	all	Caris hybrid: rectal (youngcrc)	8 COAD, 6 READ, 1 STAD	COAD	0	0	24.119	100	1.1596	1.8052	248	668	18 READ, 17 COAD, 3 STAD, 2 ESCA	0.95507
+all genes	17710	var2000	Caris hybrid: rectal (youngcrc)	9 READ, 6 COAD	READ	0	0	9.0155	91.483	0.73868	1.2408	206	876	22 READ, 18 COAD	0.84318
+all genes	17710	pca50	Caris hybrid: rectal (youngcrc)	10 READ, 5 COAD	READ	0	0	4.3767	75.337	0.52899	1.2119	124	853	20 READ, 19 COAD, 1 STAD	0.75981
+all genes	17710	all	Caris older assay: thyroid 05_1	14 THCA, 1 UCEC	THCA	0	0	23.362	100	1.1232	1.7486	173	193	38 THCA, 2 UCEC	0.9251
+all genes	17710	var2000	Caris older assay: thyroid 05_1	15 THCA	THCA	0	0	8.8205	88.26	0.7227	1.214	1387	324	40 THCA	0.82494
+all genes	17710	pca50	Caris older assay: thyroid 05_1	15 THCA	THCA	0	0	5.0715	90.069	0.61296	1.4043	429	172	40 THCA	0.88043
+all genes	17710	all	Caris older assay: thyroid 05_2	14 THCA, 1 UCEC	THCA	0	0	25.64	100	1.2327	1.9191	278	316	38 THCA, 2 UCEC	1.0153
+all genes	17710	var2000	Caris older assay: thyroid 05_2	15 THCA	THCA	0	0	9.9239	98.257	0.8131	1.3658	1124	477	40 THCA	0.92814
+all genes	17710	pca50	Caris older assay: thyroid 05_2	15 THCA	THCA	0	0	5.5999	95.265	0.67683	1.5506	274	249	40 THCA	0.97217
+all genes	17710	all	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	20.609	99.934	0.99085	1.5425	409	329	40 THCA	0.81609
+all genes	17710	var2000	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	7.8802	66.919	0.64565	1.0845	1110	486	40 THCA	0.737
+all genes	17710	pca50	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	4.2239	70.7	0.51052	1.1696	300	284	40 THCA	0.73329
+all genes	17710	all	Caris older assay: thyroid 10	14 THCA, 1 UCEC	THCA	0	0	24.263	100	1.1665	1.816	194	143	33 THCA, 2 UCEC, 2 PRAD, 2 KICH, 1 KIRC	0.96076
+all genes	17710	var2000	Caris older assay: thyroid 10	15 THCA	THCA	0	0	10.423	99.244	0.85399	1.4345	1028	219	40 THCA	0.97481
+all genes	17710	pca50	Caris older assay: thyroid 10	15 THCA	THCA	0	0	6.0725	98.224	0.73394	1.6815	428	142	36 THCA, 3 KICH, 1 SARC	1.0542
+all genes	17710	all	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	20.477	99.934	0.98447	1.5326	143	148	40 THCA	0.81084
+all genes	17710	var2000	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	7.6746	61.033	0.62881	1.0563	761	141	40 THCA	0.71778
+all genes	17710	pca50	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	4.4323	76.85	0.53571	1.2273	495	171	40 THCA	0.76947
+all genes	17710	all	Caris older assay: thyroid 11_2	13 THCA, 1 UCEC, 1 COAD	THCA	0	0	24.45	100	1.1755	1.83	99	114	35 THCA, 2 UCEC, 1 COAD, 1 LUAD, 1 ESCA	0.96819
+all genes	17710	var2000	Caris older assay: thyroid 11_2	15 THCA	THCA	0	0	8.8457	88.688	0.72476	1.2174	663	109	40 THCA	0.8273
+all genes	17710	pca50	Caris older assay: thyroid 11_2	15 THCA	THCA	0	0	5.5742	95.067	0.67372	1.5435	454	135	40 THCA	0.96771
+all genes	17710	all	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	21.578	100	1.0374	1.615	97	112	39 THCA, 1 UCEC	0.85445
+all genes	17710	var2000	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	7.9107	67.971	0.64815	1.0887	447	105	40 THCA	0.73985
+all genes	17710	pca50	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	4.833	85.761	0.58413	1.3382	354	121	40 THCA	0.83902
+all genes	17710	all	Caris older assay: thyroid 12_2	13 THCA, 1 UCEC, 1 LUAD	THCA	0	0	22.218	100	1.0682	1.6629	101	161	35 THCA, 2 UCEC, 2 LUAD, 1 COAD	0.87979
+all genes	17710	var2000	Caris older assay: thyroid 12_2	15 THCA	THCA	0	0	8.3966	80.73	0.68797	1.1556	510	111	40 THCA	0.7853
+all genes	17710	pca50	Caris older assay: thyroid 12_2	15 THCA	THCA	0	0	5.3765	93.653	0.64983	1.4888	383	115	40 THCA	0.93338
+all genes	17710	all	Caris older assay: prostate primary	14 PRAD, 1 UCEC	PRAD	0	0	22.145	100	1.0647	1.6575	121	236	34 PRAD, 3 BRCA, 2 UCEC, 1 COAD	0.87689
+all genes	17710	var2000	Caris older assay: prostate primary	15 PRAD	PRAD	0	0	8.2773	77.639	0.67819	1.1392	396	255	40 PRAD	0.77414
+all genes	17710	pca50	Caris older assay: prostate primary	15 PRAD	PRAD	0	0	4.8102	85.367	0.58137	1.3319	396	300	40 PRAD	0.83506
+all genes	17710	all	Caris older assay: prostate brain neuroendocrine metastasis	5 BRCA, 3 UCEC, 1 LUAD, 1 BLCA, 1 COAD, 1 PRAD, 1 SKCM, 1 LUSC, 1 ESCA	BRCA	0	0	24.753	100	1.1901	1.8527	391	117	18 BRCA, 4 UCEC, 4 LUSC, 3 LUAD, 3 PRAD, 3 ESCA, 2 COAD, 1 BLCA, 1 SKCM, 1 KIRP	0.9802
+all genes	17710	var2000	Caris older assay: prostate brain neuroendocrine metastasis	3 BLCA, 3 UCEC, 2 LUAD, 2 BRCA, 2 LUSC, 2 UCS, 1 HNSC	BLCA	0	0	11.742	99.868	0.96208	1.6161	472	79	8 BRCA, 7 UCEC, 5 UCS, 4 SKCM, 3 BLCA, 3 LUAD, 3 TGCT, 2 LUSC, 2 PRAD, 1 HNSC, 1 STAD, 1 CESC	1.0982
+all genes	17710	pca50	Caris older assay: prostate brain neuroendocrine metastasis	3 BLCA, 2 LUAD, 2 BRCA, 2 UCEC, 2 UCS, 1 HNSC, 1 STAD, 1 LUSC, 1 PAAD	BLCA	1	0	7.132	99.704	0.86199	1.9748	12	63	7 UCEC, 6 BRCA, 5 UCS, 4 BLCA, 3 LUAD, 3 LUSC, 3 SARC, 2 PAAD, 2 SKCM, 1 HNSC, 1 STAD, 1 ACC, 1 KIRC, 1 CESC	1.2381
+all genes	17710	all	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	23.626	100	1.1359	1.7684	272	270	38 PRAD, 2 UCEC	0.93556
+all genes	17710	var2000	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	10.508	99.342	0.86096	1.4462	931	213	40 PRAD	0.98277
+all genes	17710	pca50	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	5.6607	95.758	0.68417	1.5674	185	148	40 PRAD	0.98272
+all genes	17581	all	Caris older assay: lung (GSM8146597)	5 LUAD, 4 ESCA, 3 STAD, 2 UCEC, 1 COAD	LUAD	0	0	23.553	100	1.1343	1.7668	18	89	11 STAD, 9 ESCA, 6 LUAD, 5 PAAD, 4 COAD, 2 UCEC, 2 BRCA, 1 LUSC	0.93265
+all genes	17581	var2000	Caris older assay: lung (GSM8146597)	5 LUAD, 4 PAAD, 3 ESCA, 2 STAD, 1 LUSC	LUAD	4	0	10.503	99.342	0.85951	1.4436	5	54	21 LUAD, 6 PAAD, 5 LUSC, 4 ESCA, 4 STAD	0.98234
+all genes	17581	pca50	Caris older assay: lung (GSM8146597)	7 LUAD, 4 ESCA, 2 PAAD, 1 STAD, 1 LUSC	LUAD	2	0	6.317	98.75	0.75925	1.746	2	173	21 LUAD, 6 PAAD, 5 ESCA, 4 STAD, 2 LUSC, 2 CESC	1.0967
+level 5 (assay-robust, as patient)	10740	all	patient, Salmon	15 MESO	MESO	0	15	17.42	100	1.0078	1.6263	134	1	36 MESO, 2 ESCA, 1 KICH, 1 UCEC	1
+level 5 (assay-robust, as patient)	10740	var2000	patient, Salmon	15 MESO	MESO	0	15	9.6429	98.915	0.82998	1.4124	374	1	38 MESO, 1 KICH, 1 ESCA	1
+level 5 (assay-robust, as patient)	10740	pca50	patient, Salmon	13 MESO, 1 KICH, 1 ESCA	MESO	0	13	4.9663	93.522	0.6384	1.4889	309	1	33 MESO, 2 SARC, 1 KICH, 1 ESCA, 1 LUAD, 1 KIRC, 1 LUSC	1
+level 5 (assay-robust, as patient)	10740	all	patient, vendor	15 MESO	MESO	0	15	17.806	100	1.0301	1.6623	113	1	39 MESO, 1 KICH	1.0222
+level 5 (assay-robust, as patient)	10740	var2000	patient, vendor	15 MESO	MESO	0	15	9.8689	99.211	0.84943	1.4456	363	1	38 MESO, 1 KICH, 1 ESCA	1.0234
+level 5 (assay-robust, as patient)	10740	pca50	patient, vendor	14 MESO, 1 KICH	MESO	0	14	4.9989	93.916	0.64258	1.4987	262	1	33 MESO, 1 KICH, 1 ESCA, 1 LUAD, 1 KIRC, 1 SARC, 1 THYM, 1 LUSC	1.0066
+level 5 (assay-robust, as patient)	10740	all	Caris hybrid: pancreatic (TN25)	6 PAAD, 5 CHOL, 3 STAD, 1 COAD	PAAD	6	0	20.847	100	1.206	1.9462	1	657	13 PAAD, 10 STAD, 9 CHOL, 7 ESCA, 1 COAD	1.1967
+level 5 (assay-robust, as patient)	10740	var2000	Caris hybrid: pancreatic (TN25)	8 CHOL, 7 PAAD	CHOL	7	0	11.321	99.868	0.97444	1.6583	3	695	16 CHOL, 12 PAAD, 6 STAD, 3 ESCA, 2 LIHC, 1 READ	1.1741
+level 5 (assay-robust, as patient)	10740	pca50	Caris hybrid: pancreatic (TN25)	11 CHOL, 2 LIHC, 1 STAD, 1 PAAD	CHOL	1	0	5.5372	97.567	0.71178	1.66	15	758	24 CHOL, 8 STAD, 4 LIHC, 2 PAAD, 2 ESCA	1.1149
+level 5 (assay-robust, as patient)	10740	all	Caris hybrid: rectal (youngcrc)	8 READ, 7 COAD	READ	0	0	16.27	99.704	0.94124	1.5189	222	755	23 READ, 17 COAD	0.93397
+level 5 (assay-robust, as patient)	10740	var2000	Caris hybrid: rectal (youngcrc)	8 READ, 7 COAD	READ	0	0	8.1195	84.676	0.69885	1.1893	218	948	23 READ, 17 COAD	0.84201
+level 5 (assay-robust, as patient)	10740	pca50	Caris hybrid: rectal (youngcrc)	8 READ, 7 COAD	READ	0	0	3.4623	55.081	0.44506	1.038	127	882	22 READ, 18 COAD	0.69715
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: thyroid 05_1	15 THCA	THCA	0	0	15.787	99.507	0.91332	1.4738	370	232	40 THCA	0.90627
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: thyroid 05_1	15 THCA	THCA	0	0	8.0514	83.591	0.693	1.1793	869	349	40 THCA	0.83496
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: thyroid 05_1	15 THCA	THCA	0	0	4.2872	82.407	0.5511	1.2853	345	331	40 THCA	0.86325
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: thyroid 05_2	15 THCA	THCA	0	0	17.743	100	1.0265	1.6564	535	353	40 THCA	1.0185
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: thyroid 05_2	15 THCA	THCA	0	0	9.1428	97.205	0.78693	1.3392	684	475	40 THCA	0.94814
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: thyroid 05_2	15 THCA	THCA	0	0	4.8199	92.009	0.61958	1.445	223	378	40 THCA	0.97052
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	13.852	96.054	0.80136	1.2932	571	426	40 THCA	0.79517
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	7.2714	62.545	0.62586	1.0651	674	594	40 THCA	0.75407
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	3.6113	60.539	0.46422	1.0827	319	448	40 THCA	0.72716
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: thyroid 10	15 THCA	THCA	0	0	17.099	99.934	0.98921	1.5963	473	161	40 THCA	0.98157
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: thyroid 10	15 THCA	THCA	0	0	9.7098	98.981	0.83574	1.4222	779	295	40 THCA	1.0069
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: thyroid 10	15 THCA	THCA	0	0	5.2403	95.824	0.67361	1.571	288	201	36 THCA, 4 KICH	1.0552
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	13.416	93.884	0.77614	1.2525	309	169	40 THCA	0.77015
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	6.975	53.897	0.60035	1.0217	585	196	40 THCA	0.72333
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	3.7252	64.617	0.47886	1.1168	469	212	40 THCA	0.75009
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: thyroid 11_2	15 THCA	THCA	0	0	15.821	99.54	0.91526	1.477	208	119	40 THCA	0.90819
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: thyroid 11_2	15 THCA	THCA	0	0	7.7942	77.77	0.67086	1.1417	345	115	40 THCA	0.80829
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: thyroid 11_2	15 THCA	THCA	0	0	4.3828	84.413	0.56339	1.314	348	139	40 THCA	0.8825
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	14.264	97.599	0.82521	1.3316	153	116	40 THCA	0.81884
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	7.2539	62.151	0.62435	1.0625	459	113	40 THCA	0.75225
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	3.9477	73.167	0.50746	1.1835	356	119	40 THCA	0.79489
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: thyroid 12_2	15 THCA	THCA	0	0	15.077	99.145	0.87222	1.4075	185	182	40 THCA	0.86548
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: thyroid 12_2	15 THCA	THCA	0	0	7.7669	77.08	0.66851	1.1377	417	106	40 THCA	0.80545
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: thyroid 12_2	15 THCA	THCA	0	0	4.6657	90.003	0.59976	1.3988	385	112	40 THCA	0.93947
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: prostate primary	15 PRAD	PRAD	0	0	14.849	98.783	0.85904	1.3862	221	275	40 PRAD	0.85241
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: prostate primary	15 PRAD	PRAD	0	0	7.4494	67.675	0.64118	1.0912	380	289	40 PRAD	0.77253
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: prostate primary	15 PRAD	PRAD	0	0	3.8667	70.306	0.49705	1.1592	294	319	40 PRAD	0.77858
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: prostate brain neuroendocrine metastasis	8 BRCA, 2 LUAD, 2 UCEC, 1 BLCA, 1 LUSC, 1 PRAD	BRCA	0	0	18.923	100	1.0947	1.7666	394	103	20 BRCA, 6 UCEC, 3 LUAD, 3 LUSC, 2 BLCA, 2 PRAD, 2 UCS, 1 SKCM, 1 KIRP	1.0863
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: prostate brain neuroendocrine metastasis	7 BRCA, 3 BLCA, 2 LUAD, 2 LUSC, 1 UCEC	BRCA	0	0	11.128	99.868	0.95778	1.6299	377	65	16 BRCA, 6 UCEC, 4 BLCA, 3 LUAD, 3 UCS, 3 PRAD, 2 LUSC, 1 HNSC, 1 STAD, 1 CESC	1.154
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: prostate brain neuroendocrine metastasis	4 BLCA, 4 BRCA, 2 LUAD, 1 HNSC, 1 UCEC, 1 STAD, 1 PAAD, 1 LUSC	BLCA	1	0	6.4194	99.671	0.82519	1.9245	11	103	9 BRCA, 7 UCEC, 5 UCS, 4 BLCA, 3 LUAD, 3 PAAD, 3 LUSC, 2 CESC, 1 HNSC, 1 STAD, 1 ACC, 1 GBM	1.2926
+level 5 (assay-robust, as patient)	10740	all	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	17.148	99.934	0.99206	1.6009	323	345	40 PRAD	0.9844
+level 5 (assay-robust, as patient)	10740	var2000	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	9.6421	98.915	0.82991	1.4123	577	331	40 PRAD	0.99992
+level 5 (assay-robust, as patient)	10740	pca50	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	4.8185	91.943	0.61939	1.4446	222	251	40 PRAD	0.97022
+level 5 (assay-robust, as patient)	10679	all	Caris older assay: lung (GSM8146597)	5 LUAD, 3 STAD, 3 ESCA, 2 PAAD, 1 LUSC, 1 COAD	LUAD	2	0	16.784	99.868	0.9722	1.5703	11	143	16 LUAD, 6 ESCA, 6 PAAD, 5 STAD, 3 LUSC, 2 COAD, 2 BRCA	0.96351
+level 5 (assay-robust, as patient)	10679	var2000	Caris older assay: lung (GSM8146597)	7 LUAD, 3 ESCA, 3 PAAD, 1 LUSC, 1 STAD	LUAD	3	0	9.507	98.619	0.81836	1.392	7	67	16 LUAD, 11 PAAD, 5 LUSC, 4 ESCA, 4 STAD	0.98591
+level 5 (assay-robust, as patient)	10679	pca50	Caris older assay: lung (GSM8146597)	9 LUAD, 2 PAAD, 2 ESCA, 1 LUSC, 1 STAD	LUAD	2	0	5.3568	96.58	0.68909	1.6072	1	184	23 LUAD, 6 PAAD, 4 ESCA, 3 LUSC, 2 STAD, 2 CESC	1.0786
+level 5 minus exact Caris panel	10701	all	patient, Salmon	15 MESO	MESO	0	15	17.368	100	1.0055	1.625	131	1	36 MESO, 2 ESCA, 1 KICH, 1 UCEC	1
+level 5 minus exact Caris panel	10701	var2000	patient, Salmon	15 MESO	MESO	0	15	9.626	98.816	0.8282	1.4102	378	1	38 MESO, 1 KICH, 1 ESCA	1
+level 5 minus exact Caris panel	10701	pca50	patient, Salmon	14 MESO, 1 KICH	MESO	0	14	4.9587	93.357	0.63489	1.4901	308	1	34 MESO, 2 SARC, 1 KICH, 1 ESCA, 1 LUAD, 1 KIRC	1
+level 5 minus exact Caris panel	10701	all	patient, vendor	15 MESO	MESO	0	15	17.754	100	1.0279	1.6612	109	1	38 MESO, 1 KICH, 1 ESCA	1.0223
+level 5 minus exact Caris panel	10701	var2000	patient, vendor	15 MESO	MESO	0	15	9.8573	99.178	0.8481	1.444	361	1	38 MESO, 1 KICH, 1 ESCA	1.024
+level 5 minus exact Caris panel	10701	pca50	patient, vendor	14 MESO, 1 KICH	MESO	0	14	5.0201	94.245	0.64274	1.5085	256	1	35 MESO, 1 KICH, 1 ESCA, 1 LUAD, 1 SARC, 1 KIRC	1.0124
+level 5 minus exact Caris panel	10701	all	Caris hybrid: pancreatic (TN25)	6 PAAD, 5 CHOL, 3 STAD, 1 COAD	PAAD	6	0	20.796	100	1.204	1.9457	1	649	13 PAAD, 10 STAD, 9 CHOL, 7 ESCA, 1 COAD	1.1974
+level 5 minus exact Caris panel	10701	var2000	Caris hybrid: pancreatic (TN25)	8 CHOL, 7 PAAD	CHOL	7	0	11.306	99.868	0.97277	1.6563	3	698	16 CHOL, 12 PAAD, 6 STAD, 3 ESCA, 2 LIHC, 1 READ	1.1746
+level 5 minus exact Caris panel	10701	pca50	Caris hybrid: pancreatic (TN25)	11 CHOL, 2 LIHC, 1 STAD, 1 PAAD	CHOL	1	0	5.5436	97.534	0.70977	1.6658	15	756	24 CHOL, 8 STAD, 4 LIHC, 2 PAAD, 2 ESCA	1.1179
+level 5 minus exact Caris panel	10701	all	Caris hybrid: rectal (youngcrc)	8 READ, 7 COAD	READ	0	0	16.214	99.704	0.93873	1.517	222	771	23 READ, 17 COAD	0.93356
+level 5 minus exact Caris panel	10701	var2000	Caris hybrid: rectal (youngcrc)	8 READ, 7 COAD	READ	0	0	8.1144	84.643	0.69815	1.1887	218	975	23 READ, 17 COAD	0.84297
+level 5 minus exact Caris panel	10701	pca50	Caris hybrid: rectal (youngcrc)	8 COAD, 7 READ	COAD	0	0	3.4362	54.028	0.43995	1.0326	125	905	22 READ, 18 COAD	0.69296
+level 5 minus exact Caris panel	10701	all	Caris older assay: thyroid 05_1	15 THCA	THCA	0	0	15.753	99.507	0.91207	1.474	374	231	40 THCA	0.90705
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: thyroid 05_1	15 THCA	THCA	0	0	8.055	83.624	0.69303	1.18	872	347	40 THCA	0.83679
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: thyroid 05_1	15 THCA	THCA	0	0	4.321	83.262	0.55325	1.2985	354	326	40 THCA	0.87141
+level 5 minus exact Caris panel	10701	all	Caris older assay: thyroid 05_2	15 THCA	THCA	0	0	17.704	100	1.025	1.6565	528	349	40 THCA	1.0194
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: thyroid 05_2	15 THCA	THCA	0	0	9.1544	97.238	0.78762	1.3411	678	468	40 THCA	0.951
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: thyroid 05_2	15 THCA	THCA	0	0	4.8338	92.075	0.61889	1.4526	241	377	40 THCA	0.9748
+level 5 minus exact Caris panel	10701	all	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	13.832	96.087	0.80085	1.2942	560	423	40 THCA	0.79643
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	7.2646	62.381	0.62504	1.0642	660	585	40 THCA	0.75469
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: thyroid 09_2	15 THCA	THCA	0	0	3.617	60.901	0.4631	1.0869	329	441	40 THCA	0.72942
+level 5 minus exact Caris panel	10701	all	Caris older assay: thyroid 10	15 THCA	THCA	0	0	17.066	99.934	0.98807	1.5968	478	161	40 THCA	0.98262
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: thyroid 10	15 THCA	THCA	0	0	9.7044	98.981	0.83494	1.4216	775	290	40 THCA	1.0081
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: thyroid 10	15 THCA	THCA	0	0	5.2327	95.955	0.66997	1.5724	293	199	36 THCA, 4 KICH	1.0553
+level 5 minus exact Caris panel	10701	all	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	13.389	93.851	0.77516	1.2527	314	169	40 THCA	0.77089
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	6.9703	53.831	0.59971	1.0211	584	194	40 THCA	0.72411
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: thyroid 11_1	15 THCA	THCA	0	0	3.7063	64.321	0.47454	1.1138	480	210	40 THCA	0.74744
+level 5 minus exact Caris panel	10701	all	Caris older assay: thyroid 11_2	15 THCA	THCA	0	0	15.78	99.507	0.91361	1.4764	211	119	40 THCA	0.90858
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: thyroid 11_2	15 THCA	THCA	0	0	7.7896	77.738	0.6702	1.1411	349	114	40 THCA	0.80922
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: thyroid 11_2	15 THCA	THCA	0	0	4.3713	84.314	0.55967	1.3136	346	140	40 THCA	0.88153
+level 5 minus exact Caris panel	10701	all	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	14.236	97.567	0.82421	1.332	157	115	40 THCA	0.81967
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	7.2454	61.888	0.62338	1.0614	463	114	40 THCA	0.75269
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: thyroid 12_1	15 THCA	THCA	0	0	3.9461	73.232	0.50524	1.1858	348	120	40 THCA	0.79579
+level 5 minus exact Caris panel	10701	all	Caris older assay: thyroid 12_2	15 THCA	THCA	0	0	15.047	99.145	0.87115	1.4078	186	182	40 THCA	0.86635
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: thyroid 12_2	15 THCA	THCA	0	0	7.7739	77.343	0.66886	1.1388	417	106	40 THCA	0.8076
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: thyroid 12_2	15 THCA	THCA	0	0	4.6858	90.069	0.59994	1.4081	390	111	40 THCA	0.94496
+level 5 minus exact Caris panel	10701	all	Caris older assay: prostate primary	15 PRAD	PRAD	0	0	14.817	98.75	0.85786	1.3863	223	275	40 PRAD	0.85313
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: prostate primary	15 PRAD	PRAD	0	0	7.4419	67.642	0.64029	1.0902	382	288	40 PRAD	0.77311
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: prostate primary	15 PRAD	PRAD	0	0	3.8879	71.259	0.49779	1.1683	280	317	40 PRAD	0.78405
+level 5 minus exact Caris panel	10701	all	Caris older assay: prostate brain neuroendocrine metastasis	8 BRCA, 2 LUAD, 2 UCEC, 1 BLCA, 1 LUSC, 1 PRAD	BRCA	0	0	18.893	100	1.0939	1.7677	386	101	20 BRCA, 6 UCEC, 3 LUAD, 3 LUSC, 2 BLCA, 2 PRAD, 2 UCS, 1 SKCM, 1 KIRP	1.0878
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: prostate brain neuroendocrine metastasis	7 BRCA, 3 BLCA, 2 LUAD, 2 LUSC, 1 UCEC	BRCA	0	0	11.127	99.868	0.95735	1.63	391	63	16 BRCA, 6 UCEC, 4 BLCA, 3 LUAD, 3 UCS, 3 PRAD, 2 LUSC, 1 STAD, 1 HNSC, 1 CESC	1.1559
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: prostate brain neuroendocrine metastasis	4 BLCA, 4 BRCA, 2 LUAD, 1 HNSC, 1 UCEC, 1 STAD, 1 PAAD, 1 LUSC	BLCA	1	0	6.4265	99.573	0.82282	1.9312	10	100	9 BRCA, 7 UCEC, 4 BLCA, 4 UCS, 3 LUAD, 3 PAAD, 3 LUSC, 2 CESC, 1 HNSC, 1 STAD, 1 ACC, 1 GBM, 1 SKCM	1.296
+level 5 minus exact Caris panel	10701	all	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	17.115	99.934	0.9909	1.6013	319	349	40 PRAD	0.98543
+level 5 minus exact Caris panel	10701	var2000	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	9.6567	98.915	0.83084	1.4147	575	317	40 PRAD	1.0032
+level 5 minus exact Caris panel	10701	pca50	Caris older assay: prostate dural metastasis	15 PRAD	PRAD	0	0	4.7708	91.647	0.61083	1.4336	244	259	40 PRAD	0.9621
+level 5 minus exact Caris panel	10641	all	Caris older assay: lung (GSM8146597)	5 LUAD, 3 STAD, 3 ESCA, 2 PAAD, 1 LUSC, 1 COAD	LUAD	2	0	16.744	99.868	0.97068	1.5692	11	145	17 LUAD, 6 ESCA, 6 PAAD, 5 STAD, 3 LUSC, 2 COAD, 1 BRCA	0.96408
+level 5 minus exact Caris panel	10641	var2000	Caris older assay: lung (GSM8146597)	7 LUAD, 3 ESCA, 3 PAAD, 1 LUSC, 1 STAD	LUAD	3	0	9.5088	98.586	0.81891	1.3928	7	68	17 LUAD, 10 PAAD, 5 LUSC, 4 ESCA, 4 STAD	0.98782
+level 5 minus exact Caris panel	10641	pca50	Caris older assay: lung (GSM8146597)	9 LUAD, 2 PAAD, 2 ESCA, 1 LUSC, 1 STAD	LUAD	2	0	5.3587	96.679	0.68821	1.6088	1	186	23 LUAD, 6 PAAD, 4 ESCA, 3 LUSC, 2 STAD, 2 CESC	1.0807

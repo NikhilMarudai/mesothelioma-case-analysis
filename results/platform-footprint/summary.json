@@ -1,0 +1,318 @@
+{
+ "data": {
+  "BG_pairs": 101,
+  "BG_of_tcga_type": 60,
+  "TE": 79,
+  "SU": 146,
+  "TF": 51,
+  "V7": 28,
+  "triplets": 54
+ },
+ "Q1_explained": {
+  "Agilent V7+UTR, FFPE (BostonGene)": {
+   "heldout_r2": 0.564,
+   "share_of_mean_shift_that_is_sampling_noise": 0.005
+  },
+  "Agilent V7, FFPE (BostonGene)": {
+   "heldout_r2": 0.428,
+   "share_of_mean_shift_that_is_sampling_noise": 0.022
+  },
+  "IDT exome, FFPE (Tempus)": {
+   "heldout_r2": 0.553,
+   "share_of_mean_shift_that_is_sampling_noise": 0.004
+  },
+  "Agilent V4 capture, frozen (SU2C)": {
+   "heldout_r2": 0.364,
+   "share_of_mean_shift_that_is_sampling_noise": 0.071
+  },
+  "Ribo-depleted FFPE (TCGA)": {
+   "heldout_r2": 0.532,
+   "share_of_mean_shift_that_is_sampling_noise": 0.022
+  },
+  "Capture alone (same frozen tissue)": {
+   "heldout_r2": 0.486,
+   "share_of_mean_shift_that_is_sampling_noise": 0.013
+  },
+  "Fixation alone (same capture kit)": {
+   "heldout_r2": 0.205,
+   "share_of_mean_shift_that_is_sampling_noise": 0.075
+  },
+  "Caris older assay (Agilent V7), FFPE": {
+   "heldout_r2": 0.609,
+   "share_of_mean_shift_that_is_sampling_noise": 0.03
+  },
+  "Caris hybrid assay, FFPE": {
+   "heldout_r2": 0.483,
+   "share_of_mean_shift_that_is_sampling_noise": 0.104
+  }
+ },
+ "boost_agreement_between_two_hybrid_controls": {
+  "spearman_panel_genes": 0.906453119858048,
+  "spearman_other_genes": 0.813947169207933
+ },
+ "Q2_vendor_recognised_share": {
+  "all off-panel genes": 0.991,
+  "assay-robust genes only": 0.99
+ },
+ "Q2_weight_correlates": {
+  "utr3_share": -0.16,
+  "cds_share": 0.24,
+  "tx_len": 0.23,
+  "gc": -0.19,
+  "exons": 0.26,
+  "mean_level": -0.16,
+  "caris_cov": 0.21
+ },
+ "E0": 0.18309999999999998,
+ "Q3": {
+  "selected": "M4 per-gene ridge, 0.5",
+  "truth_error": [
+   20.761702094078064,
+   14.02
+  ],
+  "extreme": [
+   0.2848,
+   0.1397
+  ],
+  "E0": 0.18309999999999998,
+  "passed": false
+ },
+ "Q4": {
+  "M1 covariate model": {
+   "falls_by_quarter": [],
+   "rises_over_1_point": [
+    "SU"
+   ],
+   "passed": false
+  },
+  "M2 mean paired shift, all other kits": {
+   "falls_by_quarter": [],
+   "rises_over_1_point": [
+    "SU",
+    "TF"
+   ],
+   "passed": false
+  },
+  "M2 mean paired shift, unnormalised FFPE kits only": {
+   "falls_by_quarter": [],
+   "rises_over_1_point": [
+    "SU"
+   ],
+   "passed": false
+  },
+  "M3 shift + RUV-III, k=3": {
+   "falls_by_quarter": [],
+   "rises_over_1_point": [
+    "SU"
+   ],
+   "passed": false
+  },
+  "M4 per-gene ridge from BostonGene": {
+   "falls_by_quarter": [],
+   "rises_over_1_point": [
+    "SU"
+   ],
+   "passed": false
+  }
+ },
+ "Q5": {
+  "pancreatic": {
+   "extreme": [
+    0.4486,
+    0.4214
+   ],
+   "deviation_removed": [
+    0.14499810645144295,
+    0.20822490360709045
+   ],
+   "random_datasets_doing_worse": 0.9333333333333333
+  },
+  "rectal": {
+   "extreme": [
+    0.3544,
+    0.3262
+   ],
+   "deviation_removed": [
+    0.18469991918523743,
+    0.24762813332497025
+   ],
+   "random_datasets_doing_worse": 0.9666666666666667
+  },
+  "passed": true
+ },
+ "Q6_reliable_genes": 1123,
+ "Q6": {
+  "M5 reliable genes": {
+   "T_better": {
+    "SU": false,
+    "TF": true
+   },
+   "E_better": {
+    "SU": true,
+    "TF": true,
+    "older": true,
+    "pancreatic": true,
+    "rectal": true
+   },
+   "own_type_loss": {
+    "SU": 0.06164383561643827,
+    "TF": -0.03921568627450989,
+    "older": 0.0
+   },
+   "nf2_auc": [
+    0.7685185185185185,
+    0.7094017094017094
+   ],
+   "passed": false
+  },
+  "M7 anchor pairs": {
+   "T_better": {
+    "SU": true,
+    "TF": true
+   },
+   "E_better": {
+    "SU": true,
+    "TF": true,
+    "older": true,
+    "pancreatic": true,
+    "rectal": true
+   },
+   "own_type_loss": {
+    "SU": 0.0,
+    "TF": 0.019607843137254832,
+    "older": 0.0
+   },
+   "nf2_auc": [
+    0.7685185185185185,
+    0.7535612535612535
+   ],
+   "passed": true
+  },
+  "M9 self-fitted curve": {
+   "T_better": {
+    "SU": true,
+    "TF": true
+   },
+   "E_better": {
+    "SU": true,
+    "TF": true,
+    "older": true,
+    "pancreatic": true,
+    "rectal": true
+   },
+   "own_type_loss": {
+    "SU": 0.006849315068493067,
+    "TF": 0.07843137254901955,
+    "older": 0.0
+   },
+   "nf2_auc": [
+    0.7685185185185185,
+    0.7542735042735043
+   ],
+   "passed": false
+  },
+  "M5+M9": {
+   "T_better": {
+    "SU": true,
+    "TF": true
+   },
+   "E_better": {
+    "SU": true,
+    "TF": true,
+    "older": true,
+    "pancreatic": true,
+    "rectal": true
+   },
+   "own_type_loss": {
+    "SU": 0.0273972602739726,
+    "TF": -0.07843137254901966,
+    "older": 0.0
+   },
+   "nf2_auc": [
+    0.7685185185185185,
+    0.7606837606837606
+   ],
+   "passed": true
+  }
+ },
+ "Q7": {
+  "pancreatic": 0.459,
+  "prostate": 0.3136,
+  "E0": 0.18309999999999998,
+  "passed": false
+ },
+ "M10_checks": {
+  "Caris older assay (Agilent V7), FFPE": {
+   "off_panel": 0.7947881604027445,
+   "panel": 0.7965661229370696,
+   "panel_boost_fold": 1.5513383464908372
+  },
+  "Caris hybrid assay, FFPE": {
+   "off_panel": 0.6570620896239034,
+   "panel": 0.5347079395977031,
+   "panel_boost_fold": 7.180968134036879
+  },
+  "Agilent V7, FFPE (BostonGene)": {
+   "off_panel": 0.7129007864715946,
+   "panel": 0.7667243120513036,
+   "panel_boost_fold": 1.4393468468935824
+  },
+  "Agilent V7+UTR, FFPE (BostonGene)": {
+   "off_panel": 0.7415799227296157,
+   "panel": 0.7413174867213262,
+   "panel_boost_fold": 1.3635690422075593
+  },
+  "IDT exome, FFPE (Tempus)": {
+   "off_panel": 0.05631146128659719,
+   "panel": 0.16364446014860393,
+   "panel_boost_fold": 0.7642498291413561
+  },
+  "Ribo-depleted FFPE (TCGA)": {
+   "off_panel": 0.605255877334273,
+   "panel": 0.6417726307901851,
+   "panel_boost_fold": 1.2471157074065675
+  },
+  "published model": {
+   "genes": 9732,
+   "off_panel_genes": 9231,
+   "panel_boost_fold": 1.3039944712960982,
+   "off_panel_spread_sd_log2": 1.0606418937914257
+  }
+ },
+ "M10_usable": true,
+ "M10_scrambled_median": {
+  "older": 0.5075000000000001,
+  "pancreatic": 0.4813,
+  "rectal": 0.4235
+ },
+ "M8": {
+  "pancreatic": [
+   0.4578,
+   0.5442,
+   0.545
+  ],
+  "rectal": [
+   0.3958,
+   0.482,
+   0.482
+  ],
+  "older_median": [
+   0.4812,
+   0.5198,
+   0.525
+  ],
+  "helps": false,
+  "helps_with_curve": false
+ },
+ "Q8": {
+  "same-kit pairs, then Caris terms (Q3 to Q5)": "nothing",
+  "M5 reliable genes": "nothing",
+  "M7 anchor pairs": "nothing",
+  "M9 self-fitted curve": "nothing",
+  "M5+M9": "nothing",
+  "M10 published Caris shift": "extreme rate only",
+  "M10 then M9": "extreme rate only",
+  "M8 common territory": "nothing",
+  "M8 common territory + self-fitted curve": "nothing"
+ }
+}

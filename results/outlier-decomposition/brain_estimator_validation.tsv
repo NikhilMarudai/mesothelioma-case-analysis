@@ -1,0 +1,161 @@
+mixed_tissue	estimator	neural	true_fraction	n	median	q05	q95	bias
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0	475	0	0	0.026062	0
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.02	475	0	0	0.0405026	-0.02
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.05	475	0.0128752	0	0.0650151	-0.0371248
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.1	475	0.0498748	0	0.113682	-0.0501252
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.15	475	0.0908173	0.0218675	0.158908	-0.0591827
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.2	475	0.133967	0.057446	0.208948	-0.0660329
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.3	475	0.218672	0.128569	0.308395	-0.0813279
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.4	475	0.31176	0.199076	0.407994	-0.08824
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.5	475	0.409149	0.276264	0.509323	-0.0908514
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.6	475	0.510459	0.362448	0.612678	-0.0895411
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.7	475	0.620503	0.464296	0.709452	-0.079497
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	False	0.8	475	0.73475	0.576815	0.823368	-0.06525
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0	45	0	0	0.1314	0
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.02	45	0.0027228	0	0.13776	-0.0172772
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.05	45	0.0180759	0	0.147374	-0.0319241
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.1	45	0.0522604	0	0.170404	-0.0477396
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.15	45	0.102639	0.0260578	0.217855	-0.0473605
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.2	45	0.138077	0.0692131	0.272469	-0.061923
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.3	45	0.215405	0.137128	0.380216	-0.0845949
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.4	45	0.312759	0.213111	0.483026	-0.0872414
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.5	45	0.412899	0.309888	0.567885	-0.0871009
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.6	45	0.514255	0.410539	0.660772	-0.0857445
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.7	45	0.623445	0.511032	0.769597	-0.0765548
+cerebellum	NNLS, 33 centroids + 3 brain regions (sum)	True	0.8	45	0.740716	0.617932	0.864989	-0.0592838
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0	475	0	0	0.0208902	0
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.02	475	0	0	0.0363682	-0.02
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.05	475	0.0105952	0	0.0597953	-0.0394048
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.1	475	0.0481062	0	0.108269	-0.0518938
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.15	475	0.0882706	0.0221572	0.152599	-0.0617294
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.2	475	0.130027	0.0528884	0.201606	-0.0699731
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.3	475	0.214915	0.10723	0.300606	-0.0850851
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.4	475	0.307401	0.159808	0.40189	-0.0925988
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.5	475	0.401144	0.223535	0.501156	-0.0988559
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.6	475	0.501255	0.303604	0.602937	-0.098745
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.7	475	0.605802	0.400223	0.701949	-0.0941985
+cerebellum	NNLS, 33 tumour centroids + cerebellum	False	0.8	475	0.715186	0.513722	0.817448	-0.0848143
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0	45	0	0	0.0474359	0
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.02	45	0	0	0.0602719	-0.02
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.05	45	0.00886728	0	0.0811219	-0.0411327
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.1	45	0.0479096	0	0.117039	-0.0520904
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.15	45	0.0836621	0.0133446	0.159268	-0.0663379
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.2	45	0.117118	0.0705635	0.207936	-0.0828825
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.3	45	0.204197	0.124627	0.306006	-0.0958029
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.4	45	0.302355	0.178219	0.405457	-0.0976445
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.5	45	0.395663	0.249816	0.505728	-0.104337
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.6	45	0.500217	0.331376	0.607448	-0.099783
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.7	45	0.605917	0.421127	0.713652	-0.0940828
+cerebellum	NNLS, 33 tumour centroids + cerebellum	True	0.8	45	0.715975	0.523714	0.83366	-0.0840252
+cerebellum	marker ratio	False	0	475	0.00018033	0	0.00111405	0.00018033
+cerebellum	marker ratio	False	0.02	475	0.0166685	0.00817996	0.0244777	-0.00333154
+cerebellum	marker ratio	False	0.05	475	0.0410662	0.0205748	0.0599076	-0.00893383
+cerebellum	marker ratio	False	0.1	475	0.0821183	0.0418568	0.117417	-0.0178817
+cerebellum	marker ratio	False	0.15	475	0.124319	0.0640834	0.17447	-0.0256807
+cerebellum	marker ratio	False	0.2	475	0.167546	0.0864031	0.231027	-0.0324542
+cerebellum	marker ratio	False	0.3	475	0.257038	0.138131	0.34256	-0.0429619
+cerebellum	marker ratio	False	0.4	475	0.351221	0.197966	0.458028	-0.0487789
+cerebellum	marker ratio	False	0.5	475	0.446185	0.269406	0.569272	-0.0538154
+cerebellum	marker ratio	False	0.6	475	0.549999	0.353224	0.688079	-0.0500008
+cerebellum	marker ratio	False	0.7	475	0.660569	0.437504	0.811402	-0.0394311
+cerebellum	marker ratio	False	0.8	475	0.771653	0.521127	0.914694	-0.028347
+cerebellum	marker ratio	True	0	45	0.0149861	0.00160129	0.146139	0.0149861
+cerebellum	marker ratio	True	0.02	45	0.0329246	0.0171034	0.163766	0.0129246
+cerebellum	marker ratio	True	0.05	45	0.0613162	0.0328379	0.188605	0.0113162
+cerebellum	marker ratio	True	0.1	45	0.109867	0.0571797	0.234998	0.00986685
+cerebellum	marker ratio	True	0.15	45	0.151339	0.0738935	0.28439	0.00133934
+cerebellum	marker ratio	True	0.2	45	0.191727	0.0975784	0.332512	-0.00827315
+cerebellum	marker ratio	True	0.3	45	0.281238	0.152761	0.42335	-0.0187616
+cerebellum	marker ratio	True	0.4	45	0.38023	0.213624	0.52623	-0.0197702
+cerebellum	marker ratio	True	0.5	45	0.480044	0.280853	0.620572	-0.0199558
+cerebellum	marker ratio	True	0.6	45	0.582589	0.356285	0.717914	-0.0174114
+cerebellum	marker ratio	True	0.7	45	0.688611	0.44154	0.827609	-0.0113888
+cerebellum	marker ratio	True	0.8	45	0.807302	0.559277	0.951832	0.00730244
+cerebellum	marker ratio, loose rule	False	0	475	0.000558196	0.000138234	0.00217274	0.000558196
+cerebellum	marker ratio, loose rule	False	0.02	475	0.0178984	0.00929284	0.0262269	-0.00210161
+cerebellum	marker ratio, loose rule	False	0.05	475	0.0428163	0.0213865	0.0606709	-0.00718375
+cerebellum	marker ratio, loose rule	False	0.1	475	0.0844244	0.0422433	0.118833	-0.0155756
+cerebellum	marker ratio, loose rule	False	0.15	475	0.127301	0.0616139	0.176193	-0.0226992
+cerebellum	marker ratio, loose rule	False	0.2	475	0.170876	0.0837397	0.232646	-0.0291241
+cerebellum	marker ratio, loose rule	False	0.3	475	0.260507	0.131068	0.342565	-0.0394932
+cerebellum	marker ratio, loose rule	False	0.4	475	0.353307	0.187064	0.453639	-0.0466926
+cerebellum	marker ratio, loose rule	False	0.5	475	0.452037	0.25264	0.567137	-0.0479634
+cerebellum	marker ratio, loose rule	False	0.6	475	0.555672	0.333779	0.677907	-0.0443278
+cerebellum	marker ratio, loose rule	False	0.7	475	0.665286	0.430622	0.790978	-0.0347143
+cerebellum	marker ratio, loose rule	False	0.8	475	0.779785	0.543703	0.898778	-0.020215
+cerebellum	marker ratio, loose rule	True	0	45	0.0193296	0.00322606	0.141666	0.0193296
+cerebellum	marker ratio, loose rule	True	0.02	45	0.0381197	0.0199536	0.155272	0.0181197
+cerebellum	marker ratio, loose rule	True	0.05	45	0.0645142	0.0393918	0.180577	0.0145142
+cerebellum	marker ratio, loose rule	True	0.1	45	0.111789	0.0632975	0.228739	0.0117888
+cerebellum	marker ratio, loose rule	True	0.15	45	0.159279	0.0962783	0.279965	0.00927925
+cerebellum	marker ratio, loose rule	True	0.2	45	0.2031	0.128762	0.334608	0.00310045
+cerebellum	marker ratio, loose rule	True	0.3	45	0.295485	0.1949	0.438794	-0.0045151
+cerebellum	marker ratio, loose rule	True	0.4	45	0.384161	0.265763	0.537438	-0.0158386
+cerebellum	marker ratio, loose rule	True	0.5	45	0.480375	0.332395	0.626574	-0.019625
+cerebellum	marker ratio, loose rule	True	0.6	45	0.587602	0.390174	0.726005	-0.0123985
+cerebellum	marker ratio, loose rule	True	0.7	45	0.700062	0.458151	0.821534	6.19644e-05
+cerebellum	marker ratio, loose rule	True	0.8	45	0.81408	0.562719	0.932229	0.0140798
+cortex	NNLS, 33 centroids + 3 brain regions (sum)	False	0	475	0	0	0.026062	0
+cortex	NNLS, 33 centroids + 3 brain regions (sum)	False	0.1	475	0.0288574	0	0.0919165	-0.0711426
+cortex	NNLS, 33 centroids + 3 brain regions (sum)	False	0.3	475	0.162848	0.0757446	0.277208	-0.137152
+cortex	NNLS, 33 centroids + 3 brain regions (sum)	False	0.5	475	0.335186	0.193455	0.47302	-0.164814
+cortex	NNLS, 33 centroids + 3 brain regions (sum)	True	0	45	0	0	0.1314	0
+cortex	NNLS, 33 centroids + 3 brain regions (sum)	True	0.1	45	0.0494788	0	0.167331	-0.0505212
+cortex	NNLS, 33 centroids + 3 brain regions (sum)	True	0.3	45	0.181898	0.0507339	0.398444	-0.118102
+cortex	NNLS, 33 centroids + 3 brain regions (sum)	True	0.5	45	0.35537	0.176908	0.598665	-0.14463
+cortex	NNLS, 33 tumour centroids + cerebellum	False	0	475	0	0	0.0208902	0
+cortex	NNLS, 33 tumour centroids + cerebellum	False	0.1	475	0.00705569	0	0.0572994	-0.0929443
+cortex	NNLS, 33 tumour centroids + cerebellum	False	0.3	475	0.0682517	0.0143437	0.130222	-0.231748
+cortex	NNLS, 33 tumour centroids + cerebellum	False	0.5	475	0.134704	0.0598713	0.201277	-0.365296
+cortex	NNLS, 33 tumour centroids + cerebellum	True	0	45	0	0	0.0474359	0
+cortex	NNLS, 33 tumour centroids + cerebellum	True	0.1	45	0.0103686	0	0.0642302	-0.0896314
+cortex	NNLS, 33 tumour centroids + cerebellum	True	0.3	45	0.0702764	0	0.115162	-0.229724
+cortex	NNLS, 33 tumour centroids + cerebellum	True	0.5	45	0.123611	0.0476735	0.190454	-0.376389
+cortex	marker ratio	False	0	475	0.00018033	0	0.00111405	0.00018033
+cortex	marker ratio	False	0.1	475	0.0218152	0.00561505	0.0419597	-0.0781848
+cortex	marker ratio	False	0.3	475	0.0703162	0.0154721	0.122577	-0.229684
+cortex	marker ratio	False	0.5	475	0.130254	0.029973	0.207137	-0.369746
+cortex	marker ratio	True	0	45	0.0149861	0.00160129	0.146139	0.0149861
+cortex	marker ratio	True	0.1	45	0.049092	0.012872	0.171875	-0.050908
+cortex	marker ratio	True	0.3	45	0.0995483	0.0359045	0.239121	-0.200452
+cortex	marker ratio	True	0.5	45	0.159871	0.0639951	0.318266	-0.340129
+cortex	marker ratio, loose rule	False	0	475	0.000558196	0.000138234	0.00217274	0.000558196
+cortex	marker ratio, loose rule	False	0.1	475	0.0327425	0.0106599	0.0563627	-0.0672575
+cortex	marker ratio, loose rule	False	0.3	475	0.101022	0.0307731	0.162168	-0.198978
+cortex	marker ratio, loose rule	False	0.5	475	0.185584	0.0573263	0.278829	-0.314416
+cortex	marker ratio, loose rule	True	0	45	0.0193296	0.00322606	0.141666	0.0193296
+cortex	marker ratio, loose rule	True	0.1	45	0.0654564	0.0233747	0.180616	-0.0345436
+cortex	marker ratio, loose rule	True	0.3	45	0.148294	0.0616515	0.255576	-0.151706
+cortex	marker ratio, loose rule	True	0.5	45	0.236496	0.103249	0.34761	-0.263504
+spinal_cord	NNLS, 33 centroids + 3 brain regions (sum)	False	0	475	0	0	0.026062	0
+spinal_cord	NNLS, 33 centroids + 3 brain regions (sum)	False	0.1	475	0.0315828	0	0.114609	-0.0684172
+spinal_cord	NNLS, 33 centroids + 3 brain regions (sum)	False	0.3	475	0.201421	0.0526743	0.348229	-0.0985793
+spinal_cord	NNLS, 33 centroids + 3 brain regions (sum)	False	0.5	475	0.392502	0.166267	0.581367	-0.107498
+spinal_cord	NNLS, 33 centroids + 3 brain regions (sum)	True	0	45	0	0	0.1314	0
+spinal_cord	NNLS, 33 centroids + 3 brain regions (sum)	True	0.1	45	0.0408276	0	0.220545	-0.0591724
+spinal_cord	NNLS, 33 centroids + 3 brain regions (sum)	True	0.3	45	0.204582	0.0158766	0.469576	-0.0954179
+spinal_cord	NNLS, 33 centroids + 3 brain regions (sum)	True	0.5	45	0.392068	0.185355	0.607703	-0.107932
+spinal_cord	NNLS, 33 tumour centroids + cerebellum	False	0	475	0	0	0.0208902	0
+spinal_cord	NNLS, 33 tumour centroids + cerebellum	False	0.1	475	0	0	0.0430518	-0.1
+spinal_cord	NNLS, 33 tumour centroids + cerebellum	False	0.3	475	0.0179146	0	0.0686394	-0.282085
+spinal_cord	NNLS, 33 tumour centroids + cerebellum	False	0.5	475	0.0439722	0.00672417	0.090726	-0.456028
+spinal_cord	NNLS, 33 tumour centroids + cerebellum	True	0	45	0	0	0.0474359	0
+spinal_cord	NNLS, 33 tumour centroids + cerebellum	True	0.1	45	0	0	0.0581527	-0.1
+spinal_cord	NNLS, 33 tumour centroids + cerebellum	True	0.3	45	0.0143427	0	0.0674757	-0.285657
+spinal_cord	NNLS, 33 tumour centroids + cerebellum	True	0.5	45	0.0385582	0	0.0889796	-0.461442
+spinal_cord	marker ratio	False	0	475	0.00018033	0	0.00111405	0.00018033
+spinal_cord	marker ratio	False	0.1	475	0.00203715	0.000605782	0.00802938	-0.0979628
+spinal_cord	marker ratio	False	0.3	475	0.00525706	0.00108178	0.0214626	-0.294743
+spinal_cord	marker ratio	False	0.5	475	0.00855522	0.00154663	0.0321318	-0.491445
+spinal_cord	marker ratio	True	0	45	0.0149861	0.00160129	0.146139	0.0149861
+spinal_cord	marker ratio	True	0.1	45	0.0186876	0.00457385	0.134952	-0.0813124
+spinal_cord	marker ratio	True	0.3	45	0.0248542	0.00453114	0.11166	-0.275146
+spinal_cord	marker ratio	True	0.5	45	0.0279796	0.00404412	0.0870261	-0.47202
+spinal_cord	marker ratio, loose rule	False	0	475	0.000558196	0.000138234	0.00217274	0.000558196
+spinal_cord	marker ratio, loose rule	False	0.1	475	0.00355034	0.00162811	0.0108691	-0.0964497
+spinal_cord	marker ratio, loose rule	False	0.3	475	0.00762274	0.00322765	0.0229284	-0.292377
+spinal_cord	marker ratio, loose rule	False	0.5	475	0.0119744	0.00458127	0.0364473	-0.488026
+spinal_cord	marker ratio, loose rule	True	0	45	0.0193296	0.00322606	0.141666	0.0193296
+spinal_cord	marker ratio, loose rule	True	0.1	45	0.0260117	0.00577731	0.138914	-0.0739883
+spinal_cord	marker ratio, loose rule	True	0.3	45	0.0345702	0.00777254	0.127173	-0.26543
+spinal_cord	marker ratio, loose rule	True	0.5	45	0.0373583	0.00900373	0.114604	-0.462642

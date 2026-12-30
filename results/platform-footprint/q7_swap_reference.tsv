@@ -1,0 +1,10 @@
+sample	reference	tumours	extreme	ordinary_member_median	ordinary_member_q95	extreme_against_tcga	E0
+pancreatic	Tempus pancreatic capture	289	0.459	0.0858	0.2668	0.4796	0.1831
+pancreatic	Tempus paired pancreatic capture	79	0.577	0.078	0.24666	0.4796	0.1831
+prostate_SRR30758321	SU2C prostate capture	146	0.3136	0.0912	0.2495	0.4358	0.1831
+prostate_SRR30758321	CMI prostate capture	38	0.2272	0.0558	0.3124	0.4358	0.1831
+Tempus paired pancreas (median of 79)	Tempus pancreas (GSE205154)	289	0.3774			0.417	0.1831
+CMI prostate (median of 38)	SU2C paired prostate	146	0.3728			0.5369	0.1831
+SU2C paired prostate (median of 146)	CMI prostate	38	0.2275			0.3853	0.1831
+CMI breast (median of 53)	GSE345865 breast	42	0.342			0.4188	0.1831
+Vareslija breast (median of 44)	GSE345865 breast	42	0.3015			0.3364	0.1831

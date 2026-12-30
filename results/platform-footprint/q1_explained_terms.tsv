@@ -1,0 +1,55 @@
+platform	term	r2_alone	r2_lost_if_removed	fold_10th_to_90th	full_r2
+Agilent V7+UTR, FFPE (BostonGene)	share of transcript under a probe	0.015681	0.017502	1.2647	0.56446
+Agilent V7+UTR, FFPE (BostonGene)	coding and 3′UTR share	0.071135	0.0058171	1.4789	0.56446
+Agilent V7+UTR, FFPE (BostonGene)	length and exon count	0.34602	0.14688	2.7526	0.56446
+Agilent V7+UTR, FFPE (BostonGene)	GC content	0.27424	0.13769	2.4964	0.56446
+Agilent V7+UTR, FFPE (BostonGene)	expression level	0.16573	0.02882	1.7478	0.56446
+Agilent V7+UTR, FFPE (BostonGene)	polyA status, histones	0.0022332	0.00014435	1.0051	0.56446
+Agilent V7, FFPE (BostonGene)	share of transcript under a probe	0.012095	-9.3461e-05	1.2341	0.42801
+Agilent V7, FFPE (BostonGene)	coding and 3′UTR share	0.066324	0.013271	1.6133	0.42801
+Agilent V7, FFPE (BostonGene)	length and exon count	0.23454	0.12196	2.9315	0.42801
+Agilent V7, FFPE (BostonGene)	GC content	0.18631	0.11275	2.7521	0.42801
+Agilent V7, FFPE (BostonGene)	expression level	0.087716	0.012312	1.7707	0.42801
+Agilent V7, FFPE (BostonGene)	polyA status, histones	0.001878	0.00018301	1.0066	0.42801
+IDT exome, FFPE (Tempus)	share of transcript under a probe	0.00864	0.0019011	1.267	0.55306
+IDT exome, FFPE (Tempus)	coding and 3′UTR share	0.010419	0.0018622	1.352	0.55306
+IDT exome, FFPE (Tempus)	length and exon count	0.024257	0.011163	1.287	0.55306
+IDT exome, FFPE (Tempus)	GC content	0.012541	0.032583	1.32	0.55306
+IDT exome, FFPE (Tempus)	expression level	0.48587	0.4805	4.7141	0.55306
+IDT exome, FFPE (Tempus)	polyA status, histones	0.010225	-0.0001235	1.0102	0.55306
+Agilent V4 capture, frozen (SU2C)	share of transcript under a probe	0.030453	0.00048067	1.0521	0.36385
+Agilent V4 capture, frozen (SU2C)	coding and 3′UTR share	0.043979	0.0029701	1.0644	0.36385
+Agilent V4 capture, frozen (SU2C)	length and exon count	0.034121	0.001598	1.0609	0.36385
+Agilent V4 capture, frozen (SU2C)	GC content	0.29138	0.25202	1.1424	0.36385
+Agilent V4 capture, frozen (SU2C)	expression level	0.053009	0.056581	1.0636	0.36385
+Agilent V4 capture, frozen (SU2C)	polyA status, histones	0.00712	0.00023027	1.0013	0.36385
+Ribo-depleted FFPE (TCGA)	share of transcript under a probe	0.03478	2.678e-05	1.3673	0.53206
+Ribo-depleted FFPE (TCGA)	coding and 3′UTR share	0.062679	0.0013804	1.5344	0.53206
+Ribo-depleted FFPE (TCGA)	length and exon count	0.20468	0.041752	2.0633	0.53206
+Ribo-depleted FFPE (TCGA)	GC content	0.32524	0.18364	2.5178	0.53206
+Ribo-depleted FFPE (TCGA)	expression level	0.21927	0.10312	2.0616	0.53206
+Ribo-depleted FFPE (TCGA)	polyA status, histones	-0.00033677	-6.1648e-05	1.0086	0.53206
+Capture alone (same frozen tissue)	share of transcript under a probe	0.015808	0.020761	1.2105	0.48624
+Capture alone (same frozen tissue)	coding and 3′UTR share	0.053826	0.013557	1.3911	0.48624
+Capture alone (same frozen tissue)	length and exon count	0.24785	0.11	2.262	0.48624
+Capture alone (same frozen tissue)	GC content	0.27628	0.1694	2.4074	0.48624
+Capture alone (same frozen tissue)	expression level	0.10757	0.012171	1.5882	0.48624
+Capture alone (same frozen tissue)	polyA status, histones	0.0017949	3.5167e-05	1.0069	0.48624
+Fixation alone (same capture kit)	share of transcript under a probe	0.00013164	0.0022284	1.0318	0.20451
+Fixation alone (same capture kit)	coding and 3′UTR share	0.024091	0.0046098	1.1281	0.20451
+Fixation alone (same capture kit)	length and exon count	0.080505	0.013649	1.2579	0.20451
+Fixation alone (same capture kit)	GC content	0.037736	0.010601	1.1576	0.20451
+Fixation alone (same capture kit)	expression level	0.16091	0.09553	1.2781	0.20451
+Fixation alone (same capture kit)	polyA status, histones	5.504e-05	-0.00018548	1.002	0.20451
+Caris older assay (Agilent V7), FFPE	share of transcript under a probe	0.00084715	0.00058369	1.1528	0.60889
+Caris older assay (Agilent V7), FFPE	coding and 3′UTR share	0.069474	0.0022774	1.8405	0.60889
+Caris older assay (Agilent V7), FFPE	length and exon count	0.31948	0.1184	4.5678	0.60889
+Caris older assay (Agilent V7), FFPE	GC content	0.34353	0.18993	4.6349	0.60889
+Caris older assay (Agilent V7), FFPE	expression level	0.18873	0.048406	2.5701	0.60889
+Caris older assay (Agilent V7), FFPE	polyA status, histones	0.0019815	0.00025382	1.0101	0.60889
+Caris hybrid assay, FFPE	share of transcript under a probe	0.0023077	0.00093745	1.1702	0.48275
+Caris hybrid assay, FFPE	coding and 3′UTR share	0.06367	0.00059917	1.7693	0.48275
+Caris hybrid assay, FFPE	length and exon count	0.26168	0.10739	4.1258	0.48275
+Caris hybrid assay, FFPE	GC content	0.19617	0.08686	3.3219	0.48275
+Caris hybrid assay, FFPE	expression level	0.19413	0.092633	2.649	0.48275
+Caris hybrid assay, FFPE	polyA status, histones	0.00011358	0.0001854	1.0093	0.48275

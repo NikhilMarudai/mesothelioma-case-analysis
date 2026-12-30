@@ -1,0 +1,11 @@
+simulation	true_log2_factor	median_estimated	median_estimate_before_boost	q05	q95	median_simulated_OncoKB_TPM_share
+one factor, patient's estimate	1.4739	1.35136	-0.0110151	1.0438	1.62033	0.197604
+one factor per stratum, patient's estimates		1.0843	-0.0110151	0.815834	1.35456	0.313223
+one factor, 2x	1	0.9049	-0.0110151	0.624261	1.1624	0.150611
+one factor, 4x	2	1.85343	-0.0110151	1.51897	2.12348	0.261793
+one factor, 8x	3	2.80597	-0.0110151	2.45155	3.08133	0.414953
+one factor, 16x	4	3.7332	-0.0110151	3.35983	4.02205	0.586526
+one factor, 32x	5	4.61501	-0.0110151	4.19111	4.91096	0.739384
+one factor, 64x	6	5.43284	-0.0110151	4.91357	5.71775	0.850168
+uneven factor, probe SD 1 log2	1.4739	1.3279	-0.0110151	0.993228	1.60801	0.227703
+uneven factor, probe SD 2 log2	1.4739	1.28936	-0.0110151	0.906329	1.58345	0.350316

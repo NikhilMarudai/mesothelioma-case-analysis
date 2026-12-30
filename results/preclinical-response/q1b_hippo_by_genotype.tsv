@@ -1,0 +1,161 @@
+gene	comparison	stratum	n_alt	n_wt	mean_alt	mean_wt	diff	diff_lo	diff_hi	cohen_d	d_lo	d_hi	mwu_p	note
+YAP1	NF2 loss (LoF or deletion)	pan-cancer	36	1142	-0.5207	-0.3302	-0.1904	-0.3297	-0.0701	-0.587	-1.021	-0.218	0.000329	
+YAP1	NF2 loss (LoF or deletion)	mesothelioma	4	17	-0.8515	-0.5493	-0.3022	-0.6446	0.0345	-1.101	-3.409	0.126	0.172	
+YAP1	NF2 any protein-altering or deletion	pan-cancer	47	1131	-0.527	-0.3281	-0.1989	-0.3193	-0.0899	-0.614	-0.99	-0.277	6.65e-05	
+YAP1	NF2 any protein-altering or deletion	mesothelioma	4	17	-0.8515	-0.5493	-0.3022	-0.6449	0.0268	-1.101	-3.423	0.118	0.172	
+YAP1	LATS1 loss	pan-cancer	18	1160	-0.3734	-0.3355	-0.038	-0.1782	0.0861	-0.116	-0.546	0.263	0.378	
+YAP1	LATS1 loss	mesothelioma	0	21		-0.6069								n too small
+YAP1	LATS2 loss	pan-cancer	9	1169	-0.7148	-0.3331	-0.3816	-0.767	-0.0726	-1.176	-2.378	-0.228	0.0109	
+YAP1	LATS2 loss	mesothelioma	2	19	-1.013	-0.5641								n too small
+YAP1	LATS1 or LATS2 loss	pan-cancer	26	1152	-0.4773	-0.3329	-0.1445	-0.3176	0.0111	-0.444	-0.973	0.035	0.0486	
+YAP1	LATS1 or LATS2 loss	mesothelioma	2	19	-1.013	-0.5641								n too small
+YAP1	LATS1 and LATS2 both altered	pan-cancer	12	1166	-0.4479	-0.3349	-0.113	-0.2643	0.0242	-0.347	-0.817	0.073	0.0738	
+YAP1	LATS1 and LATS2 both altered	mesothelioma	0	21		-0.6069								n too small
+YAP1	LATS1/2 loss AND NF2 intact  [patient configuration]	pan-cancer	24	1154	-0.383	-0.3351	-0.0479	-0.1601	0.0594	-0.147	-0.498	0.18	0.177	
+YAP1	LATS1/2 loss AND NF2 intact  [patient configuration]	mesothelioma	1	20	-0.7331	-0.6005								n too small
+YAP1	LATS1/2 any-alteration AND NF2 intact	pan-cancer	89	1089	-0.337	-0.336	-0.001	-0.0598	0.058	-0.003	-0.186	0.175	0.367	
+YAP1	LATS1/2 any-alteration AND NF2 intact	mesothelioma	3	18	-0.6487	-0.5999	-0.0488	-0.1984	0.1186	-0.162	-1.154	0.34	0.412	
+YAP1	NF2 loss AND LATS1/2 loss	pan-cancer	2	1176	-1.6093	-0.3339								n too small
+YAP1	NF2 loss AND LATS1/2 loss	mesothelioma	1	20	-1.2929	-0.5726								n too small
+YAP1	BAP1 loss (LoF or deletion)	pan-cancer	19	1159	-0.378	-0.3354	-0.0426	-0.195	0.0858	-0.131	-0.606	0.266	0.432	
+YAP1	BAP1 loss (LoF or deletion)	mesothelioma	7	14	-0.5292	-0.6457	0.1165	-0.1978	0.3636	0.394	-0.603	1.672	0.224	
+WWTR1	NF2 loss (LoF or deletion)	pan-cancer	36	1142	-0.4951	-0.347	-0.1481	-0.2527	-0.0434	-0.558	-0.953	-0.161	0.00266	
+WWTR1	NF2 loss (LoF or deletion)	mesothelioma	4	17	-0.6318	-0.4011	-0.2308	-0.3959	-0.0611	-1.126	-2.368	-0.311	0.0518	
+WWTR1	NF2 any protein-altering or deletion	pan-cancer	47	1131	-0.4556	-0.3472	-0.1084	-0.1928	-0.019	-0.408	-0.731	-0.072	0.0123	
+WWTR1	NF2 any protein-altering or deletion	mesothelioma	4	17	-0.6318	-0.4011	-0.2308	-0.3946	-0.0612	-1.126	-2.383	-0.313	0.0518	
+WWTR1	LATS1 loss	pan-cancer	18	1160	-0.2809	-0.3526	0.0717	-0.0839	0.1972	0.269	-0.315	0.749	0.14	
+WWTR1	LATS1 loss	mesothelioma	0	21		-0.445								n too small
+WWTR1	LATS2 loss	pan-cancer	9	1169	-0.3289	-0.3517	0.0228	-0.1145	0.143	0.086	-0.43	0.538	0.932	
+WWTR1	LATS2 loss	mesothelioma	2	19	-0.4307	-0.4465								n too small
+WWTR1	LATS1 or LATS2 loss	pan-cancer	26	1152	-0.3039	-0.3526	0.0487	-0.0636	0.1492	0.183	-0.236	0.564	0.292	
+WWTR1	LATS1 or LATS2 loss	mesothelioma	2	19	-0.4307	-0.4465								n too small
+WWTR1	LATS1 and LATS2 both altered	pan-cancer	12	1166	-0.2117	-0.353	0.1413	0.0154	0.261	0.531	0.058	0.995	0.0728	
+WWTR1	LATS1 and LATS2 both altered	mesothelioma	0	21		-0.445								n too small
+WWTR1	LATS1/2 loss AND NF2 intact  [patient configuration]	pan-cancer	24	1154	-0.2925	-0.3527	0.0603	-0.0688	0.1652	0.226	-0.257	0.626	0.169	
+WWTR1	LATS1/2 loss AND NF2 intact  [patient configuration]	mesothelioma	1	20	-0.4282	-0.4459								n too small
+WWTR1	LATS1/2 any-alteration AND NF2 intact	pan-cancer	89	1089	-0.3359	-0.3528	0.0169	-0.0403	0.0698	0.063	-0.152	0.262	0.626	
+WWTR1	LATS1/2 any-alteration AND NF2 intact	mesothelioma	3	18	-0.4385	-0.4461	0.0077	-0.1089	0.1271	0.034	-0.535	0.616	0.814	
+WWTR1	NF2 loss AND LATS1/2 loss	pan-cancer	2	1176	-0.4415	-0.3514								n too small
+WWTR1	NF2 loss AND LATS1/2 loss	mesothelioma	1	20	-0.4332	-0.4456								n too small
+WWTR1	BAP1 loss (LoF or deletion)	pan-cancer	19	1159	-0.3165	-0.3521	0.0356	-0.118	0.1558	0.134	-0.437	0.584	0.411	
+WWTR1	BAP1 loss (LoF or deletion)	mesothelioma	7	14	-0.2324	-0.5513	0.3189	0.1868	0.4469	1.974	1.159	3.438	0.000774	
+TEAD1	NF2 loss (LoF or deletion)	pan-cancer	36	1142	-0.4233	-0.2303	-0.193	-0.3143	-0.0706	-0.723	-1.184	-0.264	0.00118	
+TEAD1	NF2 loss (LoF or deletion)	mesothelioma	4	17	-0.614	-0.432	-0.182	-0.4653	0.2084	-0.61	-2.039	0.736	0.362	
+TEAD1	NF2 any protein-altering or deletion	pan-cancer	47	1131	-0.392	-0.2297	-0.1623	-0.2677	-0.0594	-0.607	-1.012	-0.224	0.00165	
+TEAD1	NF2 any protein-altering or deletion	mesothelioma	4	17	-0.614	-0.432	-0.182	-0.4647	0.2237	-0.61	-2.12	0.765	0.362	
+TEAD1	LATS1 loss	pan-cancer	18	1160	-0.2025	-0.2367	0.0343	-0.0546	0.1195	0.127	-0.205	0.443	0.91	
+TEAD1	LATS1 loss	mesothelioma	0	21		-0.4667								n too small
+TEAD1	LATS2 loss	pan-cancer	9	1169	-0.3661	-0.2352	-0.1308	-0.3635	0.0612	-0.487	-1.358	0.229	0.235	
+TEAD1	LATS2 loss	mesothelioma	2	19	-0.6088	-0.4517								n too small
+TEAD1	LATS1 or LATS2 loss	pan-cancer	26	1152	-0.2555	-0.2358	-0.0197	-0.1262	0.0752	-0.073	-0.465	0.281	0.616	
+TEAD1	LATS1 or LATS2 loss	mesothelioma	2	19	-0.6088	-0.4517								n too small
+TEAD1	LATS1 and LATS2 both altered	pan-cancer	12	1166	-0.1476	-0.2371	0.0896	-0.0047	0.1831	0.333	-0.017	0.681	0.302	
+TEAD1	LATS1 and LATS2 both altered	mesothelioma	0	21		-0.4667								n too small
+TEAD1	LATS1/2 loss AND NF2 intact  [patient configuration]	pan-cancer	24	1154	-0.1988	-0.237	0.0382	-0.0317	0.1114	0.142	-0.118	0.408	0.872	
+TEAD1	LATS1/2 loss AND NF2 intact  [patient configuration]	mesothelioma	1	20	-0.4178	-0.4691								n too small
+TEAD1	LATS1/2 any-alteration AND NF2 intact	pan-cancer	89	1089	-0.235	-0.2363	0.0013	-0.0627	0.0629	0.005	-0.229	0.234	0.745	
+TEAD1	LATS1/2 any-alteration AND NF2 intact	mesothelioma	3	18	-0.504	-0.4605	-0.0436	-0.349	0.2146	-0.142	-1.178	0.842	0.962	
+TEAD1	NF2 loss AND LATS1/2 loss	pan-cancer	2	1176	-0.936	-0.235								n too small
+TEAD1	NF2 loss AND LATS1/2 loss	mesothelioma	1	20	-0.7999	-0.45								n too small
+TEAD1	BAP1 loss (LoF or deletion)	pan-cancer	19	1159	-0.2284	-0.2363	0.008	-0.0966	0.1219	0.03	-0.361	0.45	0.523	
+TEAD1	BAP1 loss (LoF or deletion)	mesothelioma	7	14	-0.2907	-0.5547	0.264	0.0395	0.5041	0.948	0.152	2.121	0.0667	
+TEAD2	NF2 loss (LoF or deletion)	pan-cancer	36	1142	-0.1158	-0.1115	-0.0043	-0.0366	0.0274	-0.038	-0.327	0.243	0.793	
+TEAD2	NF2 loss (LoF or deletion)	mesothelioma	4	17	-0.24	-0.0967	-0.1433	-0.2062	-0.0794	-1.288	-2.298	-0.745	0.0177	
+TEAD2	NF2 any protein-altering or deletion	pan-cancer	47	1131	-0.1139	-0.1116	-0.0023	-0.0319	0.0281	-0.021	-0.284	0.248	0.768	
+TEAD2	NF2 any protein-altering or deletion	mesothelioma	4	17	-0.24	-0.0967	-0.1433	-0.2089	-0.0809	-1.288	-2.344	-0.747	0.0177	
+TEAD2	LATS1 loss	pan-cancer	18	1160	-0.1437	-0.1111	-0.0325	-0.086	0.0148	-0.287	-0.766	0.13	0.351	
+TEAD2	LATS1 loss	mesothelioma	0	21		-0.124								n too small
+TEAD2	LATS2 loss	pan-cancer	9	1169	-0.0887	-0.1118	0.0231	-0.0317	0.0757	0.204	-0.278	0.667	0.454	
+TEAD2	LATS2 loss	mesothelioma	2	19	-0.1414	-0.1221								n too small
+TEAD2	LATS1 or LATS2 loss	pan-cancer	26	1152	-0.1225	-0.1114	-0.0111	-0.053	0.0271	-0.098	-0.466	0.237	0.902	
+TEAD2	LATS1 or LATS2 loss	mesothelioma	2	19	-0.1414	-0.1221								n too small
+TEAD2	LATS1 and LATS2 both altered	pan-cancer	12	1166	-0.1118	-0.1116	-0.0001	-0.0518	0.0551	-0.001	-0.457	0.481	0.947	
+TEAD2	LATS1 and LATS2 both altered	mesothelioma	0	21		-0.124								n too small
+TEAD2	LATS1/2 loss AND NF2 intact  [patient configuration]	pan-cancer	24	1154	-0.1195	-0.1115	-0.008	-0.0548	0.0326	-0.071	-0.481	0.29	0.94	
+TEAD2	LATS1/2 loss AND NF2 intact  [patient configuration]	mesothelioma	1	20	-0.0536	-0.1275								n too small
+TEAD2	LATS1/2 any-alteration AND NF2 intact	pan-cancer	89	1089	-0.1265	-0.1104	-0.0161	-0.0413	0.0082	-0.142	-0.368	0.072	0.348	
+TEAD2	LATS1/2 any-alteration AND NF2 intact	mesothelioma	3	18	-0.0475	-0.1367	0.0893	-0.0923	0.2735	0.734	-0.9	2.881	0.412	
+TEAD2	NF2 loss AND LATS1/2 loss	pan-cancer	2	1176	-0.159	-0.1116								n too small
+TEAD2	NF2 loss AND LATS1/2 loss	mesothelioma	1	20	-0.2291	-0.1187								n too small
+TEAD2	BAP1 loss (LoF or deletion)	pan-cancer	19	1159	-0.0883	-0.112	0.0237	-0.021	0.0672	0.209	-0.188	0.593	0.337	
+TEAD2	BAP1 loss (LoF or deletion)	mesothelioma	7	14	-0.0687	-0.1516	0.0829	-0.0096	0.1787	0.696	-0.082	1.952	0.0938	
+TEAD3	NF2 loss (LoF or deletion)	pan-cancer	36	1142	-0.2916	-0.264	-0.0276	-0.0907	0.0291	-0.165	-0.547	0.173	0.529	
+TEAD3	NF2 loss (LoF or deletion)	mesothelioma	4	17	-0.4223	-0.2926	-0.1296	-0.4149	0.1559	-0.64	-2.8	0.99	0.517	
+TEAD3	NF2 any protein-altering or deletion	pan-cancer	47	1131	-0.2817	-0.2641	-0.0176	-0.0708	0.0322	-0.105	-0.422	0.197	0.664	
+TEAD3	NF2 any protein-altering or deletion	mesothelioma	4	17	-0.4223	-0.2926	-0.1296	-0.4107	0.1449	-0.64	-2.814	0.919	0.517	
+TEAD3	LATS1 loss	pan-cancer	18	1160	-0.2744	-0.2647	-0.0097	-0.0587	0.0383	-0.058	-0.358	0.23	0.536	
+TEAD3	LATS1 loss	mesothelioma	0	21		-0.3173								n too small
+TEAD3	LATS2 loss	pan-cancer	9	1169	-0.2693	-0.2648	-0.0045	-0.0836	0.0765	-0.027	-0.507	0.461	0.712	
+TEAD3	LATS2 loss	mesothelioma	2	19	-0.1311	-0.3369								n too small
+TEAD3	LATS1 or LATS2 loss	pan-cancer	26	1152	-0.2747	-0.2646	-0.0101	-0.0534	0.0342	-0.06	-0.326	0.205	0.431	
+TEAD3	LATS1 or LATS2 loss	mesothelioma	2	19	-0.1311	-0.3369								n too small
+TEAD3	LATS1 and LATS2 both altered	pan-cancer	12	1166	-0.2785	-0.2647	-0.0138	-0.096	0.06	-0.082	-0.579	0.357	0.665	
+TEAD3	LATS1 and LATS2 both altered	mesothelioma	0	21		-0.3173								n too small
+TEAD3	LATS1/2 loss AND NF2 intact  [patient configuration]	pan-cancer	24	1154	-0.2796	-0.2645	-0.0151	-0.0572	0.0292	-0.09	-0.347	0.174	0.363	
+TEAD3	LATS1/2 loss AND NF2 intact  [patient configuration]	mesothelioma	1	20	-0.1939	-0.3235								n too small
+TEAD3	LATS1/2 any-alteration AND NF2 intact	pan-cancer	89	1089	-0.2764	-0.2639	-0.0125	-0.0409	0.0155	-0.075	-0.249	0.092	0.151	
+TEAD3	LATS1/2 any-alteration AND NF2 intact	mesothelioma	3	18	-0.3966	-0.3041	-0.0924	-0.295	0.1137	-0.447	-1.827	0.569	0.471	
+TEAD3	NF2 loss AND LATS1/2 loss	pan-cancer	2	1176	-0.215	-0.2649								n too small
+TEAD3	NF2 loss AND LATS1/2 loss	mesothelioma	1	20	-0.0682	-0.3298								n too small
+TEAD3	BAP1 loss (LoF or deletion)	pan-cancer	19	1159	-0.2264	-0.2655	0.0391	-0.0148	0.0923	0.234	-0.089	0.554	0.388	
+TEAD3	BAP1 loss (LoF or deletion)	mesothelioma	7	14	-0.2018	-0.3751	0.1733	0.0418	0.3072	0.906	0.246	1.742	0.0938	
+TEAD4	NF2 loss (LoF or deletion)	pan-cancer	36	1142	-0.2056	-0.1353	-0.0703	-0.1328	-0.0121	-0.455	-0.862	-0.079	0.0285	
+TEAD4	NF2 loss (LoF or deletion)	mesothelioma	4	17	-0.3252	-0.2306	-0.0947	-0.3054	0.1068	-0.435	-1.916	0.476	0.362	
+TEAD4	NF2 any protein-altering or deletion	pan-cancer	47	1131	-0.2001	-0.1349	-0.0652	-0.1165	-0.016	-0.423	-0.754	-0.104	0.0152	
+TEAD4	NF2 any protein-altering or deletion	mesothelioma	4	17	-0.3252	-0.2306	-0.0947	-0.3064	0.1038	-0.435	-1.939	0.469	0.362	
+TEAD4	LATS1 loss	pan-cancer	18	1160	-0.1563	-0.1372	-0.0191	-0.0972	0.0575	-0.123	-0.632	0.372	0.731	
+TEAD4	LATS1 loss	mesothelioma	0	21		-0.2486								n too small
+TEAD4	LATS2 loss	pan-cancer	9	1169	-0.1435	-0.1374	-0.0061	-0.0583	0.0529	-0.039	-0.378	0.342	0.632	
+TEAD4	LATS2 loss	mesothelioma	2	19	-0.1547	-0.2585								n too small
+TEAD4	LATS1 or LATS2 loss	pan-cancer	26	1152	-0.1511	-0.1372	-0.0139	-0.0736	0.0422	-0.09	-0.48	0.274	0.638	
+TEAD4	LATS1 or LATS2 loss	mesothelioma	2	19	-0.1547	-0.2585								n too small
+TEAD4	LATS1 and LATS2 both altered	pan-cancer	12	1166	-0.0488	-0.1384	0.0896	0.0026	0.1714	0.58	0.016	1.122	0.0565	
+TEAD4	LATS1 and LATS2 both altered	mesothelioma	0	21		-0.2486								n too small
+TEAD4	LATS1/2 loss AND NF2 intact  [patient configuration]	pan-cancer	24	1154	-0.1435	-0.1373	-0.0061	-0.0689	0.053	-0.04	-0.449	0.34	0.936	
+TEAD4	LATS1/2 loss AND NF2 intact  [patient configuration]	mesothelioma	1	20	-0.0934	-0.2564								n too small
+TEAD4	LATS1/2 any-alteration AND NF2 intact	pan-cancer	89	1089	-0.1705	-0.1348	-0.0357	-0.0805	0.0062	-0.231	-0.512	0.042	0.263	
+TEAD4	LATS1/2 any-alteration AND NF2 intact	mesothelioma	3	18	-0.3832	-0.2262	-0.1571	-0.4381	0.1176	-0.735	-2.822	0.625	0.412	
+TEAD4	NF2 loss AND LATS1/2 loss	pan-cancer	2	1176	-0.2425	-0.1373								n too small
+TEAD4	NF2 loss AND LATS1/2 loss	mesothelioma	1	20	-0.216	-0.2502								n too small
+TEAD4	BAP1 loss (LoF or deletion)	pan-cancer	19	1159	-0.2253	-0.136	-0.0893	-0.2018	0.0127	-0.578	-1.299	0.083	0.278	
+TEAD4	BAP1 loss (LoF or deletion)	mesothelioma	7	14	-0.2569	-0.2445	-0.0124	-0.2311	0.1831	-0.056	-1.117	1.02	0.971	
+YAP1_or_WWTR1_min	NF2 loss (LoF or deletion)	pan-cancer	36	1142	-0.6873	-0.4861	-0.2012	-0.3306	-0.0833	-0.63	-1.041	-0.26	0.000647	
+YAP1_or_WWTR1_min	NF2 loss (LoF or deletion)	mesothelioma	4	17	-0.9101	-0.6087	-0.3014	-0.5894	-0.0335	-1.243	-3.629	-0.13	0.0648	
+YAP1_or_WWTR1_min	NF2 any protein-altering or deletion	pan-cancer	47	1131	-0.6795	-0.4845	-0.1951	-0.3099	-0.0888	-0.612	-0.973	-0.277	0.000177	
+YAP1_or_WWTR1_min	NF2 any protein-altering or deletion	mesothelioma	4	17	-0.9101	-0.6087	-0.3014	-0.5867	-0.0169	-1.243	-3.725	-0.07	0.0648	
+YAP1_or_WWTR1_min	LATS1 loss	pan-cancer	18	1160	-0.508	-0.492	-0.016	-0.1675	0.1131	-0.05	-0.524	0.354	0.77	
+YAP1_or_WWTR1_min	LATS1 loss	mesothelioma	0	21		-0.6661								n too small
+YAP1_or_WWTR1_min	LATS2 loss	pan-cancer	9	1169	-0.7722	-0.4901	-0.2821	-0.6495	0.0221	-0.881	-2.051	0.07	0.0822	
+YAP1_or_WWTR1_min	LATS2 loss	mesothelioma	2	19	-1.013	-0.6295								n too small
+YAP1_or_WWTR1_min	LATS1 or LATS2 loss	pan-cancer	26	1152	-0.5904	-0.49	-0.1003	-0.277	0.0501	-0.313	-0.861	0.159	0.288	
+YAP1_or_WWTR1_min	LATS1 or LATS2 loss	mesothelioma	2	19	-1.013	-0.6295								n too small
+YAP1_or_WWTR1_min	LATS1 and LATS2 both altered	pan-cancer	12	1166	-0.5016	-0.4921	-0.0095	-0.1406	0.1208	-0.03	-0.439	0.375	0.622	
+YAP1_or_WWTR1_min	LATS1 and LATS2 both altered	mesothelioma	0	21		-0.6661								n too small
+YAP1_or_WWTR1_min	LATS1/2 loss AND NF2 intact  [patient configuration]	pan-cancer	24	1154	-0.5055	-0.492	-0.0135	-0.1306	0.0945	-0.042	-0.414	0.292	0.683	
+YAP1_or_WWTR1_min	LATS1/2 loss AND NF2 intact  [patient configuration]	mesothelioma	1	20	-0.7331	-0.6627								n too small
+YAP1_or_WWTR1_min	LATS1/2 any-alteration AND NF2 intact	pan-cancer	89	1089	-0.4623	-0.4947	0.0324	-0.0271	0.0899	0.101	-0.085	0.279	0.638	
+YAP1_or_WWTR1_min	LATS1/2 any-alteration AND NF2 intact	mesothelioma	3	18	-0.6487	-0.669	0.0203	-0.1206	0.1716	0.074	-0.702	0.555	0.6	
+YAP1_or_WWTR1_min	NF2 loss AND LATS1/2 loss	pan-cancer	2	1176	-1.6093	-0.4903								n too small
+YAP1_or_WWTR1_min	NF2 loss AND LATS1/2 loss	mesothelioma	1	20	-1.2929	-0.6347								n too small
+YAP1_or_WWTR1_min	BAP1 loss (LoF or deletion)	pan-cancer	19	1159	-0.5037	-0.4921	-0.0117	-0.1782	0.1263	-0.036	-0.556	0.392	0.968	
+YAP1_or_WWTR1_min	BAP1 loss (LoF or deletion)	mesothelioma	7	14	-0.558	-0.7201	0.1621	-0.1296	0.3765	0.623	-0.434	2.337	0.02	
+TEAD1_4_mean	NF2 loss (LoF or deletion)	pan-cancer	36	1142	-0.2591	-0.1853	-0.0738	-0.1243	-0.0264	-0.685	-1.158	-0.246	0.00362	
+TEAD1_4_mean	NF2 loss (LoF or deletion)	mesothelioma	4	17	-0.4004	-0.263	-0.1374	-0.2551	-0.0248	-1.105	-2.61	-0.21	0.0518	
+TEAD1_4_mean	NF2 any protein-altering or deletion	pan-cancer	47	1131	-0.2469	-0.1851	-0.0619	-0.1046	-0.0211	-0.574	-0.975	-0.199	0.0059	
+TEAD1_4_mean	NF2 any protein-altering or deletion	mesothelioma	4	17	-0.4004	-0.263	-0.1374	-0.2563	-0.0228	-1.105	-2.589	-0.194	0.0518	
+TEAD1_4_mean	LATS1 loss	pan-cancer	18	1160	-0.1942	-0.1874	-0.0067	-0.0436	0.0305	-0.062	-0.404	0.283	0.52	
+TEAD1_4_mean	LATS1 loss	mesothelioma	0	21		-0.2892								n too small
+TEAD1_4_mean	LATS2 loss	pan-cancer	9	1169	-0.2169	-0.1873	-0.0296	-0.1052	0.0371	-0.273	-0.972	0.339	0.411	
+TEAD1_4_mean	LATS2 loss	mesothelioma	2	19	-0.259	-0.2923								n too small
+TEAD1_4_mean	LATS1 or LATS2 loss	pan-cancer	26	1152	-0.2009	-0.1872	-0.0137	-0.0509	0.0218	-0.126	-0.471	0.202	0.362	
+TEAD1_4_mean	LATS1 or LATS2 loss	mesothelioma	2	19	-0.259	-0.2923								n too small
+TEAD1_4_mean	LATS1 and LATS2 both altered	pan-cancer	12	1166	-0.1466	-0.188	0.0413	-0.0037	0.0868	0.381	-0.035	0.801	0.223	
+TEAD1_4_mean	LATS1 and LATS2 both altered	mesothelioma	0	21		-0.2892								n too small
+TEAD1_4_mean	LATS1/2 loss AND NF2 intact  [patient configuration]	pan-cancer	24	1154	-0.1853	-0.1876	0.0022	-0.0297	0.0326	0.021	-0.276	0.302	0.751	
+TEAD1_4_mean	LATS1/2 loss AND NF2 intact  [patient configuration]	mesothelioma	1	20	-0.1897	-0.2941								n too small
+TEAD1_4_mean	LATS1/2 any-alteration AND NF2 intact	pan-cancer	89	1089	-0.2021	-0.1864	-0.0157	-0.0414	0.0094	-0.145	-0.38	0.088	0.304	
+TEAD1_4_mean	LATS1/2 any-alteration AND NF2 intact	mesothelioma	3	18	-0.3328	-0.2819	-0.051	-0.2231	0.0961	-0.376	-1.982	0.804	0.669	
+TEAD1_4_mean	NF2 loss AND LATS1/2 loss	pan-cancer	2	1176	-0.3881	-0.1872								n too small
+TEAD1_4_mean	NF2 loss AND LATS1/2 loss	mesothelioma	1	20	-0.3283	-0.2872								n too small
+TEAD1_4_mean	BAP1 loss (LoF or deletion)	pan-cancer	19	1159	-0.1921	-0.1875	-0.0046	-0.0531	0.043	-0.043	-0.492	0.394	0.774	
+TEAD1_4_mean	BAP1 loss (LoF or deletion)	mesothelioma	7	14	-0.2045	-0.3315	0.1269	0.0302	0.2263	1.046	0.279	2.034	0.0379	

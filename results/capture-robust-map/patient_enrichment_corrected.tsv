@@ -1,0 +1,55 @@
+model	table	level	space	d15	percentile	n_TCGA_farther	neighbours	n_MESO	TPM_share_OncoKB
+uncorrected	vendor	all	all	25.3452	100	0	13 MESO, 1 ESCA, 1 UCEC	13	0.4211
+uncorrected	vendor	all	var2000	10.8748	99.6054	12	15 MESO	15	0.4211
+uncorrected	vendor	all	pca50	5.78012	96.5801	104	13 MESO, 1 KICH, 1 ESCA	13	0.4211
+one factor on OncoKB	vendor	all	all	25.3991	100	0	14 MESO, 1 ESCA	14	0.199418
+one factor on OncoKB	vendor	all	var2000	10.8631	99.6054	12	15 MESO	15	0.199418
+one factor on OncoKB	vendor	all	pca50	5.70409	95.9553	123	13 MESO, 1 KICH, 1 ESCA	13	0.199418
+one factor per external-list stratum	vendor	all	all	25.1915	100	0	14 MESO, 1 ESCA	14	0.142842
+one factor per external-list stratum	vendor	all	var2000	10.787	99.5725	13	15 MESO	15	0.142842
+one factor per external-list stratum	vendor	all	pca50	5.7002	95.9553	123	13 MESO, 1 KICH, 1 ESCA	13	0.142842
+fixed sweep: divide OncoKB by 2	vendor	all	all	25.3006	100	0	13 MESO, 1 ESCA, 1 UCEC	13	0.266705
+fixed sweep: divide OncoKB by 2	vendor	all	var2000	10.8421	99.6054	12	15 MESO	15	0.266705
+fixed sweep: divide OncoKB by 2	vendor	all	pca50	5.72952	96.2512	114	13 MESO, 1 KICH, 1 ESCA	13	0.266705
+fixed sweep: divide OncoKB by 4	vendor	all	all	25.4637	100	0	14 MESO, 1 ESCA	14	0.153872
+fixed sweep: divide OncoKB by 4	vendor	all	var2000	10.9	99.6383	11	15 MESO	15	0.153872
+fixed sweep: divide OncoKB by 4	vendor	all	pca50	5.69739	95.9553	123	13 MESO, 1 KICH, 1 ESCA	13	0.153872
+fixed sweep: divide OncoKB by 8	vendor	all	all	25.8371	100	0	14 MESO, 1 ESCA	14	0.0833482
+fixed sweep: divide OncoKB by 8	vendor	all	var2000	10.9985	99.6712	10	15 MESO	15	0.0833482
+fixed sweep: divide OncoKB by 8	vendor	all	pca50	5.71153	96.0539	120	14 MESO, 1 KICH	14	0.0833482
+fixed sweep: divide OncoKB by 16	vendor	all	all	26.5163	100	0	14 MESO, 1 ESCA	14	0.0434864
+fixed sweep: divide OncoKB by 16	vendor	all	var2000	11.1376	99.7698	7	15 MESO	15	0.0434864
+fixed sweep: divide OncoKB by 16	vendor	all	pca50	5.75451	96.4485	108	14 MESO, 1 KICH	14	0.0434864
+fixed sweep: divide OncoKB by 32	vendor	all	all	27.3457	100	0	14 MESO, 1 ESCA	14	0.0222265
+fixed sweep: divide OncoKB by 32	vendor	all	var2000	11.2792	99.8027	6	15 MESO	15	0.0222265
+fixed sweep: divide OncoKB by 32	vendor	all	pca50	5.80821	96.876	95	14 MESO, 1 KICH	14	0.0222265
+fixed sweep: divide OncoKB by 64	vendor	all	all	28.2808	100	0	15 MESO	15	0.0112381
+fixed sweep: divide OncoKB by 64	vendor	all	var2000	11.4091	99.8356	5	15 MESO	15	0.0112381
+fixed sweep: divide OncoKB by 64	vendor	all	pca50	5.86397	97.0733	89	14 MESO, 1 KICH	14	0.0112381
+uncorrected	salmon	all	all	25.2527	100	0	10 MESO, 2 ESCA, 1 UCEC, 1 COAD, 1 STAD	10	0.408781
+uncorrected	salmon	all	var2000	10.6721	99.5396	14	15 MESO	15	0.408781
+uncorrected	salmon	all	pca50	5.69479	95.9224	124	11 MESO, 1 KICH, 1 ESCA, 1 LUAD, 1 SARC	11	0.408781
+one factor on OncoKB	salmon	all	all	25.2064	100	0	11 MESO, 2 ESCA, 1 UCEC, 1 COAD	11	0.199306
+one factor on OncoKB	salmon	all	var2000	10.6382	99.5067	15	15 MESO	15	0.199306
+one factor on OncoKB	salmon	all	pca50	5.69084	95.8566	126	11 MESO, 1 KICH, 1 ESCA, 1 LUAD, 1 SARC	11	0.199306
+one factor per external-list stratum	salmon	all	all	25.0069	100	0	11 MESO, 2 ESCA, 1 UCEC, 1 COAD	11	0.146511
+one factor per external-list stratum	salmon	all	var2000	10.5816	99.4081	18	15 MESO	15	0.146511
+one factor per external-list stratum	salmon	all	pca50	5.6093	95.2647	144	11 MESO, 1 KICH, 1 ESCA, 1 SARC, 1 LUAD	11	0.146511
+fixed sweep: divide OncoKB by 2	salmon	all	all	25.145	100	0	11 MESO, 2 ESCA, 1 UCEC, 1 COAD	11	0.256898
+fixed sweep: divide OncoKB by 2	salmon	all	var2000	10.6334	99.5067	15	15 MESO	15	0.256898
+fixed sweep: divide OncoKB by 2	salmon	all	pca50	5.68867	95.8237	127	11 MESO, 1 KICH, 1 ESCA, 1 LUAD, 1 SARC	11	0.256898
+fixed sweep: divide OncoKB by 4	salmon	all	all	25.2889	100	0	12 MESO, 1 UCEC, 1 ESCA, 1 COAD	12	0.14738
+fixed sweep: divide OncoKB by 4	salmon	all	var2000	10.6615	99.5067	15	15 MESO	15	0.14738
+fixed sweep: divide OncoKB by 4	salmon	all	pca50	5.69003	95.8566	126	12 MESO, 1 KICH, 1 ESCA, 1 LUAD	12	0.14738
+fixed sweep: divide OncoKB by 8	salmon	all	all	25.6447	100	0	12 MESO, 1 UCEC, 1 ESCA, 1 COAD	12	0.0795522
+fixed sweep: divide OncoKB by 8	salmon	all	var2000	10.7705	99.5725	13	15 MESO	15	0.0795522
+fixed sweep: divide OncoKB by 8	salmon	all	pca50	5.67493	95.758	129	13 MESO, 1 KICH, 1 ESCA	13	0.0795522
+fixed sweep: divide OncoKB by 16	salmon	all	all	26.2804	100	0	13 MESO, 1 UCEC, 1 ESCA	13	0.0414238
+fixed sweep: divide OncoKB by 16	salmon	all	var2000	10.9182	99.6383	11	15 MESO	15	0.0414238
+fixed sweep: divide OncoKB by 16	salmon	all	pca50	5.7065	95.9882	122	12 MESO, 1 KICH, 1 ESCA, 1 LUAD	12	0.0414238
+fixed sweep: divide OncoKB by 32	salmon	all	all	27.1144	100	0	13 MESO, 1 UCEC, 1 ESCA	13	0.0211499
+fixed sweep: divide OncoKB by 32	salmon	all	var2000	11.0457	99.704	9	15 MESO	15	0.0211499
+fixed sweep: divide OncoKB by 32	salmon	all	pca50	5.71526	96.1197	118	12 MESO, 1 KICH, 1 ESCA, 1 LUAD	12	0.0211499
+fixed sweep: divide OncoKB by 64	salmon	all	all	28.041	100	0	13 MESO, 1 UCEC, 1 KICH	13	0.010688
+fixed sweep: divide OncoKB by 64	salmon	all	var2000	11.1363	99.7698	7	15 MESO	15	0.010688
+fixed sweep: divide OncoKB by 64	salmon	all	pca50	5.71663	96.1526	117	12 MESO, 1 KICH, 1 ESCA, 1 LUAD	12	0.010688

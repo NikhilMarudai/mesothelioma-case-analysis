@@ -1,0 +1,13 @@
+genes	tested_on	standard_libraries	capture_or_ffpe	auc	balanced_accuracy
+all off-panel genes	BostonGene	60	60	1	0.9
+all off-panel genes	Tempus	79	368	0.99828	0.5
+all off-panel genes	SU2C	146	146	0.5122	0.50342
+all off-panel genes	TCGA-FFPE	51	51	0.99116	0.87255
+all off-panel genes	Caris older assay	0	11		1
+all off-panel genes	Caris hybrid assay	0	2		1
+assay-robust genes only	BostonGene	60	60	1	0.84167
+assay-robust genes only	Tempus	79	368	0.99013	0.58861
+assay-robust genes only	SU2C	146	146	0.50479	0.50342
+assay-robust genes only	TCGA-FFPE	51	51	0.99423	0.87255
+assay-robust genes only	Caris older assay	0	11		1
+assay-robust genes only	Caris hybrid assay	0	2		1

@@ -1,0 +1,9 @@
+universe	null	genes	genes_with_widened_stratum
+level 5 minus capture-shifted	A size	200	0
+level 5 minus capture-shifted	B1 expression	200	3
+level 5 minus capture-shifted	B2 expression+shift	200	3
+level 5 minus capture-shifted	C poles shuffled	200	0
+original universe	A size	200	0
+original universe	B1 expression	200	0
+original universe	B2 expression+shift	200	3
+original universe	C poles shuffled	200	0

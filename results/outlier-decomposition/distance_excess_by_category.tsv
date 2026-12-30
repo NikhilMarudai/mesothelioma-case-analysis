@@ -1,0 +1,10 @@
+category	genes	gene_share	excess_share_vs_15_nearest_MESO	excess_share_vs_MESO_centroid	fold_over_gene_share	mean_signed_rank_deviation
+(i) brain-high	2058	0.116055	0.115267	0.110776	0.993209	0.0260531
+(ii) assay-prone, not brain-high	8426	0.475159	0.55099	0.567669	1.15959	0.00694061
+(iii) everything else	7249	0.408786	0.333743	0.321554	0.816425	-0.0154641
+overlapping: cancer-gene list	1170	0.0659787	0.121265	0.123124	1.83795	0.136153
+overlapping: cross-assay unstable	4434	0.250042	0.311262	0.332976	1.24484	-0.0231932
+overlapping: length/GC extreme	6332	0.357074	0.413242	0.424556	1.1573	0.021741
+overlapping: assay-prone incl. brain-high	9581	0.540292	0.62835	0.643934	1.16298	0.0111113
+brain-high, patient above MESO	1165	0.0656967	0.0767024	0.0723011	1.16752	0.152929
+brain-high, patient below MESO	893	0.0503581	0.0385643	0.0384753	0.765801	-0.139468

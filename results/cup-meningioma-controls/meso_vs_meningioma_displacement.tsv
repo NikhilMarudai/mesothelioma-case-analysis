@@ -1,0 +1,41 @@
+signature	group	n	perturbation	median_score	min	max	wrong_side
+all mesotheliomas	TCGA MESO	87	none	1.06672	0.377343	1.21371	0
+non-epithelioid mesotheliomas only	TCGA MESO	87	none	1.07571	0.554638	1.23226	0
+all mesotheliomas	TCGA MESO	87	10% cerebellum	0.841985	0.23005	0.988887	0
+non-epithelioid mesotheliomas only	TCGA MESO	87	10% cerebellum	0.904964	0.422792	1.06554	0
+all mesotheliomas	TCGA MESO	87	30% cerebellum	0.681182	0.172074	0.825328	0
+non-epithelioid mesotheliomas only	TCGA MESO	87	30% cerebellum	0.746095	0.327079	0.897594	0
+all mesotheliomas	TCGA MESO	87	background floor, median 1 TPM	1.01469	0.370133	1.21245	0
+non-epithelioid mesotheliomas only	TCGA MESO	87	background floor, median 1 TPM	1.0395	0.538296	1.26179	0
+all mesotheliomas	TCGA MESO	87	background floor, median 3 TPM	0.934902	0.389419	1.16762	0
+non-epithelioid mesotheliomas only	TCGA MESO	87	background floor, median 3 TPM	0.962181	0.542441	1.21253	0
+all mesotheliomas	MESOMICS	109	none	0.939276	-0.0931796	1.12667	1
+non-epithelioid mesotheliomas only	MESOMICS	109	none	0.914816	0.252261	1.10505	0
+all mesotheliomas	MESOMICS	109	10% cerebellum	0.787679	-0.12537	0.968779	1
+non-epithelioid mesotheliomas only	MESOMICS	109	10% cerebellum	0.790601	0.17892	0.977581	0
+all mesotheliomas	MESOMICS	109	30% cerebellum	0.658581	-0.140399	0.842519	1
+non-epithelioid mesotheliomas only	MESOMICS	109	30% cerebellum	0.666928	0.129317	0.846942	0
+all mesotheliomas	MESOMICS	109	background floor, median 1 TPM	0.920034	-0.125934	1.1191	1
+non-epithelioid mesotheliomas only	MESOMICS	109	background floor, median 1 TPM	0.884796	0.200091	1.05562	0
+all mesotheliomas	MESOMICS	109	background floor, median 3 TPM	0.85869	-0.123844	1.08356	1
+non-epithelioid mesotheliomas only	MESOMICS	109	background floor, median 3 TPM	0.831261	0.173802	1.03145	0
+all mesotheliomas	MEN GSE183653	185	none	-0.936066	-1.24666	0.384979	4
+non-epithelioid mesotheliomas only	MEN GSE183653	185	none	-0.958528	-1.22289	0.449661	6
+all mesotheliomas	MEN GSE183653	185	10% cerebellum	-0.882574	-1.14455	0.344085	4
+non-epithelioid mesotheliomas only	MEN GSE183653	185	10% cerebellum	-0.887522	-1.12027	0.443632	6
+all mesotheliomas	MEN GSE183653	185	30% cerebellum	-0.771532	-1.00289	0.31155	4
+non-epithelioid mesotheliomas only	MEN GSE183653	185	30% cerebellum	-0.766162	-0.994027	0.407203	6
+all mesotheliomas	MEN GSE183653	185	background floor, median 1 TPM	-0.958664	-1.30706	0.404292	3
+non-epithelioid mesotheliomas only	MEN GSE183653	185	background floor, median 1 TPM	-0.973646	-1.29277	0.465439	4
+all mesotheliomas	MEN GSE183653	185	background floor, median 3 TPM	-0.932428	-1.27951	0.387538	3
+non-epithelioid mesotheliomas only	MEN GSE183653	185	background floor, median 3 TPM	-0.939468	-1.30808	0.47921	4
+all mesotheliomas	MEN-BAP1	13	none	-0.974891	-1.32357	-0.792	0
+non-epithelioid mesotheliomas only	MEN-BAP1	13	none	-0.996454	-1.31194	-0.722306	0
+all mesotheliomas	MEN-BAP1	13	10% cerebellum	-0.940861	-1.21819	-0.740921	0
+non-epithelioid mesotheliomas only	MEN-BAP1	13	10% cerebellum	-0.934941	-1.17848	-0.641267	0
+all mesotheliomas	MEN-BAP1	13	30% cerebellum	-0.854427	-1.09589	-0.656525	0
+non-epithelioid mesotheliomas only	MEN-BAP1	13	30% cerebellum	-0.828334	-1.04495	-0.547337	0
+all mesotheliomas	MEN-BAP1	13	background floor, median 1 TPM	-0.975749	-1.30992	-0.832954	0
+non-epithelioid mesotheliomas only	MEN-BAP1	13	background floor, median 1 TPM	-1.00285	-1.2794	-0.709291	0
+all mesotheliomas	MEN-BAP1	13	background floor, median 3 TPM	-0.949954	-1.2689	-0.815019	0
+non-epithelioid mesotheliomas only	MEN-BAP1	13	background floor, median 3 TPM	-0.975423	-1.20518	-0.688976	0

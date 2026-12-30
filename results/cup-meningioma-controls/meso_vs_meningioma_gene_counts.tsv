@@ -1,0 +1,13 @@
+signature	genes_per_side	genes_passing_AUC_up	genes_passing_AUC_down	used_up	used_down
+all mesotheliomas	50	82	89	50	50
+all mesotheliomas	25	82	89	25	25
+all mesotheliomas	100	82	89	82	89
+all mesotheliomas	200	82	89	82	89
+non-epithelioid mesotheliomas only	50	58	88	50	50
+non-epithelioid mesotheliomas only	25	58	88	25	25
+non-epithelioid mesotheliomas only	100	58	88	58	88
+non-epithelioid mesotheliomas only	200	58	88	58	88
+all mesotheliomas, genes stable between laboratories	50	49	46	49	46
+all mesotheliomas, genes stable between laboratories	25	49	46	25	25
+all mesotheliomas, genes stable between laboratories	100	49	46	49	46
+all mesotheliomas, genes stable between laboratories	200	49	46	49	46

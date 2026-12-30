@@ -1,0 +1,27 @@
+cohort	offset	mean_abs_error	spearman	share_off_by_more_than_20
+Tempus paired pancreas	none	19.759	0.54601	0.41772
+Tempus paired pancreas	public only	14.734	0.55293	0.21519
+Tempus paired pancreas	1 same-assay tumours	15.105		0.22
+Tempus paired pancreas	2 same-assay tumours	16.555		0.305
+Tempus paired pancreas	3 same-assay tumours	18.405		0.335
+Tempus paired pancreas	5 same-assay tumours	16.075		0.295
+Tempus paired pancreas	10 same-assay tumours	14.625		0.25
+Tempus paired pancreas	20 same-assay tumours	15.05		0.24
+Tempus paired pancreas	40 same-assay tumours	16.055		0.275
+SU2C paired prostate	none	36.575	0.9277	0.61644
+SU2C paired prostate	public only	41.034	0.90878	0.62329
+SU2C paired prostate	1 same-assay tumours	17.4		0.33
+SU2C paired prostate	2 same-assay tumours	12.85		0.24
+SU2C paired prostate	3 same-assay tumours	9.485		0.15
+SU2C paired prostate	5 same-assay tumours	14.1		0.265
+SU2C paired prostate	10 same-assay tumours	16.915		0.32
+SU2C paired prostate	20 same-assay tumours	7.21		0.095
+SU2C paired prostate	40 same-assay tumours	6.235		0.04
+TCGA FFPE paired	none	14.039	0.80374	0.29412
+TCGA FFPE paired	public only	14.333	0.7938	0.29412
+TCGA FFPE paired	1 same-assay tumours	19.825		0.365
+TCGA FFPE paired	2 same-assay tumours	16.665		0.31
+TCGA FFPE paired	3 same-assay tumours	19		0.365
+TCGA FFPE paired	5 same-assay tumours	17.4		0.315
+TCGA FFPE paired	10 same-assay tumours	17.3		0.335
+TCGA FFPE paired	20 same-assay tumours	16.17		0.305

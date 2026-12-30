@@ -1,0 +1,91 @@
+scenario	genes	rank	project	distance
+all genes	17733	1	ESCA	24.2852
+all genes	17733	2	MESO	24.3483
+all genes	17733	3	SARC	24.9193
+all genes	17733	4	SKCM	25.1787
+all genes	17733	5	LUSC	25.2926
+all genes	17733	6	BRCA	25.4425
+no brain-high genes	15675	1	ESCA	22.3628
+no brain-high genes	15675	2	MESO	22.5759
+no brain-high genes	15675	3	SARC	23.0923
+no brain-high genes	15675	4	SKCM	23.2746
+no brain-high genes	15675	5	LUSC	23.3634
+no brain-high genes	15675	6	BRCA	23.455
+brain-negligible genes only	3390	1	UVM	17.7774
+brain-negligible genes only	3390	2	SARC	17.7891
+brain-negligible genes only	3390	3	ACC	17.8097
+brain-negligible genes only	3390	4	SKCM	17.8607
+brain-negligible genes only	3390	5	MESO	18.1155
+brain-negligible genes only	3390	6	UCEC	18.1419
+brain-negligible, tumour-expressed genes (post hoc)	719	1	SARC	7.54608
+brain-negligible, tumour-expressed genes (post hoc)	719	2	SKCM	7.6441
+brain-negligible, tumour-expressed genes (post hoc)	719	3	MESO	7.64883
+brain-negligible, tumour-expressed genes (post hoc)	719	4	UCS	7.69296
+brain-negligible, tumour-expressed genes (post hoc)	719	5	LGG	7.94833
+brain-negligible, tumour-expressed genes (post hoc)	719	6	ESCA	7.98437
+brain-matched references (central)	17733	1	ESCA	24.298
+brain-matched references (central)	17733	2	MESO	24.6138
+brain-matched references (central)	17733	3	SARC	25.2439
+brain-matched references (central)	17733	4	LUSC	25.3305
+brain-matched references (central)	17733	5	SKCM	25.4481
+brain-matched references (central)	17733	6	BRCA	25.4696
+brain-matched references (upper)	17733	1	ESCA	24.6494
+brain-matched references (upper)	17733	2	MESO	25.0337
+brain-matched references (upper)	17733	3	SARC	25.6495
+brain-matched references (upper)	17733	4	LUSC	25.6555
+brain-matched references (upper)	17733	5	BRCA	25.7608
+brain-matched references (upper)	17733	6	STAD	25.8316
+no cancer-list genes	16563	1	MESO	23.1137
+no cancer-list genes	16563	2	ESCA	23.2636
+no cancer-list genes	16563	3	SARC	23.7426
+no cancer-list genes	16563	4	SKCM	23.9331
+no cancer-list genes	16563	5	LUSC	24.0944
+no cancer-list genes	16563	6	BRCA	24.2837
+cross-assay-stable genes	13299	1	MESO	19.8798
+cross-assay-stable genes	13299	2	SARC	20.3244
+cross-assay-stable genes	13299	3	ESCA	20.532
+cross-assay-stable genes	13299	4	SKCM	20.616
+cross-assay-stable genes	13299	5	LUSC	21.03
+cross-assay-stable genes	13299	6	BRCA	21.1838
+mid length and GC	11401	1	MESO	19.2294
+mid length and GC	11401	2	ESCA	19.4096
+mid length and GC	11401	3	SARC	19.9505
+mid length and GC	11401	4	LUSC	20.0111
+mid length and GC	11401	5	SKCM	20.2328
+mid length and GC	11401	6	BRCA	20.304
+all assay filters	8152	1	MESO	15.098
+all assay filters	8152	2	SARC	15.6624
+all assay filters	8152	3	ESCA	15.7347
+all assay filters	8152	4	SKCM	15.8796
+all assay filters	8152	5	LUSC	15.9836
+all assay filters	8152	6	BRCA	16.1746
+all assay filters + brain-matched (central)	8152	1	MESO	15.2983
+all assay filters + brain-matched (central)	8152	2	ESCA	15.7205
+all assay filters + brain-matched (central)	8152	3	SARC	15.912
+all assay filters + brain-matched (central)	8152	4	LUSC	15.9942
+all assay filters + brain-matched (central)	8152	5	SKCM	16.0846
+all assay filters + brain-matched (central)	8152	6	BRCA	16.1712
+all assay filters + brain-negligible	1623	1	ACC	12.2093
+all assay filters + brain-negligible	1623	2	SARC	12.2197
+all assay filters + brain-negligible	1623	3	UVM	12.2368
+all assay filters + brain-negligible	1623	4	SKCM	12.332
+all assay filters + brain-negligible	1623	5	MESO	12.4
+all assay filters + brain-negligible	1623	6	UCEC	12.4169
+random genes, size of all assay filters #1	8152	1	ESCA	16.4125
+random genes, size of all assay filters #1	8152	2	MESO	16.5217
+random genes, size of all assay filters #1	8152	3	SARC	16.842
+random genes, size of all assay filters #1	8152	4	LUSC	17.0704
+random genes, size of all assay filters #1	8152	5	SKCM	17.0743
+random genes, size of all assay filters #1	8152	6	BRCA	17.266
+random genes, size of all assay filters #2	8152	1	MESO	16.1958
+random genes, size of all assay filters #2	8152	2	ESCA	16.251
+random genes, size of all assay filters #2	8152	3	SARC	16.5128
+random genes, size of all assay filters #2	8152	4	SKCM	16.7398
+random genes, size of all assay filters #2	8152	5	LUSC	16.886
+random genes, size of all assay filters #2	8152	6	BRCA	16.9565
+random genes, size of all assay filters #3	8152	1	MESO	16.4244
+random genes, size of all assay filters #3	8152	2	ESCA	16.4292
+random genes, size of all assay filters #3	8152	3	SARC	16.8137
+random genes, size of all assay filters #3	8152	4	SKCM	16.9601
+random genes, size of all assay filters #3	8152	5	LUSC	17.0737
+random genes, size of all assay filters #3	8152	6	BRCA	17.2164

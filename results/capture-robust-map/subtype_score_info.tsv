@@ -1,0 +1,8 @@
+universe	score_genes	genes	n_epithelioid_genes	n_sarcomatoid_genes	heldout_AUC_E_vs_BS
+original universe	genes reselected in this universe	17698	100	100	0.916026
+level 1 minus OncoKB cancer list	genes reselected in this universe	16529	100	100	0.915385
+level 1 minus OncoKB cancer list	original score genes that survive the filter	16529	99	91	0.916667
+level 4 minus silent in TCGA	genes reselected in this universe	14469	100	100	0.915385
+level 4 minus silent in TCGA	original score genes that survive the filter	14469	93	85	0.916667
+level 5 minus capture-shifted	genes reselected in this universe	10732	100	100	0.917949
+level 5 minus capture-shifted	original score genes that survive the filter	10732	71	60	0.923077

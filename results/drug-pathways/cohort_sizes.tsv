@@ -1,0 +1,13 @@
+cohort	histology	n
+TCGA	Epithelioid	57
+TCGA	Biphasic	23
+TCGA	Sarcomatoid	2
+TCGA	Not specified	5
+MESOMICS	Epithelioid	71
+MESOMICS	Biphasic	25
+MESOMICS	Sarcomatoid	13
+MESOMICS	Not specified	0
+GSE327166	Epithelioid	40
+GSE327166	Biphasic	23
+GSE327166	Sarcomatoid	16
+GSE327166	Not specified	0

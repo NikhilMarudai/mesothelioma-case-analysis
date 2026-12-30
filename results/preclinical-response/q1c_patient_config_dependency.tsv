@@ -1,0 +1,22 @@
+gene	comparison	stratum	n_alt	n_wt	mean_alt	mean_wt	diff	diff_lo	diff_hi	cohen_d	d_lo	d_hi	mwu_p	note
+PRMT5	4/4 patient-config match vs all other lines	pan-cancer	0	1178		-1.0035								n too small
+PRMT5	4/4 patient-config match vs other mesothelioma lines	mesothelioma	0	21		-0.9445								n too small
+PRMT5	>=3/4 patient-config match vs rest	pan-cancer	14	1164	-1.1065	-1.0022	-0.1043	-0.2425	0.0536	-0.327	-0.766	0.169	0.111	
+WDR77	4/4 patient-config match vs all other lines	pan-cancer	0	1178		-1.3576								n too small
+WDR77	4/4 patient-config match vs other mesothelioma lines	mesothelioma	0	21		-1.2567								n too small
+WDR77	>=3/4 patient-config match vs rest	pan-cancer	14	1164	-1.4786	-1.3562	-0.1225	-0.324	0.0633	-0.299	-0.794	0.153	0.334	
+MAT2A	4/4 patient-config match vs all other lines	pan-cancer	0	1178		-1.7337								n too small
+MAT2A	4/4 patient-config match vs other mesothelioma lines	mesothelioma	0	21		-1.6581								n too small
+MAT2A	>=3/4 patient-config match vs rest	pan-cancer	14	1164	-1.7744	-1.7332	-0.0412	-0.2621	0.1808	-0.091	-0.581	0.402	0.69	
+YAP1	4/4 patient-config match vs all other lines	pan-cancer	0	1178		-0.336								n too small
+YAP1	4/4 patient-config match vs other mesothelioma lines	mesothelioma	0	21		-0.6069								n too small
+YAP1	>=3/4 patient-config match vs rest	pan-cancer	14	1164	-0.3936	-0.3354	-0.0582	-0.1599	0.0403	-0.179	-0.499	0.121	0.0964	
+WWTR1	4/4 patient-config match vs all other lines	pan-cancer	0	1178		-0.3515								n too small
+WWTR1	4/4 patient-config match vs other mesothelioma lines	mesothelioma	0	21		-0.445								n too small
+WWTR1	>=3/4 patient-config match vs rest	pan-cancer	14	1164	-0.342	-0.3516	0.0097	-0.0976	0.1037	0.036	-0.371	0.389	0.785	
+TEAD1	4/4 patient-config match vs all other lines	pan-cancer	0	1178		-0.2362								n too small
+TEAD1	4/4 patient-config match vs other mesothelioma lines	mesothelioma	0	21		-0.4667								n too small
+TEAD1	>=3/4 patient-config match vs rest	pan-cancer	14	1164	-0.3098	-0.2353	-0.0745	-0.2389	0.0826	-0.277	-0.895	0.309	0.292	
+YAP1_or_WWTR1_min	4/4 patient-config match vs all other lines	pan-cancer	0	1178		-0.4922								n too small
+YAP1_or_WWTR1_min	4/4 patient-config match vs other mesothelioma lines	mesothelioma	0	21		-0.6661								n too small
+YAP1_or_WWTR1_min	>=3/4 patient-config match vs rest	pan-cancer	14	1164	-0.4656	-0.4926	0.0269	-0.0754	0.131	0.084	-0.239	0.403	0.877	

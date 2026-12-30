@@ -1,0 +1,54 @@
+sample	cancer_type	loh_ascat	ploidy_ascat	loh_makeup_ascat	loh_absolute	ploidy_absolute	loh_makeup_absolute
+TCGA-06-5858	GBM	0.91451	2.171	doubled near-haploid	0.91426	1.0857	undoubled near-haploid
+TCGA-06-6698	GBM	0.89131	2.3287	doubled near-haploid	0.89131	1.1165	undoubled near-haploid
+TCGA-12-1090	GBM	0.87717	5.4176	doubled near-haploid	0.87668	2.1718	doubled near-haploid
+TCGA-19-1787	GBM	0.79714	4.5864	doubled near-haploid	0.83382	1.2162	undoubled near-haploid
+TCGA-2J-AABP	PAAD	0.73561	3.7177	mixed	0.79205	1.6656	mixed
+TCGA-32-1987	GBM	0.97597	2.1848	mixed	0.25811	4.0053	n/a (LOH <=70%)
+TCGA-3B-A9HT	SARC	0.86761	3.2549	doubled near-haploid	0	3.0611	n/a (LOH <=70%)
+TCGA-55-8301-b	LUAD	0.70785	1.4075	undoubled near-haploid	0.40083	2.1694	n/a (LOH <=70%)
+TCGA-73-4676	LUAD	0.7539	2.6216	doubled near-haploid	0.75445	1.3118	undoubled near-haploid
+TCGA-A2-A0D2	BRCA	0.7158	1.5501	mixed	0.71131	1.5446	mixed
+TCGA-A8-A07R	BRCA	0.71965	2.7486	mixed	0.71462	2.7412	mixed
+TCGA-A8-A07Z	BRCA	0.70225	3.4769	doubled near-haploid	0.75374	1.271	undoubled near-haploid
+TCGA-AC-A6IW	BRCA	0.78639	2.5835	mixed	0.80559	1.4816	mixed
+TCGA-AR-A1AQ	BRCA	0.74163	1.675	mixed	0.74312	1.6914	mixed
+TCGA-B0-5109	KIRC	0.70083	1.4786	mixed	0.65245	2.8997	n/a (LOH <=70%)
+TCGA-BB-A5HY	HNSC	0.72465	1.7456	mixed	0.67712	2.6796	n/a (LOH <=70%)
+TCGA-BP-4770	KIRC	0.82278	3.469	doubled near-haploid	0.86396	1.6508	mixed
+TCGA-BQ-5891	KIRP	0.74724	2.637	doubled near-haploid	0.74498	1.3146	undoubled near-haploid
+TCGA-BR-6801	STAD	0.90569	2.3012	mixed	0.90506	1.3262	undoubled near-haploid
+TCGA-DX-A6Z0	SARC	0.78102	3.4546	doubled near-haploid	0.78702	3.3507	doubled near-haploid
+TCGA-DX-A8BJ	SARC	0.83893	2.9386	mixed	0.84024	2.9478	mixed
+TCGA-DX-A8BT	SARC	0.86175	2.0035	mixed	0.85998	2.0004	mixed
+TCGA-DX-AB2V	SARC	0.77019	3.6273	doubled near-haploid	0.76174	1.7634	mixed
+TCGA-DX-AB30	SARC	0.92446	4.2991	doubled near-haploid	0.92746	2.1848	doubled near-haploid
+TCGA-E2-A10B	BRCA	0.714	1.3931	undoubled near-haploid	0.64526	4.9258	n/a (LOH <=70%)
+TCGA-HQ-A5NE	BLCA	0.73847	1.3762	undoubled near-haploid	0.24678	4.511	n/a (LOH <=70%)
+TCGA-JY-A6FE	ESCA	0.71663	2.6207	mixed	0.71438	2.6271	mixed
+TCGA-L5-A8NQ	ESCA	0.72626	1.6481	mixed	0.5222	2.4863	n/a (LOH <=70%)
+TCGA-L9-A5IP	LUAD	0.70858	2.6676	doubled near-haploid	0.70746	2.6336	mixed
+TCGA-MQ-A6BR	MESO	0.93371	2.1075	doubled near-haploid	0.9337	2.1075	doubled near-haploid
+TCGA-OR-A5J2	ACC	0.72618	3.7436	doubled near-haploid	0.73964	1.2991	undoubled near-haploid
+TCGA-OR-A5J3	ACC	0.73403	2.5318	doubled near-haploid	0.73445	1.2656	undoubled near-haploid
+TCGA-OR-A5JZ	ACC	0.80812	2.4061	doubled near-haploid	0.80907	1.2014	undoubled near-haploid
+TCGA-OR-A5K1	ACC	0.72226	2.5555	doubled near-haploid	0.72179	1.2782	undoubled near-haploid
+TCGA-OR-A5K3	ACC	0.73974	2.5556	doubled near-haploid	0.73943	1.2787	undoubled near-haploid
+TCGA-OR-A5K4	ACC	0.71133	2.5694	doubled near-haploid	0.71047	1.2895	undoubled near-haploid
+TCGA-OR-A5L5	ACC	0.78071	4.8169	doubled near-haploid	0.78589	2.4129	doubled near-haploid
+TCGA-OR-A5L6	ACC	0.78338	4.1029	doubled near-haploid	0.78279	3.9967	doubled near-haploid
+TCGA-OR-A5L9	ACC	0.78049	2.446	doubled near-haploid	0.78023	1.2232	undoubled near-haploid
+TCGA-OR-A5LH	ACC	0.75735	2.4694	doubled near-haploid	0.75669	1.2433	undoubled near-haploid
+TCGA-OR-A5LP	ACC	0.75787	2.4843	doubled near-haploid	0.75813	1.2419	undoubled near-haploid
+TCGA-OR-A5LR	ACC	0.78072	2.4386	doubled near-haploid	0.78045	1.2196	undoubled near-haploid
+TCGA-PA-A5YG	ACC	0.75771	2.5323	doubled near-haploid	0.75753	1.2681	undoubled near-haploid
+TCGA-QC-A6FX	SARC	0.78602	4.2514	doubled near-haploid	0.81596	2.1345	mixed
+TCGA-QQ-A5VA	SARC	0.72486	2.4261	mixed	0.71708	2.3762	mixed
+TCGA-QQ-A5VB	SARC	0.8578	2.4778	mixed	0.8636	3.2093	mixed
+TCGA-QQ-A8VF	SARC	0.70314	2.4926	doubled near-haploid	0.70298	2.4831	doubled near-haploid
+TCGA-R6-A6L4	ESCA	0.70123	2.7347	doubled near-haploid	0.70038	1.3837	undoubled near-haploid
+TCGA-SC-A6LP	MESO	0.87531	2.1802	mixed	0.8751	2.1437	mixed
+TCGA-UD-AAC1	MESO	0.87524	2.2495	doubled near-haploid	0.87514	2.2497	doubled near-haploid
+TCGA-UE-A6QT	SARC	0.92666	2.0953	mixed	0.92654	2.2963	doubled near-haploid
+TCGA-X7-A8M3	THYM	0.77684	2.8017	doubled near-haploid	0.77839	2.795	doubled near-haploid
+TCGA-X9-A973	SARC	0.84914	2.305	doubled near-haploid	0.84905	2.3056	doubled near-haploid

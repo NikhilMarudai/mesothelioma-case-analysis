@@ -1,0 +1,11 @@
+table	gene_subset	genes	shift_q10	shift_q25	shift_q50	shift_q75	shift_q90	list_IQR	unlisted_IQR	share_of_list_genes_above_unlisted_median	share_above_unlisted_q90
+patient, vendor table	all OncoKB	1055	0.835273	1.06628	1.51855	2.36468	3.06837	2.98401	1.68561	0.794313	0.461611
+patient, vendor table	Caris 2021 public menu	238	3.14069	3.84463	4.12911	4.28796	4.37183	2.12894	1.68561	0.966387	0.886555
+patient, vendor table	other targeted-panel genes (MSK-IMPACT / Foundation)	285	0.873039	1.18935	1.45045	1.73598	1.83019	2.23224	1.68561	0.824561	0.435088
+patient, vendor table	other OncoKB	543	0.617405	0.620729	0.782316	1.20691	1.45404	2.27179	1.68561	0.699816	0.285451
+patient, vendor table	TruSight RNA only	479	0.152554	0.219229	0.261356	0.494981	0.70145	1.96136	1.68561	0.580376	0.183716
+patient, Salmon table	all OncoKB	1055	0.724969	0.966207	1.47333	2.21131	2.95422	2.90511	1.66001	0.791469	0.451185
+patient, Salmon table	Caris 2021 public menu	238	2.8567	3.77409	4.11641	4.31739	4.35628	2.2033	1.66001	0.966387	0.882353
+patient, Salmon table	other targeted-panel genes (MSK-IMPACT / Foundation)	285	0.749446	1.07202	1.33893	1.63589	1.63132	2.22388	1.66001	0.82807	0.403509
+patient, Salmon table	other OncoKB	543	0.541005	0.472302	0.673311	1.07676	1.31621	2.26446	1.66001	0.692449	0.28361
+patient, Salmon table	TruSight RNA only	479	0.0808246	0.233392	0.324342	0.421405	0.730074	1.84802	1.66001	0.586639	0.179541

@@ -1,0 +1,8 @@
+universe	score_genes	patient_minus_TCGA_epithelioid_median	score_shift_Treehouse hybrid capture	score_shift_Vareslija breast pairs	score_shift_GSE345865 breast	score_shift_simulated_enrichment_epithelioid	n_epithelioid
+original universe	genes reselected in this universe	-0.401231	-0.0355591	-0.0526986	-0.0417211	-0.0134228	57
+level 1 minus OncoKB cancer list	genes reselected in this universe	-0.392541	-0.033951	-0.0554743	-0.0406862	-0.00325124	57
+level 1 minus OncoKB cancer list	original score genes that survive the filter	-0.397004	-0.0354234	-0.0516536	-0.0428355	-0.00330667	57
+level 4 minus silent in TCGA	genes reselected in this universe	-0.384238	-0.0276693	-0.055314	-0.0316392	-0.00297196	57
+level 4 minus silent in TCGA	original score genes that survive the filter	-0.388296	-0.0286838	-0.0500364	-0.0377705	-0.00306773	57
+level 5 minus capture-shifted	genes reselected in this universe	-0.325047	-0.00520618	-0.0226953	0.00915072	-0.00267829	57
+level 5 minus capture-shifted	original score genes that survive the filter	-0.375121	0.00413135	-0.0071376	0.00843643	-0.00312518	57

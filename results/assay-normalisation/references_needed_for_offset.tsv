@@ -1,0 +1,86 @@
+design	cohort	references	repeats	median_extreme_rate	lowest	highest
+same assay, same tumour type	Tempus pancreas (GSE205154)	0	1	0.218		
+same assay, same tumour type	Tempus pancreas (GSE205154)	1	8	0.14575	0.1245	0.165
+same assay, same tumour type	Tempus pancreas (GSE205154)	2	8	0.12831	0.102	0.176
+same assay, same tumour type	Tempus pancreas (GSE205154)	3	8	0.11944	0.085	0.1595
+same assay, same tumour type	Tempus pancreas (GSE205154)	5	8	0.093688	0.0805	0.117
+same assay, same tumour type	Tempus pancreas (GSE205154)	10	8	0.087	0.0665	0.103
+same assay, same tumour type	Tempus pancreas (GSE205154)	20	8	0.088375	0.067	0.114
+same assay, same tumour type	Tempus pancreas (GSE205154)	40	8	0.08175	0.0665	0.105
+same assay, same tumour type	Tempus pancreas (GSE205154)	80	8	0.086438	0.0695	0.1185
+same assay, same tumour type	Tempus pancreas (GSE205154)	150	8	0.076625	0.06	0.102
+same assay, same tumour type	SU2C paired prostate	0	1	0.37925		
+same assay, same tumour type	SU2C paired prostate	1	8	0.32106	0.2845	0.3405
+same assay, same tumour type	SU2C paired prostate	2	8	0.29719	0.282	0.3095
+same assay, same tumour type	SU2C paired prostate	3	8	0.277	0.2535	0.304
+same assay, same tumour type	SU2C paired prostate	5	8	0.26694	0.2455	0.298
+same assay, same tumour type	SU2C paired prostate	10	8	0.25919	0.2465	0.279
+same assay, same tumour type	SU2C paired prostate	20	8	0.25006	0.2305	0.28
+same assay, same tumour type	SU2C paired prostate	40	8	0.24044	0.214	0.265
+same assay, same tumour type	SU2C paired prostate	80	8	0.23725	0.211	0.265
+same assay, same tumour type	Tempus paired pancreas	0	1	0.381		
+same assay, same tumour type	Tempus paired pancreas	1	8	0.20906	0.1855	0.2345
+same assay, same tumour type	Tempus paired pancreas	2	8	0.16163	0.135	0.2375
+same assay, same tumour type	Tempus paired pancreas	3	8	0.12412	0.1045	0.151
+same assay, same tumour type	Tempus paired pancreas	5	8	0.10988	0.0965	0.136
+same assay, same tumour type	Tempus paired pancreas	10	8	0.08475	0.073	0.108
+same assay, same tumour type	Tempus paired pancreas	20	8	0.074938	0.0585	0.09
+same assay, same tumour type	Tempus paired pancreas	40	8	0.07625	0.068	0.0855
+same assay, same tumour type	CMI breast	0	1	0.344		
+same assay, same tumour type	CMI breast	1	8	0.24575	0.2225	0.2865
+same assay, same tumour type	CMI breast	2	8	0.21431	0.204	0.228
+same assay, same tumour type	CMI breast	3	8	0.19762	0.184	0.221
+same assay, same tumour type	CMI breast	5	8	0.17806	0.1525	0.1985
+same assay, same tumour type	CMI breast	10	8	0.16506	0.1535	0.1755
+same assay, same tumour type	CMI breast	20	8	0.15919	0.1545	0.1645
+same assay, same tumour type	Treehouse capture	0	1	0.216		
+same assay, same tumour type	Treehouse capture	1	8	0.16412	0.144	0.1955
+same assay, same tumour type	Treehouse capture	2	8	0.14656	0.1275	0.1765
+same assay, same tumour type	Treehouse capture	3	8	0.132	0.1255	0.1405
+same assay, same tumour type	Treehouse capture	5	8	0.12887	0.1075	0.154
+same assay, same tumour type	Treehouse capture	10	8	0.10438	0.0895	0.116
+same assay, same tumour type	Treehouse capture	20	8	0.10931	0.0935	0.1265
+same assay, same tumour type	GSE345865 breast	0	1	0.30175		
+same assay, same tumour type	GSE345865 breast	1	8	0.27231	0.2255	0.3025
+same assay, same tumour type	GSE345865 breast	2	8	0.257	0.228	0.275
+same assay, same tumour type	GSE345865 breast	3	8	0.23662	0.221	0.2505
+same assay, same tumour type	GSE345865 breast	5	8	0.22362	0.206	0.244
+same assay, same tumour type	GSE345865 breast	10	8	0.20994	0.194	0.227
+same assay, same tumour type	GSE345865 breast	20	8	0.19637	0.1765	0.229
+same assay, same tumour type	Vareslija breast	0	1	0.2705		
+same assay, same tumour type	Vareslija breast	1	8	0.23187	0.2115	0.248
+same assay, same tumour type	Vareslija breast	2	8	0.21425	0.2	0.234
+same assay, same tumour type	Vareslija breast	3	8	0.18956	0.1745	0.217
+same assay, same tumour type	Vareslija breast	5	8	0.1865	0.164	0.211
+same assay, same tumour type	Vareslija breast	10	8	0.17788	0.159	0.2005
+same assay, same tumour type	Vareslija breast	20	8	0.16522	0.138	0.20175
+same assay, same tumour type	GSE271259 lung	0	1	0.25875		
+same assay, same tumour type	GSE271259 lung	1	8	0.223	0.203	0.2465
+same assay, same tumour type	GSE271259 lung	2	8	0.20181	0.1895	0.2165
+same assay, same tumour type	GSE271259 lung	3	8	0.19681	0.1885	0.21
+same assay, same tumour type	GSE271259 lung	5	8	0.18388	0.164	0.1975
+same assay, same tumour type	GSE271259 lung	10	8	0.16909	0.161	0.177
+same assay, other tumour types	Exceptional Responders	0	1	0.38325		
+same assay, other tumour types	Exceptional Responders	1	8	0.30363	0.244	0.342
+same assay, other tumour types	Exceptional Responders	2	8	0.28819	0.252	0.332
+same assay, other tumour types	Exceptional Responders	3	8	0.28987	0.224	0.3535
+same assay, other tumour types	Exceptional Responders	5	8	0.26556	0.218	0.302
+same assay, other tumour types	Exceptional Responders	10	8	0.24681	0.1965	0.2745
+same assay, other tumour types	Exceptional Responders	20	8	0.21956	0.169	0.24
+same assay, other tumour types	Exceptional Responders	30	8	0.23019	0.1485	0.274
+same assay, other tumour types	TCGA FFPE paired	0	1	0.344		
+same assay, other tumour types	TCGA FFPE paired	1	8	0.28063	0.246	0.3385
+same assay, other tumour types	TCGA FFPE paired	2	8	0.26637	0.2365	0.3185
+same assay, other tumour types	TCGA FFPE paired	3	8	0.25206	0.2035	0.276
+same assay, other tumour types	TCGA FFPE paired	5	8	0.235	0.2155	0.254
+same assay, other tumour types	TCGA FFPE paired	10	8	0.218	0.1875	0.2555
+same assay, other tumour types	TCGA FFPE paired	20	8	0.21781	0.1675	0.248
+same assay, other tumour types	TCGA FFPE paired	30	8	0.20625	0.172	0.2395
+same assay, other tumour types	GSE245467 brain mets	0	1	0.325		
+same assay, other tumour types	GSE245467 brain mets	1	8	0.28356	0.2585	0.325
+same assay, other tumour types	GSE245467 brain mets	2	8	0.27663	0.2465	0.2945
+same assay, other tumour types	GSE245467 brain mets	3	8	0.25169	0.23	0.2835
+same assay, other tumour types	GSE245467 brain mets	5	8	0.24375	0.2115	0.259
+same assay, other tumour types	GSE245467 brain mets	10	8	0.23344	0.218	0.259
+same assay, other tumour types	GSE245467 brain mets	20	8	0.22919	0.219	0.243
+same assay, other tumour types	GSE245467 brain mets	30	8	0.2285	0.2025	0.2615

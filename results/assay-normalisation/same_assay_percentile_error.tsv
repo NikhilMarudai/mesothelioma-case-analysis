@@ -1,0 +1,16 @@
+cohort	same_assay_references	mean_abs_error_in_percentile_points	share_off_by_more_than_20
+SU2C paired prostate	3	22.829	0.465
+SU2C paired prostate	5	15.083	0.285
+SU2C paired prostate	10	10.566	0.14
+SU2C paired prostate	20	8.9422	0.12
+SU2C paired prostate	40	8.1013	0.08
+SU2C paired prostate	60	7.3871	0.08
+SU2C paired prostate	100	6.1783	0.035
+SU2C paired prostate	140	5.0814	0.04
+Tempus paired pancreas	3	29.244	0.54
+Tempus paired pancreas	5	24.728	0.465
+Tempus paired pancreas	10	23.442	0.47
+Tempus paired pancreas	20	23.419	0.475
+Tempus paired pancreas	40	19.579	0.38
+Tempus paired pancreas	60	22.499	0.46
+Tempus paired pancreas	78	21.385	0.44

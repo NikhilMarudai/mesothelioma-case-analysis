@@ -1,0 +1,7 @@
+added	tumours	MESO_majority	newly_acquired	all_15_MESO	any_MESO_neighbour	newly_acquired_types	majority_types
+nothing added	2954	2	0	0	105		1 KICH, 1 SARC
+Caris hybrid bias, 2 controls	2954	1	1	0	75	1 STAD	1 STAD
+Caris older-assay bias, 3 tumour types	2954	2	1	0	124	1 SARC	1 KICH, 1 SARC
+Caris hybrid bias x2	2954	0	0	0	51		
+pancreatic control alone	2954	0	0	0	61		
+rectal control alone	2954	0	0	0	98		

@@ -1,0 +1,55 @@
+group	preparation	correction	n	median_z	q05	q95	share_p05	median_z_posneg	share_p05_posneg
+TCGA PAAD	polyA	none	100	-0.97345	-3.7666	1.7014	0.06	-5.2999	0
+TCGA PRAD	polyA	none	100	-2.4166	-3.7967	-0.96508	0	-4.1874	0
+TCGA BRCA	polyA	none	100	-1.0833	-3.4253	1.9992	0.07	-4.098	0.01
+TCGA LUAD	polyA	none	100	-0.97002	-3.9786	2.6506	0.1	-4.1312	0.02
+TCGA GBM	polyA	none	100	-1.6209	-3.4686	-0.23197	0	-1.2727	0
+TCGA COAD	polyA	none	100	1.5384	-0.27513	2.9208	0.47	-2.5487	0
+TCGA READ	polyA	none	92	1.5898	-0.30033	3.1742	0.45652	-2.5831	0
+TCGA MESO	polyA	none	87	0.39337	-3.4024	6.4856	0.33333	0.26654	0.29885
+mesothelioma TCGA	polyA / total	none	87	0.39337	-3.4024	6.4856	0.33333	0.26654	0.29885
+mesothelioma MESOMICS	polyA / total	none	109	0.71311	-3.429	6.734	0.38532	-0.42989	0.24771
+mesothelioma GSE327166	polyA / total	none	79	1.4711	-2.1182	6.3018	0.48101	-0.086735	0.22785
+Tempus paired pancreas	capture	none	79	-1.5323	-3.0803	0.25138	0.012658	-4.1682	0
+Tempus paired pancreas	capture	C4 shrunken shift + 10 directions	79	-1.4624	-2.9802	0.27772	0.012658	-3.9368	0
+Tempus paired pancreas	same tumours, partner library	none	79	-1.1999	-2.705	1.2622	0.050633	-3.791	0
+SU2C paired prostate	capture	none	146	-0.92805	-2.8192	1.369	0.034247	-1.9111	0.013699
+SU2C paired prostate	capture	C4 shrunken shift + 10 directions	146	-0.96217	-2.7835	1.244	0.034247	-1.7884	0.013699
+SU2C paired prostate	same tumours, partner library	none	146	-1.0728	-3.477	1.4996	0.034247	-2.0696	0.0068493
+TCGA FFPE paired	ribo-depleted FFPE	none	51	0.32696	-2.403	2.9309	0.27451	-2.9565	0
+TCGA FFPE paired	ribo-depleted FFPE	C4 shrunken shift + 10 directions	51	0.10985	-2.6399	2.7064	0.23529	-3.1224	0
+TCGA FFPE paired	same tumours, partner library	none	51	1.6358	-1.2292	4.32	0.4902	-1.7602	0.039216
+Exceptional Responders	capture	none	54	0.87765	-2.1735	2.868	0.2963	-1.5666	0.037037
+Exceptional Responders	capture	C4 shrunken shift + 10 directions	54	0.84683	-2.2084	2.8359	0.2963	-1.5135	0.037037
+CMI breast	FFPE, Broad	none	53	-0.54096	-2.9622	1.7266	0.075472	-3.3903	0
+CMI breast	FFPE, Broad	C4 shrunken shift + 10 directions	53	-0.53257	-2.9512	1.7258	0.075472	-3.3138	0
+CMI prostate	FFPE, Broad	none	38	-0.42955	-2.4812	1.2338	0.052632	-2.5573	0
+CMI prostate	FFPE, Broad	C4 shrunken shift + 10 directions	38	-0.42152	-2.4732	1.2337	0.052632	-2.4854	0
+Tempus pancreas (GSE205154)	capture	none	289	-1.0002	-2.9545	1.3254	0.017301	-4.2821	0
+Tempus pancreas (GSE205154)	capture	C4 shrunken shift + 10 directions	289	-1.0376	-2.941	1.2162	0.017301	-4.0508	0
+Treehouse capture	capture	none	45	-2.3369	-4.2022	-0.75072	0	-1.7936	0
+Treehouse capture	capture	C4 shrunken shift + 10 directions	45	-2.335	-4.1732	-0.78734	0	-1.7188	0
+Vareslija breast	capture	none	44	-1.1509	-3.9091	0.23074	0.022727	-2.3539	0
+Vareslija breast	capture	C4 shrunken shift + 10 directions	44	-1.2107	-3.9179	0.13977	0.022727	-2.197	0
+GSE345865 breast	capture	none	42	-0.47029	-3.0846	2.2721	0.11905	-4.4435	0
+GSE345865 breast	capture	C4 shrunken shift + 10 directions	42	-0.5279	-3.0846	2.1429	0.11905	-4.4466	0
+GSE271259 lung	capture	none	34	-1.0035	-3.4501	1.2825	0.058824	-3.2969	0.029412
+GSE271259 lung	capture	C4 shrunken shift + 10 directions	34	-1.0684	-3.4536	1.1501	0.058824	-3.1721	0.029412
+GSE245467 brain mets	ribo-depleted FFPE	none	54	0.19744	-2.672	3.0027	0.16667	-2.292	0.018519
+GSE245467 brain mets	ribo-depleted FFPE	C4 shrunken shift + 10 directions	54	0.2151	-2.646	3.0075	0.16667	-2.2536	0.018519
+Caris hybrid: pancreatic (TN25)	Caris capture	none	1	-3.1407	-3.1407	-3.1407	0	-4.4592	0
+Caris hybrid: rectal (youngcrc)	Caris capture	none	1	0.9397	0.9397	0.9397	0	-1.638	0
+Caris older assay: lung (GSM8146597)	Caris older assay	none	1	-0.35956	-0.35956	-0.35956	0	-3.7159	0
+Caris older assay: thyroid 05_1	Caris older assay	none	1	-2.5019	-2.5019	-2.5019	0	-3.6187	0
+Caris older assay: thyroid 05_2	Caris older assay	none	1	-0.96807	-0.96807	-0.96807	0	-2.2828	0
+Caris older assay: thyroid 09_2	Caris older assay	none	1	-1.7066	-1.7066	-1.7066	0	-2.6466	0
+Caris older assay: thyroid 10	Caris older assay	none	1	-1.7856	-1.7856	-1.7856	0	-2.055	0
+Caris older assay: thyroid 11_1	Caris older assay	none	1	-0.18025	-0.18025	-0.18025	0	-2.1823	0
+Caris older assay: thyroid 11_2	Caris older assay	none	1	-2.7032	-2.7032	-2.7032	0	-3.8061	0
+Caris older assay: thyroid 12_1	Caris older assay	none	1	-0.23373	-0.23373	-0.23373	0	-1.8597	0
+Caris older assay: thyroid 12_2	Caris older assay	none	1	-1.3475	-1.3475	-1.3475	0	-2.5431	0
+Caris older assay: prostate primary	Caris older assay	none	1	-2.9601	-2.9601	-2.9601	0	-4.4156	0
+Caris older assay: prostate brain neuroendocrine metastasis	Caris older assay	none	1	0.43912	0.43912	0.43912	0	0.5104	0
+Caris older assay: prostate dural metastasis	Caris older assay	none	1	-2.9824	-2.9824	-2.9824	0	-4.2944	0
+patient, salmon table	Caris capture	none	1	5.1822	5.1822	5.1822	1	4.1411	1
+patient, vendor table	Caris capture	none	1	5.9617	5.9617	5.9617	1	4.7614	1

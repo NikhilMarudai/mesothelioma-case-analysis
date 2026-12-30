@@ -1,0 +1,685 @@
+signature	genes_per_side	cohort	group	n	min	q10	median	q90	max	n_on_mesothelioma_side	n_at_or_above_patient_salmon	n_at_or_below_patient_salmon	n_at_or_above_patient_vendor	final_model
+all mesotheliomas	50	TCGA MESO	Epithelioid	57	0.694206	0.996497	1.10969	1.14427	1.18614	57	56	1	56	
+all mesotheliomas	50	TCGA MESO	Biphasic	23	0.609761	0.819467	0.968654	1.15476	1.17278	23	21	2	21	
+all mesotheliomas	50	TCGA MESO	Sarcomatoid	2	0.974167	0.974935	0.978008	0.981081	0.981849	2	2	0	2	
+all mesotheliomas	50	TCGA MESO	Not specified	5	0.914235	0.954892	1.07017	1.073	1.07465	5	5	0	5	
+all mesotheliomas	50	MESOMICS	Epithelioid	71	0.134566	0.243694	0.364275	0.465587	0.609047	71	0	71	0	
+all mesotheliomas	50	MESOMICS	Biphasic	25	-0.162902	0.183727	0.309264	0.400455	0.51858	24	0	25	0	
+all mesotheliomas	50	MESOMICS	Sarcomatoid	13	-0.0837365	0.182936	0.304001	0.425856	0.51427	12	0	13	0	
+all mesotheliomas	50	GSE327166	Epithelioid	40	-0.193851	-0.0864423	0.0195819	0.0805547	0.223911	25	0	40	0	
+all mesotheliomas	50	GSE327166	Biphasic	23	-0.167187	-0.113016	0.00235665	0.082341	0.1011	13	0	23	0	
+all mesotheliomas	50	GSE327166	Sarcomatoid	16	-0.177683	-0.155539	-0.00603196	0.0870107	0.0966352	8	0	16	0	
+all mesotheliomas	50	MEN GSE183653	grade 1	86	-0.371965	-0.322648	-0.224263	-0.0902379	0.0477121	2	0	86	0	
+all mesotheliomas	50	MEN GSE183653	grade 2	74	-0.385749	-0.303285	-0.221924	-0.0825636	0.356692	4	0	74	0	
+all mesotheliomas	50	MEN GSE183653	grade 3	25	-0.34293	-0.259871	-0.146517	0.130045	0.40102	4	0	25	0	
+all mesotheliomas	50	MEN GSE252291	all (no grade in GEO)	279	-0.671905	-0.580867	-0.46881	-0.303026	0.281647	2	0	279	0	
+all mesotheliomas	50	GSE287322	MEN-NF2	9	-0.977978	-0.926064	-0.824601	-0.638613	-0.547035	0	0	9	0	
+all mesotheliomas	50	GSE287322	MEN-H3K27me3loss	7	-0.968907	-0.936274	-0.7261	-0.542504	-0.459282	0	0	7	0	
+all mesotheliomas	50	GSE287322	MEN-BAP1	13	-0.821532	-0.797217	-0.625804	-0.436716	-0.385234	0	0	13	0	
+all mesotheliomas	50	TCGA (final model)	ACC	77	0.369365	0.437397	0.537225	0.640866	0.772206	77	1	76	0	
+all mesotheliomas	50	TCGA (final model)	BLCA	100	0.548732	0.639347	0.812152	0.967606	1.11578	100	58	42	58	
+all mesotheliomas	50	TCGA (final model)	BRCA	100	0.510225	0.642054	0.725869	0.853984	0.984573	100	29	71	29	
+all mesotheliomas	50	TCGA (final model)	CESC	100	0.522121	0.685996	0.81903	0.936476	1.04002	100	72	28	72	
+all mesotheliomas	50	TCGA (final model)	CHOL	36	0.494762	0.583343	0.724318	0.842506	0.93271	36	11	25	11	
+all mesotheliomas	50	TCGA (final model)	COAD	100	0.560932	0.638109	0.733975	0.839224	0.999905	100	30	70	30	
+all mesotheliomas	50	TCGA (final model)	DLBC	47	0.570546	0.631886	0.742418	0.85677	0.932787	47	20	27	19	
+all mesotheliomas	50	TCGA (final model)	ESCA	100	0.53356	0.657493	0.75428	0.904541	0.976648	100	45	55	45	
+all mesotheliomas	50	TCGA (final model)	GBM	100	0.0223313	0.158878	0.253185	0.391668	0.652692	100	0	100	0	
+all mesotheliomas	50	TCGA (final model)	HNSC	100	0.528991	0.783947	0.870349	0.943301	1.02088	100	91	9	91	
+all mesotheliomas	50	TCGA (final model)	KICH	66	0.31962	0.363535	0.455316	0.56599	0.819452	66	1	65	1	
+all mesotheliomas	50	TCGA (final model)	KIRC	100	0.302857	0.367304	0.478643	0.609265	0.8201	100	2	98	2	
+all mesotheliomas	50	TCGA (final model)	KIRP	100	0.39843	0.496874	0.599396	0.685658	0.767634	100	0	100	0	
+all mesotheliomas	50	TCGA (final model)	LAML	100	0.41427	0.456811	0.511428	0.549368	0.669322	100	0	100	0	
+all mesotheliomas	50	TCGA (final model)	LGG	100	-0.190734	-0.0793475	0.00360646	0.176266	0.346312	55	0	100	0	
+all mesotheliomas	50	TCGA (final model)	LIHC	100	0.433617	0.531389	0.653727	0.749457	0.828579	100	8	92	8	
+all mesotheliomas	50	TCGA (final model)	LUAD	100	0.636594	0.711645	0.853127	0.992242	1.11521	100	80	20	80	
+all mesotheliomas	50	TCGA (final model)	LUSC	100	0.564684	0.709273	0.855744	1.01549	1.10951	100	77	23	76	
+all mesotheliomas	50	TCGA (final model)	OV	100	0.328036	0.563057	0.744664	0.944768	1.02811	100	43	57	43	
+all mesotheliomas	50	TCGA (final model)	PAAD	100	0.414693	0.66916	0.816245	0.917163	1.0514	100	68	32	66	
+all mesotheliomas	50	TCGA (final model)	PCPG	100	0.0983244	0.194153	0.291031	0.40382	0.716342	100	0	100	0	
+all mesotheliomas	50	TCGA (final model)	PRAD	100	0.409633	0.484327	0.546713	0.610026	0.677915	100	0	100	0	
+all mesotheliomas	50	TCGA (final model)	READ	92	0.553607	0.632887	0.696414	0.816066	0.879128	92	20	72	19	
+all mesotheliomas	50	TCGA (final model)	SARC	100	0.0871478	0.324104	0.540297	0.770085	0.886278	100	10	90	9	
+all mesotheliomas	50	TCGA (final model)	SKCM	100	0.211536	0.421087	0.55415	0.687483	0.778974	100	1	99	1	
+all mesotheliomas	50	TCGA (final model)	STAD	100	0.431063	0.596604	0.744157	0.857478	1.10532	100	35	65	33	
+all mesotheliomas	50	TCGA (final model)	TGCT	100	0.2196	0.382048	0.536123	0.644185	0.751111	100	0	100	0	
+all mesotheliomas	50	TCGA (final model)	THCA	100	0.246748	0.359585	0.51472	0.684025	0.81462	100	1	99	1	
+all mesotheliomas	50	TCGA (final model)	THYM	100	0.37214	0.447299	0.581833	0.711687	0.875388	100	8	92	8	
+all mesotheliomas	50	TCGA (final model)	UCEC	100	0.499241	0.581853	0.700525	0.792738	0.901987	100	19	81	18	
+all mesotheliomas	50	TCGA (final model)	UCS	57	0.264114	0.303052	0.467711	0.645151	0.927767	57	3	54	3	
+all mesotheliomas	50	TCGA (final model)	UVM	79	0.0601966	0.215423	0.312036	0.40364	0.526211	79	0	79	0	
+all mesotheliomas	50	CUP (final model)	CUP	29	0.214958	0.29494	0.464724	0.68611	0.735043	29	0	29	0	
+all mesotheliomas	50	BM GSE245467 (final model)	breast	18	0.0630303	0.112194	0.200313	0.368234	0.513248	18	0	18	0	
+all mesotheliomas	50	BM GSE245467 (final model)	kidney	5	-0.0599098	0.0188109	0.23806	0.318095	0.344032	4	0	5	0	
+all mesotheliomas	50	BM GSE245467 (final model)	lung	17	-0.046111	0.0724571	0.332578	0.441509	0.579764	15	0	17	0	
+all mesotheliomas	50	BM GSE245467 (final model)	melanoma	14	-0.0954324	0.0163683	0.125261	0.330367	0.426346	13	0	14	0	
+all mesotheliomas	50	BRCA GSE345865 (final model)	breast	42	0.21037	0.348909	0.560041	0.772629	0.943587	42	5	37	5	
+all mesotheliomas	50	patient	salmon	1	0.613476		0.771325		0.994103	1				0.569071
+all mesotheliomas	50	patient	vendor	1	0.577469		0.773712		1.11509	1				0.526534
+all mesotheliomas	25	TCGA MESO	Epithelioid	57	0.814712	1.06327	1.14911	1.21514	1.25839	57	57	0	56	
+all mesotheliomas	25	TCGA MESO	Biphasic	23	0.743019	0.857991	1.04025	1.20058	1.26089	23	21	2	21	
+all mesotheliomas	25	TCGA MESO	Sarcomatoid	2	1.02747	1.03014	1.04085	1.05155	1.05423	2	2	0	2	
+all mesotheliomas	25	TCGA MESO	Not specified	5	0.989131	1.01313	1.11009	1.17561	1.1834	5	5	0	5	
+all mesotheliomas	25	MESOMICS	Epithelioid	71	0.139279	0.25097	0.384677	0.475852	0.606163	71	0	71	0	
+all mesotheliomas	25	MESOMICS	Biphasic	25	-0.0370806	0.20806	0.314054	0.421741	0.595671	24	0	25	0	
+all mesotheliomas	25	MESOMICS	Sarcomatoid	13	0.0962223	0.154372	0.344779	0.433311	0.471166	13	0	13	0	
+all mesotheliomas	25	GSE327166	Epithelioid	40	-0.172568	-0.0699491	0.0307724	0.10343	0.241744	28	0	40	0	
+all mesotheliomas	25	GSE327166	Biphasic	23	-0.137497	-0.0700255	0.0166988	0.102793	0.121025	15	0	23	0	
+all mesotheliomas	25	GSE327166	Sarcomatoid	16	-0.154112	-0.128759	0.00565893	0.105164	0.120148	9	0	16	0	
+all mesotheliomas	25	MEN GSE183653	grade 1	86	-0.245115	-0.202446	-0.113781	-0.0118474	0.276129	4	0	86	0	
+all mesotheliomas	25	MEN GSE183653	grade 2	74	-0.245871	-0.167386	-0.104157	-0.00936395	0.453321	6	0	74	0	
+all mesotheliomas	25	MEN GSE183653	grade 3	25	-0.235617	-0.145955	-0.0494235	0.272101	0.484889	7	0	25	0	
+all mesotheliomas	25	MEN GSE252291	all (no grade in GEO)	279	-0.710087	-0.610355	-0.486738	-0.302137	0.248498	2	0	279	0	
+all mesotheliomas	25	GSE287322	MEN-NF2	9	-0.960212	-0.951839	-0.836816	-0.620158	-0.579634	0	0	9	0	
+all mesotheliomas	25	GSE287322	MEN-H3K27me3loss	7	-1.06219	-0.979931	-0.695811	-0.531136	-0.441537	0	0	7	0	
+all mesotheliomas	25	GSE287322	MEN-BAP1	13	-0.782362	-0.766362	-0.61161	-0.379266	-0.292669	0	0	13	0	
+all mesotheliomas	25	TCGA (final model)	ACC	77	0.463485	0.581996	0.663286	0.759604	0.857234	77	3	74	2	
+all mesotheliomas	25	TCGA (final model)	BLCA	100	0.617416	0.689292	0.854644	1.00071	1.11481	100	70	30	54	
+all mesotheliomas	25	TCGA (final model)	BRCA	100	0.508455	0.725511	0.826413	0.958501	1.04535	100	59	41	46	
+all mesotheliomas	25	TCGA (final model)	CESC	100	0.598796	0.754462	0.872034	0.978897	1.12638	100	81	19	73	
+all mesotheliomas	25	TCGA (final model)	CHOL	36	0.585678	0.631044	0.792244	0.89716	0.976193	36	16	20	12	
+all mesotheliomas	25	TCGA (final model)	COAD	100	0.69347	0.758994	0.847822	0.940123	1.02379	100	72	28	54	
+all mesotheliomas	25	TCGA (final model)	DLBC	47	0.651598	0.775435	0.858267	0.946997	1.0484	47	35	12	28	
+all mesotheliomas	25	TCGA (final model)	ESCA	100	0.646915	0.753362	0.837925	0.932364	1.01056	100	64	36	51	
+all mesotheliomas	25	TCGA (final model)	GBM	100	0.162937	0.34527	0.452164	0.620908	0.811858	100	1	99	0	
+all mesotheliomas	25	TCGA (final model)	HNSC	100	0.706181	0.791358	0.888074	0.951632	1.06342	100	85	15	75	
+all mesotheliomas	25	TCGA (final model)	KICH	66	0.410295	0.440383	0.554686	0.663195	0.930748	66	1	65	1	
+all mesotheliomas	25	TCGA (final model)	KIRC	100	0.419227	0.473529	0.58974	0.745859	0.898357	100	3	97	2	
+all mesotheliomas	25	TCGA (final model)	KIRP	100	0.567228	0.628821	0.754199	0.834178	0.901121	100	20	80	10	
+all mesotheliomas	25	TCGA (final model)	LAML	100	0.479993	0.571195	0.637833	0.696786	0.767792	100	0	100	0	
+all mesotheliomas	25	TCGA (final model)	LGG	100	-0.0587323	0.129949	0.208494	0.392997	0.503319	99	0	100	0	
+all mesotheliomas	25	TCGA (final model)	LIHC	100	0.5286	0.722305	0.823795	0.906989	0.998299	100	64	36	44	
+all mesotheliomas	25	TCGA (final model)	LUAD	100	0.781326	0.861619	0.99094	1.08911	1.19533	100	99	1	93	
+all mesotheliomas	25	TCGA (final model)	LUSC	100	0.703924	0.822743	0.935365	1.0472	1.14634	100	91	9	87	
+all mesotheliomas	25	TCGA (final model)	OV	100	0.631069	0.760494	0.929784	1.0549	1.14222	100	82	18	77	
+all mesotheliomas	25	TCGA (final model)	PAAD	100	0.528431	0.796655	0.876009	0.955809	1.06106	100	85	15	72	
+all mesotheliomas	25	TCGA (final model)	PCPG	100	0.161365	0.216558	0.309855	0.410243	0.671488	100	0	100	0	
+all mesotheliomas	25	TCGA (final model)	PRAD	100	0.641468	0.696464	0.789386	0.86747	0.90617	100	41	59	24	
+all mesotheliomas	25	TCGA (final model)	READ	92	0.646152	0.729015	0.812091	0.899071	1.0118	92	48	44	33	
+all mesotheliomas	25	TCGA (final model)	SARC	100	0.140841	0.447518	0.653202	0.840238	0.958748	100	15	85	12	
+all mesotheliomas	25	TCGA (final model)	SKCM	100	0.386745	0.560845	0.677469	0.813909	0.912033	100	11	89	7	
+all mesotheliomas	25	TCGA (final model)	STAD	100	0.594926	0.727947	0.853561	0.950497	1.1036	100	69	31	57	
+all mesotheliomas	25	TCGA (final model)	TGCT	100	0.365709	0.505959	0.642185	0.75975	0.864481	100	3	97	3	
+all mesotheliomas	25	TCGA (final model)	THCA	100	0.457124	0.609856	0.762442	0.841821	0.941846	100	23	77	15	
+all mesotheliomas	25	TCGA (final model)	THYM	100	0.579748	0.644914	0.718146	0.828212	1.03003	100	13	87	8	
+all mesotheliomas	25	TCGA (final model)	UCEC	100	0.610238	0.737303	0.84651	0.93533	1.03869	100	65	35	58	
+all mesotheliomas	25	TCGA (final model)	UCS	57	0.355647	0.499491	0.64559	0.86166	1.06302	57	9	48	7	
+all mesotheliomas	25	TCGA (final model)	UVM	79	0.257762	0.429866	0.511246	0.621686	0.727191	79	0	79	0	
+all mesotheliomas	25	CUP (final model)	CUP	29	0.088825	0.341945	0.503511	0.627542	0.695878	29	0	29	0	
+all mesotheliomas	25	BM GSE245467 (final model)	breast	18	0.194688	0.225874	0.352261	0.513581	0.588018	18	0	18	0	
+all mesotheliomas	25	BM GSE245467 (final model)	kidney	5	0.196311	0.215435	0.393037	0.525152	0.594364	5	0	5	0	
+all mesotheliomas	25	BM GSE245467 (final model)	lung	17	0.179272	0.328066	0.493363	0.642582	0.790392	17	0	17	0	
+all mesotheliomas	25	BM GSE245467 (final model)	melanoma	14	0.0860698	0.168277	0.259477	0.473553	0.496689	14	0	14	0	
+all mesotheliomas	25	BRCA GSE345865 (final model)	breast	42	0.408472	0.562344	0.743484	0.887177	1.03682	42	14	28	10	
+all mesotheliomas	25	patient	salmon	1	0.616782		0.809004		1.05784	1				0.670752
+all mesotheliomas	25	patient	vendor	1	0.661044		0.834803		1.20854	1				0.612701
+all mesotheliomas	100	TCGA MESO	Epithelioid	57	0.66386	0.931327	1.06189	1.11523	1.13652	57	56	1	56	
+all mesotheliomas	100	TCGA MESO	Biphasic	23	0.536158	0.770173	0.969218	1.09048	1.14649	23	21	2	21	
+all mesotheliomas	100	TCGA MESO	Sarcomatoid	2	0.969856	0.971919	0.980171	0.988424	0.990487	2	2	0	2	
+all mesotheliomas	100	TCGA MESO	Not specified	5	0.845591	0.909263	1.02611	1.04625	1.05757	5	5	0	5	
+all mesotheliomas	100	MESOMICS	Epithelioid	71	0.191654	0.274997	0.4029	0.496655	0.647002	71	0	71	0	
+all mesotheliomas	100	MESOMICS	Biphasic	25	-0.146701	0.234696	0.349136	0.438553	0.516216	24	0	25	0	
+all mesotheliomas	100	MESOMICS	Sarcomatoid	13	-0.150296	0.22964	0.340462	0.432282	0.519267	12	0	13	0	
+all mesotheliomas	100	GSE327166	Epithelioid	40	-0.109589	0.0298639	0.144879	0.202936	0.351378	37	0	40	0	
+all mesotheliomas	100	GSE327166	Biphasic	23	-0.105745	-0.00506757	0.135212	0.208614	0.222385	20	0	23	0	
+all mesotheliomas	100	GSE327166	Sarcomatoid	16	-0.121779	-0.0929248	0.115692	0.185752	0.194469	11	0	16	0	
+all mesotheliomas	100	MEN GSE183653	grade 1	86	-0.461781	-0.386543	-0.276294	-0.114846	0.0536508	1	0	86	0	
+all mesotheliomas	100	MEN GSE183653	grade 2	74	-0.467694	-0.367801	-0.275532	-0.111309	0.408904	4	0	74	0	
+all mesotheliomas	100	MEN GSE183653	grade 3	25	-0.376106	-0.338174	-0.22155	0.0528933	0.329887	3	0	25	0	
+all mesotheliomas	100	MEN GSE252291	all (no grade in GEO)	279	-0.727693	-0.636738	-0.519153	-0.369883	0.267308	2	0	279	0	
+all mesotheliomas	100	GSE287322	MEN-NF2	9	-0.950018	-0.923041	-0.86339	-0.63936	-0.587019	0	0	9	0	
+all mesotheliomas	100	GSE287322	MEN-H3K27me3loss	7	-1.01593	-0.935285	-0.654175	-0.555972	-0.47761	0	0	7	0	
+all mesotheliomas	100	GSE287322	MEN-BAP1	13	-0.777789	-0.722541	-0.575048	-0.379975	-0.337143	0	0	13	0	
+all mesotheliomas	100	TCGA (final model)	ACC	77	0.25599	0.320488	0.412608	0.512111	0.674237	77	0	77	0	
+all mesotheliomas	100	TCGA (final model)	BLCA	100	0.345841	0.478753	0.641317	0.809923	0.941031	100	28	72	19	
+all mesotheliomas	100	TCGA (final model)	BRCA	100	0.406394	0.510658	0.608292	0.725044	0.813646	100	9	91	5	
+all mesotheliomas	100	TCGA (final model)	CESC	100	0.455988	0.525926	0.670133	0.773033	0.894993	100	24	76	19	
+all mesotheliomas	100	TCGA (final model)	CHOL	36	0.353109	0.505418	0.574506	0.719623	0.766489	36	2	34	2	
+all mesotheliomas	100	TCGA (final model)	COAD	100	0.420575	0.51002	0.603067	0.692926	0.78424	100	4	96	1	
+all mesotheliomas	100	TCGA (final model)	DLBC	47	0.544806	0.661456	0.742366	0.816263	0.913485	47	24	23	23	
+all mesotheliomas	100	TCGA (final model)	ESCA	100	0.434452	0.517153	0.609392	0.711141	0.809279	100	6	94	3	
+all mesotheliomas	100	TCGA (final model)	GBM	100	-0.00786786	0.161621	0.263757	0.445418	0.646541	99	0	100	0	
+all mesotheliomas	100	TCGA (final model)	HNSC	100	0.382059	0.623376	0.695528	0.764723	0.811033	100	31	69	17	
+all mesotheliomas	100	TCGA (final model)	KICH	66	0.192527	0.24876	0.331962	0.449403	0.748789	66	1	65	0	
+all mesotheliomas	100	TCGA (final model)	KIRC	100	0.250271	0.31816	0.413341	0.558184	0.7121	100	0	100	0	
+all mesotheliomas	100	TCGA (final model)	KIRP	100	0.336296	0.41956	0.534416	0.631866	0.735463	100	1	99	0	
+all mesotheliomas	100	TCGA (final model)	LAML	100	0.388003	0.437262	0.489182	0.532089	0.595315	100	0	100	0	
+all mesotheliomas	100	TCGA (final model)	LGG	100	-0.191257	-0.0786345	-0.00201372	0.193985	0.336526	50	0	100	0	
+all mesotheliomas	100	TCGA (final model)	LIHC	100	0.276671	0.403198	0.519681	0.624736	0.73248	100	1	99	0	
+all mesotheliomas	100	TCGA (final model)	LUAD	100	0.521419	0.615892	0.751464	0.855289	0.975223	100	57	43	51	
+all mesotheliomas	100	TCGA (final model)	LUSC	100	0.457821	0.551714	0.693443	0.83313	0.924358	100	35	65	29	
+all mesotheliomas	100	TCGA (final model)	OV	100	0.269348	0.470323	0.63884	0.799497	0.969218	100	27	73	23	
+all mesotheliomas	100	TCGA (final model)	PAAD	100	0.220336	0.573493	0.678952	0.756868	0.883358	100	21	79	14	
+all mesotheliomas	100	TCGA (final model)	PCPG	100	0.0844581	0.14431	0.22367	0.305712	0.556664	100	0	100	0	
+all mesotheliomas	100	TCGA (final model)	PRAD	100	0.285408	0.344362	0.411594	0.477134	0.581935	100	0	100	0	
+all mesotheliomas	100	TCGA (final model)	READ	92	0.449938	0.496505	0.570167	0.654174	0.737797	92	1	91	0	
+all mesotheliomas	100	TCGA (final model)	SARC	100	0.120085	0.298421	0.499125	0.683693	0.854576	100	6	94	5	
+all mesotheliomas	100	TCGA (final model)	SKCM	100	0.232388	0.404917	0.514992	0.605702	0.745713	100	1	99	0	
+all mesotheliomas	100	TCGA (final model)	STAD	100	0.381915	0.511466	0.645292	0.717807	0.904583	100	9	91	8	
+all mesotheliomas	100	TCGA (final model)	TGCT	100	0.191656	0.350553	0.529506	0.633673	0.748221	100	1	99	0	
+all mesotheliomas	100	TCGA (final model)	THCA	100	0.224281	0.273411	0.437288	0.561062	0.709912	100	0	100	0	
+all mesotheliomas	100	TCGA (final model)	THYM	100	0.242252	0.392987	0.512636	0.636584	0.776756	100	4	96	2	
+all mesotheliomas	100	TCGA (final model)	UCEC	100	0.337778	0.453662	0.555102	0.66231	0.825022	100	3	97	2	
+all mesotheliomas	100	TCGA (final model)	UCS	57	0.200519	0.261203	0.39109	0.529339	0.818281	57	1	56	1	
+all mesotheliomas	100	TCGA (final model)	UVM	79	0.0826774	0.217702	0.278699	0.371128	0.492095	79	0	79	0	
+all mesotheliomas	100	CUP (final model)	CUP	29	0.0934505	0.181938	0.380485	0.492767	0.567299	29	0	29	0	
+all mesotheliomas	100	BM GSE245467 (final model)	breast	18	-0.0438659	-0.00190334	0.140123	0.209853	0.390588	16	0	18	0	
+all mesotheliomas	100	BM GSE245467 (final model)	kidney	5	-0.071996	-0.0343434	0.161376	0.254727	0.258534	4	0	5	0	
+all mesotheliomas	100	BM GSE245467 (final model)	lung	17	-0.0823141	0.00758982	0.276061	0.372748	0.417047	15	0	17	0	
+all mesotheliomas	100	BM GSE245467 (final model)	melanoma	14	0.0168573	0.031645	0.0883985	0.324662	0.359783	14	0	14	0	
+all mesotheliomas	100	BRCA GSE345865 (final model)	breast	42	0.139993	0.228333	0.435081	0.573797	0.788662	42	1	41	1	
+all mesotheliomas	100	patient	salmon	1	0.582033		0.731803		0.932345	1				0.595214
+all mesotheliomas	100	patient	vendor	1	0.584986		0.749118		1.02128	1				0.594081
+all mesotheliomas	200	TCGA MESO	Epithelioid	57	0.595105	0.936189	1.05761	1.12028	1.15314	57	56	1	56	
+all mesotheliomas	200	TCGA MESO	Biphasic	23	0.508705	0.71951	0.947967	1.07002	1.17172	23	21	2	20	
+all mesotheliomas	200	TCGA MESO	Sarcomatoid	2	0.930077	0.937069	0.965039	0.993009	1	2	2	0	2	
+all mesotheliomas	200	TCGA MESO	Not specified	5	0.812755	0.896468	1.02864	1.06155	1.07133	5	5	0	5	
+all mesotheliomas	200	MESOMICS	Epithelioid	71	0.229841	0.353807	0.471492	0.563284	0.660925	71	0	71	0	
+all mesotheliomas	200	MESOMICS	Biphasic	25	-0.122111	0.271248	0.435601	0.478149	0.521263	24	0	25	0	
+all mesotheliomas	200	MESOMICS	Sarcomatoid	13	-0.215271	0.219257	0.370897	0.428827	0.48607	12	0	13	0	
+all mesotheliomas	200	GSE327166	Epithelioid	40	0.110249	0.230877	0.366286	0.412837	0.498751	40	0	40	0	
+all mesotheliomas	200	GSE327166	Biphasic	23	-0.000168591	0.173056	0.319433	0.42313	0.439885	22	0	23	0	
+all mesotheliomas	200	GSE327166	Sarcomatoid	16	-0.0467423	-0.0166996	0.303217	0.37716	0.407133	14	0	16	0	
+all mesotheliomas	200	MEN GSE183653	grade 1	86	-0.555712	-0.497267	-0.363156	-0.189258	-0.00187062	0	0	86	0	
+all mesotheliomas	200	MEN GSE183653	grade 2	74	-0.547919	-0.46973	-0.365856	-0.201007	0.417377	4	0	74	0	
+all mesotheliomas	200	MEN GSE183653	grade 3	25	-0.46442	-0.432703	-0.295672	0.0295391	0.309399	3	0	25	0	
+all mesotheliomas	200	MEN GSE252291	all (no grade in GEO)	279	-0.72466	-0.636628	-0.507591	-0.34602	0.2834	2	0	279	0	
+all mesotheliomas	200	GSE287322	MEN-NF2	9	-0.982974	-0.954754	-0.914788	-0.6861	-0.608708	0	0	9	0	
+all mesotheliomas	200	GSE287322	MEN-H3K27me3loss	7	-1.01694	-0.920859	-0.655447	-0.506611	-0.43452	0	0	7	0	
+all mesotheliomas	200	GSE287322	MEN-BAP1	13	-0.754442	-0.673357	-0.572463	-0.339096	-0.298951	0	0	13	0	
+all mesotheliomas	200	TCGA (final model)	ACC	77	0.25599	0.320488	0.412608	0.512111	0.674237	77	0	77	0	
+all mesotheliomas	200	TCGA (final model)	BLCA	100	0.345841	0.478753	0.641317	0.809923	0.941031	100	38	62	35	
+all mesotheliomas	200	TCGA (final model)	BRCA	100	0.406394	0.510658	0.608292	0.725044	0.813646	100	14	86	14	
+all mesotheliomas	200	TCGA (final model)	CESC	100	0.455988	0.525926	0.670133	0.773033	0.894993	100	41	59	33	
+all mesotheliomas	200	TCGA (final model)	CHOL	36	0.353109	0.505418	0.574506	0.719623	0.766489	36	8	28	7	
+all mesotheliomas	200	TCGA (final model)	COAD	100	0.420575	0.51002	0.603067	0.692926	0.78424	100	10	90	9	
+all mesotheliomas	200	TCGA (final model)	DLBC	47	0.544806	0.661456	0.742366	0.816263	0.913485	47	30	17	30	
+all mesotheliomas	200	TCGA (final model)	ESCA	100	0.434452	0.517153	0.609392	0.711141	0.809279	100	12	88	11	
+all mesotheliomas	200	TCGA (final model)	GBM	100	-0.00786786	0.161621	0.263757	0.445418	0.646541	99	0	100	0	
+all mesotheliomas	200	TCGA (final model)	HNSC	100	0.382059	0.623376	0.695528	0.764723	0.811033	100	48	52	44	
+all mesotheliomas	200	TCGA (final model)	KICH	66	0.192527	0.24876	0.331962	0.449403	0.748789	66	1	65	1	
+all mesotheliomas	200	TCGA (final model)	KIRC	100	0.250271	0.31816	0.413341	0.558184	0.7121	100	2	98	1	
+all mesotheliomas	200	TCGA (final model)	KIRP	100	0.336296	0.41956	0.534416	0.631866	0.735463	100	1	99	1	
+all mesotheliomas	200	TCGA (final model)	LAML	100	0.388003	0.437262	0.489182	0.532089	0.595315	100	0	100	0	
+all mesotheliomas	200	TCGA (final model)	LGG	100	-0.191257	-0.0786345	-0.00201372	0.193985	0.336526	50	0	100	0	
+all mesotheliomas	200	TCGA (final model)	LIHC	100	0.276671	0.403198	0.519681	0.624736	0.73248	100	1	99	1	
+all mesotheliomas	200	TCGA (final model)	LUAD	100	0.521419	0.615892	0.751464	0.855289	0.975223	100	71	29	68	
+all mesotheliomas	200	TCGA (final model)	LUSC	100	0.457821	0.551714	0.693443	0.83313	0.924358	100	50	50	48	
+all mesotheliomas	200	TCGA (final model)	OV	100	0.269348	0.470323	0.63884	0.799497	0.969218	100	33	67	32	
+all mesotheliomas	200	TCGA (final model)	PAAD	100	0.220336	0.573493	0.678952	0.756868	0.883358	100	41	59	36	
+all mesotheliomas	200	TCGA (final model)	PCPG	100	0.0844581	0.14431	0.22367	0.305712	0.556664	100	0	100	0	
+all mesotheliomas	200	TCGA (final model)	PRAD	100	0.285408	0.344362	0.411594	0.477134	0.581935	100	0	100	0	
+all mesotheliomas	200	TCGA (final model)	READ	92	0.449938	0.496505	0.570167	0.654174	0.737797	92	1	91	1	
+all mesotheliomas	200	TCGA (final model)	SARC	100	0.120085	0.298421	0.499125	0.683693	0.854576	100	9	91	8	
+all mesotheliomas	200	TCGA (final model)	SKCM	100	0.232388	0.404917	0.514992	0.605702	0.745713	100	2	98	2	
+all mesotheliomas	200	TCGA (final model)	STAD	100	0.381915	0.511466	0.645292	0.717807	0.904583	100	19	81	14	
+all mesotheliomas	200	TCGA (final model)	TGCT	100	0.191656	0.350553	0.529506	0.633673	0.748221	100	5	95	5	
+all mesotheliomas	200	TCGA (final model)	THCA	100	0.224281	0.273411	0.437288	0.561062	0.709912	100	1	99	1	
+all mesotheliomas	200	TCGA (final model)	THYM	100	0.242252	0.392987	0.512636	0.636584	0.776756	100	7	93	6	
+all mesotheliomas	200	TCGA (final model)	UCEC	100	0.337778	0.453662	0.555102	0.66231	0.825022	100	6	94	4	
+all mesotheliomas	200	TCGA (final model)	UCS	57	0.200519	0.261203	0.39109	0.529339	0.818281	57	3	54	2	
+all mesotheliomas	200	TCGA (final model)	UVM	79	0.0826774	0.217702	0.278699	0.371128	0.492095	79	0	79	0	
+all mesotheliomas	200	CUP (final model)	CUP	29	0.0934505	0.181938	0.380485	0.492767	0.567299	29	0	29	0	
+all mesotheliomas	200	BM GSE245467 (final model)	breast	18	-0.0438659	-0.00190334	0.140123	0.209853	0.390588	16	0	18	0	
+all mesotheliomas	200	BM GSE245467 (final model)	kidney	5	-0.071996	-0.0343434	0.161376	0.254727	0.258534	4	0	5	0	
+all mesotheliomas	200	BM GSE245467 (final model)	lung	17	-0.0823141	0.00758982	0.276061	0.372748	0.417047	15	0	17	0	
+all mesotheliomas	200	BM GSE245467 (final model)	melanoma	14	0.0168573	0.031645	0.0883985	0.324662	0.359783	14	0	14	0	
+all mesotheliomas	200	BRCA GSE345865 (final model)	breast	42	0.139993	0.228333	0.435081	0.573797	0.788662	42	1	41	1	
+all mesotheliomas	200	patient	salmon	1	0.474832		0.696375		0.913577	1				0.595214
+all mesotheliomas	200	patient	vendor	1	0.499478		0.705032		0.993203	1				0.594081
+non-epithelioid mesotheliomas only	50	TCGA MESO	Epithelioid	57	0.830857	0.899617	1.01712	1.07768	1.14159	57	57	0	57	
+non-epithelioid mesotheliomas only	50	TCGA MESO	Biphasic	23	0.608356	0.88185	1.03444	1.10871	1.18322	23	21	2	21	
+non-epithelioid mesotheliomas only	50	TCGA MESO	Sarcomatoid	2	1.06788	1.07235	1.09024	1.10813	1.1126	2	2	0	2	
+non-epithelioid mesotheliomas only	50	TCGA MESO	Not specified	5	0.944931	0.953792	0.974733	1.0419	1.05407	5	5	0	5	
+non-epithelioid mesotheliomas only	50	MESOMICS	Epithelioid	71	0.0432708	0.131952	0.259921	0.396135	0.54936	71	0	71	0	
+non-epithelioid mesotheliomas only	50	MESOMICS	Biphasic	25	-0.131212	0.121221	0.223511	0.340046	0.572326	24	0	25	0	
+non-epithelioid mesotheliomas only	50	MESOMICS	Sarcomatoid	13	-0.0412777	0.108379	0.257376	0.393788	0.47441	12	0	13	0	
+non-epithelioid mesotheliomas only	50	GSE327166	Epithelioid	40	-0.217668	-0.0753013	0.0109666	0.0699337	0.211576	22	0	40	0	
+non-epithelioid mesotheliomas only	50	GSE327166	Biphasic	23	-0.136695	-0.0908981	0.0120602	0.136782	0.153824	13	0	23	0	
+non-epithelioid mesotheliomas only	50	GSE327166	Sarcomatoid	16	-0.10839	-0.0843537	0.0364342	0.129117	0.141902	10	0	16	0	
+non-epithelioid mesotheliomas only	50	MEN GSE183653	grade 1	86	-0.293623	-0.240904	-0.136403	-0.0206943	0.126924	7	0	86	0	
+non-epithelioid mesotheliomas only	50	MEN GSE183653	grade 2	74	-0.284833	-0.199244	-0.131005	-0.0246875	0.399054	6	0	74	0	
+non-epithelioid mesotheliomas only	50	MEN GSE183653	grade 3	25	-0.256222	-0.180783	-0.0318415	0.202314	0.422834	9	0	25	0	
+non-epithelioid mesotheliomas only	50	MEN GSE252291	all (no grade in GEO)	279	-0.666154	-0.58729	-0.457771	-0.298839	0.307492	2	0	279	0	
+non-epithelioid mesotheliomas only	50	GSE287322	MEN-NF2	9	-0.893119	-0.878232	-0.787592	-0.567322	-0.49987	0	0	9	0	
+non-epithelioid mesotheliomas only	50	GSE287322	MEN-H3K27me3loss	7	-0.947748	-0.861429	-0.603616	-0.455023	-0.362083	0	0	7	0	
+non-epithelioid mesotheliomas only	50	GSE287322	MEN-BAP1	13	-0.747561	-0.705171	-0.500841	-0.282334	-0.260419	0	0	13	0	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	ACC	77	0.496968	0.574327	0.682158	0.772116	0.954071	77	4	73	3	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	BLCA	100	0.667799	0.747269	0.91453	1.07452	1.24001	100	70	30	67	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	BRCA	100	0.653506	0.77577	0.883927	1.00532	1.11483	100	77	23	70	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	CESC	100	0.686388	0.799021	0.895305	1.00828	1.14417	100	88	12	80	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	CHOL	36	0.508243	0.723059	0.818258	0.928772	1.00935	36	21	15	16	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	COAD	100	0.64958	0.745608	0.852857	0.961648	1.09404	100	73	27	66	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	DLBC	47	0.705529	0.730575	0.894412	0.998402	1.10481	47	37	10	31	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	ESCA	100	0.64425	0.722755	0.821058	0.967057	1.04998	100	55	45	49	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	GBM	100	0.0974237	0.328422	0.424951	0.593708	0.875706	100	2	98	1	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	HNSC	100	0.710874	0.845342	0.919679	1.01561	1.14339	100	94	6	92	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	KICH	66	0.452457	0.512706	0.583616	0.732168	1.04309	66	2	64	2	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	KIRC	100	0.403121	0.485689	0.590951	0.72981	0.889904	100	5	95	3	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	KIRP	100	0.492222	0.592988	0.692758	0.785678	0.898043	100	3	97	2	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	LAML	100	0.520741	0.558533	0.614039	0.664619	0.715121	100	0	100	0	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	LGG	100	-0.116581	0.0154979	0.109807	0.344981	0.452396	94	0	100	0	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	LIHC	100	0.43186	0.604031	0.723264	0.853067	0.957187	100	21	79	15	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	LUAD	100	0.782508	0.882693	1.02819	1.1414	1.28441	100	98	2	96	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	LUSC	100	0.688596	0.819829	0.947409	1.08189	1.21994	100	92	8	88	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	OV	100	0.484297	0.684845	0.851273	1.03403	1.11006	100	59	41	55	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	PAAD	100	0.389348	0.776884	0.919125	1.02142	1.13404	100	83	17	83	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	PCPG	100	0.249524	0.318736	0.404496	0.517336	0.769257	100	0	100	0	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	PRAD	100	0.532009	0.628271	0.691162	0.755159	0.852177	100	3	97	2	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	READ	92	0.642618	0.731071	0.821555	0.937628	0.999796	92	55	37	43	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	SARC	100	0.368106	0.563415	0.773587	1.01115	1.11077	100	39	61	34	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	SKCM	100	0.531881	0.672447	0.782701	0.885574	0.994426	100	37	63	28	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	STAD	100	0.586488	0.707948	0.852872	0.974588	1.16409	100	66	34	61	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	TGCT	100	0.450464	0.533058	0.646515	0.778659	0.889278	100	7	93	5	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	THCA	100	0.35899	0.490821	0.63086	0.78917	0.92728	100	8	92	7	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	THYM	100	0.360806	0.469938	0.610564	0.753761	0.981393	100	7	93	6	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	UCEC	100	0.692555	0.764298	0.851599	0.950204	1.04419	100	72	28	67	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	UCS	57	0.502354	0.551761	0.695988	0.860914	1.07535	57	10	47	8	
+non-epithelioid mesotheliomas only	50	TCGA (final model)	UVM	79	0.265138	0.440942	0.52643	0.590868	0.682836	79	0	79	0	
+non-epithelioid mesotheliomas only	50	CUP (final model)	CUP	29	0.100691	0.268088	0.442516	0.63552	0.703148	29	0	29	0	
+non-epithelioid mesotheliomas only	50	BM GSE245467 (final model)	breast	18	0.0652732	0.11954	0.296077	0.390472	0.547017	18	0	18	0	
+non-epithelioid mesotheliomas only	50	BM GSE245467 (final model)	kidney	5	-0.0225845	0.0130159	0.245389	0.309254	0.31727	4	0	5	0	
+non-epithelioid mesotheliomas only	50	BM GSE245467 (final model)	lung	17	0.0250201	0.158976	0.376603	0.521706	0.64519	17	0	17	0	
+non-epithelioid mesotheliomas only	50	BM GSE245467 (final model)	melanoma	14	0.0438709	0.112849	0.259961	0.423985	0.516124	14	0	14	0	
+non-epithelioid mesotheliomas only	50	BRCA GSE345865 (final model)	breast	42	0.448801	0.54624	0.726389	0.902052	1.08428	42	14	28	14	
+non-epithelioid mesotheliomas only	50	patient	salmon	1	0.661928		0.807373		1.12183	1				0.648248
+non-epithelioid mesotheliomas only	50	patient	vendor	1	0.622403		0.826496		1.21453	1				0.631552
+non-epithelioid mesotheliomas only	25	TCGA MESO	Epithelioid	57	0.889979	1.02055	1.10468	1.16125	1.21656	57	57	0	57	
+non-epithelioid mesotheliomas only	25	TCGA MESO	Biphasic	23	0.800889	0.90688	1.10512	1.15959	1.24331	23	22	1	21	
+non-epithelioid mesotheliomas only	25	TCGA MESO	Sarcomatoid	2	1.15272	1.15282	1.15319	1.15357	1.15367	2	2	0	2	
+non-epithelioid mesotheliomas only	25	TCGA MESO	Not specified	5	1.03487	1.03967	1.07253	1.1253	1.14587	5	5	0	5	
+non-epithelioid mesotheliomas only	25	MESOMICS	Epithelioid	71	0.143657	0.24397	0.372478	0.50215	0.637667	71	0	71	0	
+non-epithelioid mesotheliomas only	25	MESOMICS	Biphasic	25	0.0188881	0.23294	0.343882	0.443345	0.657069	25	0	25	0	
+non-epithelioid mesotheliomas only	25	MESOMICS	Sarcomatoid	13	0.146651	0.199026	0.360083	0.465969	0.5364	13	0	13	0	
+non-epithelioid mesotheliomas only	25	GSE327166	Epithelioid	40	-0.212233	-0.0679091	0.0258393	0.0890148	0.202815	26	0	40	0	
+non-epithelioid mesotheliomas only	25	GSE327166	Biphasic	23	-0.125579	-0.100207	0.01796	0.155547	0.160648	14	0	23	0	
+non-epithelioid mesotheliomas only	25	GSE327166	Sarcomatoid	16	-0.0980823	-0.0902386	0.0413229	0.140139	0.149253	10	0	16	0	
+non-epithelioid mesotheliomas only	25	MEN GSE183653	grade 1	86	-0.160119	-0.118217	-0.031675	0.0758306	0.339152	32	0	86	0	
+non-epithelioid mesotheliomas only	25	MEN GSE183653	grade 2	74	-0.153942	-0.103982	-0.0314872	0.0791597	0.484033	28	0	74	0	
+non-epithelioid mesotheliomas only	25	MEN GSE183653	grade 3	25	-0.164009	-0.0734153	0.0250207	0.358122	0.532057	15	0	25	0	
+non-epithelioid mesotheliomas only	25	MEN GSE252291	all (no grade in GEO)	279	-0.636203	-0.555644	-0.42925	-0.260144	0.354138	2	0	279	0	
+non-epithelioid mesotheliomas only	25	GSE287322	MEN-NF2	9	-0.904989	-0.901488	-0.765027	-0.57315	-0.494077	0	0	9	0	
+non-epithelioid mesotheliomas only	25	GSE287322	MEN-H3K27me3loss	7	-1.00068	-0.902386	-0.578625	-0.434654	-0.35092	0	0	7	0	
+non-epithelioid mesotheliomas only	25	GSE287322	MEN-BAP1	13	-0.749859	-0.736362	-0.557341	-0.297545	-0.2712	0	0	13	0	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	ACC	77	0.546541	0.615933	0.727496	0.873604	0.973172	77	12	65	8	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	BLCA	100	0.746621	0.846342	1.01811	1.13382	1.25581	100	91	9	82	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	BRCA	100	0.6912	0.888192	0.971266	1.11002	1.16973	100	96	4	92	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	CESC	100	0.700597	0.875704	0.972508	1.09823	1.18495	100	93	7	90	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	CHOL	36	0.678219	0.845407	0.953745	1.03288	1.11881	36	32	4	31	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	COAD	100	0.78036	0.870619	0.966059	1.05853	1.16127	100	96	4	88	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	DLBC	47	0.728774	0.803958	0.925388	1.05401	1.13392	47	37	10	34	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	ESCA	100	0.706824	0.785073	0.919211	1.04611	1.08045	100	77	23	66	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	GBM	100	0.115991	0.361134	0.465208	0.619882	0.957027	100	1	99	1	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	HNSC	100	0.77773	0.920642	1.01841	1.09619	1.14823	100	99	1	98	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	KICH	66	0.45389	0.49208	0.619247	0.759676	1.10779	66	3	63	2	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	KIRC	100	0.504751	0.593532	0.712325	0.856543	1.01462	100	13	87	9	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	KIRP	100	0.581665	0.726379	0.857546	0.966071	1.09223	100	56	44	42	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	LAML	100	0.528587	0.598228	0.677607	0.738847	0.776174	100	0	100	0	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	LGG	100	-0.168922	0.021937	0.139922	0.373517	0.498961	95	0	100	0	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	LIHC	100	0.512019	0.691271	0.807737	0.923604	1.04152	100	36	64	24	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	LUAD	100	0.810618	0.932403	1.08599	1.18128	1.32976	100	99	1	98	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	LUSC	100	0.776816	0.917197	1.03012	1.1708	1.35714	100	96	4	94	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	OV	100	0.612521	0.773734	0.980265	1.16905	1.24961	100	81	19	76	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	PAAD	100	0.552122	0.855363	0.988755	1.09212	1.17138	100	91	9	87	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	PCPG	100	0.197519	0.310572	0.406823	0.523484	0.855791	100	1	99	0	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	PRAD	100	0.556132	0.654873	0.719139	0.794702	0.889204	100	4	96	1	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	READ	92	0.747258	0.859407	0.940473	1.03984	1.12001	92	87	5	76	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	SARC	100	0.333962	0.556891	0.788709	1.03411	1.13228	100	34	66	30	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	SKCM	100	0.542277	0.685154	0.816879	0.923635	1.04783	100	38	62	26	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	STAD	100	0.597732	0.785179	0.90549	1.03158	1.2115	100	75	25	63	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	TGCT	100	0.529593	0.619373	0.745439	0.88021	0.975282	100	16	84	11	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	THCA	100	0.544941	0.625407	0.793692	0.979336	1.12784	100	39	61	26	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	THYM	100	0.42634	0.603918	0.736032	0.909968	1.19559	100	15	85	13	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	UCEC	100	0.737977	0.843663	0.95542	1.063	1.18469	100	89	11	80	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	UCS	57	0.559545	0.618808	0.75087	0.964547	1.13301	57	15	42	11	
+non-epithelioid mesotheliomas only	25	TCGA (final model)	UVM	79	0.308725	0.483861	0.590873	0.6856	0.785615	79	0	79	0	
+non-epithelioid mesotheliomas only	25	CUP (final model)	CUP	29	0.0402634	0.234936	0.474994	0.683549	0.776417	29	0	29	0	
+non-epithelioid mesotheliomas only	25	BM GSE245467 (final model)	breast	18	0.124207	0.258189	0.368123	0.53368	0.646887	18	0	18	0	
+non-epithelioid mesotheliomas only	25	BM GSE245467 (final model)	kidney	5	0.0557473	0.118918	0.259751	0.473945	0.523633	5	0	5	0	
+non-epithelioid mesotheliomas only	25	BM GSE245467 (final model)	lung	17	0.0508469	0.17202	0.422596	0.559671	0.669692	17	0	17	0	
+non-epithelioid mesotheliomas only	25	BM GSE245467 (final model)	melanoma	14	0.00832817	0.0395366	0.226678	0.391228	0.476141	14	0	14	0	
+non-epithelioid mesotheliomas only	25	BRCA GSE345865 (final model)	breast	42	0.383534	0.638937	0.823814	1.04335	1.16571	42	19	23	17	
+non-epithelioid mesotheliomas only	25	patient	salmon	1	0.603916		0.843785		1.11415	1				0.588729
+non-epithelioid mesotheliomas only	25	patient	vendor	1	0.71166		0.875003		1.24813	1				0.583566
+non-epithelioid mesotheliomas only	100	TCGA MESO	Epithelioid	57	0.764384	0.863899	0.969241	1.0578	1.13198	57	56	1	55	
+non-epithelioid mesotheliomas only	100	TCGA MESO	Biphasic	23	0.547413	0.833061	1.01129	1.08196	1.10144	23	21	2	21	
+non-epithelioid mesotheliomas only	100	TCGA MESO	Sarcomatoid	2	1.02304	1.03228	1.06921	1.10614	1.11538	2	2	0	2	
+non-epithelioid mesotheliomas only	100	TCGA MESO	Not specified	5	0.901414	0.90821	0.919009	1.02277	1.03483	5	5	0	5	
+non-epithelioid mesotheliomas only	100	MESOMICS	Epithelioid	71	0.0552436	0.163817	0.289724	0.422258	0.537855	71	0	71	0	
+non-epithelioid mesotheliomas only	100	MESOMICS	Biphasic	25	-0.161074	0.154402	0.268788	0.385772	0.547143	24	0	25	0	
+non-epithelioid mesotheliomas only	100	MESOMICS	Sarcomatoid	13	-0.0724971	0.187312	0.293082	0.434032	0.518836	12	0	13	0	
+non-epithelioid mesotheliomas only	100	GSE327166	Epithelioid	40	-0.149318	0.0270716	0.110098	0.175839	0.308153	37	0	40	0	
+non-epithelioid mesotheliomas only	100	GSE327166	Biphasic	23	-0.04178	-0.00582601	0.103528	0.222742	0.25103	20	0	23	0	
+non-epithelioid mesotheliomas only	100	GSE327166	Sarcomatoid	16	-0.0549322	-0.0317341	0.150063	0.229674	0.231561	13	0	16	0	
+non-epithelioid mesotheliomas only	100	MEN GSE183653	grade 1	86	-0.414599	-0.352193	-0.240973	-0.0969312	0.082683	1	0	86	0	
+non-epithelioid mesotheliomas only	100	MEN GSE183653	grade 2	74	-0.419561	-0.338252	-0.242899	-0.0953054	0.42374	4	0	74	0	
+non-epithelioid mesotheliomas only	100	MEN GSE183653	grade 3	25	-0.330571	-0.304245	-0.176953	0.117685	0.332084	3	0	25	0	
+non-epithelioid mesotheliomas only	100	MEN GSE252291	all (no grade in GEO)	279	-0.682478	-0.611306	-0.485704	-0.321711	0.290531	2	0	279	0	
+non-epithelioid mesotheliomas only	100	GSE287322	MEN-NF2	9	-0.93068	-0.914419	-0.83264	-0.617758	-0.564107	0	0	9	0	
+non-epithelioid mesotheliomas only	100	GSE287322	MEN-H3K27me3loss	7	-0.999198	-0.898618	-0.626422	-0.476278	-0.379105	0	0	7	0	
+non-epithelioid mesotheliomas only	100	GSE287322	MEN-BAP1	13	-0.759072	-0.721789	-0.549056	-0.330763	-0.287655	0	0	13	0	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	ACC	77	0.449098	0.48561	0.591817	0.697855	0.96516	77	3	74	3	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	BLCA	100	0.611922	0.705281	0.902318	1.08726	1.25881	100	72	28	68	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	BRCA	100	0.648023	0.772803	0.884046	1.00411	1.1253	100	86	14	81	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	CESC	100	0.656782	0.76943	0.87577	0.996083	1.13622	100	87	13	80	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	CHOL	36	0.495333	0.695038	0.800807	0.897639	0.982759	36	20	16	17	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	COAD	100	0.659288	0.757345	0.875225	0.974705	1.0655	100	83	17	79	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	DLBC	47	0.745211	0.774547	0.894015	1.0125	1.08665	47	40	7	39	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	ESCA	100	0.633512	0.710327	0.827388	0.950729	1.07693	100	61	39	54	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	GBM	100	0.0772649	0.331985	0.458955	0.627629	0.906192	100	3	97	3	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	HNSC	100	0.636067	0.795105	0.898884	0.98935	1.14835	100	91	9	87	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	KICH	66	0.425267	0.439423	0.526965	0.649074	1.05148	66	2	64	2	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	KIRC	100	0.386045	0.513306	0.604259	0.763973	0.899995	100	8	92	6	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	KIRP	100	0.43359	0.555385	0.674434	0.774101	0.871486	100	6	94	3	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	LAML	100	0.434693	0.493382	0.541291	0.59398	0.645197	100	0	100	0	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	LGG	100	-0.141851	-0.0332256	0.0672322	0.371221	0.474627	82	0	100	0	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	LIHC	100	0.42502	0.574109	0.697153	0.845278	0.939308	100	22	78	18	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	LUAD	100	0.754409	0.855274	0.994453	1.11504	1.25076	100	98	2	94	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	LUSC	100	0.681059	0.788577	0.937548	1.07728	1.20011	100	89	11	82	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	OV	100	0.467275	0.65359	0.837566	1.04067	1.10946	100	61	39	54	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	PAAD	100	0.336292	0.763615	0.938018	1.02723	1.16023	100	88	12	88	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	PCPG	100	0.254115	0.298895	0.372485	0.477715	0.757677	100	0	100	0	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	PRAD	100	0.495539	0.546326	0.61364	0.697742	0.821418	100	1	99	1	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	READ	92	0.626418	0.749878	0.848476	0.964103	1.01948	92	68	24	61	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	SARC	100	0.372217	0.534932	0.782166	0.991469	1.12804	100	47	53	39	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	SKCM	100	0.435659	0.612584	0.747753	0.877652	0.984388	100	31	69	28	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	STAD	100	0.571046	0.726164	0.876381	0.996351	1.16445	100	78	22	70	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	TGCT	100	0.466527	0.533057	0.69188	0.813022	0.941868	100	13	87	11	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	THCA	100	0.31596	0.44489	0.604045	0.75591	0.871678	100	7	93	7	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	THYM	100	0.411955	0.477988	0.591851	0.755406	0.97415	100	8	92	6	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	UCEC	100	0.647993	0.744201	0.835011	0.933779	1.03324	100	68	32	65	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	UCS	57	0.485087	0.57082	0.707711	0.8393	1.08845	57	15	42	13	
+non-epithelioid mesotheliomas only	100	TCGA (final model)	UVM	79	0.244594	0.34998	0.437771	0.537735	0.608111	79	0	79	0	
+non-epithelioid mesotheliomas only	100	CUP (final model)	CUP	29	0.0529982	0.198462	0.405227	0.610751	0.679142	29	0	29	0	
+non-epithelioid mesotheliomas only	100	BM GSE245467 (final model)	breast	18	0.101841	0.148385	0.284024	0.383781	0.522239	18	0	18	0	
+non-epithelioid mesotheliomas only	100	BM GSE245467 (final model)	kidney	5	0.0553541	0.0702942	0.233757	0.335243	0.376645	5	0	5	0	
+non-epithelioid mesotheliomas only	100	BM GSE245467 (final model)	lung	17	0.0201326	0.156373	0.36522	0.456462	0.615764	17	0	17	0	
+non-epithelioid mesotheliomas only	100	BM GSE245467 (final model)	melanoma	14	0.0621211	0.111177	0.160557	0.457499	0.507695	14	0	14	0	
+non-epithelioid mesotheliomas only	100	BRCA GSE345865 (final model)	breast	42	0.464944	0.516748	0.699282	0.896586	1.0385	42	14	28	11	
+non-epithelioid mesotheliomas only	100	patient	salmon	1	0.615439		0.789872		1.06367	1				0.706435
+non-epithelioid mesotheliomas only	100	patient	vendor	1	0.580172		0.808426		1.18155	1				0.720745
+non-epithelioid mesotheliomas only	200	TCGA MESO	Epithelioid	57	0.717891	0.852023	0.965651	1.05978	1.1351	57	56	1	56	
+non-epithelioid mesotheliomas only	200	TCGA MESO	Biphasic	23	0.509285	0.805271	0.996505	1.07709	1.09712	23	21	2	21	
+non-epithelioid mesotheliomas only	200	TCGA MESO	Sarcomatoid	2	1.00022	1.01192	1.05869	1.10546	1.11716	2	2	0	2	
+non-epithelioid mesotheliomas only	200	TCGA MESO	Not specified	5	0.894949	0.902048	0.930063	1.02731	1.04756	5	5	0	5	
+non-epithelioid mesotheliomas only	200	MESOMICS	Epithelioid	71	0.172945	0.246038	0.364007	0.498853	0.600797	71	0	71	0	
+non-epithelioid mesotheliomas only	200	MESOMICS	Biphasic	25	-0.0729354	0.252182	0.359572	0.44054	0.579392	24	0	25	0	
+non-epithelioid mesotheliomas only	200	MESOMICS	Sarcomatoid	13	-0.0710884	0.236865	0.396243	0.497518	0.537017	12	0	13	0	
+non-epithelioid mesotheliomas only	200	GSE327166	Epithelioid	40	0.0644446	0.221628	0.317912	0.402605	0.440776	40	0	40	0	
+non-epithelioid mesotheliomas only	200	GSE327166	Biphasic	23	0.109829	0.219193	0.325965	0.461094	0.474466	23	0	23	0	
+non-epithelioid mesotheliomas only	200	GSE327166	Sarcomatoid	16	0.0888485	0.101147	0.368275	0.447004	0.490067	16	0	16	0	
+non-epithelioid mesotheliomas only	200	MEN GSE183653	grade 1	86	-0.523037	-0.484069	-0.354445	-0.197658	0.0342183	1	0	86	0	
+non-epithelioid mesotheliomas only	200	MEN GSE183653	grade 2	74	-0.535682	-0.445022	-0.355196	-0.203076	0.452602	4	0	74	0	
+non-epithelioid mesotheliomas only	200	MEN GSE183653	grade 3	25	-0.428405	-0.420751	-0.244511	0.101137	0.297084	3	0	25	0	
+non-epithelioid mesotheliomas only	200	MEN GSE252291	all (no grade in GEO)	279	-0.683359	-0.601777	-0.464509	-0.275763	0.360291	4	0	279	0	
+non-epithelioid mesotheliomas only	200	GSE287322	MEN-NF2	9	-0.933335	-0.927382	-0.861244	-0.64052	-0.565864	0	0	9	0	
+non-epithelioid mesotheliomas only	200	GSE287322	MEN-H3K27me3loss	7	-1.01068	-0.91197	-0.629969	-0.448345	-0.368864	0	0	7	0	
+non-epithelioid mesotheliomas only	200	GSE287322	MEN-BAP1	13	-0.752103	-0.653394	-0.495156	-0.266258	-0.249793	0	0	13	0	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	ACC	77	0.449098	0.48561	0.591817	0.697855	0.96516	77	3	74	3	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	BLCA	100	0.611922	0.705281	0.902318	1.08726	1.25881	100	80	20	74	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	BRCA	100	0.648023	0.772803	0.884046	1.00411	1.1253	100	92	8	88	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	CESC	100	0.656782	0.76943	0.87577	0.996083	1.13622	100	90	10	89	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	CHOL	36	0.495333	0.695038	0.800807	0.897639	0.982759	36	24	12	21	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	COAD	100	0.659288	0.757345	0.875225	0.974705	1.0655	100	88	12	84	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	DLBC	47	0.745211	0.774547	0.894015	1.0125	1.08665	47	43	4	40	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	ESCA	100	0.633512	0.710327	0.827388	0.950729	1.07693	100	66	34	61	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	GBM	100	0.0772649	0.331985	0.458955	0.627629	0.906192	100	4	96	4	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	HNSC	100	0.636067	0.795105	0.898884	0.98935	1.14835	100	93	7	91	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	KICH	66	0.425267	0.439423	0.526965	0.649074	1.05148	66	2	64	2	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	KIRC	100	0.386045	0.513306	0.604259	0.763973	0.899995	100	10	90	8	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	KIRP	100	0.43359	0.555385	0.674434	0.774101	0.871486	100	14	86	6	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	LAML	100	0.434693	0.493382	0.541291	0.59398	0.645197	100	0	100	0	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	LGG	100	-0.141851	-0.0332256	0.0672322	0.371221	0.474627	82	0	100	0	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	LIHC	100	0.42502	0.574109	0.697153	0.845278	0.939308	100	28	72	24	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	LUAD	100	0.754409	0.855274	0.994453	1.11504	1.25076	100	99	1	98	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	LUSC	100	0.681059	0.788577	0.937548	1.07728	1.20011	100	95	5	91	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	OV	100	0.467275	0.65359	0.837566	1.04067	1.10946	100	70	30	62	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	PAAD	100	0.336292	0.763615	0.938018	1.02723	1.16023	100	89	11	88	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	PCPG	100	0.254115	0.298895	0.372485	0.477715	0.757677	100	0	100	0	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	PRAD	100	0.495539	0.546326	0.61364	0.697742	0.821418	100	3	97	1	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	READ	92	0.626418	0.749878	0.848476	0.964103	1.01948	92	78	14	70	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	SARC	100	0.372217	0.534932	0.782166	0.991469	1.12804	100	55	45	48	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	SKCM	100	0.435659	0.612584	0.747753	0.877652	0.984388	100	41	59	32	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	STAD	100	0.571046	0.726164	0.876381	0.996351	1.16445	100	85	15	80	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	TGCT	100	0.466527	0.533057	0.69188	0.813022	0.941868	100	20	80	14	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	THCA	100	0.31596	0.44489	0.604045	0.75591	0.871678	100	9	91	7	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	THYM	100	0.411955	0.477988	0.591851	0.755406	0.97415	100	9	91	8	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	UCEC	100	0.647993	0.744201	0.835011	0.933779	1.03324	100	77	23	68	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	UCS	57	0.485087	0.57082	0.707711	0.8393	1.08845	57	17	40	15	
+non-epithelioid mesotheliomas only	200	TCGA (final model)	UVM	79	0.244594	0.34998	0.437771	0.537735	0.608111	79	0	79	0	
+non-epithelioid mesotheliomas only	200	CUP (final model)	CUP	29	0.0529982	0.198462	0.405227	0.610751	0.679142	29	0	29	0	
+non-epithelioid mesotheliomas only	200	BM GSE245467 (final model)	breast	18	0.101841	0.148385	0.284024	0.383781	0.522239	18	0	18	0	
+non-epithelioid mesotheliomas only	200	BM GSE245467 (final model)	kidney	5	0.0553541	0.0702942	0.233757	0.335243	0.376645	5	0	5	0	
+non-epithelioid mesotheliomas only	200	BM GSE245467 (final model)	lung	17	0.0201326	0.156373	0.36522	0.456462	0.615764	17	0	17	0	
+non-epithelioid mesotheliomas only	200	BM GSE245467 (final model)	melanoma	14	0.0621211	0.111177	0.160557	0.457499	0.507695	14	0	14	0	
+non-epithelioid mesotheliomas only	200	BRCA GSE345865 (final model)	breast	42	0.464944	0.516748	0.699282	0.896586	1.0385	42	17	25	14	
+non-epithelioid mesotheliomas only	200	patient	salmon	1	0.54366		0.765134		1.02446	1				0.706435
+non-epithelioid mesotheliomas only	200	patient	vendor	1	0.587743		0.787464		1.12677	1				0.720745
+all mesotheliomas, genes stable between laboratories	50	TCGA MESO	Epithelioid	57	0.572476	0.908213	1.01923	1.08388	1.14251	57	56	1	56	
+all mesotheliomas, genes stable between laboratories	50	TCGA MESO	Biphasic	23	0.45297	0.705625	0.919714	1.08589	1.15024	23	21	2	20	
+all mesotheliomas, genes stable between laboratories	50	TCGA MESO	Sarcomatoid	2	0.926126	0.933374	0.962366	0.991358	0.998606	2	2	0	2	
+all mesotheliomas, genes stable between laboratories	50	TCGA MESO	Not specified	5	0.807326	0.863592	0.995722	1.01171	1.01518	5	5	0	5	
+all mesotheliomas, genes stable between laboratories	50	MESOMICS	Epithelioid	71	0.0746605	0.176575	0.307817	0.428304	0.564972	71	0	71	0	
+all mesotheliomas, genes stable between laboratories	50	MESOMICS	Biphasic	25	-0.271558	0.111427	0.274041	0.372843	0.441286	23	0	25	0	
+all mesotheliomas, genes stable between laboratories	50	MESOMICS	Sarcomatoid	13	-0.278812	0.0898251	0.239427	0.373831	0.494605	12	0	13	0	
+all mesotheliomas, genes stable between laboratories	50	GSE327166	Epithelioid	40	0.144015	0.25017	0.37545	0.424146	0.505109	40	0	40	0	
+all mesotheliomas, genes stable between laboratories	50	GSE327166	Biphasic	23	0.0221834	0.196043	0.330854	0.394348	0.408795	23	0	23	0	
+all mesotheliomas, genes stable between laboratories	50	GSE327166	Sarcomatoid	16	-0.0439367	-0.0141215	0.280444	0.373676	0.403796	13	0	16	0	
+all mesotheliomas, genes stable between laboratories	50	MEN GSE183653	grade 1	86	-0.469895	-0.416532	-0.282347	-0.0952585	0.0988427	3	0	86	0	
+all mesotheliomas, genes stable between laboratories	50	MEN GSE183653	grade 2	74	-0.484016	-0.387296	-0.28453	-0.118692	0.50664	5	0	74	0	
+all mesotheliomas, genes stable between laboratories	50	MEN GSE183653	grade 3	25	-0.436978	-0.349302	-0.208378	0.12542	0.393237	3	0	25	0	
+all mesotheliomas, genes stable between laboratories	50	MEN GSE252291	all (no grade in GEO)	279	-0.812687	-0.674535	-0.525608	-0.33721	0.242934	2	0	279	0	
+all mesotheliomas, genes stable between laboratories	50	GSE287322	MEN-NF2	9	-0.996373	-0.956642	-0.876047	-0.639625	-0.547561	0	0	9	0	
+all mesotheliomas, genes stable between laboratories	50	GSE287322	MEN-H3K27me3loss	7	-1.01905	-0.934291	-0.629548	-0.51861	-0.417178	0	0	7	0	
+all mesotheliomas, genes stable between laboratories	50	GSE287322	MEN-BAP1	13	-0.826782	-0.700124	-0.61339	-0.366635	-0.267698	0	0	13	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	ACC	77	0.179928	0.293893	0.403138	0.51193	0.608198	77	0	77	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	BLCA	100	0.138608	0.371638	0.544766	0.705881	0.92324	100	18	82	11	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	BRCA	100	0.264174	0.346869	0.456971	0.599017	0.689303	100	1	99	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	CESC	100	0.283619	0.406182	0.569103	0.699222	0.86196	100	16	84	10	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	CHOL	36	0.201703	0.25969	0.37657	0.539554	0.603484	36	0	36	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	COAD	100	0.292572	0.367879	0.509065	0.603953	0.715522	100	4	96	1	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	DLBC	47	0.409334	0.529283	0.628515	0.735674	0.848455	47	14	33	10	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	ESCA	100	0.322228	0.398722	0.497838	0.61601	0.749035	100	5	95	1	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	GBM	100	-0.0985351	0.0334766	0.162454	0.343431	0.577903	95	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	HNSC	100	0.285996	0.534669	0.613173	0.710248	0.76596	100	18	82	14	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	KICH	66	0.163569	0.257169	0.345551	0.459126	0.653786	66	0	66	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	KIRC	100	0.0691392	0.187513	0.324553	0.469541	0.693752	100	1	99	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	KIRP	100	0.281421	0.356937	0.484149	0.570086	0.635693	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	LAML	100	0.210408	0.257406	0.335725	0.39115	0.508474	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	LGG	100	-0.309368	-0.193703	-0.10812	0.0653687	0.300854	23	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	LIHC	100	0.192799	0.256793	0.385714	0.474585	0.600996	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	LUAD	100	0.291997	0.516387	0.665355	0.818968	0.945573	100	43	57	35	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	LUSC	100	0.363957	0.463253	0.632276	0.782523	0.868675	100	35	65	29	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	OV	100	0.12854	0.302186	0.518495	0.699466	0.821422	100	12	88	10	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	PAAD	100	0.200263	0.407713	0.515929	0.59634	0.690938	100	1	99	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	PCPG	100	-0.046467	0.0391983	0.150058	0.27946	0.554258	95	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	PRAD	100	0.168164	0.243096	0.330773	0.400162	0.46106	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	READ	92	0.269107	0.360075	0.474538	0.577809	0.662867	92	0	92	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	SARC	100	-0.0484323	0.104721	0.346405	0.599323	0.809021	96	4	96	4	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	SKCM	100	0.0958027	0.224722	0.381695	0.517147	0.647235	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	STAD	100	0.221441	0.367989	0.538016	0.653203	0.825659	100	5	95	3	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	TGCT	100	0.00495483	0.170146	0.438232	0.553193	0.667843	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	THCA	100	0.076975	0.15652	0.349445	0.485499	0.590143	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	THYM	100	0.0997593	0.241936	0.37909	0.499261	0.665956	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	UCEC	100	0.196943	0.285262	0.400355	0.54459	0.751913	100	2	98	1	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	UCS	57	-0.00533539	0.0470538	0.224391	0.417411	0.669583	56	0	57	0	
+all mesotheliomas, genes stable between laboratories	50	TCGA (final model)	UVM	79	-0.0799324	0.0490451	0.129253	0.226694	0.382037	76	0	79	0	
+all mesotheliomas, genes stable between laboratories	50	CUP (final model)	CUP	29	0.185072	0.267867	0.454323	0.605401	0.654611	29	0	29	0	
+all mesotheliomas, genes stable between laboratories	50	BM GSE245467 (final model)	breast	18	-0.0806322	0.00873211	0.13435	0.215891	0.46833	16	0	18	0	
+all mesotheliomas, genes stable between laboratories	50	BM GSE245467 (final model)	kidney	5	-0.130939	-0.124465	0.0803972	0.264334	0.358517	3	0	5	0	
+all mesotheliomas, genes stable between laboratories	50	BM GSE245467 (final model)	lung	17	-0.0774454	0.0615173	0.28503	0.485001	0.607918	16	0	17	0	
+all mesotheliomas, genes stable between laboratories	50	BM GSE245467 (final model)	melanoma	14	-0.00835144	0.00647266	0.0555529	0.322892	0.40912	12	0	14	0	
+all mesotheliomas, genes stable between laboratories	50	BRCA GSE345865 (final model)	breast	42	0.0587445	0.192751	0.334378	0.501038	0.785961	42	1	41	1	
+all mesotheliomas, genes stable between laboratories	50	patient	salmon	1	0.492223		0.680837		0.956089	1				0.556148
+all mesotheliomas, genes stable between laboratories	50	patient	vendor	1	0.481016		0.704231		1.05391	1				0.558024
+all mesotheliomas, genes stable between laboratories	25	TCGA MESO	Epithelioid	57	0.486881	0.930874	1.03598	1.09717	1.14557	57	56	1	56	
+all mesotheliomas, genes stable between laboratories	25	TCGA MESO	Biphasic	23	0.437811	0.677341	0.874887	1.0691	1.11862	23	21	2	21	
+all mesotheliomas, genes stable between laboratories	25	TCGA MESO	Sarcomatoid	2	0.865332	0.867976	0.878549	0.889122	0.891765	2	2	0	2	
+all mesotheliomas, genes stable between laboratories	25	TCGA MESO	Not specified	5	0.822456	0.869317	0.96942	1.00722	1.03038	5	5	0	5	
+all mesotheliomas, genes stable between laboratories	25	MESOMICS	Epithelioid	71	-0.0452654	0.0980689	0.257655	0.406671	0.508654	70	0	71	0	
+all mesotheliomas, genes stable between laboratories	25	MESOMICS	Biphasic	25	-0.330147	0.06094	0.216296	0.303701	0.381139	23	0	25	0	
+all mesotheliomas, genes stable between laboratories	25	MESOMICS	Sarcomatoid	13	-0.22893	-0.00911639	0.187023	0.363241	0.412108	11	0	13	0	
+all mesotheliomas, genes stable between laboratories	25	GSE327166	Epithelioid	40	-0.167258	-0.0720232	0.0557288	0.108679	0.248558	30	0	40	0	
+all mesotheliomas, genes stable between laboratories	25	GSE327166	Biphasic	23	-0.142947	-0.0996442	0.0339795	0.109826	0.124626	15	0	23	0	
+all mesotheliomas, genes stable between laboratories	25	GSE327166	Sarcomatoid	16	-0.164866	-0.13948	0.0233284	0.137293	0.144489	9	0	16	0	
+all mesotheliomas, genes stable between laboratories	25	MEN GSE183653	grade 1	86	-0.408561	-0.35036	-0.222856	-0.084349	0.195257	3	0	86	0	
+all mesotheliomas, genes stable between laboratories	25	MEN GSE183653	grade 2	74	-0.40051	-0.32438	-0.226128	-0.0854838	0.449268	5	0	74	0	
+all mesotheliomas, genes stable between laboratories	25	MEN GSE183653	grade 3	25	-0.378821	-0.271066	-0.128334	0.187286	0.519594	5	0	25	0	
+all mesotheliomas, genes stable between laboratories	25	MEN GSE252291	all (no grade in GEO)	279	-0.732498	-0.64169	-0.511942	-0.32573	0.20522	2	0	279	0	
+all mesotheliomas, genes stable between laboratories	25	GSE287322	MEN-NF2	9	-1.06272	-0.980343	-0.829589	-0.591689	-0.452718	0	0	9	0	
+all mesotheliomas, genes stable between laboratories	25	GSE287322	MEN-H3K27me3loss	7	-0.902959	-0.897437	-0.693771	-0.468283	-0.406432	0	0	7	0	
+all mesotheliomas, genes stable between laboratories	25	GSE287322	MEN-BAP1	13	-0.854869	-0.79129	-0.692698	-0.450901	-0.320445	0	0	13	0	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	ACC	77	0.361751	0.462521	0.568075	0.703487	0.823384	77	21	56	19	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	BLCA	100	0.430617	0.61686	0.825923	0.98766	1.17113	100	89	11	89	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	BRCA	100	0.440333	0.594745	0.702549	0.832107	0.977978	100	81	19	77	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	CESC	100	0.505153	0.659456	0.86292	0.990297	1.06176	100	95	5	95	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	CHOL	36	0.452636	0.497687	0.672752	0.795685	0.969363	36	24	12	23	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	COAD	100	0.620787	0.753418	0.853674	0.937456	1.04212	100	99	1	99	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	DLBC	47	0.493957	0.57307	0.72244	0.83884	0.932057	47	35	12	34	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	ESCA	100	0.419705	0.683089	0.781146	0.908211	1.07707	100	97	3	95	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	GBM	100	0.00921885	0.113429	0.217843	0.400337	0.619253	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	HNSC	100	0.637096	0.738109	0.843866	0.948259	1.06561	100	100	0	99	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	KICH	66	0.30435	0.437451	0.536961	0.663023	0.818596	66	11	55	8	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	KIRC	100	0.25101	0.431798	0.543381	0.682267	0.927892	100	16	84	16	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	KIRP	100	0.533206	0.61617	0.733045	0.834508	0.911972	100	87	13	84	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	LAML	100	0.249316	0.33396	0.433681	0.492336	0.565688	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	LGG	100	-0.303591	-0.123755	-0.0175907	0.140016	0.4168	42	0	100	0	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	LIHC	100	0.372185	0.55706	0.679244	0.778339	0.859913	100	71	29	67	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	LUAD	100	0.588121	0.742071	0.906748	1.05589	1.20639	100	99	1	99	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	LUSC	100	0.558473	0.695482	0.874871	1.03294	1.16458	100	94	6	94	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	OV	100	0.316358	0.561563	0.763871	0.949158	1.07571	100	80	20	77	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	PAAD	100	0.388458	0.684281	0.794706	0.913377	1.01547	100	94	6	93	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	PCPG	100	-0.0289936	0.136892	0.266001	0.402745	0.750029	99	1	99	1	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	PRAD	100	0.472701	0.630179	0.735106	0.816604	0.867656	100	90	10	88	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	READ	92	0.645452	0.711257	0.8159	0.931337	1.00156	92	92	0	92	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	SARC	100	0.00973705	0.207342	0.492156	0.742151	0.951196	100	18	82	18	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	SKCM	100	0.0769588	0.329442	0.469216	0.627827	0.822732	100	10	90	8	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	STAD	100	0.462606	0.6442	0.82826	0.936363	1.12546	100	93	7	91	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	TGCT	100	0.115849	0.21415	0.398902	0.549883	0.660166	100	3	97	3	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	THCA	100	0.265594	0.399285	0.60263	0.749127	0.833425	100	41	59	40	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	THYM	100	0.371353	0.457523	0.567183	0.731172	0.870715	100	32	68	29	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	UCEC	100	0.411194	0.53263	0.659752	0.821913	0.895454	100	59	41	57	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	UCS	57	0.0475658	0.207907	0.389395	0.668362	1.01001	57	8	49	8	
+all mesotheliomas, genes stable between laboratories	25	TCGA (final model)	UVM	79	-0.00613788	0.154979	0.266556	0.380129	0.459751	78	0	79	0	
+all mesotheliomas, genes stable between laboratories	25	CUP (final model)	CUP	29	0.317988	0.459096	0.550272	0.739549	0.792337	29	8	21	7	
+all mesotheliomas, genes stable between laboratories	25	BM GSE245467 (final model)	breast	18	0.0968997	0.21347	0.272503	0.374127	0.477743	18	0	18	0	
+all mesotheliomas, genes stable between laboratories	25	BM GSE245467 (final model)	kidney	5	0.018402	0.0539008	0.187356	0.495206	0.624858	5	0	5	0	
+all mesotheliomas, genes stable between laboratories	25	BM GSE245467 (final model)	lung	17	0.00771904	0.148209	0.374616	0.602498	0.805447	17	2	15	2	
+all mesotheliomas, genes stable between laboratories	25	BM GSE245467 (final model)	melanoma	14	-0.153427	0.0255537	0.10182	0.305013	0.46282	13	0	14	0	
+all mesotheliomas, genes stable between laboratories	25	BRCA GSE345865 (final model)	breast	42	0.254792	0.3944	0.559988	0.774423	0.929581	42	15	27	15	
+all mesotheliomas, genes stable between laboratories	25	patient	salmon	1	0.392346		0.628184		0.933253	1				0.532548
+all mesotheliomas, genes stable between laboratories	25	patient	vendor	1	0.362858		0.638742		1.0208	1				0.463986
+all mesotheliomas, genes stable between laboratories	100	TCGA MESO	Epithelioid	57	0.485618	0.876987	1.00262	1.07873	1.12434	57	56	1	56	
+all mesotheliomas, genes stable between laboratories	100	TCGA MESO	Biphasic	23	0.388887	0.62039	0.866555	1.03028	1.1332	23	20	3	20	
+all mesotheliomas, genes stable between laboratories	100	TCGA MESO	Sarcomatoid	2	0.87704	0.885005	0.916867	0.948728	0.956694	2	2	0	2	
+all mesotheliomas, genes stable between laboratories	100	TCGA MESO	Not specified	5	0.743905	0.828014	0.982331	1.01705	1.03345	5	5	0	5	
+all mesotheliomas, genes stable between laboratories	100	MESOMICS	Epithelioid	71	0.136402	0.271554	0.39373	0.50557	0.628305	71	0	71	0	
+all mesotheliomas, genes stable between laboratories	100	MESOMICS	Biphasic	25	-0.224697	0.185781	0.35829	0.418468	0.453252	24	0	25	0	
+all mesotheliomas, genes stable between laboratories	100	MESOMICS	Sarcomatoid	13	-0.327518	0.123083	0.297883	0.398551	0.484924	12	0	13	0	
+all mesotheliomas, genes stable between laboratories	100	GSE327166	Epithelioid	40	0.261015	0.388164	0.557563	0.607416	0.697064	40	2	38	1	
+all mesotheliomas, genes stable between laboratories	100	GSE327166	Biphasic	23	0.0505768	0.322575	0.4958	0.589097	0.620507	23	0	23	0	
+all mesotheliomas, genes stable between laboratories	100	GSE327166	Sarcomatoid	16	-0.0179925	0.0342925	0.410957	0.547692	0.560229	15	0	16	0	
+all mesotheliomas, genes stable between laboratories	100	MEN GSE183653	grade 1	86	-0.612904	-0.558723	-0.39637	-0.214617	-0.0222293	0	0	86	0	
+all mesotheliomas, genes stable between laboratories	100	MEN GSE183653	grade 2	74	-0.6038	-0.495554	-0.397355	-0.219562	0.533058	4	0	74	0	
+all mesotheliomas, genes stable between laboratories	100	MEN GSE183653	grade 3	25	-0.552134	-0.462465	-0.307753	0.053388	0.370064	3	0	25	0	
+all mesotheliomas, genes stable between laboratories	100	MEN GSE252291	all (no grade in GEO)	279	-0.835282	-0.699787	-0.550484	-0.364519	0.252523	2	0	279	0	
+all mesotheliomas, genes stable between laboratories	100	GSE287322	MEN-NF2	9	-1.04501	-0.992297	-0.934487	-0.678191	-0.593653	0	0	9	0	
+all mesotheliomas, genes stable between laboratories	100	GSE287322	MEN-H3K27me3loss	7	-1.0042	-0.922006	-0.619805	-0.499172	-0.423179	0	0	7	0	
+all mesotheliomas, genes stable between laboratories	100	GSE287322	MEN-BAP1	13	-0.768708	-0.66703	-0.564945	-0.320876	-0.24014	0	0	13	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	ACC	77	0.179928	0.293893	0.403138	0.51193	0.608198	77	0	77	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	BLCA	100	0.138608	0.371638	0.544766	0.705881	0.92324	100	33	67	23	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	BRCA	100	0.264174	0.346869	0.456971	0.599017	0.689303	100	6	94	4	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	CESC	100	0.283619	0.406182	0.569103	0.699222	0.86196	100	28	72	24	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	CHOL	36	0.201703	0.25969	0.37657	0.539554	0.603484	36	0	36	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	COAD	100	0.292572	0.367879	0.509065	0.603953	0.715522	100	8	92	6	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	DLBC	47	0.409334	0.529283	0.628515	0.735674	0.848455	47	23	24	20	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	ESCA	100	0.322228	0.398722	0.497838	0.61601	0.749035	100	8	92	6	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	GBM	100	-0.0985351	0.0334766	0.162454	0.343431	0.577903	95	0	100	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	HNSC	100	0.285996	0.534669	0.613173	0.710248	0.76596	100	40	60	25	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	KICH	66	0.163569	0.257169	0.345551	0.459126	0.653786	66	1	65	1	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	KIRC	100	0.0691392	0.187513	0.324553	0.469541	0.693752	100	2	98	2	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	KIRP	100	0.281421	0.356937	0.484149	0.570086	0.635693	100	3	97	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	LAML	100	0.210408	0.257406	0.335725	0.39115	0.508474	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	LGG	100	-0.309368	-0.193703	-0.10812	0.0653687	0.300854	23	0	100	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	LIHC	100	0.192799	0.256793	0.385714	0.474585	0.600996	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	LUAD	100	0.291997	0.516387	0.665355	0.818968	0.945573	100	66	34	57	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	LUSC	100	0.363957	0.463253	0.632276	0.782523	0.868675	100	51	49	46	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	OV	100	0.12854	0.302186	0.518495	0.699466	0.821422	100	18	82	15	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	PAAD	100	0.200263	0.407713	0.515929	0.59634	0.690938	100	5	95	5	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	PCPG	100	-0.046467	0.0391983	0.150058	0.27946	0.554258	95	0	100	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	PRAD	100	0.168164	0.243096	0.330773	0.400162	0.46106	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	READ	92	0.269107	0.360075	0.474538	0.577809	0.662867	92	2	90	1	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	SARC	100	-0.0484323	0.104721	0.346405	0.599323	0.809021	96	7	93	6	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	SKCM	100	0.0958027	0.224722	0.381695	0.517147	0.647235	100	1	99	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	STAD	100	0.221441	0.367989	0.538016	0.653203	0.825659	100	12	88	10	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	TGCT	100	0.00495483	0.170146	0.438232	0.553193	0.667843	100	2	98	1	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	THCA	100	0.076975	0.15652	0.349445	0.485499	0.590143	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	THYM	100	0.0997593	0.241936	0.37909	0.499261	0.665956	100	2	98	1	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	UCEC	100	0.196943	0.285262	0.400355	0.54459	0.751913	100	2	98	2	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	UCS	57	-0.00533539	0.0470538	0.224391	0.417411	0.669583	56	2	55	1	
+all mesotheliomas, genes stable between laboratories	100	TCGA (final model)	UVM	79	-0.0799324	0.0490451	0.129253	0.226694	0.382037	76	0	79	0	
+all mesotheliomas, genes stable between laboratories	100	CUP (final model)	CUP	29	0.185072	0.267867	0.454323	0.605401	0.654611	29	1	28	1	
+all mesotheliomas, genes stable between laboratories	100	BM GSE245467 (final model)	breast	18	-0.0806322	0.00873211	0.13435	0.215891	0.46833	16	0	18	0	
+all mesotheliomas, genes stable between laboratories	100	BM GSE245467 (final model)	kidney	5	-0.130939	-0.124465	0.0803972	0.264334	0.358517	3	0	5	0	
+all mesotheliomas, genes stable between laboratories	100	BM GSE245467 (final model)	lung	17	-0.0774454	0.0615173	0.28503	0.485001	0.607918	16	0	17	0	
+all mesotheliomas, genes stable between laboratories	100	BM GSE245467 (final model)	melanoma	14	-0.00835144	0.00647266	0.0555529	0.322892	0.40912	12	0	14	0	
+all mesotheliomas, genes stable between laboratories	100	BRCA GSE345865 (final model)	breast	42	0.0587445	0.192751	0.334378	0.501038	0.785961	42	1	41	1	
+all mesotheliomas, genes stable between laboratories	100	patient	salmon	1	0.35081		0.63023		0.891433	1				0.556148
+all mesotheliomas, genes stable between laboratories	100	patient	vendor	1	0.361491		0.653162		0.974523	1				0.558024
+all mesotheliomas, genes stable between laboratories	200	TCGA MESO	Epithelioid	57	0.461112	0.859027	0.996054	1.06609	1.11311	57	56	1	56	
+all mesotheliomas, genes stable between laboratories	200	TCGA MESO	Biphasic	23	0.376492	0.572459	0.852948	1.01471	1.13008	23	20	3	20	
+all mesotheliomas, genes stable between laboratories	200	TCGA MESO	Sarcomatoid	2	0.850312	0.859461	0.896056	0.932651	0.941799	2	2	0	2	
+all mesotheliomas, genes stable between laboratories	200	TCGA MESO	Not specified	5	0.73222	0.817292	0.960784	1.00423	1.01676	5	5	0	5	
+all mesotheliomas, genes stable between laboratories	200	MESOMICS	Epithelioid	71	0.153248	0.287744	0.439668	0.567596	0.670118	71	6	65	2	
+all mesotheliomas, genes stable between laboratories	200	MESOMICS	Biphasic	25	-0.23666	0.188655	0.376018	0.453194	0.470829	24	0	25	0	
+all mesotheliomas, genes stable between laboratories	200	MESOMICS	Sarcomatoid	13	-0.349743	0.123576	0.311557	0.398093	0.4598	12	0	13	0	
+all mesotheliomas, genes stable between laboratories	200	GSE327166	Epithelioid	40	0.318526	0.432369	0.616013	0.661418	0.763913	40	26	14	20	
+all mesotheliomas, genes stable between laboratories	200	GSE327166	Biphasic	23	0.139401	0.356665	0.547285	0.650339	0.6923	23	8	15	5	
+all mesotheliomas, genes stable between laboratories	200	GSE327166	Sarcomatoid	16	0.0262905	0.0733543	0.434552	0.614787	0.623365	16	3	13	2	
+all mesotheliomas, genes stable between laboratories	200	MEN GSE183653	grade 1	86	-0.653829	-0.588376	-0.418559	-0.236067	-0.0309005	0	0	86	0	
+all mesotheliomas, genes stable between laboratories	200	MEN GSE183653	grade 2	74	-0.621272	-0.539246	-0.409207	-0.23505	0.497562	3	0	74	0	
+all mesotheliomas, genes stable between laboratories	200	MEN GSE183653	grade 3	25	-0.601725	-0.491006	-0.335319	0.0268831	0.31571	3	0	25	0	
+all mesotheliomas, genes stable between laboratories	200	MEN GSE252291	all (no grade in GEO)	279	-0.81982	-0.695372	-0.536171	-0.321608	0.270042	4	0	279	0	
+all mesotheliomas, genes stable between laboratories	200	GSE287322	MEN-NF2	9	-1.04196	-0.990985	-0.941264	-0.683599	-0.60402	0	0	9	0	
+all mesotheliomas, genes stable between laboratories	200	GSE287322	MEN-H3K27me3loss	7	-1.01375	-0.921354	-0.616719	-0.462295	-0.414881	0	0	7	0	
+all mesotheliomas, genes stable between laboratories	200	GSE287322	MEN-BAP1	13	-0.763079	-0.649211	-0.5527	-0.309308	-0.25794	0	0	13	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	ACC	77	0.179928	0.293893	0.403138	0.51193	0.608198	77	2	75	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	BLCA	100	0.138608	0.371638	0.544766	0.705881	0.92324	100	42	58	34	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	BRCA	100	0.264174	0.346869	0.456971	0.599017	0.689303	100	12	88	8	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	CESC	100	0.283619	0.406182	0.569103	0.699222	0.86196	100	42	58	30	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	CHOL	36	0.201703	0.25969	0.37657	0.539554	0.603484	36	2	34	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	COAD	100	0.292572	0.367879	0.509065	0.603953	0.715522	100	14	86	10	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	DLBC	47	0.409334	0.529283	0.628515	0.735674	0.848455	47	34	13	28	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	ESCA	100	0.322228	0.398722	0.497838	0.61601	0.749035	100	19	81	11	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	GBM	100	-0.0985351	0.0334766	0.162454	0.343431	0.577903	95	0	100	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	HNSC	100	0.285996	0.534669	0.613173	0.710248	0.76596	100	60	40	50	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	KICH	66	0.163569	0.257169	0.345551	0.459126	0.653786	66	2	64	2	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	KIRC	100	0.0691392	0.187513	0.324553	0.469541	0.693752	100	3	97	2	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	KIRP	100	0.281421	0.356937	0.484149	0.570086	0.635693	100	6	94	5	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	LAML	100	0.210408	0.257406	0.335725	0.39115	0.508474	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	LGG	100	-0.309368	-0.193703	-0.10812	0.0653687	0.300854	23	0	100	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	LIHC	100	0.192799	0.256793	0.385714	0.474585	0.600996	100	1	99	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	LUAD	100	0.291997	0.516387	0.665355	0.818968	0.945573	100	76	24	69	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	LUSC	100	0.363957	0.463253	0.632276	0.782523	0.868675	100	59	41	54	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	OV	100	0.12854	0.302186	0.518495	0.699466	0.821422	100	26	74	21	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	PAAD	100	0.200263	0.407713	0.515929	0.59634	0.690938	100	17	83	8	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	PCPG	100	-0.046467	0.0391983	0.150058	0.27946	0.554258	95	0	100	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	PRAD	100	0.168164	0.243096	0.330773	0.400162	0.46106	100	0	100	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	READ	92	0.269107	0.360075	0.474538	0.577809	0.662867	92	8	84	4	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	SARC	100	-0.0484323	0.104721	0.346405	0.599323	0.809021	96	12	88	9	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	SKCM	100	0.0958027	0.224722	0.381695	0.517147	0.647235	100	3	97	1	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	STAD	100	0.221441	0.367989	0.538016	0.653203	0.825659	100	29	71	16	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	TGCT	100	0.00495483	0.170146	0.438232	0.553193	0.667843	100	7	93	3	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	THCA	100	0.076975	0.15652	0.349445	0.485499	0.590143	100	1	99	0	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	THYM	100	0.0997593	0.241936	0.37909	0.499261	0.665956	100	5	95	3	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	UCEC	100	0.196943	0.285262	0.400355	0.54459	0.751913	100	6	94	5	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	UCS	57	-0.00533539	0.0470538	0.224391	0.417411	0.669583	56	2	55	2	
+all mesotheliomas, genes stable between laboratories	200	TCGA (final model)	UVM	79	-0.0799324	0.0490451	0.129253	0.226694	0.382037	76	0	79	0	
+all mesotheliomas, genes stable between laboratories	200	CUP (final model)	CUP	29	0.185072	0.267867	0.454323	0.605401	0.654611	29	4	25	3	
+all mesotheliomas, genes stable between laboratories	200	BM GSE245467 (final model)	breast	18	-0.0806322	0.00873211	0.13435	0.215891	0.46833	16	0	18	0	
+all mesotheliomas, genes stable between laboratories	200	BM GSE245467 (final model)	kidney	5	-0.130939	-0.124465	0.0803972	0.264334	0.358517	3	0	5	0	
+all mesotheliomas, genes stable between laboratories	200	BM GSE245467 (final model)	lung	17	-0.0774454	0.0615173	0.28503	0.485001	0.607918	16	1	16	0	
+all mesotheliomas, genes stable between laboratories	200	BM GSE245467 (final model)	melanoma	14	-0.00835144	0.00647266	0.0555529	0.322892	0.40912	12	0	14	0	
+all mesotheliomas, genes stable between laboratories	200	BRCA GSE345865 (final model)	breast	42	0.0587445	0.192751	0.334378	0.501038	0.785961	42	2	40	1	
+all mesotheliomas, genes stable between laboratories	200	patient	salmon	1	0.286972		0.585874		0.849972	1				0.556148
+all mesotheliomas, genes stable between laboratories	200	patient	vendor	1	0.348193		0.6145		0.950529	1				0.558024

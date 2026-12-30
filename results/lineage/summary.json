@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-11",
+  "classes": [
+    "LUAD",
+    "LUSC",
+    "MEN",
+    "MESO"
+  ],
+  "feature_universe": 17719,
+  "selected_features": 500,
+  "training_counts": {
+    "MEN": 183,
+    "LUAD": 160,
+    "LUSC": 160,
+    "MESO": 87
+  },
+  "CV_type": "5-fold stratified sample-held-out; TCGA donor unique; UCSF sample-to-patient linkage not available, so independence of recurrent samples not established",
+  "centroid_balanced_accuracy": 0.95826031656303,
+  "logistic_balanced_accuracy": 0.9580639367816092,
+  "thresholds": {
+    "LUAD": {
+      "similarity_min": 0.9360433574070042,
+      "margin_min": 0.010205031641931412
+    },
+    "LUSC": {
+      "similarity_min": 0.924976364762291,
+      "margin_min": 0.0073593978641943785
+    },
+    "MEN": {
+      "similarity_min": 0.8853969191138268,
+      "margin_min": 0.8368060043034823
+    },
+    "MESO": {
+      "similarity_min": 0.9052875367539979,
+      "margin_min": 0.1310543052630351
+    }
+  },
+  "clinical_calibration": false,
+  "caveat": "Cancer class is partly confounded with study/platform; within-study accuracy is optimistic.",
+  "external_summary": [
+    {
+      "source": "MESOMICS",
+      "n": 109,
+      "centroid_agreement": 0.944954128440367,
+      "logistic_agreement": 0.8165137614678899,
+      "accepted_fraction": 0.0
+    },
+    {
+      "source": "UW_corrected_stress",
+      "n": 279,
+      "centroid_agreement": 0.996415770609319,
+      "logistic_agreement": 0.996415770609319,
+      "accepted_fraction": 0.0
+    },
+    {
+      "source": "external_treehouse",
+      "n": 10,
+      "centroid_agreement": 0.8,
+      "logistic_agreement": 0.8,
+      "accepted_fraction": 0.2
+    },
+    {
+      "source": "outside_classes",
+      "n": 40,
+      "centroid_agreement": 0.0,
+      "logistic_agreement": 0.0,
+      "accepted_fraction": 0.225
+    }
+  ],
+  "patient": {
+    "centroid_top": "MESO",
+    "logistic_top": "MESO",
+    "similarity": 0.7148753580696221,
+    "margin": 0.12095278706593637,
+    "passes_internal_similarity_gate": false,
+    "diagnostic_status": "INCONCLUSIVE: external calibration failure and reference sensitivity; no diagnosis assigned",
+    "missing_features": [],
+    "unavailable_symbols_excluded_before_fitting": [
+      "BPY2B",
+      "BPY2C",
+      "CT47A2",
+      "CT47A3",
+      "CT47A4",
+      "CT47A5",
+      "CT47A8",
+      "CT47A9",
+      "F8A3",
+      "FAM25C",
+      "GAGE12D",
+      "GAGE12G",
+      "OR4F16",
+      "PIGY",
+      "PPIAL4F",
+      "PRR20B",
+      "PRR20C",
+      "PRR20D",
+      "PRR20E",
+      "USP17L25",
+      "USP17L26",
+      "USP17L27",
+      "USP17L28",
+      "USP17L29",
+      "USP17L30"
+    ]
+  },
+  "margin_contrast": {
+    "winner": "MESO",
+    "runner_up": "LUAD",
+    "intercept_difference": -1.325162663280438
+  }
+}

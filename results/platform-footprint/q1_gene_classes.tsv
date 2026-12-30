@@ -1,0 +1,95 @@
+platform	gene_class	genes	median_fold
+Agilent V7+UTR, FFPE (BostonGene)	non-polyadenylated (published list)	13	1.3291
+Agilent V7+UTR, FFPE (BostonGene)	mitochondrial-encoded	13	0.0045328
+Agilent V7+UTR, FFPE (BostonGene)	ribosomal proteins	73	0.1974
+Agilent V7+UTR, FFPE (BostonGene)	transcript under 1 kb	820	0.51594
+Agilent V7+UTR, FFPE (BostonGene)	over 70% 3′UTR	1270	1.2495
+Agilent V7+UTR, FFPE (BostonGene)	under 15% 3′UTR	2850	0.9088
+Agilent V7+UTR, FFPE (BostonGene)	GC over 60%	714	0.59463
+Agilent V7+UTR, FFPE (BostonGene)	GC under 38%	1360	1.718
+Agilent V7+UTR, FFPE (BostonGene)	Caris panel genes	636	1.3919
+Agilent V7, FFPE (BostonGene)	non-polyadenylated (published list)	13	9.2905
+Agilent V7, FFPE (BostonGene)	ribosomal proteins	73	0.21571
+Agilent V7, FFPE (BostonGene)	transcript under 1 kb	812	0.52526
+Agilent V7, FFPE (BostonGene)	over 70% 3′UTR	1270	0.8862
+Agilent V7, FFPE (BostonGene)	under 15% 3′UTR	2837	1.0812
+Agilent V7, FFPE (BostonGene)	GC over 60%	714	0.59271
+Agilent V7, FFPE (BostonGene)	GC under 38%	1359	1.8512
+Agilent V7, FFPE (BostonGene)	Caris panel genes	636	1.4729
+IDT exome, FFPE (Tempus)	non-polyadenylated (published list)	10	10.423
+IDT exome, FFPE (Tempus)	ribosomal proteins	73	0.041419
+IDT exome, FFPE (Tempus)	transcript under 1 kb	803	0.66247
+IDT exome, FFPE (Tempus)	over 70% 3′UTR	1246	0.8853
+IDT exome, FFPE (Tempus)	under 15% 3′UTR	2792	1.1213
+IDT exome, FFPE (Tempus)	GC over 60%	695	1.1577
+IDT exome, FFPE (Tempus)	GC under 38%	1337	0.85203
+IDT exome, FFPE (Tempus)	Caris panel genes	634	0.74266
+Agilent V4 capture, frozen (SU2C)	non-polyadenylated (published list)	13	0.93623
+Agilent V4 capture, frozen (SU2C)	ribosomal proteins	73	0.9878
+Agilent V4 capture, frozen (SU2C)	transcript under 1 kb	812	0.9858
+Agilent V4 capture, frozen (SU2C)	over 70% 3′UTR	1270	1.0284
+Agilent V4 capture, frozen (SU2C)	under 15% 3′UTR	2837	0.97088
+Agilent V4 capture, frozen (SU2C)	GC over 60%	714	0.85573
+Agilent V4 capture, frozen (SU2C)	GC under 38%	1359	1.0523
+Agilent V4 capture, frozen (SU2C)	Caris panel genes	636	1.0243
+Ribo-depleted FFPE (TCGA)	non-polyadenylated (published list)	13	5.6987
+Ribo-depleted FFPE (TCGA)	mitochondrial-encoded	13	2.7268
+Ribo-depleted FFPE (TCGA)	ribosomal proteins	73	0.36093
+Ribo-depleted FFPE (TCGA)	transcript under 1 kb	820	0.57369
+Ribo-depleted FFPE (TCGA)	over 70% 3′UTR	1270	1.2849
+Ribo-depleted FFPE (TCGA)	under 15% 3′UTR	2850	0.87823
+Ribo-depleted FFPE (TCGA)	GC over 60%	714	0.49682
+Ribo-depleted FFPE (TCGA)	GC under 38%	1360	1.5592
+Ribo-depleted FFPE (TCGA)	Caris panel genes	636	1.2238
+Capture alone (same frozen tissue)	non-polyadenylated (published list)	13	2.4429
+Capture alone (same frozen tissue)	ribosomal proteins	73	0.25632
+Capture alone (same frozen tissue)	transcript under 1 kb	812	0.64043
+Capture alone (same frozen tissue)	over 70% 3′UTR	1270	1.128
+Capture alone (same frozen tissue)	under 15% 3′UTR	2837	0.93986
+Capture alone (same frozen tissue)	GC over 60%	714	0.57025
+Capture alone (same frozen tissue)	GC under 38%	1359	1.5645
+Capture alone (same frozen tissue)	Caris panel genes	636	1.3444
+Fixation alone (same capture kit)	non-polyadenylated (published list)	13	2.5775
+Fixation alone (same capture kit)	ribosomal proteins	73	0.72268
+Fixation alone (same capture kit)	transcript under 1 kb	812	0.82842
+Fixation alone (same capture kit)	over 70% 3′UTR	1270	1.0768
+Fixation alone (same capture kit)	under 15% 3′UTR	2837	0.9554
+Fixation alone (same capture kit)	GC over 60%	714	0.97707
+Fixation alone (same capture kit)	GC under 38%	1359	1.094
+Fixation alone (same capture kit)	Caris panel genes	636	1.0231
+Ribo-depleted, fresh cells (Treehouse)	non-polyadenylated (published list)	13	1.6425
+Ribo-depleted, fresh cells (Treehouse)	mitochondrial-encoded	13	0.76237
+Ribo-depleted, fresh cells (Treehouse)	ribosomal proteins	73	0.7777
+Ribo-depleted, fresh cells (Treehouse)	transcript under 1 kb	820	0.87896
+Ribo-depleted, fresh cells (Treehouse)	over 70% 3′UTR	1270	1.0623
+Ribo-depleted, fresh cells (Treehouse)	under 15% 3′UTR	2850	0.97951
+Ribo-depleted, fresh cells (Treehouse)	GC over 60%	714	0.94055
+Ribo-depleted, fresh cells (Treehouse)	GC under 38%	1360	1.0805
+Ribo-depleted, fresh cells (Treehouse)	Caris panel genes	636	1.1093
+Caris older assay (Agilent V7), FFPE	non-polyadenylated (published list)	13	1.4516
+Caris older assay (Agilent V7), FFPE	mitochondrial-encoded	13	0.01937
+Caris older assay (Agilent V7), FFPE	ribosomal proteins	73	0.10403
+Caris older assay (Agilent V7), FFPE	transcript under 1 kb	820	0.36255
+Caris older assay (Agilent V7), FFPE	over 70% 3′UTR	1270	1.1797
+Caris older assay (Agilent V7), FFPE	under 15% 3′UTR	2850	0.9281
+Caris older assay (Agilent V7), FFPE	GC over 60%	714	0.46202
+Caris older assay (Agilent V7), FFPE	GC under 38%	1360	2.6293
+Caris older assay (Agilent V7), FFPE	Caris panel genes	636	1.5731
+Caris hybrid assay, FFPE	non-polyadenylated (published list)	13	3.0612
+Caris hybrid assay, FFPE	mitochondrial-encoded	13	0.0066032
+Caris hybrid assay, FFPE	ribosomal proteins	73	0.10218
+Caris hybrid assay, FFPE	transcript under 1 kb	820	0.38056
+Caris hybrid assay, FFPE	over 70% 3′UTR	1270	1.0101
+Caris hybrid assay, FFPE	under 15% 3′UTR	2850	1.0143
+Caris hybrid assay, FFPE	GC over 60%	714	0.53483
+Caris hybrid assay, FFPE	GC under 38%	1360	2.1879
+Caris hybrid assay, FFPE	Caris panel genes	636	7.1425
+Outside-lab polyA (BostonGene), frozen	non-polyadenylated (published list)	13	0.8681
+Outside-lab polyA (BostonGene), frozen	mitochondrial-encoded	13	1.1885
+Outside-lab polyA (BostonGene), frozen	ribosomal proteins	73	0.62481
+Outside-lab polyA (BostonGene), frozen	transcript under 1 kb	820	0.80767
+Outside-lab polyA (BostonGene), frozen	over 70% 3′UTR	1270	1.0283
+Outside-lab polyA (BostonGene), frozen	under 15% 3′UTR	2850	0.98034
+Outside-lab polyA (BostonGene), frozen	GC over 60%	714	1.0783
+Outside-lab polyA (BostonGene), frozen	GC under 38%	1360	1.124
+Outside-lab polyA (BostonGene), frozen	Caris panel genes	636	1.0474

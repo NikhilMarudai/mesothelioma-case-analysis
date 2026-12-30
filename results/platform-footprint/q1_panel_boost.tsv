@@ -1,0 +1,4 @@
+platform	panel_genes	median_fold	q10	q90
+Caris hybrid assay, FFPE	636	7.1383	1.345	47.066
+Caris older assay (Agilent V7), FFPE	636	1.5738	0.40197	5.3589
+Agilent V7, FFPE (BostonGene)	636	1.4729	0.50438	4.4621

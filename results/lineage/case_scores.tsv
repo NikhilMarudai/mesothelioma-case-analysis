@@ -1,0 +1,9 @@
+model	label	score	score_type
+rank_centroid	LUAD	0.5654706198842865	correlation; not probability
+rank_centroid	LUSC	0.5939225710036857	correlation; not probability
+rank_centroid	MEN	0.026862497348590406	correlation; not probability
+rank_centroid	MESO	0.7148753580696221	correlation; not probability
+rank_logistic	LUAD	0.48375430409592324	decision score; not probability
+rank_logistic	LUSC	-1.3536746128988248	decision score; not probability
+rank_logistic	MEN	-1.0594807441541763	decision score; not probability
+rank_logistic	MESO	1.9294010529570698	decision score; not probability

@@ -1,0 +1,63 @@
+map	sample	d15_TCGA	pct_of_NCI_tumours_nearer_TCGA	d15_NCI	pct_of_NCI_tumours_nearer_NCI	ratio_to_NCI_q95	neighbours_TCGA	neighbours_with_NCI_added	tumours	share_with_any_NCI_neighbour	share_NCI_majority	share_NCI_or_MESO_majority
+M1 TCGA, assay-robust genes	patient, Salmon	17.949	86	18.91	100	1.3492	15 MESO	13 MESO, 2 NCI MESO				
+M1 TCGA, assay-robust genes	patient, vendor	18.279	89	19.71	100	1.4063	15 MESO	15 MESO				
+M1 TCGA, assay-robust genes	Caris pancreatic	21.333	100	24.294	100	1.7333	6 PAAD, 6 CHOL, 2 STAD, 1 COAD	6 PAAD, 6 CHOL, 2 STAD, 1 COAD				
+M1 TCGA, assay-robust genes	Caris rectal	16.659	53	22.434	100	1.6006	8 READ, 7 COAD	8 READ, 7 COAD				
+M1 TCGA, assay-robust genes	Caris older lung (GSM8146597)	17.329	78	20.111	100	1.4349	5 LUAD, 4 ESCA, 3 STAD, 2 PAAD, 1 LUSC	5 LUAD, 4 ESCA, 3 STAD, 2 PAAD, 1 LUSC				
+M1 TCGA, assay-robust genes	Caris older thyroid 05_1	16.288	44	20.656	100	1.4737	15 THCA	15 THCA				
+M1 TCGA, assay-robust genes	Caris older thyroid 05_2	18.169	88	22.069	100	1.5746	15 THCA	15 THCA				
+M1 TCGA, assay-robust genes	Caris older thyroid 09_2	14.379	0	20.48	100	1.4612	15 THCA	15 THCA				
+M1 TCGA, assay-robust genes	Caris older thyroid 10	17.636	84	20.642	100	1.4728	15 THCA	15 THCA				
+M1 TCGA, assay-robust genes	Caris older thyroid 11_1	13.884	0	19.761	100	1.4099	15 THCA	15 THCA				
+M1 TCGA, assay-robust genes	Caris older thyroid 11_2	16.355	47	19.673	100	1.4037	15 THCA	15 THCA				
+M1 TCGA, assay-robust genes	Caris older thyroid 12_1	14.766	1	19.464	100	1.3887	15 THCA	15 THCA				
+M1 TCGA, assay-robust genes	Caris older thyroid 12_2	15.528	17	19.379	100	1.3826	15 THCA	15 THCA				
+M1 TCGA, assay-robust genes	Caris older prostate primary	15.388	12	19.512	100	1.3921	15 PRAD	15 PRAD				
+M1 TCGA, assay-robust genes	Caris older prostate brain neuroendocrine metastasis	19.506	98	21.833	100	1.5577	7 BRCA, 3 UCEC, 2 LUAD, 1 BLCA, 1 LUSC, 1 PRAD	7 BRCA, 3 UCEC, 2 LUAD, 1 BLCA, 1 LUSC, 1 PRAD				
+M1 TCGA, assay-robust genes	Caris older prostate dural metastasis	17.596	83	21.921	100	1.564	15 PRAD	15 PRAD				
+M1 TCGA, assay-robust genes	TCGA mesothelioma	10.993	0	16.156	98				87	0	0	0.97701
+M1 TCGA, assay-robust genes	MESOMICS	14.298	0	17.44	99				109	0	0	0.88991
+M1 TCGA, assay-robust genes	GSE327166	13.53	0	15.308	98				79	0.34177	0.025316	0.92405
+M1 TCGA, assay-robust genes	Tempus paired pancreas	18.28	91	21.181	100				79	0.025316	0	0
+M1 TCGA, assay-robust genes	SU2C paired prostate	14.109	0	20.445	100				146	0	0	0
+M1 TCGA, assay-robust genes	TCGA FFPE paired	18.389	90	20.877	100				51	0.17647	0	0
+M1 TCGA, assay-robust genes	Exceptional Responders	20.349	100	19.591	100				54	0.88889	0.74074	0.74074
+M1 TCGA, assay-robust genes	CMI breast	19.352	98	18.246	99				53	0.86792	0.79245	0.79245
+M1 TCGA, assay-robust genes	CMI prostate	18.983	96	19.969	100				38	0.26316	0.13158	0.13158
+M1 TCGA, assay-robust genes	Tempus pancreas (GSE205154)	14.239	0	19.326	100				289	0	0	0.010381
+M1 TCGA, assay-robust genes	Treehouse capture	13.204	0	21.653	100				45	0	0	0
+M1 TCGA, assay-robust genes	Vareslija breast	16.91	64	18.195	99				44	0.31818	0.068182	0.068182
+M1 TCGA, assay-robust genes	GSE345865 breast	16.082	37	20.545	100				42	0	0	0
+M1 TCGA, assay-robust genes	GSE271259 lung	17.209	73	17.571	99				34	0.97059	0.29412	0.32353
+M1 TCGA, assay-robust genes	GSE245467 brain mets	18.424	91	21.216	100				54	0.055556	0.018519	0.037037
+M2 TCGA, all genes	patient, Salmon	25.132	83	24.434	100	1.4639	10 MESO, 2 ESCA, 1 UCEC, 1 COAD, 1 STAD	12 NCI MESO, 2 MESO, 1 UCEC				
+M2 TCGA, all genes	patient, vendor	25.207	85	25.24	100	1.5122	13 MESO, 1 ESCA, 1 UCEC	9 NCI MESO, 5 MESO, 1 ESCA				
+M2 TCGA, all genes	Caris pancreatic	29.034	100	30.534	100	1.8294	7 STAD, 4 ESCA, 3 COAD, 1 PAAD	7 STAD, 4 ESCA, 3 COAD, 1 PAAD				
+M2 TCGA, all genes	Caris rectal	24.003	61	28.405	100	1.7018	8 COAD, 6 READ, 1 STAD	8 COAD, 6 READ, 1 STAD				
+M2 TCGA, all genes	Caris older lung (GSM8146597)	23.545	50	25.011	100	1.4985	5 LUAD, 4 ESCA, 3 STAD, 2 UCEC, 1 COAD	5 LUAD, 4 ESCA, 3 STAD, 2 UCEC, 1 COAD				
+M2 TCGA, all genes	Caris older thyroid 05_1	23.318	47	25.324	100	1.5172	14 THCA, 1 UCEC	14 THCA, 1 UCEC				
+M2 TCGA, all genes	Caris older thyroid 05_2	25.537	90	27.404	100	1.6419	14 THCA, 1 UCEC	14 THCA, 1 UCEC				
+M2 TCGA, all genes	Caris older thyroid 09_2	20.567	0	25.273	100	1.5142	15 THCA	15 THCA				
+M2 TCGA, all genes	Caris older thyroid 10	24.205	67	25.63	100	1.5356	14 THCA, 1 UCEC	14 THCA, 1 UCEC				
+M2 TCGA, all genes	Caris older thyroid 11_1	20.413	0	24.333	100	1.4579	15 THCA	15 THCA				
+M2 TCGA, all genes	Caris older thyroid 11_2	24.394	70	24.16	100	1.4475	13 THCA, 1 UCEC, 1 COAD	7 THCA, 7 NCI MESO, 1 UCEC				
+M2 TCGA, all genes	Caris older thyroid 12_1	21.519	6	23.959	100	1.4355	15 THCA	15 THCA				
+M2 TCGA, all genes	Caris older thyroid 12_2	22.167	18	23.89	100	1.4313	13 THCA, 1 UCEC, 1 LUAD	13 THCA, 1 UCEC, 1 LUAD				
+M2 TCGA, all genes	Caris older prostate primary	22.099	16	24.072	100	1.4422	14 PRAD, 1 UCEC	14 PRAD, 1 UCEC				
+M2 TCGA, all genes	Caris older prostate brain neuroendocrine metastasis	24.684	77	26.823	100	1.6071	5 BRCA, 3 UCEC, 1 LUAD, 1 BLCA, 1 COAD, 1 PRAD, 1 SKCM, 1 LUSC, 1 ESCA	5 BRCA, 3 UCEC, 1 LUAD, 1 BLCA, 1 COAD, 1 PRAD, 1 SKCM, 1 LUSC, 1 ESCA				
+M2 TCGA, all genes	Caris older prostate dural metastasis	23.554	50	27.224	100	1.6311	15 PRAD	15 PRAD				
+M2 TCGA, all genes	TCGA mesothelioma	13.19	0	23.026	100				87	0	0	0.97701
+M2 TCGA, all genes	MESOMICS	18.173	0	23.62	100				109	0	0	0.88991
+M2 TCGA, all genes	GSE327166	18.177	0	20.556	99				79	0.3038	0.088608	0.89873
+M2 TCGA, all genes	Tempus paired pancreas	25.041	86	25.803	100				79	0.60759	0.21519	0.21519
+M2 TCGA, all genes	SU2C paired prostate	17.454	0	27.008	100				146	0	0	0
+M2 TCGA, all genes	TCGA FFPE paired	24.704	77	25.74	100				51	0.56863	0.17647	0.17647
+M2 TCGA, all genes	Exceptional Responders	28.268	100	23.973	100				54	1	0.98148	0.98148
+M2 TCGA, all genes	CMI breast	26.764	97	22.518	100				53	1	1	1
+M2 TCGA, all genes	CMI prostate	27.235	99	24.669	100				38	0.94737	0.84211	0.84211
+M2 TCGA, all genes	Tempus pancreas (GSE205154)	20.749	0	24.033	100				289	0.065744	0	0.0034602
+M2 TCGA, all genes	Treehouse capture	19.55	0	26.51	100				45	0	0	0
+M2 TCGA, all genes	Vareslija breast	24.359	69	22.661	100				44	0.95455	0.88636	0.88636
+M2 TCGA, all genes	GSE345865 breast	22.58	26	25.57	100				42	0.11905	0.071429	0.071429
+M2 TCGA, all genes	GSE271259 lung	23.843	58	21.679	99				34	1	1	1
+M2 TCGA, all genes	GSE245467 brain mets	24.771	78	26.209	100				54	0.44444	0.18519	0.18519

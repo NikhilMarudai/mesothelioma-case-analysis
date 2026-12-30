@@ -1,0 +1,15 @@
+group	n_pan_cancer	n_mesothelioma
+NF2 loss (LoF or deletion)	36	4
+NF2 any protein-altering or deletion	47	4
+LATS1 loss	18	0
+LATS2 loss	9	2
+LATS1 or LATS2 loss	26	2
+LATS1 and LATS2 both altered	12	0
+LATS1/2 loss AND NF2 intact  [patient configuration]	24	1
+LATS1/2 any-alteration AND NF2 intact	89	3
+NF2 loss AND LATS1/2 loss	2	1
+BAP1 loss (LoF or deletion)	19	7
+MTAP deep deletion (CN<0.2)	193	10
+9p21 deep deletion (MTAP+CDKN2A)	189	10
+all four patient DNA features	0	0
+CRISPR-screened lines (all)	1178	21

@@ -1,0 +1,51 @@
+sample	reference	correction	offset_from	extreme_rate
+Caris hybrid: pancreatic (TN25)	TCGA PAAD	none		0.489
+Caris hybrid: pancreatic (TN25)	TCGA PAAD	C4 shrunken shift + 10 directions	public cohorts	0.4636
+Caris hybrid: pancreatic (TN25)	TCGA PAAD	public + other same-vendor tumours (shrunken)	1 tumour	0.3702
+Caris hybrid: pancreatic (TN25)	TCGA PAAD	other same-vendor tumours only (plain difference)	1 tumour	0.368
+Caris hybrid: rectal (youngcrc)	TCGA READ/COAD	none		0.4134
+Caris hybrid: rectal (youngcrc)	TCGA READ/COAD	C4 shrunken shift + 10 directions	public cohorts	0.357
+Caris hybrid: rectal (youngcrc)	TCGA READ/COAD	public + other same-vendor tumours (shrunken)	1 tumour	0.2556
+Caris hybrid: rectal (youngcrc)	TCGA READ/COAD	other same-vendor tumours only (plain difference)	1 tumour	0.3658
+patient, salmon table	TCGA	C0 none	public cohorts	0.3966
+patient, salmon table	TCGA	C1 paired-capture shift	public cohorts	0.4378
+patient, salmon table	TCGA	C2 mean shift, all cohorts	public cohorts	0.3476
+patient, salmon table	TCGA	C3 shrunken shift	public cohorts	0.3432
+patient, salmon table	TCGA	C4 shrunken shift + 10 directions	public cohorts	0.332
+patient, salmon table	TCGA	public + other same-vendor tumours (shrunken)	2 tumours	0.2614
+patient, salmon table	TCGA	other same-vendor tumours only (plain difference)	2 tumours	0.3086
+patient, salmon table	MESOMICS	C0 none	public cohorts	0.403
+patient, salmon table	MESOMICS	C1 paired-capture shift	public cohorts	0.4264
+patient, salmon table	MESOMICS	C2 mean shift, all cohorts	public cohorts	0.3904
+patient, salmon table	MESOMICS	C3 shrunken shift	public cohorts	0.3856
+patient, salmon table	MESOMICS	C4 shrunken shift + 10 directions	public cohorts	0.3764
+patient, salmon table	MESOMICS	public + other same-vendor tumours (shrunken)	2 tumours	0.2912
+patient, salmon table	MESOMICS	other same-vendor tumours only (plain difference)	2 tumours	0.2952
+patient, salmon table	GSE327166	C0 none	public cohorts	0.4008
+patient, salmon table	GSE327166	C1 paired-capture shift	public cohorts	0.4444
+patient, salmon table	GSE327166	C2 mean shift, all cohorts	public cohorts	0.4042
+patient, salmon table	GSE327166	C3 shrunken shift	public cohorts	0.3984
+patient, salmon table	GSE327166	C4 shrunken shift + 10 directions	public cohorts	0.406
+patient, salmon table	GSE327166	public + other same-vendor tumours (shrunken)	2 tumours	0.3534
+patient, salmon table	GSE327166	other same-vendor tumours only (plain difference)	2 tumours	0.3808
+patient, vendor table	TCGA	C0 none	public cohorts	0.3972
+patient, vendor table	TCGA	C1 paired-capture shift	public cohorts	0.4224
+patient, vendor table	TCGA	C2 mean shift, all cohorts	public cohorts	0.3618
+patient, vendor table	TCGA	C3 shrunken shift	public cohorts	0.362
+patient, vendor table	TCGA	C4 shrunken shift + 10 directions	public cohorts	0.3552
+patient, vendor table	TCGA	public + other same-vendor tumours (shrunken)	2 tumours	0.2964
+patient, vendor table	TCGA	other same-vendor tumours only (plain difference)	2 tumours	0.3372
+patient, vendor table	MESOMICS	C0 none	public cohorts	0.4158
+patient, vendor table	MESOMICS	C1 paired-capture shift	public cohorts	0.4226
+patient, vendor table	MESOMICS	C2 mean shift, all cohorts	public cohorts	0.4046
+patient, vendor table	MESOMICS	C3 shrunken shift	public cohorts	0.4014
+patient, vendor table	MESOMICS	C4 shrunken shift + 10 directions	public cohorts	0.3936
+patient, vendor table	MESOMICS	public + other same-vendor tumours (shrunken)	2 tumours	0.311
+patient, vendor table	MESOMICS	other same-vendor tumours only (plain difference)	2 tumours	0.3232
+patient, vendor table	GSE327166	C0 none	public cohorts	0.4158
+patient, vendor table	GSE327166	C1 paired-capture shift	public cohorts	0.4232
+patient, vendor table	GSE327166	C2 mean shift, all cohorts	public cohorts	0.4156
+patient, vendor table	GSE327166	C3 shrunken shift	public cohorts	0.4114
+patient, vendor table	GSE327166	C4 shrunken shift + 10 directions	public cohorts	0.4226
+patient, vendor table	GSE327166	public + other same-vendor tumours (shrunken)	2 tumours	0.3816
+patient, vendor table	GSE327166	other same-vendor tumours only (plain difference)	2 tumours	0.412

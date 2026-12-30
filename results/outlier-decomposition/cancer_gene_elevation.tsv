@@ -1,0 +1,25 @@
+gene_set	genes	patient	comparison	n	median	max	n_at_or_above_patient
+all cancer genes	1170	0.165698	TCGA MESO (leave-one-out)	87	-0.000663575	0.0239984	0
+all cancer genes	1170	0.165698	GSE327166 MESO	79	0.0358249	0.06738	0
+all cancer genes	1170	0.165698	MESOMICS MESO	109	0.00377816	0.033936	0
+all cancer genes	1170	0.165698	All TCGA tumours	3041	0.00706813	0.0620677	0
+all cancer genes	1170	0.165698	GSE183653 meningioma	185	0.0174254	0.041116	0
+all cancer genes	1170	0.165698	GSE252291 meningioma	279	-0.00447493	0.0175801	0
+oncogenes	433	0.177321	TCGA MESO (leave-one-out)	87	0.00122697	0.0260138	0
+oncogenes	433	0.177321	GSE327166 MESO	79	0.0406689	0.0689911	0
+oncogenes	433	0.177321	MESOMICS MESO	109	0.0125053	0.0421638	0
+oncogenes	433	0.177321	All TCGA tumours	3041	0.00131184	0.0658783	0
+oncogenes	433	0.177321	GSE183653 meningioma	185	0.0177665	0.0402159	0
+oncogenes	433	0.177321	GSE252291 meningioma	279	-0.00790477	0.0137318	0
+tumour suppressors	331	0.21083	TCGA MESO (leave-one-out)	87	-0.000979416	0.0331765	0
+tumour suppressors	331	0.21083	GSE327166 MESO	79	0.0295426	0.06888	0
+tumour suppressors	331	0.21083	MESOMICS MESO	109	-0.000272337	0.0404003	0
+tumour suppressors	331	0.21083	All TCGA tumours	3041	0.0149247	0.0946028	0
+tumour suppressors	331	0.21083	GSE183653 meningioma	185	0.0216613	0.051048	0
+tumour suppressors	331	0.21083	GSE252291 meningioma	279	0.00292311	0.0217344	0
+targeted-panel genes	536	0.228754	TCGA MESO (leave-one-out)	87	0.00014862	0.0210974	0
+targeted-panel genes	536	0.228754	GSE327166 MESO	79	0.0348641	0.0629708	0
+targeted-panel genes	536	0.228754	MESOMICS MESO	109	0.00418424	0.0355023	0
+targeted-panel genes	536	0.228754	All TCGA tumours	3041	0.00921932	0.0717738	0
+targeted-panel genes	536	0.228754	GSE183653 meningioma	185	0.0119038	0.0405327	0
+targeted-panel genes	536	0.228754	GSE252291 meningioma	279	-0.00915639	0.0162841	0

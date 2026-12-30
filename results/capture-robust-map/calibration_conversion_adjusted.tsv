@@ -1,0 +1,6 @@
+cohort	values	n	median_d15	n_beyond_every_TCGA	n_at_or_beyond_patient	adjusted_median_d15	adjusted_n_beyond_every_TCGA	adjusted_n_at_or_beyond_patient	patient_d15	TCGA_max
+Treehouse hybrid capture	author / Treehouse TPM	45	19.6508	10	0	19.6508	10	0	25.2527	20.8054
+GSE345865 breast	author / Treehouse TPM	42	22.5876	36	9	22.5876	36	9	25.2527	20.8054
+Vareslija breast pairs	counts converted here	44	24.5294	44	15	22.0794	44	4	25.2527	20.8054
+GSE271259 lung brain mets	counts converted here	34	23.9387	34	7	21.4212	28	1	25.2527	20.8054
+GSE245467 brain mets	counts converted here	54	24.7189	54	17	22.2898	46	4	25.2527	20.8054

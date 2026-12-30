@@ -1,0 +1,103 @@
+PLATFORM FOOTPRINT PROTOCOL, written 2026-12-29 before any footprint model was fitted. Later changes are appended with a date, never edited in place.
+
+ALREADY SEEN  every number in notes/assay-normalisation-2026-12-28.md (control extreme rates 48/41/35% uncorrected, 39/28/28% with a two-control Caris bias; the
+              patient's 33-41% and its neighbour lists); panel share of the Caris runs. Not seen: anything computed from the BostonGene pairs, the older Caris runs
+              beyond panel share, or the NCI capture mesotheliomas.
+PATIENT       takes no part in any choice below: not in gene filters, factors, controls, number of factors, method selection or thresholds. Its library may be
+              described at read level (step 1) because that chooses nothing.
+
+DATA          pairs, same specimen two ways:  BG = PRJNA1073545, 101 specimens, FFPE with SureSelect V7+UTR capture vs frozen polyA, first 10 M read pairs, quantified
+              here with the patient's Salmon v23 command. TE = GSE313117 Tempus 79; SU = SU2C 146; TF = TCGA FFPE ribo-depleted vs frozen; RD = GSE355383 one cell line, polyA vs ribo-depleted, 3+3.
+              known type, one library: older Caris (thyroid 9 runs from 8 tumours, prostate 3 sites of one patient, lung vendor table), hybrid Caris (pancreatic, rectal), and the
+              unpaired capture/FFPE sets already held; NCI = 99 hybrid-selection mesotheliomas (counts).
+REFERENCE     TCGA, 33 types, as in the earlier work. MESOMICS and GSE327166 for mesothelioma.
+SPACE         x = within-sample normal score of the rank over assay-robust off-panel genes, as before, so results are comparable. Fold-change statements use log2(TPM+1)
+              rescaled to a common off-panel total.
+
+QUESTIONS, IN ORDER
+ Q1 What does each platform change? Read level and gene level, with sizes in fold and share of variance.
+ Q2 Can the platform be recognised from expression alone, on vendors not used for training, and which genes carry it?
+ Q3 With same-kit pairs, can the platform term be removed at all? (Upper bound on what correction can do.)
+ Q4 Does a platform term learned on one kit transfer to another?
+ Q5 Do older-assay Caris samples help to estimate the hybrid sample's off-panel bias?
+ Q6 Do features chosen to be stable across platforms avoid the need for correction, and do they keep biological power?
+ Q7 Is swapping the reference (capture vs capture) better than correcting the sample?
+ Q8 Only if a rule below is met: the patient.
+
+MODEL         x[g,s] = biology[g,s] + a[s] + L[g,lab/pipeline] + P[g,protocol] + B[g,panel boost] + sum_k w[s,k] v[k,g] (quality directions) + e[g,s]
+              P is explained as far as possible by: probe coverage, coding share, 3'UTR share, transcript length, exon count, GC, polyA status (non-polyadenylated, histone), intron
+              signal, expression level, gene biotype. Size of a term = drop in held-out-gene R2 when it is removed, and spread in fold.
+              EXPLAINABLE means: the named terms together predict at least half of the variance of the per-gene mean shift in genes not used for fitting (10-fold over genes),
+              in BG, and the sign and rank of the main terms agree in at least one independent paired capture set. Otherwise the model is reported as partly explained, with the share.
+METHODS       M0 none | M1 covariate model of P only (no gene-specific learning; uses the target kit's own probe map where known) | M2 mean paired shift | M3 M2 + RUV-III: directions
+              from paired residuals, sample loadings estimated only on negative-control genes (the 1,000 robust genes with the lowest TCGA between-type plus within-type SD; no
+              capture sample used), k in {1,3,5,10} chosen by inner folds on BG only | M4 per-gene ridge regression capture -> polyA, trained on pairs
+              | M5 same as the best of M1-M4 but restricted to platform-reliable genes | M6 for Caris only: paired term + older-Caris term + the other hybrid control, each shrunk by
+              its own empirical signal share | M7 no correction: anchor-pair features (Q6).
+              The lab/pipeline term L (outside polyA lab vs TCGA) is estimated as the mean over tumours of (polyA - own-type TCGA mean), leave-specimen-out.
+MEASURES      E = extreme rate, as before (5,000 TEAD-sized random positive-minus-negative sets against TCGA tumours of the same type).
+              T = truth error: for the 50 Hallmark sets, the absolute difference in percentile between the capture library and the SAME tumour's polyA library, both against TCGA; and
+              the correlation of set scores across tumours. T is the measure that matters; E can be low while T is bad.
+              N = share of samples whose commonest type among 15 neighbours is their own.
+BENCHMARK     E and T are judged against what an ordinary outside-lab polyA tumour achieves, because that is the best a capture sample can hope for:
+              E0 = median E of the BG polyA tumours of a TCGA type (uncorrected). The earlier, stricter limit (95th percentile of TCGA tumours in their own cohort) is reported beside it.
+
+RULES
+ R-Q3  "Removable with same-kit pairs" if, over 5 folds of BG specimens (whole specimens held out): median T falls by at least a third AND held-out E <= E0 + 3 points.
+ R-Q4  "Transfers" if, trained without the test vendor, T falls by at least a quarter in at least two of TE, SU, TF and rises by more than 1 point in none. One vendor is one test.
+ R-Q5  "Older Caris helps" if adding the older-Caris term to the paired term lowers E and distance-to-type in BOTH hybrid controls, each corrected without itself, and the same
+       procedure with a random other capture dataset of the same size does worse in at least 90% of draws. The older-Caris term is learned from thyroid and prostate only.
+ R-Q6  features chosen on BG and TE only. "Robust" if on datasets not used for choosing (SU, TF, older Caris, hybrid Caris) T or E improves over M0, N falls by no more than 3 points,
+       and NF2-lost vs wild-type mesothelioma AUC for TEAD is within 0.03 of the full-gene score.
+ R-Q7  "Swap works" if the hybrid pancreatic sample's E against Tempus pancreatic capture tumours, and the older-Caris prostate primary's against SU2C capture, are both <= E0.
+ R-Q8  PATIENT is scored with a method only if that method meets ALL of:
+         (a) it passes its own rule above;
+         (b) both hybrid controls, each corrected without itself, reach E <= E0 with own-family neighbours not falling below 8 of 15;
+         (c) on BG or TE held-out pairs, the TEAD score's percentile error is <= 12 points on average and its correlation with polyA >= 0.8.
+       Then: neighbour map, TEAD, T-cell-inflamed (18 genes, off-panel part) and epithelioid-sarcomatoid, each with size-matched random-set nulls in all three mesothelioma cohorts;
+       "raised"/"lowered" only if p <= 0.05 in all three. NCI capture mesotheliomas may be used as a reference for scores, never for the neighbour map (that would be circular).
+       If a method meets (a) and (c) but not (b), the patient's E under it is reported and nothing else.
+ SEED 41
+
+ADDENDUM 1, 2026-12-29, before any model was fitted. Prompted by the probe maps (SureSelect V7+UTR covers a median 94% of a transcript, the Caris hybrid baits 65%, almost none of
+the 3'UTR) and by the patient's read profile (90% of bases in coding sequence), not by any expression comparison.
+ M8 COMMON TERRITORY  a correction at the source instead of after it. Count every library, capture or polyA, only over coding exons that the Caris baits cover, and divide by that
+              shared length. TCGA cannot be re-quantified from open reads, but recount3 publishes per-exon coverage sums for every TCGA tumour, so the same exons can be summed there.
+              Ranks are then formed as before. Nothing is learned from any capture sample, so nothing can leak.
+              Judged by R-Q8(b) on the hybrid controls, by E on the older Caris samples, and by the gene-level spread of capture-minus-polyA in the BG pairs that were aligned.
+              "Common territory helps" if E falls in both hybrid controls and in the median older-Caris sample. The patient is scored with it only if R-Q8 (a), (b) and (c) are met, with (c)
+              measured on the aligned BG pairs.
+
+ADDENDUM 2, 2026-12-29. Written AFTER seeing Q1 and a trial run of Q3-Q5 on 9 of the 101 BostonGene pairs, so it is not blind to those. It had not been run on anything when written.
+ M9 SELF-FITTED COVARIATE CURVE  for every library, tumour or reference, capture or polyA, regress its own normal scores minus the TCGA grand mean on the gene covariates (length and
+              exon count, GC, expression level, coding and 3'UTR share, polyA status; ridge penalty 3, 12 bins, nothing tuned), keep the residual, and compare residuals with residuals.
+              Needs no pair, no control and no knowledge of the kit. Reason: Q1 showed the same few covariates explain about half of every kit's shift but with different curves per kit, which is
+              why a curve borrowed from another kit (M1) fails; each sample carries enough genes to fit its own. Cost to be measured: real biology that follows length or GC is lost
+              on both sides, so T, N and the NF2 AUC decide, not E.
+ M7 is implemented as: anchor pairs = each gene minus the mean of the 10 genes with the most similar shift in BG and TE; reliable genes (M5) = |mean shift| below the median in both BG and TE
+              and capture-polyA correlation across tumours >= 0.5 in both. Each is applied to TCGA and to the sample alike.
+ Q6 also reports each feature set together with the Caris term of M6, because R-Q8(b) allows a control-based term as long as each control is corrected without itself.
+ All selection stays on BG and TE. The rules above are unchanged.
+
+ADDENDUM 3, 2026-12-29. Written after a trial of Q6 on 9 of 101 BostonGene pairs (M9 lowered the extreme rate in every capture set; pancreatic 48 -> 25%, rectal 40 -> 20%) and before M8 had been run.
+ M8+M9         the common-territory counts are also passed through M9 with its parameters unchanged. No other combination will be tried on the hybrid controls.
+ E0            in R-Q8(b) E0 is taken in the same feature space as the method being judged, which is the stricter reading (15% rather than 19% in the trial).
+
+ADDENDUM 4, 2026-12-29, 12:35. Written before the file was downloaded or opened. Source: Richards et al. 2025 (Caris Life Sciences), Zenodo 17154015, CC BY 4.0.
+ M10 CARIS'S OWN CONVERSION. The paper made a benchmark by adjusting 5,105 TCGA tumours to "resemble samples sequenced on Caris' clinical platform" with a model trained on Caris's internal
+              tumours. The same tumours exist unadjusted. The per-gene log2 difference (adjusted minus original, same tumour) is therefore Caris's own estimate of the TCGA-to-Caris shift, learned
+              from far more tumours than we have. Mean over tumours, balanced by cancer type.
+              CHECK 1 (which assay is it?): correlation with the older-assay and with the hybrid-assay shift measured in our open Caris controls, off-panel and on-panel. If it is the hybrid assay the 720
+              panel genes should carry the boost (median several-fold); if not, it is the older one.
+              CHECK 2 (is it real?): it must correlate >= 0.5 (Spearman, off-panel) with at least one of the two, otherwise it is not used.
+              USE  subtract from the Caris samples on the shared genes, alone and followed by M9. Judged by R-Q8(b) on the two hybrid controls and by the older samples. No parameter to tune. The model
+              was trained by others on tumours that could include any Caris patient; it holds one number per gene and no patient-level information.
+              (a) for M10 = E falls in both hybrid controls and in the median older sample. (c) cannot be measured on BG/TE, which are not Caris; so M10 can at most earn the patient's E and, if (b) is met,
+              the neighbour map with that limitation stated. TEAD and other scores would be reported only as exploratory.
+
+CORRECTION, 2026-12-29, after a dry run on 110 of 202 public libraries. Genes that BostonGene's released V7 and triplet tables do not list (all mitochondrial genes among them) had been read as zero in
+ both libraries, which made them look perfectly stable. They are now treated as missing and left out of the shared gene list. The dry run had already shown the results of every question, including the
+ patient's extreme rate under M10; no rule, parameter or method was changed because of it. Rules are applied to the final run only.
+
+NOTE, 2026-12-29, after M8 was first run on the Caris samples and one BostonGene pair. M8 alone does not lower E in the hybrid controls, so by Addendum 1 it does not help. "Helps" for M8+M9 was not defined in
+ Addendum 3; it is read strictly, as better than M9 alone in both hybrid controls and the older median, because otherwise M8 would take credit for M9.

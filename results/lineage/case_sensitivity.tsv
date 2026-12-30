@@ -1,0 +1,5 @@
+scenario	centroid	logistic	similarity
+100_features	MESO	MESO	0.674270606213331
+1000_features	MESO	MESO	0.6996728818443876
+exclude_TEAD_and_Wang	MESO	MESO	0.7141824118966607
+UW_meningioma_training_stress	MESO	LUSC	0.7288722591457637

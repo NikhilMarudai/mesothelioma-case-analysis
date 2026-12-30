@@ -1,0 +1,65 @@
+control	correction	extreme	limit_outside_lab_polyA	limit_own_cohort_q95	own_family_of_15	deviation_removed	neighbours
+pancreatic	none	0.4796	0.1831	0.30725	15	0	{'PAAD': 6, 'CHOL': 6, 'STAD': 2, 'COAD': 1}
+pancreatic	other hybrid control only	0.3538	0.1831	0.30725	15	0.45858	{'PAAD': 13, 'CHOL': 2}
+pancreatic	older Caris only	0.4196	0.1831	0.30725	15	0.2048	{'PAAD': 14, 'CHOL': 1}
+pancreatic	BostonGene pairs only	0.4486	0.1831	0.30725	14	0.145	{'PAAD': 8, 'CHOL': 6, 'LIHC': 1}
+pancreatic	V7 pairs only	0.44	0.1831	0.30725	15	0.09432	{'PAAD': 9, 'CHOL': 6}
+pancreatic	three unnormalised FFPE pair sets	0.44	0.1831	0.30725	14	0.15367	{'PAAD': 7, 'CHOL': 6, 'LIHC': 1, 'STAD': 1}
+pancreatic	pairs + older Caris	0.4214	0.1831	0.30725	15	0.20822	{'PAAD': 13, 'CHOL': 2}
+pancreatic	pairs + other hybrid control	0.345	0.1831	0.30725	15	0.46796	{'PAAD': 13, 'CHOL': 2}
+pancreatic	pairs + older Caris + other hybrid control	0.34	0.1831	0.30725	15	0.47735	{'PAAD': 14, 'CHOL': 1}
+pancreatic	three pair sets + older + other hybrid	0.3376	0.1831	0.30725	15	0.47772	{'PAAD': 14, 'CHOL': 1}
+rectal	none	0.4094	0.1831	0.19235	15	0	{'READ': 8, 'COAD': 7}
+rectal	other hybrid control only	0.3092	0.1831	0.19235	15	0.36305	{'COAD': 8, 'READ': 7}
+rectal	older Caris only	0.3272	0.1831	0.19235	15	0.23778	{'COAD': 8, 'READ': 7}
+rectal	BostonGene pairs only	0.3544	0.1831	0.19235	15	0.1847	{'READ': 8, 'COAD': 7}
+rectal	V7 pairs only	0.352	0.1831	0.19235	15	0.10617	{'READ': 8, 'COAD': 7}
+rectal	three unnormalised FFPE pair sets	0.3306	0.1831	0.19235	15	0.1998	{'READ': 9, 'COAD': 6}
+rectal	pairs + older Caris	0.3262	0.1831	0.19235	15	0.24763	{'COAD': 8, 'READ': 7}
+rectal	pairs + other hybrid control	0.3	0.1831	0.19235	15	0.38881	{'COAD': 8, 'READ': 7}
+rectal	pairs + older Caris + other hybrid control	0.2976	0.1831	0.19235	15	0.39896	{'COAD': 8, 'READ': 7}
+rectal	three pair sets + older + other hybrid	0.295	0.1831	0.19235	15	0.40041	{'COAD': 8, 'READ': 7}
+thyroid_SRR13448218	none	0.4342	0.1831	0.24568	15	0	{'THCA': 15}
+thyroid_SRR13448218	BostonGene pairs only	0.294	0.1831	0.24568	15	0.44472	{'THCA': 15}
+thyroid_SRR13448218	V7 pairs only	0.3484	0.1831	0.24568	15	0.22928	{'THCA': 15}
+thyroid_SRR13448218	three unnormalised FFPE pair sets	0.299	0.1831	0.24568	15	0.41271	{'THCA': 15}
+thyroid_SRR13448220	none	0.4616	0.1831	0.24568	15	0	{'THCA': 15}
+thyroid_SRR13448220	BostonGene pairs only	0.3458	0.1831	0.24568	15	0.41678	{'THCA': 15}
+thyroid_SRR13448220	V7 pairs only	0.383	0.1831	0.24568	15	0.2203	{'THCA': 15}
+thyroid_SRR13448220	three unnormalised FFPE pair sets	0.3386	0.1831	0.24568	15	0.40271	{'THCA': 15}
+thyroid_SRR13448222	none	0.4728	0.1831	0.24568	15	0	{'THCA': 15}
+thyroid_SRR13448222	BostonGene pairs only	0.3312	0.1831	0.24568	15	0.48118	{'THCA': 15}
+thyroid_SRR13448222	V7 pairs only	0.3716	0.1831	0.24568	15	0.32947	{'THCA': 15}
+thyroid_SRR13448222	three unnormalised FFPE pair sets	0.332	0.1831	0.24568	15	0.46199	{'THCA': 15}
+thyroid_SRR13448224	none	0.3966	0.1831	0.24568	15	0	{'THCA': 15}
+thyroid_SRR13448224	BostonGene pairs only	0.2372	0.1831	0.24568	15	0.50118	{'THCA': 15}
+thyroid_SRR13448224	V7 pairs only	0.3018	0.1831	0.24568	15	0.27129	{'THCA': 15}
+thyroid_SRR13448224	three unnormalised FFPE pair sets	0.2442	0.1831	0.24568	15	0.47414	{'THCA': 15}
+thyroid_SRR13448227	none	0.4694	0.1831	0.24568	15	0	{'THCA': 15}
+thyroid_SRR13448227	BostonGene pairs only	0.3554	0.1831	0.24568	15	0.40746	{'THCA': 15}
+thyroid_SRR13448227	V7 pairs only	0.3788	0.1831	0.24568	15	0.28205	{'THCA': 15}
+thyroid_SRR13448227	three unnormalised FFPE pair sets	0.3388	0.1831	0.24568	15	0.42329	{'THCA': 15}
+thyroid_SRR13448229	none	0.5208	0.1831	0.24568	15	0	{'THCA': 15}
+thyroid_SRR13448229	BostonGene pairs only	0.4322	0.1831	0.24568	15	0.32344	{'THCA': 15}
+thyroid_SRR13448229	V7 pairs only	0.4448	0.1831	0.24568	15	0.26101	{'THCA': 15}
+thyroid_SRR13448229	three unnormalised FFPE pair sets	0.4242	0.1831	0.24568	15	0.34524	{'THCA': 15}
+thyroid_SRR13448233	none	0.5212	0.1831	0.24568	15	0	{'THCA': 15}
+thyroid_SRR13448233	BostonGene pairs only	0.4358	0.1831	0.24568	15	0.29183	{'THCA': 15}
+thyroid_SRR13448233	V7 pairs only	0.4536	0.1831	0.24568	15	0.18335	{'THCA': 15}
+thyroid_SRR13448233	three unnormalised FFPE pair sets	0.4376	0.1831	0.24568	15	0.2772	{'THCA': 15}
+thyroid_SRR13448235	none	0.4092	0.1831	0.24568	15	0	{'THCA': 15}
+thyroid_SRR13448235	BostonGene pairs only	0.308	0.1831	0.24568	15	0.3918	{'THCA': 15}
+thyroid_SRR13448235	V7 pairs only	0.343	0.1831	0.24568	15	0.19538	{'THCA': 15}
+thyroid_SRR13448235	three unnormalised FFPE pair sets	0.3116	0.1831	0.24568	15	0.36218	{'THCA': 15}
+prostate_SRR30758321	none	0.4358	0.1831	0.19434	15	0	{'PRAD': 15}
+prostate_SRR30758321	BostonGene pairs only	0.3148	0.1831	0.19434	15	0.42758	{'PRAD': 15}
+prostate_SRR30758321	V7 pairs only	0.3606	0.1831	0.19434	15	0.22655	{'PRAD': 15}
+prostate_SRR30758321	three unnormalised FFPE pair sets	0.3154	0.1831	0.19434	15	0.40974	{'PRAD': 15}
+prostate_SRR30758319	none	0.5568	0.1831	0.19434	1	0	{'BRCA': 7, 'UCEC': 3, 'LUAD': 2, 'BLCA': 1, 'LUSC': 1, 'PRAD': 1}
+prostate_SRR30758319	BostonGene pairs only	0.5368	0.1831	0.19434	0	0.14205	{'UCEC': 5, 'BRCA': 3, 'LUAD': 2, 'UCS': 2, 'BLCA': 1, 'LUSC': 1, 'HNSC': 1}
+prostate_SRR30758319	V7 pairs only	0.5368	0.1831	0.19434	0	0.026768	{'BRCA': 4, 'LUAD': 3, 'UCEC': 3, 'LUSC': 2, 'BLCA': 1, 'UCS': 1, 'CESC': 1}
+prostate_SRR30758319	three unnormalised FFPE pair sets	0.538	0.1831	0.19434	0	0.12567	{'UCEC': 5, 'LUAD': 3, 'BRCA': 3, 'BLCA': 1, 'LUSC': 1, 'UCS': 1, 'CESC': 1}
+prostate_SRR30758317	none	0.4922	0.1831	0.19434	15	0	{'PRAD': 15}
+prostate_SRR30758317	BostonGene pairs only	0.4454	0.1831	0.19434	15	0.23658	{'PRAD': 15}
+prostate_SRR30758317	V7 pairs only	0.4572	0.1831	0.19434	15	0.08549	{'PRAD': 15}
+prostate_SRR30758317	three unnormalised FFPE pair sets	0.4426	0.1831	0.19434	15	0.21511	{'PRAD': 15}

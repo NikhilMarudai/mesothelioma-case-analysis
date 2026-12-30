@@ -1,0 +1,8 @@
+estimator	n_markers	estimate	boot_lo	boot_hi	marker_q10	marker_q25	marker_q75	marker_q90	aggregate_ratio
+marker ratio, cerebellum markers	11	0.0139671	0.00720122	0.0505664	0.00621686	0.00766444	0.0426025	0.054709	0.0128562
+marker ratio, cortex markers	10	0.0102339	0.00378944	0.0168982	0.0014381	0.00453309	0.0155614	0.0179493	0.00607261
+marker ratio, spinal_cord markers	6	0.0024923	0.00186508	0.00905487	0.00186508	0.0020541	0.00726866	0.00905487	0.00306754
+NNLS, 33 tumour centroids + cerebellum	16550	0.0151193							
+marker ratio, cerebellum markers, loose rule	73	0.0213282	0.0146203	0.0285083	0.00595348	0.00894717	0.0403207	0.078738	0.0240808
+NNLS, 33 centroids + 3 brain regions (sum)	16550	0.0181772							
+best-fitting fraction, MESO centroid + cerebellum (rank distance)		0.01							

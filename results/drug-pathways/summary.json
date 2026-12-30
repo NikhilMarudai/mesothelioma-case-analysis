@@ -1,0 +1,255 @@
+{
+  "same_assay_reference_quant_sha256": "0f23b2a41020c6c072846fac399944810a72c8da6f6a21895001070c9431398a",
+  "capture_shift_flag_agreement_with_published_filter": 0.9997741389045737,
+  "panel_genes_in_universe": 709,
+  "genes": 17710,
+  "reproduction_of_published_TEAD_percentiles": {
+    "TCGA": [
+      94.25287356321839,
+      94.3
+    ],
+    "MESOMICS": [
+      96.3302752293578,
+      96.3
+    ]
+  },
+  "calibration_hallmark_sets_extreme_per_sample": {
+    "MET500 capture": {
+      "n": 425,
+      "median": 12.0
+    },
+    "MET500 polyA": {
+      "n": 340,
+      "median": 12.0
+    },
+    "Treehouse hybrid capture": {
+      "n": 45,
+      "median": 15.0
+    },
+    "Vareslija breast pairs": {
+      "n": 44,
+      "median": 15.0
+    },
+    "GSE345865 breast": {
+      "n": 42,
+      "median": 18.0
+    },
+    "GSE271259 lung brain mets": {
+      "n": 34,
+      "median": 13.0
+    },
+    "GSE245467 brain mets": {
+      "n": 54,
+      "median": 21.0
+    }
+  },
+  "null_test": {
+    "TEAD_score": {
+      "joint_p": {
+        "A size": 0.13617276544691062,
+        "B1 expression": 0.10557888422315537,
+        "B2 expression+shift": 0.08198360327934413,
+        "C sign": 0.11397720455908818
+      },
+      "distinguishable": false,
+      "joint_p_uncapped_z": {
+        "A size": 0.11257748450309939,
+        "B1 expression": 0.08418316336732654,
+        "B2 expression+shift": 0.0631873625274945,
+        "C sign": 0.09098180363927215
+      },
+      "lowest_attainable_joint_p": {
+        "A size": 0.03939212157568486,
+        "B1 expression": 0.03699260147970406,
+        "B2 expression+shift": 0.02579484103179364,
+        "C sign": 0.03059388122375525
+      }
+    },
+    "TEAD_positive_half": {
+      "joint_p": {
+        "A size": 0.14717056588682265,
+        "B1 expression": 0.00639872025594881,
+        "B2 expression+shift": 0.005598880223955209,
+        "C sign": 0.09078184363127374
+      },
+      "distinguishable": false,
+      "joint_p_uncapped_z": {
+        "A size": 0.12577484503099381,
+        "B1 expression": 0.003999200159968006,
+        "B2 expression+shift": 0.0027994401119776045,
+        "C sign": 0.03499300139972006
+      },
+      "lowest_attainable_joint_p": {
+        "A size": 0.04539092181563687,
+        "B1 expression": 0.0007998400319936012,
+        "B2 expression+shift": 0.0013997200559888023,
+        "C sign": 0.002999400119976005
+      }
+    },
+    "TEAD_negative_half": {
+      "joint_p": {
+        "A size": 0.19736052789442113,
+        "B1 expression": 0.5450909818036392,
+        "B2 expression+shift": 0.526494701059788,
+        "C sign": 0.0005998800239952009
+      },
+      "distinguishable": false,
+      "joint_p_uncapped_z": {
+        "A size": 0.17816436712657469,
+        "B1 expression": 0.5190961807638472,
+        "B2 expression+shift": 0.4947010597880424,
+        "C sign": 0.0005998800239952009
+      },
+      "lowest_attainable_joint_p": {
+        "A size": 0.04499100179964007,
+        "B1 expression": 0.17636472705458908,
+        "B2 expression+shift": 0.15176964607078583,
+        "C sign": 0.0001999600079984003
+      }
+    },
+    "Wang22": {
+      "joint_p": {
+        "A size": 0.3197360527894421,
+        "B1 expression": 0.1285742851429714,
+        "B2 expression+shift": 0.17536492701459708
+      },
+      "distinguishable": false,
+      "joint_p_uncapped_z": {
+        "A size": 0.3063387322535493,
+        "B1 expression": 0.1225754849030194,
+        "B2 expression+shift": 0.16996600679864027
+      },
+      "lowest_attainable_joint_p": {
+        "A size": 0.04059188162367527,
+        "B1 expression": 0.011397720455908818,
+        "B2 expression+shift": 0.01739652069586083
+      }
+    },
+    "Core4_targets": {
+      "joint_p": {
+        "A size": 0.22015596880623875,
+        "B1 expression": 0.08778244351129774,
+        "B2 expression+shift": 0.16276744651069786
+      },
+      "distinguishable": false,
+      "joint_p_uncapped_z": {
+        "A size": 0.17376524695060988,
+        "B1 expression": 0.0623875224955009,
+        "B2 expression+shift": 0.11997600479904019
+      },
+      "lowest_attainable_joint_p": {
+        "A size": 0.04459108178364327,
+        "B1 expression": 0.009998000399920015,
+        "B2 expression+shift": 0.033993201359728054
+      }
+    },
+    "TIS18_unweighted": {
+      "joint_p": {
+        "A size": 0.08638272345530894,
+        "B1 expression": 0.17096580683863227,
+        "B2 expression+shift": 0.14297140571885622
+      },
+      "distinguishable": false,
+      "joint_p_uncapped_z": {
+        "A size": 0.11037792441511697,
+        "B1 expression": 0.21775644871025795,
+        "B2 expression+shift": 0.1907618476304739
+      },
+      "lowest_attainable_joint_p": {
+        "A size": 0.04479104179164167,
+        "B1 expression": 0.09918016396720655,
+        "B2 expression+shift": 0.07378524295140972
+      }
+    }
+  },
+  "null_test_share_of_random_sets_beyond_95_5_in_all_three_cohorts": {
+    "TEAD_positive_half: A size": 0.2234,
+    "TEAD_positive_half: B1 expression": 0.4122,
+    "TEAD_positive_half: B2 expression+shift": 0.41,
+    "Wang22: A size": 0.223,
+    "Wang22: B1 expression": 0.2848,
+    "Wang22: B2 expression+shift": 0.2072,
+    "Core4_targets: A size": 0.249,
+    "Core4_targets: B1 expression": 0.3164,
+    "Core4_targets: B2 expression+shift": 0.2018
+  },
+  "median_log2_class_factor": {
+    "patient, Salmon": {
+      "panel": 3.037405862982325,
+      "off_panel": 0.05560545331097
+    },
+    "patient, vendor": {
+      "panel": 3.1137071545500383,
+      "off_panel": -0.024580167928148544
+    },
+    "same-assay reference": {
+      "panel": 3.3653222998386867,
+      "off_panel": 0.5616637972366125
+    }
+  },
+  "vendor_percentiles_parsed": 97,
+  "genes_not_available": [],
+  "share_of_assay_robust_genes_at_the_edge_in_all_three_cohorts": {
+    "n": 11478,
+    "at_or_above_95": 0.17903815995818087,
+    "at_or_below_5": 0.06551664052970901
+  },
+  "n_TCGA_expression_with_ASCAT": 2943,
+  "MTAP_same_assay": {
+    "patient_TPM": 5.51432,
+    "patient_TPM_vendor": 4.877542,
+    "reference_TPM": 67.0333,
+    "fold_patient_over_reference": 0.08905710219995172,
+    "median_fold_other_panel_genes": 0.8345311214988789,
+    "n_panel_genes": 594,
+    "percentile_among_panel_genes": 2.272727272727273,
+    "percentile_after_removing_TCGA_MESO_vs_PAAD_difference": 0.5892255892255892
+  },
+  "chr9p": {
+    "flank": {
+      "n_informative": 58,
+      "genes": "SNAPC3, PSIP1, BNC2, CNTLN, RRAGA, HAUS6, PLIN2, DENND4C, RPS6, MLLT3, FOCAD, HACD4, ACO1, TOPORS, NDUFB6, APTX, DNAJA1, SMU1, B4GALT1, BAG1, CHMP5, NFX1, AQP3, NOL6, UBE2R2, UBAP2, DCAF12, UBAP1, NUDT2, FAM219A, RPP25L, DCTN3, SIGMAR1, GALT, IL11RA, CCL19, CCL21, DNAJB5, VCP, FANCG, PIGO, STOML2, UNC13B, RUSC2, TESK1, CD72, SIT1, CCDC107, CA9, TPM2, TLN1, CREB3, GBA2, RGP1, NPR2, HINT2, TMEM8B, HRCT1",
+      "median_log2_vs_retained": -0.792675216992806,
+      "median_log2_vs_retained_ref_adjusted": 0.022171941143202645
+    },
+    "inside": {
+      "n_informative": 9,
+      "genes": "KLHL9, MTAP, CDKN2A, CDKN2B, TUSC1, CAAP1, PLAA, IFT74, C9orf72",
+      "median_log2_vs_retained": -1.6254339906258342,
+      "median_log2_vs_retained_ref_adjusted": -2.4438770119040614
+    },
+    "one_sided_MWU_p_inside_lower": 0.038006373156168546,
+    "one_sided_MWU_p_inside_lower_ref_adjusted": 5.858134687810229e-05
+  },
+  "hallmark_control": {
+    "median_spearman": 0.9676963132990336,
+    "min_spearman": 0.7863813638016564,
+    "expected_leaders_recovered": "11 of 11"
+  },
+  "hallmark": {
+    "extreme_in_all_three": [
+      "APICAL_JUNCTION",
+      "BILE_ACID_METABOLISM",
+      "HEDGEHOG_SIGNALING",
+      "IL2_STAT5_SIGNALING",
+      "INTERFERON_ALPHA_RESPONSE",
+      "INTERFERON_GAMMA_RESPONSE",
+      "MITOTIC_SPINDLE",
+      "MTORC1_SIGNALING",
+      "PANCREAS_BETA_CELLS",
+      "SPERMATOGENESIS"
+    ],
+    "surviving": [
+      "HEDGEHOG_SIGNALING"
+    ]
+  },
+  "grades": {
+    "TEAD palmitoylation inhibitors (VT3989 NCT04665206, ISM6331 NCT06566079)": "weak",
+    "MTA-cooperative PRMT5 inhibitors (TNG462 NCT05732831, BAY 3713372 NCT06914128, MRTX1719 NCT05245500)": "strong",
+    "TNG456 with abemaciclib (NCT06810544)": "weak",
+    "Pemetrexed (current regimen)": "weak",
+    "Platinum (current regimen)": "uninformative",
+    "Pembrolizumab (current regimen)": "weak",
+    "Broad pathway scan": "weak"
+  }
+}

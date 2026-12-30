@@ -1,0 +1,3 @@
+sample	panel_TPM_share_pct	median_log2_vs_TCGA_panel	median_log2_vs_TCGA_cancerlist_offpanel	median_log2_vs_TCGA_other
+mesothelioma-case patient (TN26)	37.7	2.65	0.41	0.29
+open pancreatic patient (TN25)	35.3	3.18	0.87	0.87
