@@ -61,7 +61,7 @@ figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#3d444d;
 <ul>
 <li><b>Meningioma</b> (a tumour of the brain's lining, relevant because the sample is from the brain): with 493 meningiomas added as possible answers, the closest 15 are still all mesotheliomas, and the nearest meningioma ranks 423rd.</li>
 <li><b>Lung cancer, including adenocarcinoma:</b> on a score built to separate mesothelioma from lung cancer, none of 774 lung tumours scores as mesothelioma-like as this one.</li>
-<li><b>Is it the Caris method?</b> Two other patients' tumours run on the same Caris test (one pancreatic, one rectal) land with their own cancer types and have no mesothelioma matches (Figure 2).</li>
+<li><b>Is it the Caris method?</b> Two other patients' tumours run on the same Caris test (one pancreatic, one rectal) land with their own cancer types and have no mesothelioma matches: the pancreatic one matches pancreas, bile duct and stomach tumours, the rectal one rectum and colon.</li>
 <li><b>Is it the brain tissue?</b> When other tumours are mixed with cerebellum tissue by computer, 1 of 435 picks up mesothelioma matches.</li>
 </ul>
 <table style="break-inside:auto">
@@ -74,8 +74,6 @@ figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#3d444d;
 </table>
 <figure class="f1"><img src="../../results/report-figures/fig_map_pancancer.png">
 <figcaption><b>Figure 1.</b> Each point is one TCGA tumour; mesothelioma is red; the star is this tumour. Rings mark its 15 most similar tumours measured across all 10,749 genes: all 15 are mesotheliomas. The two-dimensional map is an illustration; the evidence is the neighbour count.</figcaption></figure>
-<figure class="f2"><img src="../../results/report-figures/fig_neighbours.png">
-<figcaption><b>Figure 2.</b> The 15 most similar TCGA tumours for this tumour and for two public tumours of known origin (pancreatic, rectal) sequenced on the same Caris assay. The controls land among digestive-tract tumours and have no mesothelioma neighbours, so the assay itself does not push samples onto mesothelioma.</figcaption></figure>
 <p><b>Stress test: correcting for the Caris method.</b> We also tried to correct the tumour's RNA for the Caris method before comparing, in six different ways, and recounted the 15 closest matches each time. Where two numbers are given, they are for the two versions of the RNA table (Caris's own and our re-processed one).</p>
 <table style="break-inside:auto">
 <tr><th>Correction applied to this tumour</th><th class="n">Mesothelioma among 15</th><th>What the same correction does to tumours of known type</th></tr>
@@ -96,14 +94,14 @@ figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#3d444d;
 <p>The Caris report also gives 96 genes as percentiles against Caris's own tumours, which avoids the cross-method distortion. They fit the picture above: mesothelin at the 99th percentile; the carcinoma markers EPCAM, TACSTD2, claudin-4 and E-cadherin at the 2nd, 2nd, 4th and 8th; MTAP and CDKN2A at the 2nd and 5th, as expected with the 9p21 deletion. We have not confirmed which tumour group Caris used as the comparison for this case.</p>
 
 <h2>4. Subtype, if mesothelioma</h2>
-<p>Mesothelioma has three subtypes: epithelioid, sarcomatoid, and biphasic (a mixture). On an RNA scale that separates epithelioid from sarcomatoid mesotheliomas, this tumour sits between the biphasic and sarcomatoid averages, lower than nearly all epithelioid tumours (Figure 3). So the RNA leans slightly towards sarcomatoid. It is not convincing, for three reasons:</p>
+<p>Mesothelioma has three subtypes: epithelioid, sarcomatoid, and biphasic (a mixture). On an RNA scale that separates epithelioid from sarcomatoid mesotheliomas, this tumour sits between the biphasic and sarcomatoid averages, lower than nearly all epithelioid tumours (Figure 2). So the RNA leans slightly towards sarcomatoid. It is not convincing, for three reasons:</p>
 <ul>
 <li><b>Few sarcomatoid tumours to compare against:</b> 2, 13 and 16 in the three reference cohorts.</li>
 <li><b>Caris's RNA is in a different format from the reference data,</b> so the comparison is less reliable. Random gene sets gave as strong a result 10 to 14 times in 100, and 37% of tumours that are not mesothelioma score just as low.</li>
 <li><b>The pathology describes epithelioid morphology,</b> and subtype is formally decided on morphology.</li>
 </ul>
 <figure class="f3"><img src="../../results/report-figures/fig_subtype.png">
-<figcaption><b>Figure 3.</b> Each point is one mesothelioma from three public cohorts, grouped by recorded subtype; black bars are group medians; the star and dashed line mark this tumour. High on the scale means epithelioid-like.</figcaption></figure>
+<figcaption><b>Figure 2.</b> Each point is one mesothelioma from three public cohorts, grouped by recorded subtype; black bars are group medians; the star and dashed line mark this tumour. High on the scale means epithelioid-like.</figcaption></figure>
 
 <h2>5. Caveats</h2>
 <ul>
@@ -128,7 +126,7 @@ figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#3d444d;
 
 <p><b>The pathway.</b> The Hippo pathway is a brake on growth. Two enzymes, LATS1 and LATS2, put a chemical tag on the proteins YAP and TAZ. Tagged, YAP and TAZ are kept out of the cell nucleus and broken down. Untagged, they enter the nucleus, bind a protein called TEAD, and together switch growth genes on. This tumour has a LATS1 frameshift mutation with no intact copy apparent. Losing LATS1 does not raise the Hippo pathway; it weakens the brake, which raises YAP and TEAD activity. TEAD inhibitors act at the last step.</p>
 <figure class="f4"><img src="fig_tead_pathway.png">
-<figcaption><b>Figure 4.</b> The pathway with LATS1 lost. LATS2, which does the same job, is down to one copy carrying a change of unknown significance. NF2, the gene most often lost in this pathway in mesothelioma, is not altered here.</figcaption></figure>
+<figcaption><b>Figure 3.</b> The pathway with LATS1 lost. LATS2, which does the same job, is down to one copy carrying a change of unknown significance. NF2, the gene most often lost in this pathway in mesothelioma, is not altered here.</figcaption></figure>
 
 <p><b>What the "TEAD signature" is.</b> RNA data cannot show where YAP sits in the cell. It can show the genes TEAD controls. A published list (Calvet 2022) has 482 of them: 249 that rise when YAP and TEAD are active (for example ANKRD1, CYR61, CTGF, AMOTL2) and 233 that fall. The score asks whether, within this one tumour, the risers rank high and the fallers rank low. It is a readout of the pathway's output, not a measurement of the pathway itself.</p>
 
@@ -146,7 +144,7 @@ figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#3d444d;
 <li><b>Another patient on the same Caris test.</b> A pancreatic tumour run on the same test scores at the 12th percentile of pancreatic tumours. If the Caris method pushed this score up, that control would be high too.</li>
 </ul>
 <figure class="f5"><img src="fig_tead_tests.png">
-<figcaption><b>Figure 5.</b> The two tests. The both-ways study used other vendors' capture kits, so the direct check on the Caris test itself rests on the one control tumour.</figcaption></figure>
+<figcaption><b>Figure 4.</b> The two tests. The both-ways study used other vendors' capture kits, so the direct check on the Caris test itself rests on the one control tumour.</figcaption></figure>
 
 <p><b>The result.</b> Among mesotheliomas in three separate cohorts, this tumour's TEAD score is at the 93rd, 95th and 99th percentile. Removing the inflated genes moved it from 94 to 93 against TCGA, so the distortion is not what makes the score high.</p>
 
