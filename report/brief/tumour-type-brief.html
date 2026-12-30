@@ -52,7 +52,10 @@ figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#3d444d;
 </ul>
 <p><b>Limits.</b> The 60-fold figure is a ratio of frequencies, not the probability that this tumour is mesothelioma: mesothelioma is rare, so a carcinoma with the same two changes remains possible, and the count rests on five tumours, almost all pleural primaries. On CDKN2A specifically, Caris's file calls the whole 21.4–29.5 Mb segment zero copies; our own check of the raw reads supports the deletion with good but not complete confidence, and the Brigham array and panel did not report it clearly.</p>
 
+<p style="font-family:Helvetica,Arial,sans-serif;font-size:9pt;margin:3pt 0 6pt">&#9654; Narrated explanation: <a href="https://claude.ai/artifact/9qZQRvq2TKbg3pgSEsJwBo">Why CDKN2A reads as deleted</a> although the test found thousands of reads there (about 4 minutes).</p>
 <h2>2. The RNA profile</h2>
+<p style="font-family:Helvetica,Arial,sans-serif;font-size:9pt;margin:3pt 0 6pt">&#9654; Narrated explanation: <a href="https://claude.ai/artifact/VmDd1k83eaBKRGNiKGpPwX">Where this tumour sits among known cancers</a> (the mapping, the normalisation and the checks; about 3.5 minutes).</p>
+
 <p>RNA shows which genes a tumour is using, and tumours of the same type use similar sets of genes. We compared this tumour's RNA with 3,041 tumours of 33 cancer types from the public TCGA collection. Genes most distorted by the Caris sequencing method were removed first, and each tumour was reduced to the rank order of its genes so that overall scale does not matter.</p>
 <p><b>The map (Figure 1).</b> Each dot is one tumour, placed so that tumours with similar RNA sit close together. Cancer types form their own islands. This tumour, the star, lands in the mesothelioma island. A flat map is only a picture of about 10,000 measurements, so the test that counts is the next one.</p>
 <p><b>Closest matches.</b> Measured across all 10,749 genes, the 15 reference tumours most similar to this one are all mesotheliomas (15 of 15).</p>
@@ -121,6 +124,8 @@ figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.3pt;color:#3d444d;
 <p>Also useful from Caris: the gene-level copy number for CDKN2A, and the second-ranked GPSai category.</p>
 
 <h2 style="break-before:page">7. Pathways: the Hippo-YAP example (still in progress)</h2>
+<p style="font-family:Helvetica,Arial,sans-serif;font-size:9pt;margin:3pt 0 6pt">&#9654; Narrated explanation: <a href="https://claude.ai/artifact/NhJw3Yj3jbumfsFiMH21eq">The TEAD signature and the Hippo-YAP pathway</a> (about 3.5 minutes).</p>
+
 <p>The pathway analysis is not finished and is harder to be confident about than the tumour-type question. This section sets out one pathway in full, because it shows both what the data can say and where it stops.</p>
 
 <p><b>The pathway.</b> The Hippo pathway is a brake on growth. Two enzymes, LATS1 and LATS2, put a chemical tag on the proteins YAP and TAZ. Tagged, YAP and TAZ are kept out of the cell nucleus and broken down. Untagged, they enter the nucleus, bind a protein called TEAD, and together switch growth genes on. This tumour has a LATS1 frameshift mutation with no intact copy apparent. Losing LATS1 does not raise the Hippo pathway; it weakens the brake, which raises YAP and TEAD activity. TEAD inhibitors act at the last step.</p>
